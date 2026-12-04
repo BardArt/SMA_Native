@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7fbfb91cdf276b4ab0975876d27577c, type: 3}
+  m_Name: MapaSingletonDeGlasesBones
+  m_EditorClassIdentifier:
+  head: Head
+  frente: Frente
+  ear_L: Ear.L
+  ear_R: Ear.R
+  temporal_L: Temporal.L
+  temporal_R: Temporal.R
+  nose_L: Nose.L
+  nose_R: Nose.R
+  back_def_L: DEF_Back.L
+  back_def_R: DEF_Back.R
+  temporal_def_L: DEF_Temporal.L
+  temporal_def_R: DEF_Temporal.R
+  front_def_Center: DEF_Front.Center
+  front_def_L: DEF_Front.R
+  front_def_R: DEF_Front.L
+  eye_def_L: DEF_Eye.L
+  eye_def_R: DEF_Eye.R
+  nose_def_L: DEF_Nose.L
+  nose_def_R: DEF_Nose.R

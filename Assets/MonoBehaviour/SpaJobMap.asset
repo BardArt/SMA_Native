@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c20e29042018d324e900beae112d5913, type: 3}
+  m_Name: SpaJobMap
+  m_EditorClassIdentifier:
+  m_displayId: TValle.Jobs.Spa
+  m_id: tvalle.jobs.spa
+  organization: TValle
+  category: Jobs
+  fullName: Spa
+  inGameNames:
+  - language: 1
+    name: Spa Service
+    isPlural: 0
+  - language: 2
+    name: Servicio de Spa
+    isPlural: 0
+  - language: 3
+    name: 水疗服务
+    isPlural: 0
+  - language: 4
+    name: 水療服務
+    isPlural: 0
+  - language: 5
+    name: Спа-услуги
+    isPlural: 0
+  version: 1
+  displayAuthorsOnUsed: 0
+  authors: []
+  mainScene:
+    m_AssetGUID: 04c927abc68076341bd9bb0b0d47f80f
+    m_SubObjectName:
+    m_SubObjectType:
+  lightingAndGeometricsScenes:
+    keys:
+    - Act1
+    values:
+    - m_AssetGUID: 3cc3109f17fa93745b9b6ad2fc95d791
+      m_SubObjectName:
+      m_SubObjectType:
+  additionalScenes:
+    keys: []
+    values: []
+  portrait:
+    m_AssetGUID: 76d57b9aff6cd514b9b314bd0d4ba269
+    m_SubObjectName:
+    m_SubObjectType:
+  extrasResources:
+    keys: []
+    values: []
+  otherPlayerType: 0
+  otherPlayersFromPoolsAmount: -1
+  generalObjectivesTextMap: {fileID: 0}
+  levels:
+  - incomePerSession: 0
+    objectivesTextMap: {fileID: 0}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Induction Period
+      desciption: During the Induction Period, the Model shall provide massage services to a maximum of one (1) client per session. Compensation shall consist solely of gratuities (“tips”) received directly from clients. The Spa shall retain fifty percent (50%) of all tips as an operational fee.
+    - language: 2
+      name: Periodo de Inducción
+      desciption: Durante el Período de Inducción, la Modelo deberá prestar servicios de masaje a un máximo de un (1) cliente por sesión. La compensación consistirá exclusivamente en las propinas recibidas directamente de los clientes. El Spa retendrá el cincuenta por ciento (50 %) de todas las propinas en concepto de gastos operativos.
+    - language: 3
+      name: 入职培训期
+      desciption: 在入职培训期内，模特每次服务最多只能为一（1）名客户提供按摩服务。报酬仅由客户直接支付的“小费”构成。水疗中心将扣留所有小费的百分之五十（50%）作为运营费用。
+    - language: 4
+      name: 入職培訓期
+      desciption: 在入職培訓期內，模特兒每次服務最多只能為一（1）名客戶提供按摩服務。報酬僅由客戶直接支付的「小費」構成。水療中心將扣留所有小費的百分之五十（50%）作為營運費用。
+    - language: 5
+      name: Период адаптации
+      desciption: В течение Периода адаптации Модель обязуется обслуживать не более одного (1) клиента за сеанс, предоставляя массажные услуги. Вознаграждение состоит исключительно из чаевых, полученных непосредственно от клиентов. Спа-центр удерживает пятьдесят процентов (50 %) всех чаевых в качестве операционного сбора.
+  - incomePerSession: 50
+    objectivesTextMap: {fileID: 0}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Standard Rotation
+      desciption: The Model shall provide massage services to a maximum of three (3) clients per session. Compensation shall consist of a salary, the amount of which shall be determined by the Spa at its discretion, together with gratuities (“tips”) received directly from clients. The Spa shall retain fifty percent (50%) of all tips as an operational fee.
+    - language: 2
+      name: Rotación Estándar
+      desciption: La Modelo deberá prestar servicios de masaje a un máximo de tres (3) clientes por sesión. La compensación consistirá en un salario, cuyo importe será determinado por el Spa a su discreción, además de las propinas recibidas directamente de los clientes. El Spa retendrá el cincuenta por ciento (50 %) de todas las propinas en concepto de gastos operativos.
+    - language: 3
+      name: 标准轮班
+      desciption: 模特每次服务最多只能为三（3）名客户提供按摩服务。报酬包括工资，其金额由水疗中心自行决定，另加客户直接支付的“小费”。水疗中心将扣留所有小费的百分之五十（50%）作为运营费用。
+    - language: 4
+      name: 標準輪班
+      desciption: 模特兒每次服務最多只能為三（3）名客戶提供按摩服務。報酬包括薪資，其金額由水療中心自行決定，另加客戶直接支付的「小費」。水療中心將扣留所有小費的百分之五十（50%）作為營運費用。
+    - language: 5
+      name: Стандартная смена
+      desciption: Модель обязуется обслуживать не более трёх (3) клиентов за сеанс, предоставляя массажные услуги. Вознаграждение состоит из заработной платы, размер которой определяется Спа-центром по своему усмотрению, а также чаевых, полученных непосредственно от клиентов. Спа-центр удерживает пятьдесят процентов (50 %) всех чаевых в качестве операционного сбора.
+  - incomePerSession: 100
+    objectivesTextMap: {fileID: 0}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Full Assignment
+      desciption: The Model shall provide massage services to a maximum of five (5) clients per session. Compensation shall consist of a salary, the amount of which shall be determined by the Spa at its discretion, together with gratuities (“tips”) received directly from clients. The Spa shall retain fifty percent (50%) of all tips as an operational fee.
+    - language: 2
+      name: Asignación Completa
+      desciption: La Modelo deberá prestar servicios de masaje a un máximo de cinco (5) clientes por sesión. La compensación consistirá en un salario, cuyo importe será determinado por el Spa a su discreción, además de las propinas recibidas directamente de los clientes. El Spa retendrá el cincuenta por ciento (50 %) de todas las propinas en concepto de gastos operativos.
+    - language: 3
+      name: 完整工作安排
+      desciption: 模特每次服务最多只能为五（5）名客户提供按摩服务。报酬包括工资，其金额由水疗中心自行决定，另加客户直接支付的“小费”。水疗中心将扣留所有小费的百分之五十（50%）作为运营费用。
+    - language: 4
+      name: 完整工作安排
+      desciption: 模特兒每次服務最多只能為五（5）名客戶提供按摩服務。報酬包括薪資，其金額由水療中心自行決定，另加客戶直接支付的「小費」。水療中心將扣留所有小費的百分之五十（50%）作為營運費用。
+    - language: 5
+      name: Полная смена
+      desciption: Модель обязуется обслуживать не более пяти (5) клиентов за сеанс, предоставляя массажные услуги. Вознаграждение состоит из заработной платы, размер которой определяется Спа-центром по своему усмотрению, а также чаевых, полученных непосредственно от клиентов. Спа-центр удерживает пятьдесят процентов (50 %) всех чаевых в качестве операционного сбора.
+  mainLogic: Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.SpaJob, TValle.Pro.Entrevista, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  IsUnlockedLogic:

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67e5168d0c677964d97da509dde2f5f5, type: 3}
+  m_Name: MapaInyectorDeMemoria_AlteradoresMasculinos_DefaultMale
+  m_EditorClassIdentifier:
+  data:
+    keys:
+    - fat
+    - thin
+    - muscle
+    - old
+    - package
+    values:
+    - 0
+    - 33
+    - 100
+    - 33
+    - 25
+  fat: 30
+  thin: 100
+  muscle: 20
+  old: 100
+  package: 25

@@ -1,0 +1,43 @@
+namespace Assets.Productos.Juegos.Reception.Scripts
+{
+	public enum EscenaDeRecepcionJuego
+	{
+		None = -1,
+		main = 0,
+		designerGamePlayLogic = 7,
+		dummyLoadingScene = 8,
+		heroinesRating = 9,
+		gamePlayLogic = 10,
+		mainMenu = 2,
+		officePlayerGamePlayLogic = 3,
+		office1Geometri = 1,
+		office1Logic = 11,
+		office1InterviewVacia = 4,
+		office1InterviewHeroina = 5,
+		office1MeetingHeroina = 12,
+		office0GeometriMorning = 13,
+		office0GeometriAfternoon = 14,
+		office0Logic = 15,
+		office0InterviewVacia = 16,
+		office0InterviewHeroina = 17,
+		office0MeetingHeroina = 18,
+		office2GeometriMorning = 19,
+		office2GeometriAfternoon = 20,
+		office2Logic = 21,
+		office2InterviewVacia = 22,
+		office2InterviewHeroina = 23,
+		office2MeetingHeroina = 24,
+		office3Geometri = 25,
+		office3Logic = 26,
+		office3InterviewVacia = 27,
+		office3InterviewHeroina = 28,
+		office3MeetingHeroina = 29,
+		office4GeometriMorning = 30,
+		office4GeometriAfternoon = 31,
+		office4Logic = 32,
+		office4InterviewVacia = 33,
+		office4InterviewHeroina = 34,
+		office4MeetingHeroina = 35,
+		entrevistaSingle = 6
+	}
+}

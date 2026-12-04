@@ -1,0 +1,1649 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb9a859b36c233f49a695217e15080b8, type: 3}
+  m_Name: MapaRamModFem_AltDeUmbrales
+  m_EditorClassIdentifier:
+  m_mods:
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorCaricias, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.23192266
+      m_lastValueResult: 0.3947565
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.014412405
+      m_lastValueResult: 0.03525582
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.564663
+      m_lastValueResult: 0.5005507
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.3033034
+      m_lastValueResult: 0.4226209
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.26744202
+      m_lastValueResult: 0.39183357
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.16487528
+      m_lastValueResult: 0.27538282
+      m_name: Personalidad_DatosDeUmbral_PlacerPorCaricias_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorPenetracion, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.64181787
+      m_lastValueResult: 0.5214226
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8085103
+      m_lastValueResult: 0.64952683
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.72251874
+      m_lastValueResult: 0.53373885
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.15804256
+      m_lastValueResult: 0.2661302
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9364413
+      m_lastValueResult: 0.83253515
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.74750406
+      m_lastValueResult: 0.56064665
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracion_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorPenetracionApertura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7552844
+      m_lastValueResult: 0.59313345
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6496176
+      m_lastValueResult: 0.5244907
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.33205822
+      m_lastValueResult: 0.48105317
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.052091487
+      m_lastValueResult: 0.098755926
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6036485
+      m_lastValueResult: 0.50445396
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.057087667
+      m_lastValueResult: 0.10765731
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionApertura_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorPenetracionMovimiento, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.37415937
+      m_lastValueResult: 0.48411098
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.19434693
+      m_lastValueResult: 0.35391122
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.09424795
+      m_lastValueResult: 0.23279646
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.94556344
+      m_lastValueResult: 0.8538251
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.39661497
+      m_lastValueResult: 0.47862306
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.38924187
+      m_lastValueResult: 0.47546527
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionMovimiento_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorPenetracionProfundidad, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.95592916
+      m_lastValueResult: 0.91574275
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.31775442
+      m_lastValueResult: 0.4335731
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.59261936
+      m_lastValueResult: 0.5018219
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.23245016
+      m_lastValueResult: 0.35683417
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6534452
+      m_lastValueResult: 0.51445174
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.09566738
+      m_lastValueResult: 0.17303023
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionProfundidad_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorPenetracionAnchura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8663813
+      m_lastValueResult: 0.7684705
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.5692745
+      m_lastValueResult: 0.5095979
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.24753931
+      m_lastValueResult: 0.43563625
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.33844653
+      m_lastValueResult: 0.44780096
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.61929363
+      m_lastValueResult: 0.50679064
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.52966064
+      m_lastValueResult: 0.50010437
+      m_name: Personalidad_DatosDeUmbral_PlacerPorPenetracionAnchura_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorMirar, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.14796855
+      m_lastValueResult: 0.29203093
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9191816
+      m_lastValueResult: 0.82177365
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.57426614
+      m_lastValueResult: 0.50087327
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.50811535
+      m_lastValueResult: 0.50000215
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9959477
+      m_lastValueResult: 0.9879414
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9486232
+      m_lastValueResult: 0.86116457
+      m_name: Personalidad_DatosDeUmbral_PlacerPorMirar_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDePlacerPorSerMirado, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.56522757
+      m_lastValueResult: 0.50307345
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.770784
+      m_lastValueResult: 0.60792017
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 3.33
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.4557969
+      m_lastValueResult: 0.49965453
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.2531115
+      m_lastValueResult: 0.37809214
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7393618
+      m_lastValueResult: 0.55485606
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 3
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.95909584
+      m_lastValueResult: 0.88705266
+      m_name: Personalidad_DatosDeUmbral_PlacerPorSerMirado_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorCaricias, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.59304374
+      m_lastValueResult: 0.51731426
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.2675412
+      m_lastValueResult: 0.3919258
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.082541116
+      m_lastValueResult: 0.1815221
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.35210052
+      m_lastValueResult: 0.4562515
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7358722
+      m_lastValueResult: 0.6112714
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.71903044
+      m_lastValueResult: 0.5959487
+      m_name: Personalidad_DatosDeUmbral_RagePorCaricias_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorGolpes, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.35714415
+      m_lastValueResult: 0.47818324
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.117944136
+      m_lastValueResult: 0.24481085
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.46876103
+      m_lastValueResult: 0.49951214
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.08616663
+      m_lastValueResult: 0.15748388
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.5045399
+      m_lastValueResult: 0.50004125
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6213475
+      m_lastValueResult: 0.5294504
+      m_name: Personalidad_DatosDeUmbral_RagePorGolpes_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorPenetracion, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.5804202
+      m_lastValueResult: 0.5129348
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7222015
+      m_lastValueResult: 0.598747
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.17595829
+      m_lastValueResult: 0.3309375
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.0706662
+      m_lastValueResult: 0.13134497
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.22955325
+      m_lastValueResult: 0.35371712
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7384648
+      m_lastValueResult: 0.6137309
+      m_name: Personalidad_DatosDeUmbral_RagePorPenetracion_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorMirar, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.08082295
+      m_lastValueResult: 0.1485812
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7317082
+      m_lastValueResult: 0.6073774
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.92777884
+      m_lastValueResult: 0.83852696
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.422965
+      m_lastValueResult: 0.48813123
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.21451584
+      m_lastValueResult: 0.33699757
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7126331
+      m_lastValueResult: 0.59042567
+      m_name: Personalidad_DatosDeUmbral_RagePorMirar_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorSerMirado, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.020864608
+      m_lastValueResult: 0.040858537
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.28220144
+      m_lastValueResult: 0.40512758
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.17401375
+      m_lastValueResult: 0.32838973
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.32799426
+      m_lastValueResult: 0.44082806
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.54715735
+      m_lastValueResult: 0.50444764
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.1536677
+      m_lastValueResult: 0.26010787
+      m_name: Personalidad_DatosDeUmbral_RagePorSerMirado_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorDesvestidura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.3475012
+      m_lastValueResult: 0.45348823
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7878202
+      m_lastValueResult: 0.66568094
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.2133731
+      m_lastValueResult: 0.37559512
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.0405165
+      m_lastValueResult: 0.07774982
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.62057644
+      m_lastValueResult: 0.52907735
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6970702
+      m_lastValueResult: 0.5776733
+      m_name: Personalidad_DatosDeUmbral_RagePorDesvestidura_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorPeticionDesvestidura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9686656
+      m_lastValueResult: 0.9392949
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7625798
+      m_lastValueResult: 0.6378963
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6808712
+      m_lastValueResult: 0.5393522
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.45142776
+      m_lastValueResult: 0.4952815
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.011317612
+      m_lastValueResult: 0.02237904
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.20575538
+      m_lastValueResult: 0.32684022
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionDesvestidura_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorEjecutarPose, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6587531
+      m_lastValueResult: 0.5504051
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.10885109
+      m_lastValueResult: 0.19400504
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6746127
+      m_lastValueResult: 0.53603584
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9038011
+      m_lastValueResult: 0.8261106
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7969954
+      m_lastValueResult: 0.6764125
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.27069452
+      m_lastValueResult: 0.394838
+      m_name: Personalidad_DatosDeUmbral_RagePorEjecutarPose_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeRagePorPeticionEjecutarPose, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.18224694
+      m_lastValueResult: 0.29806596
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.17174949
+      m_lastValueResult: 0.28450316
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.24615994
+      m_lastValueResult: 0.40817827
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7877103
+      m_lastValueResult: 0.66555446
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.042514924
+      m_lastValueResult: 0.08141479
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.48284358
+      m_lastValueResult: 0.4994113
+      m_name: Personalidad_DatosDeUmbral_RagePorPeticionEjecutarPose_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorCaricias, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7622843
+      m_lastValueResult: 0.5996496
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.94707024
+      m_lastValueResult: 0.8779936
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.88479805
+      m_lastValueResult: 0.7597928
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.1350943
+      m_lastValueResult: 0.23368764
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8095335
+      m_lastValueResult: 0.69162196
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9207125
+      m_lastValueResult: 0.85399795
+      m_name: Personalidad_DatosDeUmbral_DolorPorCaricias_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorGolpes, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.84394836
+      m_lastValueResult: 0.6962358
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.938977
+      m_lastValueResult: 0.8611182
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.12032105
+      m_lastValueResult: 0.24876142
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.79860616
+      m_lastValueResult: 0.67833126
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.53193146
+      m_lastValueResult: 0.50203925
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.3820154
+      m_lastValueResult: 0.47215927
+      m_name: Personalidad_DatosDeUmbral_DolorPorGolpes_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorPenetracion, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.69752496
+      m_lastValueResult: 0.54904556
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.37550133
+      m_lastValueResult: 0.4845312
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7525189
+      m_lastValueResult: 0.5906316
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8883755
+      m_lastValueResult: 0.8016711
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.96568596
+      m_lastValueResult: 0.93372685
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6896232
+      m_lastValueResult: 0.5719139
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracion_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorPenetracionApertura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.19275215
+      m_lastValueResult: 0.35199815
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8593825
+      m_lastValueResult: 0.7189966
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.48034102
+      m_lastValueResult: 0.49984673
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.40097624
+      m_lastValueResult: 0.48038858
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.021535875
+      m_lastValueResult: 0.04214415
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.2832544
+      m_lastValueResult: 0.4060427
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionApertura_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorPenetracionMovimiento, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.760237
+      m_lastValueResult: 0.5977164
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.7984828
+      m_lastValueResult: 0.63767123
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.015558602
+      m_lastValueResult: 0.03799346
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.4804626
+      m_lastValueResult: 0.49923658
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.47004288
+      m_lastValueResult: 0.49820516
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.89571774
+      m_lastValueResult: 0.8131851
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionMovimiento_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorPenetracionProfundidad, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.54805666
+      m_lastValueResult: 0.5046189
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.37438622
+      m_lastValueResult: 0.46844235
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.9590981
+      m_lastValueResult: 0.90393245
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.97812855
+      m_lastValueResult: 0.9572138
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.40374583
+      m_lastValueResult: 0.48147026
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.20467082
+      m_lastValueResult: 0.32556134
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionProfundidad_SpotBonuses
+      m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.Umbrales.AlteracionesDeDolorPorPenetracionAnchura, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    intervaloMinMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.4241169
+      m_lastValueResult: 0.48848352
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_IntervaloDeGeneracion
+      m_index: 0
+    intervaloMaxMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.80870295
+      m_lastValueResult: 0.69059503
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_IntervaloDeGeneracion
+      m_index: 1
+    generacionMod:
+      m_data:
+        inPowerAbove: 2.5
+        outPowerBelow: 2.5
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.5386538
+      m_lastValueResult: 0.5008308
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_EstimulacionGenerada
+      m_index: 0
+    cercanoSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.26123217
+      m_lastValueResult: 0.38597983
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_SpotBonuses
+      m_index: 0
+    casiEnSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.2421538
+      m_lastValueResult: 0.36703068
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_SpotBonuses
+      m_index: 1
+    enSpotMod:
+      m_data:
+        inPowerAbove: 2
+        outPowerBelow: 2
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.24305132
+      m_lastValueResult: 0.36795473
+      m_name: Personalidad_DatosDeUmbral_DolorPorPenetracionAnchura_SpotBonuses
+      m_index: 2
+  m_minMod: 0
+  m_maxMod: 1

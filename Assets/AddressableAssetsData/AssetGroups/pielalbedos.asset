@@ -1,0 +1,549 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: pielalbedos
+  m_EditorClassIdentifier: 
+  m_GroupName: pielalbedos
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 3f6c9e85b617d0d4d967664dad3dfeb6
+  m_SerializeEntries:
+  - m_GUID: 21b29692ec87eb541a164b306494a74c
+    m_Address: Assets/Texturas/PielAlbedos/Skin_Body_Diffuse Var0 q100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6b21f1d12c34bc4f811c7949574b059
+    m_Address: Assets/Texturas/PielAlbedos/Skin_Body_Diffuse Var0 q500.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a081261e7a0a8b4e9788adb141b33ff
+    m_Address: Assets/Texturas/PielAlbedos/Skin_Head_Diffuse var0 q100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4ebe1a1cfbd2e84eba3fa4052df51fa
+    m_Address: Assets/Texturas/PielAlbedos/Skin_Head_Diffuse var0 q500.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2debb67913f21b47a0367b30d3d5f6c
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q100 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2c7cab20cc7a924d82144f520c823a2
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q100 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4ccb59d7f047db4c9ec9edc6f802e11
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q2k biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fd087e4d24ad43439fa6b0ee2a4cf1c
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q2k biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 115b3ee7f6e6ff748be93490a54d7885
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q500 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4646d76a2f8101d428ff56c8ba253463
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var0 q500 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b694d18ae18f5a24fb0fc4ff1610b073
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q100 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf814836f5c435e4cb00ef021a127be6
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q100 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd8c570f3ffce2f4384fab971670f498
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q2k biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c3f74a984c1fbd48924c81c6c96e93c
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q2k biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8e034d85d1bd1943ba6c70fd0e66991
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q500 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8ef9c770cc84ff4ea379a124698f300
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var100 q500 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 933931d80b49d3c41b6ba5382bfdc324
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q100 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8eeaf162487c0d847be9b39616643ff0
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q100 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4156c38c86edd104bb85510f3dc5e48a
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q2k biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ae5b76564441ea478a85d6ecc49c95b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q2k biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e839173cb03826e40927980f83dcee58
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q500 biki100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88cb1859c13197c4182900e3168cb042
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Bikini/Skin_Body_Diffuse
+      Var50 q500 biki50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 077ec8d2d08e0954ca99dafd41fefeab
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var100
+      q100 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a08078247f8a494f823620f23b3df0f
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var100
+      q2k burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60952369d6771814cb6499d713608746
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var100
+      q500 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 865211d5b0ee0e64e8d97d2c22a54bbe
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var50
+      q100 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12728feeff0e74848b6cca5431079766
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var50
+      q2k burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1f0ce0da7273f149962ead61473cf04
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Skin_Body_Diffuse Var50
+      q500 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9210d15c19377074bbd9b5cde1777471
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q100 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 032201035d0626a4b899d7e0af4dbdcb
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q100 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96a27dc5a20420e45b37af382d1811a6
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q2k swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c9d2327edd0a7b4c85a17807335acb8
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q2k swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d14d4bbc27f644f4a81161350db041a7
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q500 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06497bea2c9859f4ca484ee394984526
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var0 q500 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21c37623172e78745919be6e1926d5cf
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q100 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 030473742ee8ac84589e81bd45471508
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q100 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 914a97696a52a174993543ed0688c7e4
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q2k swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9ee35ad59371804bbf2586a0a73e51b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q2k swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 492b4c03daafc9a4aa06a65571e4c36b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q500 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ecced8207672e164c85738265fcdc537
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var100 q500 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d4423a0fdfe3424ea3a78aba8d015a6
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q100 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52150174e41361b4596e649d98deea10
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q100 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 016448626a712db40ac18b7704303ed7
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q2k swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c846b056bebbcb04785835b7ff914a25
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q2k swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3512f069512e8fe4fba1dcd033fecc43
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q500 swim100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 112670ef8d923d446bd7463475de2d4b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Swim/Skin_Body_Diffuse
+      Var50 q500 swim50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eabf82f65da91e24ab3cafcd1990b548
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q100 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc75eb325480cac4bb8c1124057de077
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q100 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5652fca5c47e4394ebd8e01f461c136c
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q2k tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef006c6ffb4b53c47a70f294e0d3ebc2
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q2k tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3fae11275dc2a6448fdbf57167e70e0
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q500 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c627301ba6b0a0a4198e76be7529674d
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var0 q500 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c849e0715bf0f8344a61c80633df753e
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q100 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32a383e6cf69d484396df18fbb4ff6d4
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q100 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c432ee4e3ce188428a7482ea590c22f
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q2k tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f90823455579804395627a05ba28ea1
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q2k tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d41c5d8d29eb8c48957e99cf1b322be
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q500 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd62ceb261507c34d8fef77205adeac5
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var100 q500 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5864e9a5a4a70464fb36698340c4a3dc
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q100 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d504a04cb5e08574fb773fca51b22c11
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q100 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d55f8a1c386e961459572c420885f7fa
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q2k tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dba053e1697572046993b6accd37b2c8
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q2k tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4e047da0f4ff7d4bb2065655c850266
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q500 tank100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7283395d7b49644388234d98771ae4b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Body/Tank/Skin_Body_Diffuse
+      Var50 q500 tank50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2efa1d0a570dfc40967c5306a525dde
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q100 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0e6e807f27c332459c5edb2e442ef91
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q100 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dece29fbfaa271428f37b8d0a425fd9
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q2k burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4bd36577665767459452546acc24fd0
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q2k burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac7dab8c58fb0da4abfb4176b17fc639
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q500 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 625e7cd1e88b8a14893d96311061d1c8
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var0 q500 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f7ee06c93756ba4d8eaceb6d4d3ab9c
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q100 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4eff6658352adf046b572b3b9d182785
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q100 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d332a2412b4dcc64c9b6a48d55ff254e
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q2k burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5c48e3c4adaa1345ac904de42785120
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q2k burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 768f0a93664e2074b8d8223f2a963c80
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q500 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eff4ccb18cb56a24ca18138034b595d5
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var100 q500 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf900c6706fb461429fcc35fda647ed6
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q100 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34836fef538d35345ab50b09968629e7
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q100 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0dba2796ad455847aacf3cdde576059
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q2k burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b77013f76ff7d63458e2e39693c62244
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q2k burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbc9f8e05f5f6a64e97182597e66284b
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q500 burn100.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0111604d72fe3164286fcf6d5fbb24d8
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Burn/Skin_Head_Diffuse
+      var50 q500 burn50.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5140049bbd772fb48a825ead2427aab7
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var100
+      q100 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b346aa3b32fe294197cd28a315ee9d2
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var100
+      q2k burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e26cee34910b404c817056802bb4b04
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var100
+      q500 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cd09acc8bae41a4084c5b04f7c97ee8
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var50
+      q100 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: effd86dfc6ce73b4f812cc2157fa2f27
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var50
+      q2k burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35f5ff4b88fa94647be13fbbe24cd786
+    m_Address: Assets/Texturas/PielAlbedos/Variacioines/Head/Skin_Head_Diffuse var50
+      q500 burn0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 2aaeb092d358e2146ad0dc152b1bb9f5, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bb7d72d03f1490a4988703c87ebcaada, type: 2}
+    - {fileID: 11400000, guid: 0469a8f1bd6517848ad423290aa3e0a3, type: 2}

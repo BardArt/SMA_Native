@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Inferior_Blanco_Cotton
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Min Falda Ajustada Cotton Blanco
+    m_stringId: tvalle.clothing.minfaldaajustadacottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Min Falda Ajustada Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 3ee5a5a2492516f479b497bb59043816
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightminiskirt
+    paraPrendasID:
+    - tvalle.clothing.tightminiskirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Falda Ajustada Cotton Blanco
+    m_stringId: tvalle.clothing.faldaajustadacottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Falda Ajustada Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 3ee5a5a2492516f479b497bb59043816
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightskirt
+    paraPrendasID:
+    - tvalle.clothing.tightskirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Shorts Cotton Blanco
+    m_stringId: tvalle.clothing.shortscottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Shorts Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: cb97c64545e1fa541aea1d8be08b3853
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.shortspants
+    paraPrendasID:
+    - tvalle.clothing.shortspants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100

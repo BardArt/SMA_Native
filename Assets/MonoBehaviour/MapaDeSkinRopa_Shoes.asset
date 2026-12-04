@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_Shoes
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Boots
+    m_stringId: tvalle.clothing.boots
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Boots
+    nombreCorto: Boots
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Boots
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 7
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Flip-Flops
+    m_stringId: tvalle.clothing.flipflops
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Flip-Flops
+    nombreCorto: Flip-Flops
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Flip-flops
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 6
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 0
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Loafers
+    m_stringId: tvalle.clothing.loafers
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Loafers
+    nombreCorto: Loafers
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Loafers
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 6
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Sandals
+    m_stringId: tvalle.clothing.sandals
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sandals
+    nombreCorto: Sandals
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Sandals
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 7
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 0
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Slip-ons
+    m_stringId: tvalle.clothing.slipons
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Slip-ons
+    nombreCorto: Slip-ons
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Slip-ons
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 6
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Sneakers
+    m_stringId: tvalle.clothing.sneakers
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sneakers
+    nombreCorto: Sneakers
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: e8d6e52e9309daa42a932997b7d443a8
+      m_SubObjectName: Sneakers
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 6
+    cubreFlag: 8192
+    paraSexo: 2
+    tipoDePrenda: 5
+    itemQuality: 7
+    semenDistanceCastAdd: 0.03
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

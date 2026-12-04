@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Superior_Blanco_Leather
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Camisole Sin Tiras Leather Blanco
+    m_stringId: tvalle.clothing.camisolesintirasleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisole Sin Tiras Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 2cf4553367b09914291f9bf6dbf621b7
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.camisolestrapless
+    paraPrendasID:
+    - tvalle.clothing.camisolestrapless
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100

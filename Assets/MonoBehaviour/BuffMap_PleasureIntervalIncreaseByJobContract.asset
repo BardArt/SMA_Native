@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f222665302575543b4687d2e395254d, type: 3}
+  m_Name: BuffMap_PleasureIntervalIncreaseByJobContract
+  m_EditorClassIdentifier:
+  id: Tvalle.Buff.PleasureIntervalIncreaseByJobContract
+  tipoDeStackID: nonStackableBuff
+  efectoId: BuffOnEmotionIntervalIncreaseOfInteractionEffecto
+  nombre: PleasureIntervalIncreaseByJobContract
+  esVolatil: 1
+  hidden: 0
+  quality: 0
+  priority: 200
+  onlyOnce: 0
+  efectoPermanente: 0
+  duracion:
+    infinite: 0
+    days: 0
+    hours: 3
+    minutes: 0
+    seconds: 0
+  ticks:
+    tickTimeMin: -1
+    tickTimeMax: -1
+  displayAlwaysOnTop: 1
+  nombreLocalizado:
+    m_Localizados:
+    - m_para: 1
+      m_text: 'Pleasure Susceptibility by Contract:'
+    - m_para: 2
+      m_text: 'Susceptibilidad al placer por contrato:'
+    - m_para: 3
+      m_text: 合同愉悦易感度：
+    - m_para: 4
+      m_text: 合約愉悅易感度：
+    - m_para: 5
+      m_text: 'Восприимчивость к удовольствию от контракта:'
+  postNombreLocalizado:
+    m_Localizados: []
+  tooltipLocalizada:
+    m_Localizados: []
+  nombresPorID: []

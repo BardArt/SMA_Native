@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Underwear_Superior_CustomCutOutBlanco1
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Bra Custom Blanco Cut Out1
+    m_stringId: tvalle.clothing.bracustomblancocutout1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra Custom Blanco Cut Out1
+    nombreCorto: White Custom CutOut 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ac53f200c37259e44a9c29a582b14158
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.brapushup
+    paraPrendasID:
+    - tvalle.clothing.brapushup
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Bra Sin Tiras Custom Blanco Cut Out1
+    m_stringId: tvalle.clothing.brasintirascustomblancocutout1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra Sin Tiras Custom Blanco Cut Out1
+    nombreCorto: White Custom CutOut 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ac53f200c37259e44a9c29a582b14158
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.brastrapless
+    paraPrendasID:
+    - tvalle.clothing.brastrapless
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Sexy Gloves1 Custom Blanco Cut Out1
+    m_stringId: tvalle.clothing.sexygloves1customblancocutout1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sexy Gloves1 Custom Blanco Cut Out1
+    nombreCorto: White Custom CutOut 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 22b6053c76923764b8adb1b88d76bf03
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.sexygloves
+    paraPrendasID:
+    - tvalle.clothing.sexygloves
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 10
+    chanceMaterial: 100

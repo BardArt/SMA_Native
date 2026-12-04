@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_SexyToga
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Patient Toga Bra
+    m_stringId: tvalle.clothing.patienttogabra
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Toga Bra
+    nombreCorto: Bra
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.patienttogabra
+    prefabAddress:
+      m_AssetGUID: a08e3878bc81a0b48974b83290cecda0
+      m_SubObjectName: SexyToga Bra
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 2
+    paraSexo: 2
+    tipoDePrenda: 2
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 0.75
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Patient Toga Panty
+    m_stringId: tvalle.clothing.patienttogapanty
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Toga Panty
+    nombreCorto: Panty
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.patienttogapanty
+    prefabAddress:
+      m_AssetGUID: a08e3878bc81a0b48974b83290cecda0
+      m_SubObjectName: SexyToga Panty
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 2
+    cubreFlag: 32784
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 15
+      subPrendaIDString: tvalle.clothing.patienttogapantypulledup
+      shapeName: SexyToga Panty.ExposeAssCrotch
+      fixes: []
+    - id: 16
+      subPrendaIDString: tvalle.clothing.patienttogapantypulledup
+      shapeName: SexyToga Panty.ExposeAssCrotch
+      fixes: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0500000006000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Patient Toga Panty PulledUp
+    m_stringId: tvalle.clothing.patienttogapantypulledup
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Toga Panty PulledUp
+    nombreCorto: Panty
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.patienttogapantypulledup
+    prefabAddress:
+      m_AssetGUID: a08e3878bc81a0b48974b83290cecda0
+      m_SubObjectName: SexyToga Panty.ExposeAssCrotch
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 2
+    cubreFlag: 0
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0500000006000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

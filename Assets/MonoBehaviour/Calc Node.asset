@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5019bed3c50bf241bcf21f4f2dd1fab, type: 3}
+  m_Name: Calc Node
+  m_EditorClassIdentifier:
+  m_owner: {fileID: 0}
+  rect:
+    serializedVersion: 2
+    x: -328
+    y: -190
+    width: 200
+    height: 100
+  nodeKnobs:
+  - {fileID: 11400000, guid: dd160ae7593a1ca44addba6bc803eb9f, type: 2}
+  - {fileID: 11400000, guid: 8b026cd1e66045041b34a02c0bfb752e, type: 2}
+  - {fileID: 11400000, guid: 51c6ae9ed869456418f25b07e06bbfe1, type: 2}
+  Inputs: []
+  Outputs: []
+  type: 2
+  Input1Val: 24
+  Input2Val: 32

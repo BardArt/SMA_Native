@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!72 &7200000
+ComputeShader:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MatrixPointMultiplier
+  variants:
+  - serializedVersion: 2
+    targetRenderer: 2
+    targetLevel: 0
+    kernels:
+    - serializedVersion: 3
+      name: CSMatrixPointMultiplier
+      uniqueVariants:
+      - serializedVersion: 2
+        cbVariantIndices: 00000000
+        cbs:
+        - name: $Globals
+          generatedName:
+          bindPoint: 0
+          samplerBindPoint: -1
+          texDimension: -1
+        textures: []
+        builtinSamplers: []
+        inBuffers: []
+        outBuffers:
+        - name: matrices
+          generatedName:
+          bindPoint: 0
+          samplerBindPoint: -1
+          texDimension: -1
+        - name: inPoints
+          generatedName:
+          bindPoint: 1
+          samplerBindPoint: -1
+          texDimension: -1
+        - name: outPoints
+          generatedName:
+          bindPoint: 2
+          samplerBindPoint: -1
+          texDimension: -1
+        code: 44584243cd631b44843b1e6f1f36cfc92c3a070c0100000020030000030000002c0000003c0000004c0000004953474e0800000000000000080000004f53474e08000000000000000800000053484558cc02000050000500b30000006a08000159000004468e200000000000010000009e00000400e0110000000000400000009e00000400e01100010000000c0000009e00000400e01100020000000c0000005f0000021200020068000002070000009b0000040004000001000000010000005000000712001000000000000a0002000a80200000000000000000001f0004030a001000000000003e00000115000001a700008a020302808399190072001000000000000a000200014000000000000046e2110000000000a700008a020302808399190072001000010000000a000200014000001000000046e2110000000000a700008a020302808399190072001000020000000a000200014000002000000046e2110000000000a700008a0203028083991900b2001000030000000a000200014000003000000046e8110000000000a700008a026300808399190072001000040000000a000200014000000000000046e21100010000003600000512001000050000000a001000000000003600000522001000050000000a001000010000003600000542001000050000000a001000020000003600000582001000050000000a00100003000000360000058200100004000000014000000000803f110000071200100005000000460e100005000000460e1000040000003600000512001000060000001a001000000000003600000522001000060000001a001000010000003600000542001000060000001a001000020000003600000582001000060000001a00100003000000110000072200100005000000460e100006000000460e1000040000003600000512001000030000002a001000000000003600000522001000030000002a001000010000003600000542001000030000002a00100002000000110000074200100005000000460e100003000000460e100004000000a800000872e01100020000000a000200014000000000000046021000050000003e000001
+        threadGroupSize: 000400000100000001000000
+        requirements: 16385
+        keywords: []
+        isCompiled: 1
+      variantIndices:
+      - : 0
+      globalKeywords: []
+      localKeywords: []
+      dynamicKeywords: []
+    constantBuffers:
+    - name: $Globals
+      byteSize: 16
+      params:
+      - name: matricesLength
+        type: 5
+        offset: 0
+        arraySize: 0
+        rowCount: 1
+        colCount: 1
+    resourcesResolved: 1
+    compilerPlatform: 0
+    needsReflectionData: 0
+  m_CompilationContext:
+    buildTarget:
+      platform: 0
+      subTarget: 0
+      extendedPlatform: 0
+      isEditor: 0
+    platformGroup: 0
+    sourceFileName:
+    source:
+    sourceFile:
+    kernels: []
+    kernelMacros: []
+    compilationFlags: 0
+    supportedAPIs: 0
+    useDxcAPIs: 0
+    neverUseDxcAPIs: 0
+    includeHash0: 0
+    includeHash1: 0
+    includeHash2: 0
+    includeHash3: 0
+  errors: []

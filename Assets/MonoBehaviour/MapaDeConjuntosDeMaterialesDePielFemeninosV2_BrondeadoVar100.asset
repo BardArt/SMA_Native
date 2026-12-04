@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be7b3c29c1d9a1c49865fa44971e4ca2, type: 3}
+  m_Name: MapaDeConjuntosDeMaterialesDePielFemeninosV2_BrondeadoVar100
+  m_EditorClassIdentifier:
+  posiblesConjunto:
+  - tanWeigth: 0.5
+    varWeigth: 1
+    qualityWeigth: 1
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: f5c48e3c4adaa1345ac904de42785120
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: 8c3f74a984c1fbd48924c81c6c96e93c
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: b9ee35ad59371804bbf2586a0a73e51b
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 1f90823455579804395627a05ba28ea1
+        m_SubObjectName:
+        m_SubObjectType:
+  - tanWeigth: 1
+    varWeigth: 1
+    qualityWeigth: 1
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: d332a2412b4dcc64c9b6a48d55ff254e
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: bd8c570f3ffce2f4384fab971670f498
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 914a97696a52a174993543ed0688c7e4
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 3c432ee4e3ce188428a7482ea590c22f
+        m_SubObjectName:
+        m_SubObjectType:
+  - tanWeigth: 0.5
+    varWeigth: 1
+    qualityWeigth: 0.05
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: 4eff6658352adf046b572b3b9d182785
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: bf814836f5c435e4cb00ef021a127be6
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 030473742ee8ac84589e81bd45471508
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 32a383e6cf69d484396df18fbb4ff6d4
+        m_SubObjectName:
+        m_SubObjectType:
+  - tanWeigth: 1
+    varWeigth: 1
+    qualityWeigth: 0.05
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: 3f7ee06c93756ba4d8eaceb6d4d3ab9c
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: b694d18ae18f5a24fb0fc4ff1610b073
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 21c37623172e78745919be6e1926d5cf
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: c849e0715bf0f8344a61c80633df753e
+        m_SubObjectName:
+        m_SubObjectType:
+  - tanWeigth: 0.5
+    varWeigth: 1
+    qualityWeigth: 0.25
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: eff4ccb18cb56a24ca18138034b595d5
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: f8ef9c770cc84ff4ea379a124698f300
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: ecced8207672e164c85738265fcdc537
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: dd62ceb261507c34d8fef77205adeac5
+        m_SubObjectName:
+        m_SubObjectType:
+  - tanWeigth: 1
+    varWeigth: 1
+    qualityWeigth: 0.25
+    main:
+      m_skin: body
+      m_materials:
+      - cabeza
+      - labios
+      address:
+        m_AssetGUID: 768f0a93664e2074b8d8223f2a963c80
+        m_SubObjectName:
+        m_SubObjectType:
+    auxiliaresIndividuales:
+    - m_materials:
+      - cuerpo
+      - vag
+      - ano
+      - pezones
+      m_skin: body
+      fieldName: _MainTex
+      adresses:
+      - m_AssetGUID: d8e034d85d1bd1943ba6c70fd0e66991
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 492b4c03daafc9a4aa06a65571e4c36b
+        m_SubObjectName:
+        m_SubObjectType:
+      - m_AssetGUID: 5d41c5d8d29eb8c48957e99cf1b322be
+        m_SubObjectName:
+        m_SubObjectType:

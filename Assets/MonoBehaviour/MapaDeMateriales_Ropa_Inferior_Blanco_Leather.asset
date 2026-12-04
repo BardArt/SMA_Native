@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Inferior_Blanco_Leather
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Min Falda Ajustada Leather Blanco
+    m_stringId: tvalle.clothing.minfaldaajustadaleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Min Falda Ajustada Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 43a647f3b6fcebd4f8d4057e983a40cf
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightminiskirt
+    paraPrendasID:
+    - tvalle.clothing.tightminiskirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Falda Ajustada Leather Blanco
+    m_stringId: tvalle.clothing.faldaajustadaleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Falda Ajustada Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 43a647f3b6fcebd4f8d4057e983a40cf
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightskirt
+    paraPrendasID:
+    - tvalle.clothing.tightskirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Pantalones Leather Blanco
+    m_stringId: tvalle.clothing.pantalonesleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Pantalones Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 91f05f152dbf3e44596cad7923ede492
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.pants
+    paraPrendasID:
+    - tvalle.clothing.pants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Pantalones Ajustados Leather Blanco
+    m_stringId: tvalle.clothing.pantalonesajustadosleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Pantalones Ajustados Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 576e42e9e1ccd48499b785f5aab65d48
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightpants
+    paraPrendasID:
+    - tvalle.clothing.tightpants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Shorts Leather Blanco
+    m_stringId: tvalle.clothing.shortsleatherblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Shorts Leather Blanco
+    nombreCorto: White Leather
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 11ca8c6ed23d8114c995c72e31baa671
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.shortspants
+    paraPrendasID:
+    - tvalle.clothing.shortspants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100

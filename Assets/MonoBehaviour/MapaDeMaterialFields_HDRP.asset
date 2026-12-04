@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7901f625d3b65e469ce53dfe8d6ae4c, type: 3}
+  m_Name: MapaDeMaterialFields_HDRP
+  m_EditorClassIdentifier:
+  materialFieldsNames:
+    mainTexture:
+    mainTextureColor:
+    mainNormalTexture:
+    mainNormalFuerza:
+    mainOclusionTexture:
+    mainOclusionFuerza:
+    secondTexture:
+    secondTextureColor:
+    smoothMax:
+    secondaryNormalFuerza:
+    smoothParticleSize:
+    smoothParticleColor:
+    smoothParticleDensity:
+    secondaryBrilloLerp:
+  noLayered:
+    texture: _BaseColorMap
+    textureColor: _BaseColor
+    textureColorUnlit: _UnlitColor
+    normalTexture: _NormalMap
+    normalFuerza: _NormalScale
+    maskMapTexture: _MaskMap
+    speccTexture: _SpecularColorMap
+    oclusionMin: _AORemapMin
+    oclusionMax: _AORemapMax
+    smooth: _Smoothness
+    smoothMin: _SmoothnessRemapMin
+    smoothMax: _SmoothnessRemapMax
+    secondaryNormalFuerza: _DetailNormalScale
+    secondarySmoothFuerza: _DetailSmoothnessScale
+    detailTexture: _DetailMap
+  layer1:
+    texture: _BaseColorMap0
+    textureColor: _BaseColor0
+    textureColorUnlit: _UnlitColor
+    normalTexture: _NormalMap0
+    normalFuerza: _NormalScale0
+    maskMapTexture: _MaskMap0
+    speccTexture: _SpecularColorMap0
+    oclusionMin: _AORemapMin0
+    oclusionMax: _AORemapMax0
+    smooth: _Smoothness0
+    smoothMin: _SmoothnessRemapMin0
+    smoothMax: _SmoothnessRemapMax0
+    secondaryNormalFuerza: _DetailNormalScale0
+    secondarySmoothFuerza: _DetailSmoothnessScale0
+    detailTexture: _DetailMap0
+  layer2:
+    texture: _BaseColorMap1
+    textureColor: _BaseColor1
+    textureColorUnlit: _UnlitColor
+    normalTexture: _NormalMap1
+    normalFuerza: _NormalScale1
+    maskMapTexture: _MaskMap1
+    speccTexture: _SpecularColorMap1
+    oclusionMin: _AORemapMin1
+    oclusionMax: _AORemapMax1
+    smooth: _Smoothness1
+    smoothMin: _SmoothnessRemapMin1
+    smoothMax: _SmoothnessRemapMax1
+    secondaryNormalFuerza: _DetailNormalScale1
+    secondarySmoothFuerza: _DetailSmoothnessScale1
+    detailTexture: _DetailMap1
+  layer3:
+    texture: _BaseColorMap2
+    textureColor: _BaseColor2
+    textureColorUnlit: _UnlitColor
+    normalTexture: _NormalMap2
+    normalFuerza: _NormalScale2
+    maskMapTexture: _MaskMap2
+    speccTexture: _SpecularColorMap2
+    oclusionMin: _AORemapMin2
+    oclusionMax: _AORemapMax2
+    smooth: _Smoothness2
+    smoothMin: _SmoothnessRemapMin2
+    smoothMax: _SmoothnessRemapMax2
+    secondaryNormalFuerza: _DetailNormalScale2
+    secondarySmoothFuerza: _DetailSmoothnessScale2
+    detailTexture: _DetailMap2
+  layer4:
+    texture: _BaseColorMap3
+    textureColor: _BaseColor3
+    textureColorUnlit: _UnlitColor
+    normalTexture: _NormalMap3
+    normalFuerza: _NormalScale3
+    maskMapTexture: _MaskMap3
+    speccTexture: _SpecularColorMap3
+    oclusionMin: _AORemapMin3
+    oclusionMax: _AORemapMax3
+    smooth: _Smoothness3
+    smoothMin: _SmoothnessRemapMin3
+    smoothMax: _SmoothnessRemapMax3
+    secondaryNormalFuerza: _DetailNormalScale3
+    secondarySmoothFuerza: _DetailSmoothnessScale3
+    detailTexture: _DetailMap3
+  tessellation:
+    amount: _TessellationFactor
+    smoothness: _TessellationShapeFactor
+    startFadeDistance: _TessellationFactorMinDistance
+    endFadeDistance: _TessellationFactorMaxDistance

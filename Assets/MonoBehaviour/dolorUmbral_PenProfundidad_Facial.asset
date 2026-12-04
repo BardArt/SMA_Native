@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74b3061a2ed801941bfdeb977adfa213, type: 3}
+  m_Name: dolorUmbral_PenProfundidad_Facial
+  m_EditorClassIdentifier:
+  intervaloDeGeneracion:
+    m_min: 0.06
+    m_max: 0.065
+  estimulacionQueGenera:
+    base: 2.5
+    added: 0
+    percentModed: 0
+  spotBonuses:
+    cercano: 1.15
+    casiEnSpot: 1.45
+    enSpot: 2
+  promedioMod: 1
+  modPorEncima: 1
+  modPorDebajo: 0

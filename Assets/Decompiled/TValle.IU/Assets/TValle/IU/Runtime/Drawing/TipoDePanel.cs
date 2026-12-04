@@ -1,0 +1,29 @@
+namespace Assets.TValle.IU.Runtime.Drawing
+{
+	public enum TipoDePanel
+	{
+		None,
+		scrollableFlotante,
+		nestedContainer,
+		panel1by3,
+		scrollableDePortraits,
+		autoRatingPortraitEditor,
+		autoRatingProfilesDeGrupos,
+		scrollableDeInterpretationProfilePortraits,
+		hueContraintPanel,
+		scrollableDePosePortraits,
+		thanks,
+		panel1by3Detalles,
+		scrollableFlotanteBuscable,
+		panel1by1,
+		nestedContainerConTitulo,
+		scrollableDeOutfitPortraits,
+		scrollableWorkingModelsPortraits,
+		scrollableDeGesturePortraits,
+		scrollableDeMakeoverPortraits,
+		scrollableJobPortraits,
+		scrollableFlotanteBuscableDePortraits,
+		objectivesPanel,
+		scrollableOfficePortraits
+	}
+}

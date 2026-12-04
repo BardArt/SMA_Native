@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 107714cddc4a0cd478fcfa90c4fa64aa, type: 3}
+  m_Name: GenericRadialMenuMap_SPJob_OpenBoca
+  m_EditorClassIdentifier:
+  subMenus: []
+  forzeGreyOut: 0
+  defaultText: Open Mouth
+  textos:
+  - local: 1
+    text: Open Mouth
+  textosV2:
+  - local: 2
+    text: Abre la boca
+  - local: 3
+    text: 张开嘴
+  - local: 4
+    text: 張開嘴
+  - local: 5
+    text: Открой рот
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []

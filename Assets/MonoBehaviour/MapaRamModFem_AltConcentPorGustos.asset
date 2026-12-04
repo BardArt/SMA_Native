@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df057e1f1ae38d54aa83116c74526176, type: 3}
+  m_Name: MapaRamModFem_AltConcentPorGustos
+  m_EditorClassIdentifier:
+  m_mods:
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Characters.Alteradores.AI.Holders.AlteracionesDeConsentPorGustos, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    mods:
+    - m_data:
+        inPowerAbove: 4
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.5091347
+      m_lastValueResult: 0.50000006
+      m_name: Personalidad_ConsentPorGustos_musculos
+    - m_data:
+        inPowerAbove: 4
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.6376719
+      m_lastValueResult: 0.5028739
+      m_name: Personalidad_ConsentPorGustos_slender
+    - m_data:
+        inPowerAbove: 4
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.23454192
+      m_lastValueResult: 0.4251748
+      m_name: Personalidad_ConsentPorGustos_madurez
+    - m_data:
+        inPowerAbove: 4
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.4095847
+      m_lastValueResult: 0.49704346
+      m_name: Personalidad_ConsentPorGustos_bodyFat
+    - m_data:
+        inPowerAbove: 4
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.90823793
+      m_lastValueResult: 0.7221997
+      m_name: Personalidad_ConsentPorGustos_juventud
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Characters.Alteradores.AI.Holders.AlteracionesDeConsentCambiosPorSessiones, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    mods:
+    - m_data:
+        inPowerAbove: 3
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.76323533
+      m_lastValueResult: 0.5729613
+      m_name: Personalidad_ConsentCambiosPorSessiones_maxConsentPorSessiones
+    - m_data:
+        inPowerAbove: 3
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.8425695
+      m_lastValueResult: 0.6608074
+      m_name: Personalidad_ConsentCambiosPorSessiones_visualMod
+    - m_data:
+        inPowerAbove: 3
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.3973996
+      m_lastValueResult: 0.49567977
+      m_name: Personalidad_ConsentCambiosPorSessiones_tactilMod
+    - m_data:
+        inPowerAbove: 3
+        outPowerBelow: 3
+        modificador: 1
+        clampMin: 0
+        clampMax: 1
+      m_lastValueEntrante: 0.14815725
+      m_lastValueResult: 0.32577688
+      m_name: Personalidad_ConsentCambiosPorSessiones_coitalMod
+  m_minMod: 0
+  m_maxMod: 1

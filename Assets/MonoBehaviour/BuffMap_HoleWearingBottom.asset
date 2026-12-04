@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f222665302575543b4687d2e395254d, type: 3}
+  m_Name: BuffMap_HoleWearingBottom
+  m_EditorClassIdentifier:
+  id: Tvalle.Buff.HoleWearingBottom
+  tipoDeStackID: ByInteraccionesEnScena
+  efectoId: BuffOnHoleWearingBottomEffecto
+  nombre: HoleWearingBottom
+  esVolatil: 0
+  hidden: 0
+  quality: 0
+  priority: 0
+  onlyOnce: 0
+  efectoPermanente: 0
+  duracion:
+    infinite: 0
+    days: 0
+    hours: 0
+    minutes: 0
+    seconds: 0
+  ticks:
+    tickTimeMin: -1
+    tickTimeMax: -1
+  displayAlwaysOnTop: 0
+  nombreLocalizado:
+    m_Localizados:
+    - m_para: 1
+      m_text: 'Max Depth:'
+    - m_para: 2
+      m_text: 'Profundidad máx.:'
+    - m_para: 3
+      m_text: 最大深度：
+    - m_para: 4
+      m_text: 最大深度：
+    - m_para: 5
+      m_text: 'Макс. глубина:'
+  postNombreLocalizado:
+    m_Localizados: []
+  tooltipLocalizada:
+    m_Localizados: []
+  nombresPorID: []

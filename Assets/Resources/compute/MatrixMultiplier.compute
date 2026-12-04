@@ -1,0 +1,18 @@
+#pragma kernel CSMatrixMultiplier
+
+uint resultMatricesLength;
+RWStructuredBuffer<float4x4> matrices1;
+RWStructuredBuffer<float4x4> matrices2;
+RWStructuredBuffer<float4x4> resultMatrices;
+
+[numthreads(1024, 1, 1)]
+void CSMatrixMultiplier(uint3 ThreadId : SV_DispatchThreadID)
+{
+    uint index = ThreadId.x;
+    if (index >= resultMatricesLength)
+    {
+        return;
+    }
+
+    resultMatrices[index] = mul(matrices1[index], matrices2[index]);
+}

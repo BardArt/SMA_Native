@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f2cd809aa4d2cb49bf8569f51aef984, type: 3}
+  m_Name: FemaleBonesMap
+  m_EditorClassIdentifier:
+  boneRoot: CC_Base_BoneRoot
+  clavicle:
+    name: CC_Base_Clavicle
+    index: -1
+  clavicleDEF:
+    name: DEF_Clavicle
+    index: -1
+  facial:
+    name: CC_Base_FacialBone
+    index: -1
+  ojosDEF:
+    name: DEF_SkinOjoCara
+    index: -1
+  jaw:
+    name: CC_Base_JawRoot
+    index: -1
+  neck01:
+    name: CC_Base_NeckTwist01
+    index: -1
+  neck01_DEF:
+    name: DEF_NeckTwist01
+    index: -1
+  spine02_DEF:
+    name: DEF_Spine02
+    index: -1
+  spine01_DEF:
+    name: DEF_Spine01
+    index: -1
+  pelvisLateral_DEF:
+    name: DEF_PelvisLat
+    index: -1

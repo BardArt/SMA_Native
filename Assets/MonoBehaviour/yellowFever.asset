@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: yellowFever
+  m_EditorClassIdentifier:
+  ID: yellowFever
+  nombre: AsianFever.com
+  blockeada: 1
+  risk: -2
+  descripcion: We are the best adult model management company in the world, according to the opinions of our clientele. No one else has the same degree of dedication, contacts, morals, or knowledge as we have. Asian-looking models are required.
+  incomeConfig:
+    m_incomeDebug: 250
+    incomePercentage: 2.5
+    rewardTier: 1
+    bonusMod: 1.5
+    antiBonusMod: 0.666
+  mensajes:
+    unLocked:
+      msg: It is possible that some models will approach your agency and say that they are interested in recording obscene material. Some of the Asian-looking models who can pass a disgust sensitivity test would be very welcome.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: It's a shame that she didn't show up for our booked appointment because I was really looking forward to examining her.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: I'm writing to thank you on behalf of "{0}" and to say that I hope we can keep working together in the near future.
+      negativo: It's really bad that things didn't work out with this model, but there will be many more opportunities in the future. There is always some fresh model out there that is just waiting to be found.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 3
+      TipoDePersonajeEsPlural: 0
+      tipoDeEstimulo: 8
+      direccion: 0
+      tag:
+      estimulante: 8
+      tipoDeRespuesta: 0
+      estimuladas: 20000000
+  requerimientos:
+  - rutaV2: interpretacionDeRaza.asian
+    valorPrimario: 0
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 1
+    valorTerciario: 2
+    mensajesDeRequerimiento:
+      positivo: She is great, her Asian features will give low-testosterone men the impression that women can be satisfied with an average or smaller size dick.
+      negativo: Her lack of Asian traits makes it almost impossible to create the illusion that a flight to Asia is all it takes to find true love. Consequently, she was fired.
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It shows that larger busted actresses are more successful in attracting audiences. Please continue to bring us actresses that are comparable to this one.
+    postMensajesDeBonus:
+      msg: Our viewers have a lot of admiration for her enormous tits.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Women with huge asses commonly appear in our films. That you continue to send us actresses with these characteristics is a plus.
+    postMensajesDeBonus:
+      msg: Fans were pleased to see that she had a big ass to show off.
+  - rutaV2: interpretacionDeBodySuperficial.altura
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our bull appeared to be of gigantic size! With her, it appeared that her short stature was the reason.
+    postMensajesDeBonus:
+      msg: Thanks to her small stature, the magnitude of our bull's size was highlighted even more dramatically.
+  - rutaV2: interpretacionDePersonalidad.traits.perverted
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our viewers are pleased with her perverted and horny personality.
+    postMensajesDeBonus:
+      msg: Our viewers are pleased with her perverted and horny personality.
+  antiBonuses:
+  - rutaV2: interpretacionDeVag.profundidad
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: We had to bring in a black actor since she was too loose for our Asian actor.
+    postMensajesDeBonus:
+      msg: We had to bring in a black actor since she was too loose for our Asian actor.
+  - rutaV2: interpretacionDeVag.anchura
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: We had to bring in a black actor since she was too loose for our Asian actor.
+    postMensajesDeBonus:
+      msg: We had to bring in a black actor since she was too loose for our Asian actor.

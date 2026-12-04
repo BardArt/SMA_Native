@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: spajob
+  m_EditorClassIdentifier: 
+  m_GroupName: spajob
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 285d417d56f10a14ebd583a153130f45
+  m_SerializeEntries:
+  - m_GUID: 04c927abc68076341bd9bb0b0d47f80f
+    m_Address: Assets/Productos/Juegos/Reception/Scenes/Jobs/SpaJobMain.unity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76d57b9aff6cd514b9b314bd0d4ba269
+    m_Address: Assets/Productos/Juegos/Reception/Scenes/Jobs/SpaJobPrev.jpg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cc3109f17fa93745b9b6ad2fc95d791
+    m_Address: Packages/tvalle.sma.escenas/Spa/SpaCenterMorning.unity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 2aaeb092d358e2146ad0dc152b1bb9f5, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e2c5d1014bd1ad74f9ce59f0cf38d7c8, type: 2}
+    - {fileID: 11400000, guid: d190b1f358b8b364492304b6d84b8ed5, type: 2}

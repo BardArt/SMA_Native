@@ -1,0 +1,31 @@
+#pragma kernel CSBlendShaper
+
+uint vertexCount;
+uint shapesCount;
+float4x4 localToWorld;
+uint transformsLength;
+RWStructuredBuffer<float> weights;
+RWStructuredBuffer<float3> shapes;
+RWStructuredBuffer<float4x4> transforms;
+
+[numthreads(1024, 1, 1)]
+void CSBlendShaper(uint3 ThreadId : SV_DispatchThreadID)
+{
+    uint vertex = ThreadId.x;
+    if (vertex >= transformsLength)
+    {
+        return;
+    }
+
+    float3 offset = 0;
+    for (uint shape = 0; shape < shapesCount; ++shape)
+    {
+        offset += shapes[shape * vertexCount + vertex] * weights[shape];
+    }
+
+    offset = mul((float3x3)localToWorld, offset);
+    transforms[vertex] = float4x4(1, 0, 0, offset.x,
+                                 0, 1, 0, offset.y,
+                                 0, 0, 1, offset.z,
+                                 0, 0, 0, 1);
+}

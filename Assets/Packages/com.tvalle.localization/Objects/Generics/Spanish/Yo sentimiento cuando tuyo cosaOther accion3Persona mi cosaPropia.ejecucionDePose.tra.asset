@@ -1,0 +1,701 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77383859b82744b4db46bc370650dad8, type: 3}
+  m_Name: Yo sentimiento cuando tuyo cosaOther accion3Persona mi cosaPropia.ejecucionDePose.tra
+  m_EditorClassIdentifier:
+  traductionID:
+  frase: Yo sentimiento cuando tuyo cosaOther accion3Persona mi cosaPropia
+  tipo: ejecucionDePose
+  lines:
+  - Me gusta cuando tus manos exponen mis pectorales
+  - Me gusta cuando tus manos dejan al descubierto mi pecho
+  - No me gusta cuando tus manos dejan mi pecho al descubierto
+  - No me gusta cuando tus manos dejan al descubierto mis pectorales
+  - Odio cuando tus manos dejan al descubierto mi pecho
+  - No soporto que tus manos revelen mi pecho
+  - No soporto que tus manos expongan mi pecho
+  - Me gusta cuando tus manos revelan mi espalda
+  - Me gusta cuando tus manos dejan mi espalda al descubierto
+  - Me gusta cuando tus manos exponen mi espalda
+  - No me gusta cuando tus manos exponen mi espalda
+  - Odio cuando tus manos dejan mi espalda al descubierto
+  - No puedo soportar cuando tus manos exponen mi espalda
+  - Me gusta cuando tus manos exponen mi vientre
+  - Me gusta cuando tus manos dejan al descubierto mis abdominales
+  - Odio cuando tus manos revelan mis abdominales
+  - No me gusta cuando tus manos exponen mi vientre
+  - No me gusta cuando tus manos dejan al descubierto mis abdominales
+  - Odio cuando tus manos dejan al descubierto mis abdominales
+  - No soporto que tus manos revelen mis abdominales
+  - No soporto que tus manos expongan mi vientre
+  - Me gusta cuando tus manos exponen mi cintura
+  - Me encanta cuando tus manos revelan mi cintura
+  - No me gusta cuando tus manos revelan mi cintura
+  - Odio cuando tus manos dejan al descubierto mi cintura
+  - No me gusta cuando tus manos exponen mi cintura
+  - No soporto que tus manos revelen mi cintura
+  - No soporto cuando tus manos exponen mi cintura
+  - Tengo miedo cuando tus manos revelan mi cintura
+  - Me gusta cuando tus manos exponen mis caderas
+  - Me gusta cuando tus manos revelan mis caderas
+  - No me gusta cuando tus manos exponen mis caderas
+  - Odio cuando tus manos dejan al descubierto mis caderas
+  - No soporto que tus manos revelen mis caderas
+  - No puedo soportar que tus manos expongan mis caderas
+  - Tengo miedo cuando tus manos revelan mis caderas
+  - Me gusta cuando tus manos revelan mi cabeza
+  - Me gusta cuando tus manos exponen mi cabeza
+  - Odio cuando tus manos revelan mi cabeza
+  - No me gusta cuando tus manos exponen mi cabeza
+  - Odio cuando tus manos dejan mi cabeza al descubierto
+  - No puedo soportar que tus manos expongan mi cabeza
+  - Me gusta cuando tus manos exponen mi cuello
+  - No me gusta cuando tus manos exponen mi cuello
+  - Odio cuando tus manos exponen mi cuello
+  - No puedo soportar que tus manos expongan mi cuello
+  - Me gusta cuando tus manos revelan mi mandíbula
+  - Me gusta cuando tus manos exponen mi mandíbula
+  - Odio cuando tus manos revelan mi mandíbula
+  - No me gusta cuando tus manos dejan al descubierto mi mandíbula
+  - Odio cuando tus manos exponen mi mandíbula
+  - No soporto que tus manos revelen mi mandíbula
+  - No soporto que tus manos revelen mi mandíbula
+  - Me gusta cuando tus manos revelan mis labios
+  - No me gusta cuando tus manos descubren mis labios
+  - No me gusta cuando tus manos revelan mis labios
+  - No soporto que tus manos expongan mis labios
+  - Me gusta cuando tus manos revelan mi boca
+  - Me gusta cuando tus manos exponen mi boca
+  - Odio cuando tus manos revelan mi boca
+  - No me gusta cuando tus manos exponen mi boca
+  - No puedo soportar cuando tus manos exponen mi boca
+  - Me gusta cuando tus manos revelan mi nariz
+  - Me gusta cuando tus manos exponen mi nariz
+  - No me gusta cuando tus manos exponen mi nariz
+  - No me gusta cuando tus manos exponen mi cara
+  - Odio cuando tus manos dejan al descubierto mi nariz
+  - No soporto que tus manos revelen mi nariz
+  - No puedo soportar que tus manos expongan mi nariz
+  - Me gusta cuando tus manos exponen mis mejillas
+  - No me gusta cuando tus manos revelan mis mejillas
+  - No me gusta cuando tus manos exponen mis mejillas
+  - Odio cuando tus manos dejan al descubierto mis mejillas
+  - No soporto que tus manos expongan mis mejillas
+  - Me gusta cuando tus manos exponen mis ojos
+  - Odio cuando tus manos revelan mis ojos
+  - No me gusta cuando tus manos exponen mis ojos
+  - Odio cuando tus manos dejan al descubierto mis párpados
+  - No soporto que tus manos revelen mis ojos
+  - No soporto cuando tus manos exponen mis ojos
+  - Me gusta cuando tus manos revelan mis ojos
+  - Me gusta cuando tus manos exponen mis cejas
+  - Me gusta cuando tus manos revelan mis cejas
+  - No me gusta cuando tus manos revelan mis cejas
+  - No me gusta cuando tus manos exponen mis cejas
+  - Odio cuando tus manos dejan al descubierto mis cejas
+  - No soporto que tus manos expongan mis cejas
+  - Me gusta cuando tus manos revelan mi rostro
+  - Me gusta cuando tus manos exponen mi rostro
+  - Odio cuando tus manos revelan mi rostro
+  - No soporto que tus manos revelen mi rostro
+  - No puedo soportar que tus manos expongan mi cara
+  - Me gusta cuando tus manos dejan al descubierto mi frente
+  - Me gusta cuando tus manos exponen mi frente
+  - Me encanta cuando tus manos dejan al descubierto mi frente
+  - No me gusta cuando tus manos dejan al descubierto mi frente
+  - No me gusta cuando tus manos exponen mi frente
+  - No soporto que tus manos expongan mi frente
+  - Me gusta cuando tus manos revelan mis hombros
+  - Me gusta cuando tus manos exponen mis hombros
+  - Me gusta cuando tus manos dejan al descubierto mis hombros
+  - No me gusta cuando tus manos dejan al descubierto mis hombros
+  - No me gusta cuando tus manos dejan al descubierto mis hombros
+  - No soporto que tus manos revelen mis hombros
+  - No soporto que tus manos dejen al descubierto mis hombros
+  - Me gusta cuando tus manos dejan al descubierto mis axilas
+  - Odio cuando tus manos revelan mis axilas
+  - No me gusta cuando tus manos exponen mis axilas
+  - Odio cuando tus manos dejan al descubierto mis axilas
+  - No soporto que tus manos revelen mis axilas
+  - No soporto cuando tus manos exponen mis axilas
+  - Me gusta cuando tus manos revelan mis brazos
+  - Me gusta cuando tus manos exponen mis brazos
+  - No me gusta cuando tus manos revelan mis brazos
+  - Odio cuando tus manos dejan al descubierto mis brazos
+  - No me gusta cuando tus manos exponen mis brazos
+  - No soporto que tus manos revelen mis brazos
+  - No soporto que tus manos muestren mis brazos
+  - Me gusta cuando tus manos revelan mis antebrazos
+  - Me gusta cuando tus manos muestran mis antebrazos
+  - No me gusta cuando tus manos dejan al descubierto mis antebrazos
+  - Odio cuando tus manos dejan al descubierto mis antebrazos
+  - No soporto que tus manos expongan mis antebrazos
+  - Tengo miedo cuando tus manos dejan al descubierto mis antebrazos
+  - Me gusta cuando tus manos revelan mis tetas
+  - Me gusta cuando tus manos revelan mis pechos
+  - Me gusta cuando tus manos revelan mis tetas
+  - Me gusta cuando tus manos dejan al descubierto mis senos
+  - Me gusta cuando tus manos dejan al descubierto mis pechos
+  - Me gusta cuando tus manos dejan al descubierto mis tetas
+  - Odio cuando tus manos dejan al descubierto mis tetas
+  - Odio cuando tus manos dejan al descubierto mis pechos
+  - Odio cuando tus manos dejan al descubierto mis tetas
+  - No me gusta cuando tus manos dejan al descubierto mis pechos
+  - No me gusta cuando tus manos dejan al descubierto mis senos
+  - No me gusta cuando tus manos exponen mis tetas
+  - No soporto que tus manos revelen mis tetas
+  - No soporto que tus manos revelen mis pechos
+  - No soporto que tus manos revelen mis tetas
+  - No soporto que tus manos expongan mis tetas
+  - No soporto que tus manos expongan mis pechos
+  - No soporto que tus manos expongan mis tetas
+  - Me gusta cuando tus manos exponen mis pezones
+  - No me gusta cuando tus manos dejan al descubierto mis pezones
+  - Odio cuando tus manos dejan al descubierto mis pezones
+  - No soporto que tus manos expongan mis pezones
+  - Tengo miedo cuando tus manos revelan mis pezones
+  - Me gusta cuando tus manos exponen mi culo
+  - Me gusta cuando tus manos exponen mis glúteos
+  - Me gusta cuando tus manos exponen mi trasero
+  - Me gusta cuando tus manos exponen mi cóccix
+  - No me gusta cuando tus manos revelan mis nalgas
+  - No me gusta cuando tus manos revelan mi trasero
+  - No me gusta cuando tus manos revelan mi trasero
+  - Odio cuando tus manos dejan al descubierto mi trasero
+  - Odio cuando tus manos dejan al descubierto mi trasero
+  - Odio cuando tus manos dejan al descubierto mis nalgas
+  - No me gusta cuando tus manos dejan al descubierto mi coxis
+  - No soporto que tus manos revelen mi espalda
+  - No soporto que tus manos expongan mi coxis
+  - No soporto que tus manos revelen mi vientre
+  - No me gusta cuando tus manos exponen mis nalgas
+  - No me gusta cuando tus manos exponen mi trasero
+  - No me gusta cuando tus manos exponen mi trasero
+  - No soporto que tus manos revelen mi trasero
+  - No soporto que tus manos revelen mis nalgas
+  - No soporto que tus manos revelen mi trasero
+  - No soporto que tus manos expongan mi culo
+  - No soporto que tus manos expongan mis nalgas
+  - No soporto que tus manos expongan mi trasero
+  - Me gusta cuando tus manos revelan mis genitales
+  - Me gusta cuando tus manos exponen mis genitales
+  - Me gusta cuando tus manos exponen mis genitales
+  - Odio cuando tus manos revelan mi vulva
+  - Odio cuando tus manos revelan mi zona íntima
+  - Odio cuando tus manos dejan al descubierto mi zona íntima
+  - Odio cuando tus manos exponen mi vulva
+  - No me gusta cuando tus manos exponen mis genitales
+  - No me gusta cuando tus manos exponen mi vulva
+  - No me gusta cuando tus manos exponen mi entrepierna
+  - No soporto que tus manos revelen mis genitales
+  - No soporto que tus manos expongan mi entrepierna
+  - No soporto que tus manos expongan mi vulva
+  - Me gusta cuando tus manos revelan mi vulva
+  - Me gusta cuando tus manos revelan mi vulva
+  - Me gusta cuando tus manos exponen mi vulva
+  - Odio cuando tus manos exponen mi vulva
+  - Odio cuando tus manos exponen mi vulva
+  - No me gusta cuando tus manos exponen mi vulva
+  - No soporto que tus manos expongan mi vulva
+  - Tengo miedo cuando tus manos exponen mi vulva
+  - Me gusta cuando tus manos revelan mi zona inferior
+  - Me gusta cuando tus manos revelan mi ingle
+  - Me gusta cuando tus manos revelan mi zona del bikini
+  - Me gusta cuando tus manos revelan mi entrepierna
+  - Me gusta cuando tus manos revelan mi zona púbica
+  - Me gusta cuando tus manos revelan mi lugar secreto
+  - Me gusta cuando tus manos revelan mi punto dulce
+  - Me gusta cuando tus manos revelan mi zona trasera
+  - Me gusta cuando tus manos revelan mi zona púbica
+  - Me gusta cuando tus manos exponen mi zona del bikini
+  - Me gusta cuando tus manos revelan mi entrepierna
+  - Me gusta cuando tus manos revelan mi ingle
+  - Me gusta cuando tus manos exponen mi lugar secreto
+  - No me gusta cuando tus manos exponen mi zona púbica
+  - No me gusta cuando tus manos dejan al descubierto mi zona del bikini
+  - No me gusta cuando tus manos exponen mi ingle
+  - No me gusta cuando tus manos exponen mi zona trasera
+  - No me gusta cuando tus manos exponen mi entrepierna
+  - No me gusta cuando tus manos exponen mi lugar secreto
+  - Odio cuando tus manos dejan al descubierto mi entrepierna
+  - Odio cuando tus manos exponen mi ingle
+  - Odio cuando tus manos revelan mi punto dulce
+  - Odio cuando tus manos dejan al descubierto mi zona del bikini
+  - Odio cuando tus manos revelan mi lugar secreto
+  - No soporto que tus manos revelen mi punto dulce
+  - No soporto que tus manos expongan mi entrepierna
+  - No soporto que tus manos expongan mi zona púbica
+  - No soporto que tus manos expongan mi ingle
+  - No soporto que tus manos revelen mi lugar secreto
+  - No soporto que tus manos revelen mi zona inferior
+  - Tengo miedo cuando tus manos revelan mi zona púbica
+  - Tengo miedo cuando tus manos revelan mi ingle
+  - Tengo miedo de que tus manos revelen mi punto dulce
+  - Tengo miedo de que tus manos revelen mi zona del bikini
+  - Tengo miedo cuando tus manos revelan mi zona inferior
+  - Tengo miedo cuando tus manos revelan mi entrepierna
+  - Me gusta cuando tus manos revelan mis nalgas
+  - Me gusta cuando tus manos revelan mi trasero
+  - Me gusta cuando tus manos revelan mi trasero
+  - Me gusta cuando tus manos exponen mi ano
+  - Me gusta cuando tus manos exponen mi ano
+  - Me gusta cuando tus manos exponen mi ano
+  - Me gusta cuando tus manos exponen mi ano
+  - Me encanta cuando tus manos exponen mi ano
+  - Me encanta cuando tus manos revelan mi ano
+  - Me encanta cuando tus manos revelan mi ano
+  - Me encanta cuando tus manos revelan mi ano
+  - No me gusta cuando tus manos exponen mi ano
+  - No me gusta cuando tus manos exponen mi ano
+  - No me gusta cuando tus manos exponen mi ano
+  - No me gusta cuando tus manos exponen mi ano
+  - Odio cuando tus manos exponen mi ano
+  - Odio cuando tus manos exponen mi ano
+  - Odio cuando tus manos exponen mi ano
+  - Odio cuando tus manos exponen mi ano
+  - No soporto que tus manos revelen mi ano
+  - No soporto que tus manos revelen mi ano
+  - No soporto que tus manos revelen mi ano
+  - No soporto que tus manos expongan mi ano
+  - No soporto que tus manos expongan mi ano
+  - No soporto que tus manos expongan mi ano
+  - No soporto que tus manos expongan mi ano
+  - Me gusta cuando tus manos exponen mi vulva
+  - Me gusta cuando tus manos exponen mi ingle
+  - Me gusta cuando tus manos exponen mis genitales
+  - Me gusta cuando tus manos exponen mi vagina
+  - Me gusta cuando tus manos exponen mi vulva
+  - Odio cuando tus manos exponen mi vulva
+  - Odio cuando tus manos exponen mi vagina
+  - No me gusta cuando tus manos exponen mis genitales
+  - No me gusta cuando tus manos exponen mi vagina
+  - No soporto que tus manos revelen mi zona íntima
+  - No soporto que tus manos revelen mi vulva
+  - No soporto que tus manos revelen mi vulva
+  - No soporto que tus manos revelen mi vagina
+  - No soporto que tus manos revelen mi vulva
+  - No soporto que tus manos expongan mi zona íntima
+  - No soporto que tus manos expongan mi vagina
+  - Me gusta cuando tus manos revelan mi ombligo
+  - Me gusta cuando tus manos exponen mi ombligo
+  - Me gusta cuando tus manos dejan al descubierto mi ombligo
+  - Odio cuando tus manos dejan al descubierto mi ombligo
+  - No me gusta cuando tus manos exponen mi ombligo
+  - Odio cuando tus manos dejan al descubierto mi ombligo
+  - No me gusta cuando tus manos dejan al descubierto mi ombligo
+  - No soporto que tus manos expongan mi ombligo
+  - Tengo miedo cuando tus manos revelan mi ombligo
+  - Me gusta cuando tus manos exponen mis muslos
+  - No me gusta cuando tus manos dejan al descubierto mis muslos
+  - No soporto que tus manos revelen mis muslos
+  - No puedo soportar que tus manos expongan mis muslos
+  - Me gusta cuando tus manos revelan mis rodillas
+  - Me gusta cuando tus manos dejan al descubierto mis rodillas
+  - Me gusta cuando tus manos exponen mis rodillas
+  - No me gusta cuando tus manos dejan al descubierto mis rodillas
+  - Odio cuando tus manos dejan al descubierto mis rodillas
+  - No puedo soportar que tus manos dejen al descubierto mis rodillas
+  - Me gusta cuando tus manos revelan mis pantorrillas
+  - Me gusta cuando tus manos dejan al descubierto mis pantorrillas
+  - Me gusta cuando tus manos exponen mis pantorrillas
+  - Odio cuando tus manos revelan mis pantorrillas
+  - Odio cuando tus manos dejan al descubierto mis pantorrillas
+  - No me gusta cuando tus manos exponen mis pantorrillas
+  - No soporto que tus manos revelen mis pantorrillas
+  - No soporto que tus manos expongan mis pantorrillas
+  - Me gusta cuando tus manos exponen mis pies
+  - Me encanta cuando tus manos revelan mis pies
+  - Odio cuando tus manos revelan mis pies
+  - No me gusta cuando tus manos dejan mis pies al descubierto
+  - Odio cuando tus manos dejan al descubierto mis pies
+  - No soporto que tus manos revelen mis pies
+  - No soporto que tus manos expongan mis pies
+  - Tengo miedo cuando tus manos revelan mis pies
+  - Me gusta cuando tus manos revelan mi lengua
+  - Me gusta cuando tus manos exponen mi lengua
+  - Me gusta cuando tus manos exponen mi lengua
+  - Me encanta cuando tus manos exponen mi lengua
+  - No me gusta cuando tus manos revelan mi lengua
+  - Odio cuando tus manos exponen mi lengua
+  - No me gusta cuando tus manos exponen mi lengua
+  - No puedo soportar que tus manos expongan mi lengua
+  - Me gusta cuando tus manos revelan mis orejas
+  - Me gusta cuando tus manos exponen mis oídos
+  - No me gusta cuando tus manos exponen mis oídos
+  - No soporto que tus manos expongan mis orejas
+  - Me gusta cuando tus manos revelan mi pene
+  - Me gusta cuando tus manos revelan mi pene
+  - Me gusta cuando tus manos revelan mi pene
+  - Me gusta cuando tus manos exponen mi pene
+  - Me gusta cuando tus manos exponen mi pene
+  - Me gusta cuando tus manos exponen mi pene
+  - Odio cuando tus manos dejan mi pene al descubierto
+  - Odio cuando tus manos exponen mi pene
+  - Odio cuando tus manos exponen mi pene
+  - No me gusta cuando tus manos exponen mi pene
+  - No me gusta cuando tus manos exponen mi pene
+  - No me gusta cuando tus manos exponen mi pene
+  - No soporto que tus manos revelen mi pene
+  - No soporto que tus manos revelen mi pene
+  - No soporto que tus manos revelen mi pene
+  - No soporto que tus manos expongan mi pene
+  - No soporto que tus manos expongan mi pene
+  - No soporto que tus manos expongan mi falo
+  - Me gusta cuando tus manos revelan mis testículos
+  - Me gusta cuando tus manos expongan mis testículos
+  - No me gusta cuando tus manos revelan mis testículos
+  - Odio cuando tus manos exponen mis testículos
+  - No me gusta cuando tus manos expongan mis testículos
+  - No soporto que tus manos expongan mis testículos
+  originales:
+  - I like it when your hands expose my Pecs
+  - I like it when your hands expose my chest
+  - I don't like it when your hands expose my chest
+  - I don't like it when your hands expose my Pecs
+  - I hate it when your hands expose my chest
+  - I can’t stand it when your hands reveal my chest
+  - I can’t stand it when your hands expose my chest
+  - I like it when your hands reveal my back
+  - I enjoy it when your hands expose my back
+  - I like it when your hands expose my back
+  - I don't like it when your hands expose my back
+  - I hate it when your hands expose my back
+  - I can’t stand it when your hands expose my back
+  - I like it when your hands expose my belly
+  - I like it when your hands expose my Abs
+  - I hate it when your hands reveal my Abs
+  - I don't like it when your hands expose my belly
+  - I don't like it when your hands expose my Abs
+  - I hate it when your hands expose my Abs
+  - I can’t stand it when your hands expose my Abs
+  - I can’t stand it when your hands expose my belly
+  - I like it when your hands expose my waist
+  - I adore it when your hands expose my waist
+  - I don't like it when your hands reveal my waist
+  - I hate it when your hands expose my waist
+  - I don't like it when your hands expose my waist
+  - I can’t stand it when your hands reveal my waist
+  - I can’t stand it when your hands expose my waist
+  - I dread it when your hands expose my waist
+  - I like it when your hands expose my hips
+  - I enjoy it when your hands expose my hips
+  - I don't like it when your hands expose my hips
+  - I hate it when your hands expose my hips
+  - I can’t stand it when your hands reveal my hips
+  - I can’t stand it when your hands expose my hips
+  - I dread it when your hands expose my hips
+  - I like it when your hands reveal my head
+  - I like it when your hands expose my head
+  - I hate it when your hands reveal my head
+  - I don't like it when your hands expose my head
+  - I hate it when your hands expose my head
+  - I can’t stand it when your hands expose my head
+  - I like it when your hands expose my neck
+  - I don't like it when your hands expose my neck
+  - I hate it when your hands expose my neck
+  - I can’t stand it when your hands expose my neck
+  - I like it when your hands reveal my jaw
+  - I like it when your hands expose my jaw
+  - I hate it when your hands reveal my jaw
+  - I don't like it when your hands expose my jaw
+  - I hate it when your hands expose my jaw
+  - I can’t stand it when your hands reveal my jaw
+  - I can’t stand it when your hands expose my jaw
+  - I like it when your hands expose my lips
+  - I don't like it when your hands reveal my lips
+  - I don't like it when your hands expose my lips
+  - I can’t stand it when your hands expose my lips
+  - I enjoy it when your hands reveal my mouth
+  - I like it when your hands expose my mouth
+  - I hate it when your hands reveal my mouth
+  - I don't like it when your hands expose my mouth
+  - I can’t stand it when your hands expose my mouth
+  - I like it when your hands reveal my nose
+  - I like it when your hands expose my nose
+  - I don't like it when your hands expose my nose
+  - I don't like it when your hands expose my face
+  - I hate it when your hands expose my nose
+  - I can’t stand it when your hands reveal my nose
+  - I can’t stand it when your hands expose my nose
+  - I like it when your hands expose my cheeks
+  - I don't like it when your hands reveal my cheeks
+  - I don't like it when your hands expose my cheeks
+  - I hate it when your hands expose my cheeks
+  - I can’t stand it when your hands expose my cheeks
+  - I like it when your hands expose my eyes
+  - I hate it when your hands expose my eyes
+  - I don't like it when your hands expose my eyes
+  - I hate it when your hands expose my eyelids
+  - I can’t stand it when your hands reveal my eyes
+  - I can’t stand it when your hands expose my eyes
+  - I enjoy it when your hands expose my eyes
+  - I like it when your hands expose my eyebrows
+  - I enjoy it when your hands expose my eyebrows
+  - I don't like it when your hands reveal my eyebrows
+  - I don't like it when your hands expose my eyebrows
+  - I hate it when your hands expose my eyebrows
+  - I can’t stand it when your hands expose my eyebrows
+  - I like it when your hands reveal my face
+  - I like it when your hands expose my face
+  - I hate it when your hands reveal my face
+  - I can’t stand it when your hands reveal my face
+  - I can’t stand it when your hands expose my face
+  - I enjoy it when your hands expose my forehead
+  - I like it when your hands expose my forehead
+  - I love it when your hands expose my forehead
+  - I don't like it when your hands reveal my forehead
+  - I don't like it when your hands expose my forehead
+  - I can’t stand it when your hands expose my forehead
+  - I like it when your hands reveal my shoulders
+  - I like it when your hands expose my shoulders
+  - I enjoy it when your hands expose my shoulders
+  - I don't like it when your hands reveal my shoulders
+  - I don't like it when your hands expose my shoulders
+  - I can’t stand it when your hands reveal my shoulders
+  - I can’t stand it when your hands expose my shoulders
+  - I like it when your hands expose my armpits
+  - I hate it when your hands reveal my armpits
+  - I don't like it when your hands expose my armpits
+  - I hate it when your hands expose my armpits
+  - I can’t stand it when your hands reveal my armpits
+  - I can’t stand it when your hands expose my armpits
+  - I like it when your hands reveal my arms
+  - I like it when your hands expose my arms
+  - I don't like it when your hands reveal my arms
+  - I hate it when your hands expose my arms
+  - I don't like it when your hands expose my arms
+  - I can’t stand it when your hands reveal my arms
+  - I can’t stand it when your hands expose my arms
+  - I like it when your hands reveal my forearms
+  - I like it when your hands expose my forearms
+  - I don't like it when your hands expose my forearms
+  - I hate it when your hands expose my forearms
+  - I can’t stand it when your hands expose my forearms
+  - I dread it when your hands expose my forearms
+  - I like it when your hands reveal my boobs
+  - I like it when your hands reveal my breasts
+  - I like it when your hands reveal my tits
+  - I like it when your hands expose my breasts
+  - I like it when your hands expose my tits
+  - I like it when your hands expose my boobs
+  - I hate it when your hands expose my tits
+  - I hate it when your hands expose my breasts
+  - I hate it when your hands expose my boobs
+  - I don't like it when your hands expose my tits
+  - I don't like it when your hands expose my breasts
+  - I don't like it when your hands expose my boobs
+  - I can’t stand it when your hands reveal my boobs
+  - I can’t stand it when your hands reveal my breasts
+  - I can’t stand it when your hands reveal my tits
+  - I can’t stand it when your hands expose my boobs
+  - I can’t stand it when your hands expose my breasts
+  - I can’t stand it when your hands expose my tits
+  - I like it when your hands expose my nipples
+  - I don't like it when your hands expose my nipples
+  - I hate it when your hands expose my nipples
+  - I can’t stand it when your hands expose my nipples
+  - I dread it when your hands expose my nipples
+  - I like it when your hands expose my butt
+  - I like it when your hands expose my buttocks
+  - I like it when your hands expose my ass
+  - I like it when your hands expose my coccyx
+  - I don't like it when your hands reveal my buttocks
+  - I don't like it when your hands reveal my butt
+  - I don't like it when your hands reveal my ass
+  - I hate it when your hands expose my butt
+  - I hate it when your hands expose my ass
+  - I hate it when your hands expose my buttocks
+  - I don't like it when your hands expose my coccyx
+  - I can’t stand it when your hands reveal my back
+  - I can’t stand it when your hands expose my coccyx
+  - I can’t stand it when your hands reveal my belly
+  - I don't like it when your hands expose my buttocks
+  - I don't like it when your hands expose my ass
+  - I don't like it when your hands expose my butt
+  - I can’t stand it when your hands reveal my butt
+  - I can’t stand it when your hands reveal my buttocks
+  - I can’t stand it when your hands reveal my ass
+  - I can’t stand it when your hands expose my ass
+  - I can’t stand it when your hands expose my buttocks
+  - I can’t stand it when your hands expose my butt
+  - I like it when your hands reveal my privates
+  - I like it when your hands expose my privates
+  - I enjoy it when your hands expose my privates
+  - I hate it when your hands reveal my pussy
+  - I hate it when your hands reveal my crotch
+  - I hate it when your hands expose my crotch
+  - I hate it when your hands expose my pussy
+  - I don't like it when your hands expose my privates
+  - I don't like it when your hands expose my pussy
+  - I don't like it when your hands expose my crotch
+  - I can’t stand it when your hands expose my privates
+  - I can’t stand it when your hands expose my crotch
+  - I can’t stand it when your hands expose my pussy
+  - I enjoy it when your hands reveal my labia
+  - I enjoy it when your hands expose my vulva
+  - I like it when your hands expose my labia
+  - I hate it when your hands expose my labia
+  - I hate it when your hands expose my vulva
+  - I don't like it when your hands expose my labia
+  - I can’t stand it when your hands expose my labia
+  - I dread it when your hands expose my vulva
+  - I like it when your hands reveal my Bottom area
+  - I like it when your hands reveal my Groin
+  - I like it when your hands reveal my Bikini area
+  - I like it when your hands reveal my Crotch
+  - I like it when your hands reveal my Pubic area
+  - I like it when your hands reveal my Secret spot
+  - I like it when your hands expose my Sweet spot
+  - I like it when your hands expose my Bottom area
+  - I like it when your hands expose my Pubic area
+  - I like it when your hands expose my Bikini area
+  - I like it when your hands expose my Crotch
+  - I like it when your hands expose my Groin
+  - I like it when your hands expose my Secret spot
+  - I don't like it when your hands expose my Pubic area
+  - I don't like it when your hands expose my Bikini area
+  - I don't like it when your hands expose my Groin
+  - I don't like it when your hands expose my Bottom area
+  - I don't like it when your hands expose my Crotch
+  - I don't like it when your hands expose my Secret spot
+  - I hate it when your hands expose my Crotch
+  - I hate it when your hands expose my Groin
+  - I hate it when your hands expose my Sweet spot
+  - I hate it when your hands expose my Bikini area
+  - I hate it when your hands expose my Secret spot
+  - I can’t stand it when your hands expose my Sweet spot
+  - I can’t stand it when your hands expose my Crotch
+  - I can’t stand it when your hands expose my Pubic area
+  - I can’t stand it when your hands expose my Groin
+  - I can’t stand it when your hands expose my Secret spot
+  - I can’t stand it when your hands expose my Bottom area
+  - I dread it when your hands expose my Pubic area
+  - I dread it when your hands expose my Groin
+  - I dread it when your hands expose my Sweet spot
+  - I dread it when your hands expose my Bikini area
+  - I dread it when your hands expose my Bottom area
+  - I dread it when your hands expose my Crotch
+  - I like it when your hands reveal my buttocks
+  - I like it when your hands reveal my butt
+  - I like it when your hands reveal my ass
+  - I like it when your hands expose my asshole
+  - I like it when your hands expose my butthole
+  - I like it when your hands expose my anus
+  - I like it when your hands expose my poophole
+  - I adore it when your hands expose my butthole
+  - I adore it when your hands expose my asshole
+  - I adore it when your hands expose my poophole
+  - I adore it when your hands expose my anus
+  - I don't like it when your hands expose my anus
+  - I don't like it when your hands expose my butthole
+  - I don't like it when your hands expose my poophole
+  - I don't like it when your hands expose my asshole
+  - I hate it when your hands expose my butthole
+  - I hate it when your hands expose my poophole
+  - I hate it when your hands expose my anus
+  - I hate it when your hands expose my asshole
+  - I can’t stand it when your hands reveal my asshole
+  - I can’t stand it when your hands reveal my poophole
+  - I can’t stand it when your hands reveal my anus
+  - I can’t stand it when your hands expose my butthole
+  - I can’t stand it when your hands expose my asshole
+  - I can’t stand it when your hands expose my poophole
+  - I can’t stand it when your hands expose my anus
+  - I like it when your hands expose my pussy
+  - I like it when your hands expose my crotch
+  - I like it when your hands expose my genitalia
+  - I like it when your hands expose my vagina
+  - I like it when your hands expose my cunt
+  - I hate it when your hands expose my genitalia
+  - I hate it when your hands expose my vagina
+  - I don't like it when your hands expose my genitalia
+  - I don't like it when your hands expose my vagina
+  - I can’t stand it when your hands reveal my crotch
+  - I can’t stand it when your hands reveal my genitalia
+  - I can’t stand it when your hands reveal my pussy
+  - I can’t stand it when your hands reveal my vagina
+  - I can’t stand it when your hands reveal my cunt
+  - I can’t stand it when your hands expose my genitalia
+  - I can’t stand it when your hands expose my vagina
+  - I like it when your hands reveal my belly button
+  - I like it when your hands expose my belly button
+  - I like it when your hands expose my navel
+  - I hate it when your hands expose my belly button
+  - I don't like it when your hands expose my belly button
+  - I hate it when your hands expose my navel
+  - I don't like it when your hands expose my navel
+  - I can’t stand it when your hands expose my belly button
+  - I dread it when your hands expose my belly button
+  - I like it when your hands expose my thighs
+  - I don't like it when your hands expose my thighs
+  - I can’t stand it when your hands reveal my thighs
+  - I can’t stand it when your hands expose my thighs
+  - I like it when your hands reveal my knees
+  - I enjoy it when your hands expose my knees
+  - I like it when your hands expose my knees
+  - I don't like it when your hands expose my knees
+  - I hate it when your hands expose my knees
+  - I can’t stand it when your hands expose my knees
+  - I like it when your hands reveal my calves
+  - I enjoy it when your hands expose my calves
+  - I like it when your hands expose my calves
+  - I hate it when your hands reveal my calves
+  - I hate it when your hands expose my calves
+  - I don't like it when your hands expose my calves
+  - I can’t stand it when your hands reveal my calves
+  - I can’t stand it when your hands expose my calves
+  - I like it when your hands expose my feet
+  - I love it when your hands expose my feet
+  - I hate it when your hands reveal my feet
+  - I don't like it when your hands expose my feet
+  - I hate it when your hands expose my feet
+  - I can’t stand it when your hands reveal my feet
+  - I can’t stand it when your hands expose my feet
+  - I dread it when your hands expose my feet
+  - I like it when your hands reveal my tongue
+  - I like it when your hands expose my tongue
+  - I enjoy it when your hands expose my tongue
+  - I love it when your hands expose my tongue
+  - I don't like it when your hands reveal my tongue
+  - I hate it when your hands expose my tongue
+  - I don't like it when your hands expose my tongue
+  - I can’t stand it when your hands expose my tongue
+  - I like it when your hands reveal my ears
+  - I like it when your hands expose my ears
+  - I don't like it when your hands expose my ears
+  - I can’t stand it when your hands expose my ears
+  - I like it when your hands reveal my cock
+  - I like it when your hands reveal my penis
+  - I like it when your hands reveal my dick
+  - I like it when your hands expose my cock
+  - I like it when your hands expose my penis
+  - I like it when your hands expose my dick
+  - I hate it when your hands expose my dick
+  - I hate it when your hands expose my penis
+  - I hate it when your hands expose my cock
+  - I don't like it when your hands expose my dick
+  - I don't like it when your hands expose my penis
+  - I don't like it when your hands expose my cock
+  - I can’t stand it when your hands reveal my cock
+  - I can’t stand it when your hands reveal my dick
+  - I can’t stand it when your hands reveal my penis
+  - I can’t stand it when your hands expose my penis
+  - I can’t stand it when your hands expose my dick
+  - I can’t stand it when your hands expose my cock
+  - I like it when your hands reveal my testicles
+  - I like it when your hands expose my testicles
+  - I don't like it when your hands reveal my testicles
+  - I hate it when your hands expose my testicles
+  - I don't like it when your hands expose my testicles
+  - I can’t stand it when your hands expose my testicles
+  done: 1
+  originalesDone: 1

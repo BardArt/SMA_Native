@@ -1,0 +1,8 @@
+using Assets._ReusableScripts.CuchiCuchi.Estimulos;
+
+namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalculos.Generales
+{
+	public interface ISesionGeneralCoital : ICalculadorDeSessionDeTipoConResultado<CalculoDeEstimuloPorPenetracionHoleResultado, EstimuloPenetrante, TipoDeEstimuloCoital, DireccionDeEstimulo>, ICalculadorDeSessionDeTipo<TipoDeEstimuloCoital, DireccionDeEstimulo>, ICalculadorDeSession, ICalculadorDeEstimuloConCalculos, ICalculadorDeEstimulo, IComponentAwakeable, ICalculadorDeSessionConResultadoDeCalculosDeEstimulo<CalculoDeEstimuloPorPenetracionHoleResultado, EstimuloPenetrante>, ICalculadorDeSessionConResultado<CalculoDeEstimuloPorPenetracionHoleResultado, EstimuloPenetrante>, ICalculadorDeSessionDeCalculosDeEstimulo<EstimuloPenetrante>
+	{
+	}
+}

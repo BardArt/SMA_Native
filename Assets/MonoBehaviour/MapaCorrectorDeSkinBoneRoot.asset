@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 510a761d3df2f47468d9a921bb40c4b1, type: 3}
+  m_Name: MapaCorrectorDeSkinBoneRoot
+  m_EditorClassIdentifier:
+  m_pares:
+  - skinName: CC_Base_Body
+    boneName: CC_Base_Hip
+    boundsExpansion: 2
+  - skinName: CC_Base_Eye
+    boneName: CC_Base_EyeBall.R
+    boundsExpansion: 2
+  - skinName: CC_Base_Teeth
+    boneName: CC_Base_JawRoot
+    boundsExpansion: 2
+  - skinName: CC_Base_Tongue
+    boneName: CC_Base_JawRoot
+    boundsExpansion: 2
+  - skinName: Scalp
+    boneName: CC_Base_Head
+    boundsExpansion: 2

@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Glases_Plastic
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Glases Cat Eye Plastic Blanco
+    m_stringId: tvalle.clothing.glasescateyeplasticblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Cat Eye Plastic Blanco
+    nombreCorto: Plastic
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: e91c87cf5fe2c5f4d8ef4a7740ff1cb3
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.cateyelens
+    paraPrendasID:
+    - tvalle.clothing.cateyelens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 000000000100000002000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Glases Square Plastic Blanco
+    m_stringId: tvalle.clothing.glasessquareplasticblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Square Plastic Blanco
+    nombreCorto: Plastic
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: e91c87cf5fe2c5f4d8ef4a7740ff1cb3
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.squarelens
+    paraPrendasID:
+    - tvalle.clothing.squarelens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 000000000100000003000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Glases Round Plastic Blanco
+    m_stringId: tvalle.clothing.glasesroundplasticblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Round Plastic Blanco
+    nombreCorto: Plastic
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: e91c87cf5fe2c5f4d8ef4a7740ff1cb3
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.roundlens
+    paraPrendasID:
+    - tvalle.clothing.roundlens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 000000000100000002000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Glases Cat Eye Lens Color
+    m_stringId: tvalle.clothing.glasescateyelenscolor
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Cat Eye Lens Color
+    nombreCorto: Color Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ef751e2eff571e447bfeef951a731c44
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.cateyelens
+    paraPrendasID:
+    - tvalle.clothing.cateyelens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 03000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Glases Square Lens Color
+    m_stringId: tvalle.clothing.glasessquarelenscolor
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Square Lens Color
+    nombreCorto: Color Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ef751e2eff571e447bfeef951a731c44
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.squarelens
+    paraPrendasID:
+    - tvalle.clothing.squarelens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 02000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Glases Round Lens Color
+    m_stringId: tvalle.clothing.glasesroundlenscolor
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Glases Round Lens Color
+    nombreCorto: Color Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ef751e2eff571e447bfeef951a731c44
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.roundlens
+    paraPrendasID:
+    - tvalle.clothing.roundlens
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 03000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100

@@ -1,0 +1,18 @@
+#pragma kernel ReplaceNormals
+
+uint _VertexBufferStride;
+uint _VertexCount;
+StructuredBuffer<float3> _CustomNormals;
+RWByteAddressBuffer _VertexBuffer;
+
+[numthreads(32, 1, 1)]
+void ReplaceNormals(uint3 ThreadId : SV_DispatchThreadID)
+{
+    uint vertex = ThreadId.x;
+    if (vertex >= _VertexCount)
+    {
+        return;
+    }
+
+    _VertexBuffer.Store3(vertex * _VertexBufferStride + 12, asuint(_CustomNormals[vertex]));
+}

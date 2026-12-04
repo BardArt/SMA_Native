@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: hiEndModels
+  m_EditorClassIdentifier:
+  ID: hiEndModels
+  nombre: High-Reaching Models
+  blockeada: 1
+  risk: -2
+  descripcion: In addition to participating in photo shoots, commercials, and runway shows, we are searching for models to wear all kinds of clothing, including swimsuits and underwear.
+  incomeConfig:
+    m_incomeDebug: 500
+    incomePercentage: 5
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg: Many distinguished and exquisite models, those that stand out in the crowd, are rumored to have been showcasing their magnificent presence in your facilities. If you would allow us to properly assess a few of them, we would be overjoyed. You will receive a small donation in exchange.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: She did not appear for the scheduled appointment to become a member of our modeling agency, it was a missed opportunity.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: We at "{0}" would like to extend our heartfelt and genuine appreciation to you, and we look forward to following our partnership in the foreseeable.
+      negativo: Let's not let this upsetting experience with these low-society creatures to taint the contribution that we both have made.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas: 160000001a000000
+  requerimientos:
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her slender frame is perfect for our clothing, and not only that, but she walks with such grace that it seems as though she is floating through the air.
+      negativo: She walks as if something is weighing her down; she walks as if it were simpler for her to roll; and the clothing cannot be stretched in this way since it ends up damaged. She belongs to the sea, together with her other cetacean relatives. help free her.
+  - rutaV2: interpretacionDeBodySuperficial.altura
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her bone structure is perfect for our purposes; it endows her with grace and uniqueness, and it enables each garment to fit like a glove on her lovely and styled figure.
+      negativo: She appears to be a member of the general population. She is not distinguished in any way, nor does she exhibit any elegance. She blends in with the other people around her. There is something missing in her that we are looking for.
+  - rutaV2: interpretacionDeBodySuperficial.armsThickness
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her bone structure is perfect for our purposes; it endows her with grace and uniqueness, and it enables each garment to fit like a glove on her lovely and styled figure.
+      negativo: She appears to be a member of the general population. She is not distinguished in any way, nor does she exhibit any elegance. She blends in with the other people around her. There is something missing in her that we are looking for.
+  - rutaV2: interpretacionDeBodySuperficial.thighThickness
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her bone structure is perfect for our purposes; it endows her with grace and uniqueness, and it enables each garment to fit like a glove on her lovely and styled figure.
+      negativo: She appears to be a member of the general population. She is not distinguished in any way, nor does she exhibit any elegance. She blends in with the other people around her. There is something missing in her that we are looking for.
+  - rutaV2: interpretacionDeBodySuperficial.ribcageThickness
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her bone structure is perfect for our purposes; it endows her with grace and uniqueness, and it enables each garment to fit like a glove on her lovely and styled figure.
+      negativo: She appears to be a member of the general population. She is not distinguished in any way, nor does she exhibit any elegance. She blends in with the other people around her. There is something missing in her that we are looking for.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: 2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Her bone structure is perfect for our purposes; it endows her with grace and uniqueness, and it enables each garment to fit like a glove on her lovely and styled figure.
+      negativo: She appears to be a member of the general population. She is not distinguished in any way, nor does she exhibit any elegance. She blends in with the other people around her. There is something missing in her that we are looking for.
+  antiRequerimientos:
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      msg: So much vulgarity! She belongs to some seedy bar, where her disproportionate flesh embellishes the lowest of society.
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      msg: An insult to the gaselic grace that every woman should possess is her over-inflated mammary glands.
+  bonuses: []
+  antiBonuses: []

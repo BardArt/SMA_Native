@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: fantasyModels
+  m_EditorClassIdentifier:
+  ID: fantasyModels
+  nombre: Fantasy Models
+  blockeada: 1
+  risk: -2
+  descripcion: Mae govannen, our advertisements for swimwear and underwear require elvish-like models. The only criteria for models to work at this agency is that they appear to be elvish.
+  incomeConfig:
+    m_incomeDebug: 50
+    incomePercentage: 0.5
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg: We have heard rumors that numerous models with elvish features have been going to your agency. If this is true, we would like you to send them to us if you do not find a use for them. Of course, we will pay a commission.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: She did not appear for the scheduled appointment to become a member of our modeling agency, it was a missed opportunity.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: We at the "{0}" would want to express our gratitude to you and look forward to continuing our collaboration with you in the not-too-distant future.
+      negativo: We are keeping our fingers crossed that the problem we reported with this model won't hurt the business relationship too much.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas: 160000001a000000
+  requerimientos:
+  - rutaV2: interpretacionDeRaza.elf
+    valorPrimario: 0
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 1
+    valorTerciario: 2
+    mensajesDeRequerimiento:
+      positivo: She has a distinguished appearance that is reminiscent of an elf, which promises well for the possibilities that may arise in the future for her professional career.
+      negativo: Because she doesn't resemble an elf, she is ineligible to participate in our campaigns.
+  antiRequerimientos:
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: -2
+    mensajesDeRequerimiento:
+      msg: Unfortunately, we were unable to work with her because of our agency's policy on using "curvy" models.
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Models with large busts seem to perform better in our advertisements. The idea that you keep providing us models with these qualities is convenient for us.
+    postMensajesDeBonus:
+      msg: The fact that she is endowed with large breast works in our advantage greatly.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our commercials frequently feature women with large asses. It's convenient for us that you keep supplying us with models that exhibit these characteristics.
+    postMensajesDeBonus:
+      msg: The fact that she has a big rear is a huge plus in our book.
+  - rutaV2: interpretacionDeBodySuperficial.caderaThickness
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Women with wide hips are commonly featured in our advertising. Having models with these qualities is convenient for us, so thank you for continuing to provide them.
+    postMensajesDeBonus:
+      msg: With her wide hips, she's got our full seal of approval.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It appears that models with smaller waists are more effective in our commercials. Having models with these attributes available from you is something we appreciate.
+    postMensajesDeBonus:
+      msg: We greatly appreciate the fact that she has a slender waist.
+  - rutaV2: interpretacionDeRaza.elf
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 0
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: The employment of elvish-looking models boosts the success of our advertising.
+    postMensajesDeBonus:
+      msg: 'There are millions of virgins out there who would be willing to send her money just because of her elvish appearance. '
+  antiBonuses:
+  - rutaV2: interpretacionDeBodySuperficial.caderaThickness
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Small-hipped models seem to do worse in our commercial. Since these models don't fit us, we'd like you to stop sending them to us.
+    postMensajesDeBonus:
+      msg: We're put off by the fact that she has slender hips.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Models with a wider waist appear to do poorly in our ad. We'd appreciate it if you'd stop giving us any more of these models, as they don't fit.
+    postMensajesDeBonus:
+      msg: Because of her wide waistline, we are turned off by her.

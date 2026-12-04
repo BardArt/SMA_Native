@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d51b355deb472b4e8f328f1ca402888, type: 3}
+  m_Name: ErogenoEstimulanteGrupo
+  m_EditorClassIdentifier:
+  m_f:
+    m_grupo: 1
+    m_valor:
+      partes: 00000000
+  m_e:
+    m_grupo: 2
+    m_valor:
+      partes: 01000000
+  m_d:
+    m_grupo: 4
+    m_valor:
+      partes: 02000000
+  m_c:
+    m_grupo: 8
+    m_valor:
+      partes: 2000000000010000
+  m_b:
+    m_grupo: 16
+    m_valor:
+      partes: 100000000400000000040000
+  m_a:
+    m_grupo: 32
+    m_valor:
+      partes: 80000000
+  m_aPlus:
+    m_grupo: 64
+    m_valor:
+      partes: 080000004000000000020000

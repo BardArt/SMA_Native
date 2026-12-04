@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeRopa_MaleMedicalRopa
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.ClothingMale.MedicalShirt
+    m_stringId: tvalle.clothingmale.medicalshirt
+    organizacion: TValle
+    categoria: ClothingMale
+    nombreCompleto: MedicalShirt
+    nombreCorto: Shirt
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: ba846ca07c771344487d1692877e0d03
+      m_SubObjectName: V_Neck_Scrub_Shirt
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11272451
+    paraSexo: 1
+    tipoDePrenda: 4
+    itemQuality: 9
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 0
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.ClothingMale.MedicalPants
+    m_stringId: tvalle.clothingmale.medicalpants
+    organizacion: TValle
+    categoria: ClothingMale
+    nombreCompleto: MedicalPants
+    nombreCorto: Pants
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: ba846ca07c771344487d1692877e0d03
+      m_SubObjectName: Scrub Pants
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 2
+    cubreFlag: 6336
+    paraSexo: 1
+    tipoDePrenda: 3
+    itemQuality: 9
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 0
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.ClothingMale.MedicalGloves
+    m_stringId: tvalle.clothingmale.medicalgloves
+    organizacion: TValle
+    categoria: ClothingMale
+    nombreCompleto: MedicalGloves
+    nombreCorto: Gloves
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: ba846ca07c771344487d1692877e0d03
+      m_SubObjectName: Medical Gloves
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 7
+    cubreFlag: 16384
+    paraSexo: 1
+    tipoDePrenda: 13
+    itemQuality: 9
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 0
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

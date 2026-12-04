@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Accesorios_CustomColor0
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Bracelet1 Custom0
+    m_stringId: tvalle.clothing.bracelet1custom0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bracelet1 Custom0
+    nombreCorto: Gold
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: ec2216703add8954ab1cce7e00c7926c
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.triplebracelet
+    paraPrendasID:
+    - tvalle.clothing.triplebracelet
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Necklace1 Custom0
+    m_stringId: tvalle.clothing.necklace1custom0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Necklace1 Custom0
+    nombreCorto: Gold
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 7945bf0fec1f5fe4685060fcf11e7704
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.smallpendantnecklace
+    paraPrendasID:
+    - tvalle.clothing.smallpendantnecklace
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Necklace1 Custom1
+    m_stringId: tvalle.clothing.necklace1custom1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Necklace1 Custom1
+    nombreCorto: Silver
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 6e32c9f22a3540340a9463f511f916aa
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.smallpendantnecklace
+    paraPrendasID:
+    - tvalle.clothing.smallpendantnecklace
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 8
+    chanceMaterial: 100

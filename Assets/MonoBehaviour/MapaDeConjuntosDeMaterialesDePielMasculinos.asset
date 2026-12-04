@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c95dcf35428ba245b9ce34e8b943117, type: 3}
+  m_Name: MapaDeConjuntosDeMaterialesDePielMasculinos
+  m_EditorClassIdentifier:
+  posiblesConjunto:
+  - muscleWeigth: 0
+    skinnyWeigth: 0
+    oldWeigth: 0
+    texDeTorzo:
+      m_skin: body
+      m_materials:
+      - cuerpo
+      baseMap:
+        m_AssetGUID: 3b046597f0c2e4f49a050c5d856969ca
+        m_SubObjectName:
+        m_SubObjectType:
+      normalMap:
+        m_AssetGUID: e3540db4d1aab464bb686cab769c6348
+        m_SubObjectName:
+        m_SubObjectType:
+  - muscleWeigth: 0
+    skinnyWeigth: 0
+    oldWeigth: 1
+    texDeTorzo:
+      m_skin: body
+      m_materials:
+      - cuerpo
+      baseMap:
+        m_AssetGUID: 5d7ca32f241911a4981225a63fdab56a
+        m_SubObjectName:
+        m_SubObjectType:
+      normalMap:
+        m_AssetGUID: 6c0d7d799acbc0349803a02a7dc97197
+        m_SubObjectName:
+        m_SubObjectType:
+  - muscleWeigth: 0
+    skinnyWeigth: 1
+    oldWeigth: 0
+    texDeTorzo:
+      m_skin: body
+      m_materials:
+      - cuerpo
+      baseMap:
+        m_AssetGUID: 5c2a1b9a3a086904996e926e81ab86f9
+        m_SubObjectName:
+        m_SubObjectType:
+      normalMap:
+        m_AssetGUID: d6a9cd618bda6c746989e454e617cbd9
+        m_SubObjectName:
+        m_SubObjectType:
+  - muscleWeigth: 1
+    skinnyWeigth: 0
+    oldWeigth: 0
+    texDeTorzo:
+      m_skin: body
+      m_materials:
+      - cuerpo
+      baseMap:
+        m_AssetGUID: 73915d38658be2a4586c96f4592aeb20
+        m_SubObjectName:
+        m_SubObjectType:
+      normalMap:
+        m_AssetGUID: f0ec4d899c4b1644bae5a07ae12fe96c
+        m_SubObjectName:
+        m_SubObjectType:

@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: fitnessModels
+  m_EditorClassIdentifier:
+  ID: fitnessModels
+  nombre: Fitness Models
+  blockeada: 1
+  risk: -2
+  descripcion: Models who have toned bodies are frequently included in our advertising for swimwear and underwear, and this instance is not an exception. Every model must give the impression that they spend their entire lives working out.
+  incomeConfig:
+    m_incomeDebug: 200
+    incomePercentage: 2
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg: If it is true that your modeling agency has been receiving a high number of models with six packs, we would be grateful if you could send some of these models our way. We have heard that your agency has been receiving a lot of applicants recently. Naturally, we will be required to pay a commission.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: She did not appear for the scheduled appointment to become a member of our modeling agency, it was a missed opportunity.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: We at the "{0}" would want to express our gratitude to you and look forward to continuing our collaboration with you in the not-too-distant future.
+      negativo: We are keeping our fingers crossed that the problem we reported with this model won't hurt the business relationship too much.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas: 160000001a000000
+  requerimientos:
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 2
+    mensajesDeRequerimiento:
+      positivo: She exudes a robust sense of fitness, which is an encouraging indicator that she will be successful in the years to come in the industry that she has chosen to work in.
+      negativo: Because she is completely out of shape, she is unable to take part in any of our events and, as a result, she is not eligible for employment.
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Models with large busts seem to perform better in our advertisements. The idea that you keep providing us models with these qualities is convenient for us.
+    postMensajesDeBonus:
+      msg: The fact that she is endowed with large breast works in our advantage greatly.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our commercials frequently feature women with large asses. It's convenient for us that you keep supplying us with models that exhibit these characteristics.
+    postMensajesDeBonus:
+      msg: The fact that she has a big rear is a huge plus in our book.
+  - rutaV2: interpretacionDeBodySuperficial.caderaThickness
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Women with wide hips are commonly featured in our advertising. Having models with these qualities is convenient for us, so thank you for continuing to provide them.
+    postMensajesDeBonus:
+      msg: With her wide hips, she's got our full seal of approval.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It appears that models with smaller waists are more effective in our commercials. Having models with these attributes available from you is something we appreciate.
+    postMensajesDeBonus:
+      msg: We greatly appreciate the fact that she has a slender waist.
+  antiBonuses:
+  - rutaV2: interpretacionDeBodySuperficial.caderaThickness
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Small-hipped models seem to do worse in our commercial. Since these models don't fit us, we'd like you to stop sending them to us.
+    postMensajesDeBonus:
+      msg: We're put off by the fact that she has slender hips.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Models with a wider waist appear to do poorly in our ad. We'd appreciate it if you'd stop giving us any more of these models, as they don't fit.
+    postMensajesDeBonus:
+      msg: Because of her wide waistline, we are turned off by her.

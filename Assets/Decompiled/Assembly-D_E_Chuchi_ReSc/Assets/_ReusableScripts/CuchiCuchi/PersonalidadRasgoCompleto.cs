@@ -1,0 +1,41 @@
+namespace Assets._ReusableScripts.CuchiCuchi
+{
+	public enum PersonalidadRasgoCompleto
+	{
+		None,
+		pragmatismo,
+		Imaginacion,
+		seguro,
+		Preocupacion,
+		sumiso,
+		Dominante,
+		inestable,
+		Calmado,
+		contenido,
+		Espontaneo,
+		apegadoALoFamiliar,
+		Flexible,
+		indisciplinado,
+		Controlado,
+		abierto,
+		Discreto,
+		concreto,
+		Abstracto,
+		noConforme,
+		ConformeALasNormas,
+		dependencia,
+		Autosuficiencia,
+		dureza,
+		Calidez,
+		timido,
+		Desinhibido,
+		relajado,
+		Impaciente,
+		confiado,
+		Desconfiado,
+		reservado,
+		Extrovertido,
+		sensible,
+		Resistente
+	}
+}

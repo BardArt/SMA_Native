@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_Nuevos1
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Sexy Bra 1
+    m_stringId: tvalle.clothing.sexybra1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sexy Bra 1
+    nombreCorto: Sexy Bra
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 20f177ca4f51eef41a6ae535690d6a48
+      m_SubObjectName: SexyBra
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 1
+    cubreFlag: 262144
+    paraSexo: 2
+    tipoDePrenda: 2
+    itemQuality: 10
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.2
+      modificadorDeLargoDePunta: 0.85
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Sexy Panties 1
+    m_stringId: tvalle.clothing.sexypanties1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sexy Panties 1
+    nombreCorto: Sexy Panties
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 86ea5066091a9ac4ca13d23d65fcfbf5
+      m_SubObjectName: SexyPanties
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 0
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 10
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

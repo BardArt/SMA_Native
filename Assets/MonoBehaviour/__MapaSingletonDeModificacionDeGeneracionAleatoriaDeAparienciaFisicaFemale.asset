@@ -1,0 +1,391 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7622827fb119aad41955170047de363d, type: 3}
+  m_Name: __MapaSingletonDeModificacionDeGeneracionAleatoriaDeAparienciaFisicaFemale
+  m_EditorClassIdentifier:
+  activado: 1
+  modificadorGeneral: 1
+  bocaGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  bocaLabiosGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+  bocaLabiosInferior:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+  bocaLabiosSuperior:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  bocaLabiosRanura:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  cabelloForma:
+    activo: 1
+    mod:
+    - 1
+    - 0.75
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+  caraGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.75
+    - 0.5
+    - 0.25
+    - 0.1
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+  caraEdad:
+    activo: 1
+    mod:
+    - 0.8
+    modV3:
+    - modificador: 0.5
+      power: 6
+  cejasForma:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+  cheeksGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  mejillasGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+  jawGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+  chinGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+    - modificador: 1
+      power: 13
+    - modificador: 1
+      power: 15
+  narizGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+  narizSuperior:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  narizMedio:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+  narizInferior:
+    activo: 1
+    mod:
+    - 0.2
+    modV3:
+    - modificador: 1
+      power: 15
+  narizPunta:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+    - modificador: 1
+      power: 13
+    - modificador: 1
+      power: 15
+  narizFosas:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+    - modificador: 1
+      power: 13
+  narizPulpa:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  ojosForma:
+    activo: 1
+    mod:
+    - 1
+    - 0.75
+    - 0.5
+    - 0.25
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+    - modificador: 1
+      power: 9
+    - modificador: 1
+      power: 11
+    - modificador: 1
+      power: 13
+    - modificador: 1
+      power: 15
+    - modificador: 0.8
+      power: 15
+    - modificador: 0.6
+      power: 15
+  ojosParpadosGeneral:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5
+    - modificador: 1
+      power: 7
+  ojosParpadosSuperior:
+    activo: 1
+    mod:
+    - 1
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+  ojosParpadosInferior:
+    activo: 1
+    mod:
+    - 1
+    - 0.5
+    modV3:
+    - modificador: 1
+      power: 1
+    - modificador: 1
+      power: 3
+    - modificador: 1
+      power: 5

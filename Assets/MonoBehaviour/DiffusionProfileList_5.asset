@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a7ff42a8c5be6646ad3975f3a54c1eb, type: 3}
+  m_Name: DiffusionProfileList
+  m_EditorClassIdentifier:
+  active: 1
+  diffusionProfiles:
+    m_OverrideState: 1
+    m_Value:
+    - {fileID: 11400000, guid: f95f90b585854484ba8180d911b11e18, type: 2}
+    - {fileID: 11400000, guid: 9e44442c4434fb14da4883551926140c, type: 2}
+    - {fileID: 11400000, guid: 46dc829c0d49e5d4d9b96f6a694bbe39, type: 2}
+    - {fileID: 11400000, guid: 92119388ece825647ba5039062efc187, type: 2}
+    - {fileID: 11400000, guid: db6246cc80365e94e8516311f884086b, type: 2}
+    - {fileID: 11400000, guid: 26d27a4c765aae244986c6a296a0a77e, type: 2}
+    - {fileID: 11400000, guid: d933a35a374279349a2b09c7763b06eb, type: 2}
+    - {fileID: 11400000, guid: b395443eb747ad349b171ecd46fb294a, type: 2}
+    - {fileID: 11400000, guid: d598ed2f24ab5884b80589fd10afcdfb, type: 2}
+    - {fileID: 11400000, guid: 37d8d7d829ca4244788c5b7924194426, type: 2}

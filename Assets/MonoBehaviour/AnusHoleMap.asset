@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85aee732e8337b248a1bc7f27ee27d0b, type: 3}
+  m_Name: AnusHoleMap
+  m_EditorClassIdentifier:
+  inners:
+    _12: Anus_Hole.F
+    _6: Anus_Hole.B
+    _3: Anus_Hole.L.002
+    _9: Anus_Hole.R.002
+    _130: Anus_Hole.L.001
+    _430: Anus_Hole.L.003
+    _1030: Anus_Hole.R.001
+    _730: Anus_Hole.R.003
+  outers:
+    _12: Anus_Hole_Out_Stretch_Target.F
+    _6: Anus_Hole_Out_Stretch_Target.B
+    _3: Anus_Hole_Out_Stretch_Target.L.002
+    _9: Anus_Hole_Out_Stretch_Target.R.002
+    _130: Anus_Hole_Out_Stretch_Target.L.001
+    _430: Anus_Hole_Out_Stretch_Target.L.003
+    _1030: Anus_Hole_Out_Stretch_Target.R.001
+    _730: Anus_Hole_Out_Stretch_Target.R.003
+  entrada: Anus_Inner_Hole_Root
+  root: Anus_Root
+  entradaDef: DEF_Anus_Inner_Hole.000
+  grupoInnerDeRootsDeDeformacion:
+    root: Anus_Root
+    name: Anus_Hole
+  grupoInnerDeDeformacion:
+    root: Anus_Root
+    name: DEF_Anus_Hole
+  grupoOutterDeRootsDeDeformacion:
+    root: Anus_Root
+    name: Anus_Hole_Out_Stretch_Target
+  grupoOutterDeStretchers:
+    root: Anus_Root
+    name: STRETCH_Anus_Hole_Out

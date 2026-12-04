@@ -1,0 +1,760 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!48 &4800000
+Shader:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Battlehub/HDRP/Selection/Objects
+  m_ParsedForm:
+    m_PropInfo:
+      m_Props:
+      - m_Name: _OutlineColor
+        m_Description: Selection Color
+        m_Attributes: []
+        m_Type: 0
+        m_Flags: 0
+        m_DefValue[0]: 1
+        m_DefValue[1]: 1
+        m_DefValue[2]: 1
+        m_DefValue[3]: 1
+        m_DefTexture:
+          m_DefaultName:
+          m_TexDim: 1
+      - m_Name: _MaxDistance
+        m_Description: Max Distance
+        m_Attributes: []
+        m_Type: 2
+        m_Flags: 0
+        m_DefValue[0]: 15
+        m_DefValue[1]: 0
+        m_DefValue[2]: 0
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName:
+          m_TexDim: 1
+      - m_Name: _AlphaCutoff
+        m_Description: Alpha Cutoff
+        m_Attributes: []
+        m_Type: 3
+        m_Flags: 0
+        m_DefValue[0]: 0.5
+        m_DefValue[1]: 0
+        m_DefValue[2]: 1
+        m_DefValue[3]: 0
+        m_DefTexture:
+          m_DefaultName:
+          m_TexDim: 1
+    m_SubShaders:
+    - m_Passes:
+      - serializedVersion: 2
+        m_EditorDataHash:
+        - serializedVersion: 2
+          Hash: 903453146a6c650f6fc97f4c6bedf580
+        m_Platforms: 04
+        m_NameIndices:
+          $Globals: 9
+          ShaderVariablesGlobal: 0
+          UnityPerDraw: 1
+          UnityPerMaterial: 10
+          _BlendMode: 37
+          _DeExposureMultiplier: 33
+          _EnableVolumetricFog: 15
+          _ExposureTexture: 6
+          _FogColor: 16
+          _FogColorMode: 17
+          _FogEnabled: 14
+          _HeightFogBaseExtinction: 20
+          _HeightFogBaseHeight: 21
+          _HeightFogBaseScattering: 19
+          _HeightFogExponents: 23
+          _InvViewMatrix: 35
+          _MaxDistance: 11
+          _MipFogParameters: 18
+          _OffScreenDownsampleFactor: 31
+          _OffScreenRendering: 32
+          _OutlineColor: 12
+          _ProbeExposureScale: 30
+          _ProjMatrix: 36
+          _ScreenSize: 13
+          _SkyTexture: 7
+          _VBufferDistanceEncodingParams: 27
+          _VBufferLastSliceDist: 29
+          _VBufferLighting: 8
+          _VBufferLightingViewportLimit: 26
+          _VBufferLightingViewportScale: 25
+          _VBufferRcpSliceCount: 28
+          _VBufferViewportSize: 24
+          _ViewMatrix: 34
+          _ViewProjMatrix: 3
+          _VolumetricFilteringEnabled: 22
+          _WorldSpaceCameraPos_Internal: 2
+          unity_ObjectToWorld: 4
+          unity_WorldToObject: 5
+        m_Type: 0
+        m_State:
+          serializedVersion: 2
+          m_Name: FirstPass
+          rtBlend0:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend1:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend2:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend3:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend4:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend5:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend6:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtBlend7:
+            srcBlend:
+              val: 1
+              name: '<noninit>'
+            destBlend:
+              val: 0
+              name: '<noninit>'
+            srcBlendAlpha:
+              val: 1
+              name: '<noninit>'
+            destBlendAlpha:
+              val: 0
+              name: '<noninit>'
+            blendOp:
+              val: 0
+              name: '<noninit>'
+            blendOpAlpha:
+              val: 0
+              name: '<noninit>'
+            colMask:
+              val: 15
+              name: '<noninit>'
+          rtSeparateBlend: 0
+          zClip:
+            val: 1
+            name: '<noninit>'
+          zTest:
+            val: 4
+            name: '<noninit>'
+          zWrite:
+            val: 1
+            name: '<noninit>'
+          culling:
+            val: 2
+            name: '<noninit>'
+          conservative:
+            val: 0
+            name: '<noninit>'
+          offsetFactor:
+            val: 0
+            name: '<noninit>'
+          offsetUnits:
+            val: 0
+            name: '<noninit>'
+          alphaToMask:
+            val: 0
+            name: '<noninit>'
+          stencilOp:
+            pass:
+              val: 0
+              name: '<noninit>'
+            fail:
+              val: 0
+              name: '<noninit>'
+            zFail:
+              val: 0
+              name: '<noninit>'
+            comp:
+              val: 8
+              name: '<noninit>'
+          stencilOpFront:
+            pass:
+              val: 0
+              name: '<noninit>'
+            fail:
+              val: 0
+              name: '<noninit>'
+            zFail:
+              val: 0
+              name: '<noninit>'
+            comp:
+              val: 8
+              name: '<noninit>'
+          stencilOpBack:
+            pass:
+              val: 0
+              name: '<noninit>'
+            fail:
+              val: 0
+              name: '<noninit>'
+            zFail:
+              val: 0
+              name: '<noninit>'
+            comp:
+              val: 8
+              name: '<noninit>'
+          stencilReadMask:
+            val: 255
+            name: '<noninit>'
+          stencilWriteMask:
+            val: 255
+            name: '<noninit>'
+          stencilRef:
+            val: 0
+            name: '<noninit>'
+          fogStart:
+            val: 0
+            name: unity_FogStart
+          fogEnd:
+            val: 0
+            name: unity_FogEnd
+          fogDensity:
+            val: 0
+            name: unity_FogDensity
+          fogColor:
+            x:
+              val: 0
+              name: '<noninit>'
+            y:
+              val: 0
+              name: '<noninit>'
+            z:
+              val: 0
+              name: '<noninit>'
+            w:
+              val: 0
+              name: '<noninit>'
+            name: unity_FogColor
+          fogMode: -1
+          gpuProgramID: 48624
+          m_Tags:
+            tags:
+              LIGHTMODE: FirstPass
+          m_LOD: 0
+          lighting: 0
+        m_ProgramMask: 6
+        progVertex:
+          m_SubPrograms: []
+          m_PlayerSubPrograms:
+          - []
+          - []
+          - []
+          - - m_BlobIndex: 1
+              m_KeywordIndices:
+              m_ShaderRequirements: 1101803
+              m_GpuProgramType: 16
+          m_ParameterBlobIndices:
+          - 
+          - 
+          - 
+          - 00000000
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers:
+            - serializedVersion: 2
+              m_NameIndex: 0
+              m_MatrixParams:
+              - m_NameIndex: 3
+                m_Index: 320
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              m_VectorParams:
+              - m_NameIndex: 2
+                m_Index: 704
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              m_StructParams: []
+              m_Size: 2912
+              m_IsPartialCB: 1
+            - serializedVersion: 2
+              m_NameIndex: 1
+              m_MatrixParams:
+              - m_NameIndex: 4
+                m_Index: 0
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              - m_NameIndex: 5
+                m_Index: 64
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              m_VectorParams: []
+              m_StructParams: []
+              m_Size: 624
+              m_IsPartialCB: 1
+            m_ConstantBufferBindings:
+            - m_NameIndex: 0
+              m_Index: 0
+              m_ArraySize: 1
+            - m_NameIndex: 1
+              m_Index: 1
+              m_ArraySize: 1
+            m_UAVParams: []
+            m_Samplers: []
+          m_SerializedKeywordStateMask: 00000100020003000400
+        progFragment:
+          m_SubPrograms: []
+          m_PlayerSubPrograms:
+          - []
+          - []
+          - []
+          - - m_BlobIndex: 3
+              m_KeywordIndices:
+              m_ShaderRequirements: 1101803
+              m_GpuProgramType: 18
+          m_ParameterBlobIndices:
+          - 
+          - 
+          - 
+          - 02000000
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams:
+            - m_NameIndex: 6
+              m_Index: 0
+              m_SamplerIndex: -1
+              m_MultiSampled: 0
+              m_Dim: 2
+            - m_NameIndex: 7
+              m_Index: 1
+              m_SamplerIndex: -1
+              m_MultiSampled: 0
+              m_Dim: 6
+            - m_NameIndex: 8
+              m_Index: 2
+              m_SamplerIndex: -1
+              m_MultiSampled: 0
+              m_Dim: 3
+            m_BufferParams: []
+            m_ConstantBuffers:
+            - serializedVersion: 2
+              m_NameIndex: 9
+              m_MatrixParams: []
+              m_VectorParams:
+              - m_NameIndex: 11
+                m_Index: 16
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 12
+                m_Index: 32
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              m_StructParams: []
+              m_Size: 48
+              m_IsPartialCB: 1
+            - serializedVersion: 2
+              m_NameIndex: 0
+              m_MatrixParams:
+              - m_NameIndex: 34
+                m_Index: 0
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              - m_NameIndex: 35
+                m_Index: 128
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              - m_NameIndex: 36
+                m_Index: 192
+                m_ArraySize: 0
+                m_Type: 0
+                m_RowCount: 4
+              m_VectorParams:
+              - m_NameIndex: 13
+                m_Index: 736
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 14
+                m_Index: 1232
+                m_ArraySize: 0
+                m_Type: 1
+                m_Dim: 1
+              - m_NameIndex: 15
+                m_Index: 1240
+                m_ArraySize: 0
+                m_Type: 1
+                m_Dim: 1
+              - m_NameIndex: 16
+                m_Index: 1248
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 17
+                m_Index: 1264
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 18
+                m_Index: 1280
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 19
+                m_Index: 1296
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 20
+                m_Index: 1312
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 21
+                m_Index: 1316
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 22
+                m_Index: 1324
+                m_ArraySize: 0
+                m_Type: 1
+                m_Dim: 1
+              - m_NameIndex: 23
+                m_Index: 1328
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 2
+              - m_NameIndex: 24
+                m_Index: 1344
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 25
+                m_Index: 1360
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 26
+                m_Index: 1376
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 27
+                m_Index: 1392
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 4
+              - m_NameIndex: 28
+                m_Index: 1428
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 29
+                m_Index: 1436
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 30
+                m_Index: 1588
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 31
+                m_Index: 2816
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              - m_NameIndex: 32
+                m_Index: 2820
+                m_ArraySize: 0
+                m_Type: 1
+                m_Dim: 1
+              - m_NameIndex: 33
+                m_Index: 2876
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              m_StructParams: []
+              m_Size: 2912
+              m_IsPartialCB: 1
+            - serializedVersion: 2
+              m_NameIndex: 10
+              m_MatrixParams: []
+              m_VectorParams:
+              - m_NameIndex: 37
+                m_Index: 152
+                m_ArraySize: 0
+                m_Type: 0
+                m_Dim: 1
+              m_StructParams: []
+              m_Size: 176
+              m_IsPartialCB: 1
+            m_ConstantBufferBindings:
+            - m_NameIndex: 9
+              m_Index: 0
+              m_ArraySize: 1
+            - m_NameIndex: 0
+              m_Index: 1
+              m_ArraySize: 1
+            - m_NameIndex: 10
+              m_Index: 2
+              m_ArraySize: 1
+            m_UAVParams: []
+            m_Samplers:
+            - sampler: 85
+              bindPoint: 0
+            - sampler: 86
+              bindPoint: 1
+          m_SerializedKeywordStateMask: 00000100020003000400
+        progGeometry:
+          m_SubPrograms: []
+          m_PlayerSubPrograms: []
+          m_ParameterBlobIndices: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+          m_SerializedKeywordStateMask:
+        progHull:
+          m_SubPrograms: []
+          m_PlayerSubPrograms: []
+          m_ParameterBlobIndices: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+          m_SerializedKeywordStateMask:
+        progDomain:
+          m_SubPrograms: []
+          m_PlayerSubPrograms: []
+          m_ParameterBlobIndices: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+          m_SerializedKeywordStateMask:
+        progRayTracing:
+          m_SubPrograms: []
+          m_PlayerSubPrograms: []
+          m_ParameterBlobIndices: []
+          m_CommonParameters:
+            m_VectorParams: []
+            m_MatrixParams: []
+            m_TextureParams: []
+            m_BufferParams: []
+            m_ConstantBuffers: []
+            m_ConstantBufferBindings: []
+            m_UAVParams: []
+            m_Samplers: []
+          m_SerializedKeywordStateMask:
+        m_HasInstancingVariant: 1
+        m_HasProceduralInstancingVariant: 0
+        m_UseName:
+        m_Name:
+        m_TextureName:
+        m_Tags:
+          tags: {}
+        m_PackageRequirements:
+          m_Requirements: []
+          m_StatusMessage:
+          m_CombinedStatus: 0
+      m_Tags:
+        tags: {}
+      m_LOD: 0
+      m_PackageRequirements:
+        m_Requirements: []
+        m_StatusMessage:
+        m_CombinedStatus: 0
+    m_KeywordNames:
+    - STEREO_INSTANCING_ON
+    - UNITY_SINGLE_PASS_STEREO
+    - STEREO_MULTIVIEW_ON
+    - STEREO_CUBEMAP_RENDER_ON
+    - INSTANCING_ON
+    m_KeywordFlags: 0000000000
+    m_Name: Battlehub/HDRP/Selection/Objects
+    m_CustomEditorName:
+    m_FallbackName:
+    m_Dependencies: []
+    m_CustomEditorForRenderPipelines: []
+    m_DisableNoSubshadersMessage: 0
+  platforms: 04000000
+  offsets:
+  - 00000000
+  compressedLengths:
+  - ff0a0000
+  decompressedLengths:
+  - 581c0000
+  compressedBlob: a2040000003400000060000100629400000090060c0053240700007c180062a0070000b8140c006eba750a0c03000100f00a150000005368616465725661726961626c6573476c6f62616c6000160b2800fa030c000000556e69747950657244726177700248000060005710000000161400130508008f460600000200020001000ff00d445842437fad40f8c9c98f1f56fe4256320549f10100000020060000be00502c000000c09a00b00100004953474e8c0000000e01570800000068480004ea005b07070000711800130118001b78180000a0005b0f0f0000801800010400f31d030000504f534954494f4e004e4f524d414c0054414e47454e5400544558434f4f524400ababab4f53474e98fa002608004c00170194005f0f0000008c940001120818001b0194000418001b02940004480017031800000c01f900030c000053565f506f736974696f6ea000f10c53484558b8040000500001002e0100006a08000159000004468e204400442d0000001000019400900000005f0000037210dc01060c0013010c0053f2101000020c003132101084007567000004f22010f800106534002920100c0013020c0000280013030c00523220100004c80110024001623600000612004800351a802018010018001b221800130118001b421800033401320ab20080005346882080414800122c1000059c015436000005824000240010540032057200b0002246121c00042800001400200140120064803f11000007940026460e08000024006238000008f200e8002356051c000370011715500000fc00160a780024061214000ffc000008180008fc00081800007c000098001712980017049800443200000a9800049000002d041706300017038c000054001f2a8c0000081800088c00081800048c0017425c001f018c000017018c00004a042da60a8c0014054c023446021043033b08f2205800034400301700007200150804011312200012829800130420001f22200004130520001f4220000412062000140738022a4602080017341c00133a08000334022700447002041c00443800000720032af60f4c0000480213722800235615940216827801004401042000264682a8011306a4030448000f2800010020002aa61a28000fd800411f03d80000010003031c00133aac0000140004100413465804113ee7001317b60117005a0504c20013021c00130590061f046206000096051224e2062f733008072017100807ae4d6174657269616cb0000c0753120000006e1000130904000001008f8e140000020303020c0713f00167c72e3fab5b18e3964c87a6330918daea002668140c0713cc03011f497806111f037806041f077806041f0078061c1f00780607001807132c640000a0001f20ac0700120f40007254617267657400ac06206013ac064e0000d804ac061b03ac0617b4100011024c053000005a270012606802040c00002c0062581800040070180062555500005850100014011000122810001302100066642000043210d406266210080704c8061300bc0613093c030d7404030800444b0000051c00130a08001731a40400c005046800042000560d0004030a4c031809c0031300a40122f68f08019bb30000003700000a820c0715b0a40306b806441f0004043006134dad022a7200b0002246823407009000170bdc0004840508080004dc001701cc06006400172a6400134f70051701900008a40000e80413c22000220614c400170620004440000005200013a6f0051f1c1400001f5614000053370000096214002356051c00130b6c00161168051332e0071396240022e68a8000132e24011b22e400262a802401135720050424001b1aec004c2f0000051c00453200000b1400030c0117572000170a1400002c001342a000171a78001359640055d7b35d3f1a7c013300043a3c001352dc0004000122060144002206812000505400000041780503140804fc00451a000005340112060800000b02071400058400240240d60322803f040002fc0513c2540013a6400017a648001332b8082c9605480006440003b806180cbc001704900006780023003f040000300014105c0022b60f5c0016032c000528001f0070000400ab040f9c000113461400533800000ac20c002d5609880005640000b80005000103c8080f28000122f60b4c0008e8000fe000090404011381b4011205e8000160000474001305740000280022060410000b7c0010bf04000044000ccc0000440004580004f40022e60a08000f44010100980404300126e68a5402134680021355930d00e809003809224604ac0022e60c64000028020040001707700013462c00041c001b068c0017065400170554002a660454001b085400081c001b045400031c002308428c00132a6c03172ac80013380009130120001303ec080008001333a8091305180517076809f702560000004800008d4201008043551500f22800010800127e6c00280060540906ac001303a40008a003002c0913421c01132ab40000840014b23001130808001f8884000701a400130328000f840008042c001406380c120e10004432000009cc0026f60fdc0b1705240004a8001308a8001306a80013d24c002206091c002f0689a800070034002386037c000fa80004048c0004700d04a800170694001738a0051b2a8c0504a80013041c001708d4011304ac011f04d4010c0928000fa800141b01a40d00180040120000018c0214e2f8041309b40516898c02173320001356e8060f440109013c02130770000f9c00041215780005240104dc020020005f3baab8bf19c406001700d807261a003005046c08131d000e0e140733803381340c086c000864031b3a380000c8071b42c0011a3a5400113f740c1600d40c1303500e0ca40e042007135970011336ec011e022c0504b00c0544072f024052130201e70a072004050c010430081331dc0017027401163a300923033a1c00131848001702a800170f340004b0091203b00906a406258220b009000c0a044c10045800130a340008d00f0028001b2228001b1a2800037c012b0a4228001b2a28001702400e04800108140317444411253a00281101b00104240e08380004f408085c020170000b340900f000130e140108a4031751440a1252a009260882e4004580810000e002446f12833a90021703a0001332540b04f8000f8c00051733e802089c02038e0e1409440007bc0005c40917525c0f1704380008f0011f425802001a1ae4092b07424c03046c001f349c0000045c001b3338000824000fd002050428001738d800133a2000088c121753d0030cd800403baab83f50040c1c0000f80408000417025c001f012000001f017000040c1c04087000081c0008e4001f3ac004000f5000010cac0017027401171a8c001732b8011b3ad400046401047408089c011f0ad8010408bc010490051f42b401080f900501085c040468001a4f1c0e0588040078020cd80d170ab80212502400170a5000091c00040c01000c004c0e2000074c000764032f0b12540d0017502c0008e0050c4800021c0020c040e0050518051602a4031736d80304f8020020072282022007053400160e640813012007086800048c1317035c06046c04164e4806068400071c00045c0708ec0417014800622d00008cc20090001f1268060826467eb00e0c08010470011b6358052a06006c00081c0008a4050394112f0812f4030004800100d4020c60070860000434051f225403001b2acc01001401046c17089c0f0f9007151f7290070f150bd8101f02680e0506b00e072c00270000e0100cf4000ca8151201b407140b540122a68a8c121e091c0f1340740705cc1126a60a880108881508240005d00a0778110524000384122f0600480003046815089815025415800000000000000000
+  stageCounts: 02000000
+  m_Dependencies: []
+  m_NonModifiableTextures: {}
+  m_ShaderIsBaked: 1
+  m_DefaultTextures: {}
+  errors: []
+  m_CompileInfo:
+    m_Snippets: {}
+    m_MeshComponentsFromSnippets: 0
+    m_HasSurfaceShaders: 0
+    m_HasFixedFunctionShaders: 0
+  m_CompileSmokeTestAfterImport: 0

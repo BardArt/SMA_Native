@@ -1,0 +1,29 @@
+namespace Assets._ReusableScripts.CuchiCuchi.Skins
+{
+	public enum HitPartEnum
+	{
+		torzo,
+		brazo_L,
+		brazo_R,
+		anteBrazo_L,
+		anteBrazo_R,
+		seno000_L,
+		seno000_R,
+		seno001_L,
+		seno001_R,
+		nalga_L,
+		nalga_R,
+		canilla_L,
+		canilla_R,
+		mano_L,
+		mano_R,
+		pie_L,
+		pie_R,
+		lengua,
+		clitoris,
+		labiosVaginales,
+		cabeza,
+		pierna_L,
+		pierna_R
+	}
+}

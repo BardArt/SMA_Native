@@ -1,0 +1,800 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cc2f7b70cf1088478c91a8f6a765225, type: 3}
+  m_Name: InputIconsManager
+  m_EditorClassIdentifier:
+  isActualManager: 1
+  iconSetConfiguratorSO: {fileID: 11400000, guid: f577f895e91ee9e4e96a7b5318d25e06, type: 2}
+  usedActionAssets:
+  - {fileID: 11400000, guid: 61f1a16b9abec56449bedcd432d05850, type: 2}
+  controlSchemeNames_Keyboard:
+  - Keyboard and Mouse
+  controlSchemeNames_Gamepad:
+  - Gamepad
+  autoShowAndHideCursor: 0
+  showAllInputOptionsInStyles: 0
+  tintingEnabled: 0
+  openingTag:
+  closingTag:
+  multipleInputsDelimiter: ' <size=80%>or</size> '
+  compositeInputDelimiter: ', '
+  textDisplayForUnboundActions: Undefined
+  displayType: 0
+  textDisplayLanguage: 1
+  saveAndLoadSelectedTextDisplayLanguage: 1
+  actionNameRenamings:
+  - originalString: delta
+    outputString: Mouse
+  - originalString: position
+    outputString: Mouse
+  - originalString: leftbutton
+    outputString: Left Mouse Button
+  - originalString: rightButton
+    outputString: Right  Mouse Button
+  defaultStartDeviceType: 0
+  gamepadIconDisplaySetting: 0
+  deviceChangeDelay: 0.2
+  minGamepadStickMagnitudeForChange: 0.25
+  showFallbackSpritesOnJoystick: 0
+  textUpdateOptions: 1
+  automaticStyleSheetUpdatingEnabled: 1
+  rebindBehaviour: 0
+  checkOnlySameActionMapsOnBindingRebound: 1
+  loadAndSaveInputBindingOverrides: 1
+  rebindStorageMethod: 0
+  enableMultiPlayerProfiles: 1
+  currentPlayerProfile: 0
+  maxPlayerProfiles: 4
+  isUsingFonts: 1
+  TEXTMESHPRO_SPRITEASSET_FOLDERPATH: Assets/TextMesh Pro/Resources/Sprite Assets/
+  TEXTMESHPRO_FONTASSET_FOLDERPATH: Assets/TextMesh Pro/Resources/Fonts & Materials/
+  useCompressionForCreatedAssets: 0
+  loggingEnabled: 1
+  inputStyleKeyboardDataList:
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Look>'
+    bindingName: Player/Look
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DELTA">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DELTA">'
+    humanReadableString: MOUSE
+    humanReadableString_singleInput: MOUSE
+    fontReferenceText: '<style=font/Player/Look>'
+    fontCode: \uE941
+    fontCode_singleInput: \uE941
+  - isComposite: 1
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Walk>'
+    bindingName: Player/Walk
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="W"><sprite="Keyboard and Mouse_Grey" name="S"><sprite="Keyboard and Mouse_Grey" name="A"><sprite="Keyboard and Mouse_Grey" name="D">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="W"><sprite="Keyboard and Mouse_Grey" name="S"><sprite="Keyboard and Mouse_Grey" name="A"><sprite="Keyboard and Mouse_Grey" name="D">'
+    humanReadableString: W, S, A, D
+    humanReadableString_singleInput: W, S, A, D
+    fontReferenceText: '<style=font/Player/Walk>'
+    fontCode: \uE970\uE962\uE90A\uE91A
+    fontCode_singleInput: \uE970\uE962\uE90A\uE91A
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/Walk/up>'
+    bindingName: Player/Walk/up
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    humanReadableString: W
+    humanReadableString_singleInput: W
+    fontReferenceText: '<style=font/Player/Walk/up>'
+    fontCode: \uE970
+    fontCode_singleInput: \uE970
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/Walk/down>'
+    bindingName: Player/Walk/down
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="S">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="S">'
+    humanReadableString: S
+    humanReadableString_singleInput: S
+    fontReferenceText: '<style=font/Player/Walk/down>'
+    fontCode: \uE962
+    fontCode_singleInput: \uE962
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/Walk/left>'
+    bindingName: Player/Walk/left
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="A">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="A">'
+    humanReadableString: A
+    humanReadableString_singleInput: A
+    fontReferenceText: '<style=font/Player/Walk/left>'
+    fontCode: \uE90A
+    fontCode_singleInput: \uE90A
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/Walk/right>'
+    bindingName: Player/Walk/right
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="D">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="D">'
+    humanReadableString: D
+    humanReadableString_singleInput: D
+    fontReferenceText: '<style=font/Player/Walk/right>'
+    fontCode: \uE91A
+    fontCode_singleInput: \uE91A
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/MainPanel>'
+    bindingName: Player/MainPanel
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="TAB">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="TAB">'
+    humanReadableString: TAB
+    humanReadableString_singleInput: TAB
+    fontReferenceText: '<style=font/Player/MainPanel>'
+    fontCode: \uE96A
+    fontCode_singleInput: \uE96A
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Interact>'
+    bindingName: Player/Interact
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="F">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="F">'
+    humanReadableString: F
+    humanReadableString_singleInput: F
+    fontReferenceText: '<style=font/Player/Interact>'
+    fontCode: \uE921
+    fontCode_singleInput: \uE921
+  - isComposite: 1
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/AnalogueSlider>'
+    bindingName: Player/AnalogueSlider
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN"><sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN"><sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    humanReadableString: SCROLL/DOWN, SCROLL/UP
+    humanReadableString_singleInput: SCROLL/DOWN, SCROLL/UP
+    fontReferenceText: '<style=font/Player/AnalogueSlider>'
+    fontCode: \uE93F\uE93F
+    fontCode_singleInput: \uE93F\uE93F
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/AnalogueSlider/negative>'
+    bindingName: Player/AnalogueSlider/negative
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN">'
+    humanReadableString: SCROLL/DOWN
+    humanReadableString_singleInput: SCROLL/DOWN
+    fontReferenceText: '<style=font/Player/AnalogueSlider/negative>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Player/AnalogueSlider/positive>'
+    bindingName: Player/AnalogueSlider/positive
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    humanReadableString: SCROLL/UP
+    humanReadableString_singleInput: SCROLL/UP
+    fontReferenceText: '<style=font/Player/AnalogueSlider/positive>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToGrab>'
+    bindingName: Player/HoldToGrab
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    humanReadableString: LEFT MOUSE BUTTON
+    humanReadableString_singleInput: LEFT MOUSE BUTTON
+    fontReferenceText: '<style=font/Player/HoldToGrab>'
+    fontCode: \uE93E
+    fontCode_singleInput: \uE93E
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToLook>'
+    bindingName: Player/HoldToLook
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBUTTON">'
+    humanReadableString: RIGHT  MOUSE BUTTON
+    humanReadableString_singleInput: RIGHT  MOUSE BUTTON
+    fontReferenceText: '<style=font/Player/HoldToLook>'
+    fontCode: \uE940
+    fontCode_singleInput: \uE940
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToCrouch>'
+    bindingName: Player/HoldToCrouch
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    humanReadableString: LEFTCTRL
+    humanReadableString_singleInput: LEFTCTRL
+    fontReferenceText: '<style=font/Player/HoldToCrouch>'
+    fontCode: \uE919
+    fontCode_singleInput: \uE919
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToFast>'
+    bindingName: Player/HoldToFast
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTSHIFT">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTSHIFT">'
+    humanReadableString: LEFTSHIFT
+    humanReadableString_singleInput: LEFTSHIFT
+    fontReferenceText: '<style=font/Player/HoldToFast>'
+    fontCode: \uE965
+    fontCode_singleInput: \uE965
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToSlow>'
+    bindingName: Player/HoldToSlow
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTALT">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTALT">'
+    humanReadableString: LEFTALT
+    humanReadableString_singleInput: LEFTALT
+    fontReferenceText: '<style=font/Player/HoldToSlow>'
+    fontCode: \uE90B
+    fontCode_singleInput: \uE90B
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/HoldToSyncBodyAndHead>'
+    bindingName: Player/HoldToSyncBodyAndHead
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    humanReadableString: SPACE
+    humanReadableString_singleInput: SPACE
+    fontReferenceText: '<style=font/Player/HoldToSyncBodyAndHead>'
+    fontCode: \uE967
+    fontCode_singleInput: \uE967
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/ToggleClothing>'
+    bindingName: Player/ToggleClothing
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="P">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="P">'
+    humanReadableString: P
+    humanReadableString_singleInput: P
+    fontReferenceText: '<style=font/Player/ToggleClothing>'
+    fontCode: \uE956
+    fontCode_singleInput: \uE956
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/ToggleObjectives>'
+    bindingName: Player/ToggleObjectives
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="O">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="O">'
+    humanReadableString: O
+    humanReadableString_singleInput: O
+    fontReferenceText: '<style=font/Player/ToggleObjectives>'
+    fontCode: \uE955
+    fontCode_singleInput: \uE955
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool1>'
+    bindingName: Player/Tool1
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT1">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT1">'
+    humanReadableString: DIGIT1
+    humanReadableString_singleInput: DIGIT1
+    fontReferenceText: '<style=font/Player/Tool1>'
+    fontCode: \uE901
+    fontCode_singleInput: \uE901
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool2>'
+    bindingName: Player/Tool2
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT2">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT2">'
+    humanReadableString: DIGIT2
+    humanReadableString_singleInput: DIGIT2
+    fontReferenceText: '<style=font/Player/Tool2>'
+    fontCode: \uE902
+    fontCode_singleInput: \uE902
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool3>'
+    bindingName: Player/Tool3
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT3">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT3">'
+    humanReadableString: DIGIT3
+    humanReadableString_singleInput: DIGIT3
+    fontReferenceText: '<style=font/Player/Tool3>'
+    fontCode: \uE903
+    fontCode_singleInput: \uE903
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool4>'
+    bindingName: Player/Tool4
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT4">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT4">'
+    humanReadableString: DIGIT4
+    humanReadableString_singleInput: DIGIT4
+    fontReferenceText: '<style=font/Player/Tool4>'
+    fontCode: \uE904
+    fontCode_singleInput: \uE904
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool5>'
+    bindingName: Player/Tool5
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT5">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT5">'
+    humanReadableString: DIGIT5
+    humanReadableString_singleInput: DIGIT5
+    fontReferenceText: '<style=font/Player/Tool5>'
+    fontCode: \uE905
+    fontCode_singleInput: \uE905
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool6>'
+    bindingName: Player/Tool6
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT6">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT6">'
+    humanReadableString: DIGIT6
+    humanReadableString_singleInput: DIGIT6
+    fontReferenceText: '<style=font/Player/Tool6>'
+    fontCode: \uE906
+    fontCode_singleInput: \uE906
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool7>'
+    bindingName: Player/Tool7
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT7">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT7">'
+    humanReadableString: DIGIT7
+    humanReadableString_singleInput: DIGIT7
+    fontReferenceText: '<style=font/Player/Tool7>'
+    fontCode: \uE907
+    fontCode_singleInput: \uE907
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool8>'
+    bindingName: Player/Tool8
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT8">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT8">'
+    humanReadableString: DIGIT8
+    humanReadableString_singleInput: DIGIT8
+    fontReferenceText: '<style=font/Player/Tool8>'
+    fontCode: \uE908
+    fontCode_singleInput: \uE908
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool9>'
+    bindingName: Player/Tool9
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT9">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT9">'
+    humanReadableString: DIGIT9
+    humanReadableString_singleInput: DIGIT9
+    fontReferenceText: '<style=font/Player/Tool9>'
+    fontCode: \uE909
+    fontCode_singleInput: \uE909
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/Tool10>'
+    bindingName: Player/Tool10
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DIGIT0">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DIGIT0">'
+    humanReadableString: DIGIT0
+    humanReadableString_singleInput: DIGIT0
+    fontReferenceText: '<style=font/Player/Tool10>'
+    fontCode: \uE900
+    fontCode_singleInput: \uE900
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/ToolModeChange>'
+    bindingName: Player/ToolModeChange
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="MIDDLEBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="MIDDLEBUTTON">'
+    humanReadableString: MIDDLEBUTTON
+    humanReadableString_singleInput: MIDDLEBUTTON
+    fontReferenceText: '<style=font/Player/ToolModeChange>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/LowerCrouch>'
+    bindingName: Player/LowerCrouch
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="C">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="C">'
+    humanReadableString: C
+    humanReadableString_singleInput: C
+    fontReferenceText: '<style=font/Player/LowerCrouch>'
+    fontCode: \uE915
+    fontCode_singleInput: \uE915
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/RaiseCrouch>'
+    bindingName: Player/RaiseCrouch
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="V">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="V">'
+    humanReadableString: V
+    humanReadableString_singleInput: V
+    fontReferenceText: '<style=font/Player/RaiseCrouch>'
+    fontCode: \uE96F
+    fontCode_singleInput: \uE96F
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Player/ToggleTransparent>'
+    bindingName: Player/ToggleTransparent
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="T">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="T">'
+    humanReadableString: T
+    humanReadableString_singleInput: T
+    fontReferenceText: '<style=font/Player/ToggleTransparent>'
+    fontCode: \uE969
+    fontCode_singleInput: \uE969
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/Interact>'
+    bindingName: Edit Pose/Interact
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="F">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="F">'
+    humanReadableString: F
+    humanReadableString_singleInput: F
+    fontReferenceText: '<style=font/Edit Pose/Interact>'
+    fontCode: \uE921
+    fontCode_singleInput: \uE921
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/SelectBone>'
+    bindingName: Edit Pose/SelectBone
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    humanReadableString: LEFT MOUSE BUTTON
+    humanReadableString_singleInput: LEFT MOUSE BUTTON
+    fontReferenceText: '<style=font/Edit Pose/SelectBone>'
+    fontCode: \uE93E
+    fontCode_singleInput: \uE93E
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/HoldToDisableIKs>'
+    bindingName: Edit Pose/HoldToDisableIKs
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    humanReadableString: LEFTCTRL
+    humanReadableString_singleInput: LEFTCTRL
+    fontReferenceText: '<style=font/Edit Pose/HoldToDisableIKs>'
+    fontCode: \uE919
+    fontCode_singleInput: \uE919
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/SwitchToRotate>'
+    bindingName: Edit Pose/SwitchToRotate
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="E">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="E">'
+    humanReadableString: E
+    humanReadableString_singleInput: E
+    fontReferenceText: '<style=font/Edit Pose/SwitchToRotate>'
+    fontCode: \uE91C
+    fontCode_singleInput: \uE91C
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/SwitchToMove>'
+    bindingName: Edit Pose/SwitchToMove
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    humanReadableString: W
+    humanReadableString_singleInput: W
+    fontReferenceText: '<style=font/Edit Pose/SwitchToMove>'
+    fontCode: \uE970
+    fontCode_singleInput: \uE970
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/SwitchToScale_hidden>'
+    bindingName: Edit Pose/SwitchToScale_hidden
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="R">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="R">'
+    humanReadableString: R
+    humanReadableString_singleInput: R
+    fontReferenceText: '<style=font/Edit Pose/SwitchToScale_hidden>'
+    fontCode: \uE960
+    fontCode_singleInput: \uE960
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/Undo>'
+    bindingName: Edit Pose/Undo
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="Z">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="Z">'
+    humanReadableString: Z
+    humanReadableString_singleInput: Z
+    fontReferenceText: '<style=font/Edit Pose/Undo>'
+    fontCode: \uE974
+    fontCode_singleInput: \uE974
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose/Redo>'
+    bindingName: Edit Pose/Redo
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="Y">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="Y">'
+    humanReadableString: Y
+    humanReadableString_singleInput: Y
+    fontReferenceText: '<style=font/Edit Pose/Redo>'
+    fontCode: \uE973
+    fontCode_singleInput: \uE973
+  - isComposite: 1
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Fly>'
+    bindingName: Edit Pose Cam/Fly
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="W"><sprite="Keyboard and Mouse_Grey" name="S"><sprite="Keyboard and Mouse_Grey" name="A"><sprite="Keyboard and Mouse_Grey" name="D">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="W"><sprite="Keyboard and Mouse_Grey" name="S"><sprite="Keyboard and Mouse_Grey" name="A"><sprite="Keyboard and Mouse_Grey" name="D">'
+    humanReadableString: W, S, A, D
+    humanReadableString_singleInput: W, S, A, D
+    fontReferenceText: '<style=font/Edit Pose Cam/Fly>'
+    fontCode: \uE970\uE962\uE90A\uE91A
+    fontCode_singleInput: \uE970\uE962\uE90A\uE91A
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Fly/up>'
+    bindingName: Edit Pose Cam/Fly/up
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="W">'
+    humanReadableString: W
+    humanReadableString_singleInput: W
+    fontReferenceText: '<style=font/Edit Pose Cam/Fly/up>'
+    fontCode: \uE970
+    fontCode_singleInput: \uE970
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Fly/down>'
+    bindingName: Edit Pose Cam/Fly/down
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="S">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="S">'
+    humanReadableString: S
+    humanReadableString_singleInput: S
+    fontReferenceText: '<style=font/Edit Pose Cam/Fly/down>'
+    fontCode: \uE962
+    fontCode_singleInput: \uE962
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Fly/left>'
+    bindingName: Edit Pose Cam/Fly/left
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="A">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="A">'
+    humanReadableString: A
+    humanReadableString_singleInput: A
+    fontReferenceText: '<style=font/Edit Pose Cam/Fly/left>'
+    fontCode: \uE90A
+    fontCode_singleInput: \uE90A
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Fly/right>'
+    bindingName: Edit Pose Cam/Fly/right
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="D">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="D">'
+    humanReadableString: D
+    humanReadableString_singleInput: D
+    fontReferenceText: '<style=font/Edit Pose Cam/Fly/right>'
+    fontCode: \uE91A
+    fontCode_singleInput: \uE91A
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Look>'
+    bindingName: Edit Pose Cam/Look
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="DELTA">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="DELTA">'
+    humanReadableString: MOUSE
+    humanReadableString_singleInput: MOUSE
+    fontReferenceText: '<style=font/Edit Pose Cam/Look>'
+    fontCode: \uE941
+    fontCode_singleInput: \uE941
+  - isComposite: 1
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Zoom>'
+    bindingName: Edit Pose Cam/Zoom
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN"><sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN"><sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    humanReadableString: SCROLL/DOWN, SCROLL/UP
+    humanReadableString_singleInput: SCROLL/DOWN, SCROLL/UP
+    fontReferenceText: '<style=font/Edit Pose Cam/Zoom>'
+    fontCode: \uE93F\uE93F
+    fontCode_singleInput: \uE93F\uE93F
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Zoom/negative>'
+    bindingName: Edit Pose Cam/Zoom/negative
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/DOWN">'
+    humanReadableString: SCROLL/DOWN
+    humanReadableString_singleInput: SCROLL/DOWN
+    fontReferenceText: '<style=font/Edit Pose Cam/Zoom/negative>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Zoom/positive>'
+    bindingName: Edit Pose Cam/Zoom/positive
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SCROLL/UP">'
+    humanReadableString: SCROLL/UP
+    humanReadableString_singleInput: SCROLL/UP
+    fontReferenceText: '<style=font/Edit Pose Cam/Zoom/positive>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Look Around>'
+    bindingName: Edit Pose Cam/Look Around
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBUTTON">'
+    humanReadableString: RIGHT  MOUSE BUTTON
+    humanReadableString_singleInput: RIGHT  MOUSE BUTTON
+    fontReferenceText: '<style=font/Edit Pose Cam/Look Around>'
+    fontCode: \uE940
+    fontCode_singleInput: \uE940
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Pan>'
+    bindingName: Edit Pose Cam/Pan
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="MIDDLEBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="MIDDLEBUTTON">'
+    humanReadableString: MIDDLEBUTTON
+    humanReadableString_singleInput: MIDDLEBUTTON
+    fontReferenceText: '<style=font/Edit Pose Cam/Pan>'
+    fontCode: \uE93F
+    fontCode_singleInput: \uE93F
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/FlyUp>'
+    bindingName: Edit Pose Cam/FlyUp
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="E">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="E">'
+    humanReadableString: E
+    humanReadableString_singleInput: E
+    fontReferenceText: '<style=font/Edit Pose Cam/FlyUp>'
+    fontCode: \uE91C
+    fontCode_singleInput: \uE91C
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/FlyDown>'
+    bindingName: Edit Pose Cam/FlyDown
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="Q">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="Q">'
+    humanReadableString: Q
+    humanReadableString_singleInput: Q
+    fontReferenceText: '<style=font/Edit Pose Cam/FlyDown>'
+    fontCode: \uE95D
+    fontCode_singleInput: \uE95D
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/FlyFaster>'
+    bindingName: Edit Pose Cam/FlyFaster
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTSHIFT">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTSHIFT">'
+    humanReadableString: LEFTSHIFT
+    humanReadableString_singleInput: LEFTSHIFT
+    fontReferenceText: '<style=font/Edit Pose Cam/FlyFaster>'
+    fontCode: \uE965
+    fontCode_singleInput: \uE965
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/FlySlower>'
+    bindingName: Edit Pose Cam/FlySlower
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTALT">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTALT">'
+    humanReadableString: LEFTALT
+    humanReadableString_singleInput: LEFTALT
+    fontReferenceText: '<style=font/Edit Pose Cam/FlySlower>'
+    fontCode: \uE90B
+    fontCode_singleInput: \uE90B
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/FocusCamera>'
+    bindingName: Edit Pose Cam/FocusCamera
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="G">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="G">'
+    humanReadableString: G
+    humanReadableString_singleInput: G
+    fontReferenceText: '<style=font/Edit Pose Cam/FocusCamera>'
+    fontCode: \uE92F
+    fontCode_singleInput: \uE92F
+  - isComposite: 1
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Orbit>'
+    bindingName: Edit Pose Cam/Orbit
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SPACE"><sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SPACE"><sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    humanReadableString: SPACE, LEFT MOUSE BUTTON
+    humanReadableString_singleInput: SPACE, LEFT MOUSE BUTTON
+    fontReferenceText: '<style=font/Edit Pose Cam/Orbit>'
+    fontCode: \uE967\uE93E
+    fontCode_singleInput: \uE967\uE93E
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Orbit/modifier>'
+    bindingName: Edit Pose Cam/Orbit/modifier
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    humanReadableString: SPACE
+    humanReadableString_singleInput: SPACE
+    fontReferenceText: '<style=font/Edit Pose Cam/Orbit/modifier>'
+    fontCode: \uE967
+    fontCode_singleInput: \uE967
+  - isComposite: 0
+    isPartOfComposite: 1
+    tmproReferenceText: '<style=Edit Pose Cam/Orbit/binding>'
+    bindingName: Edit Pose Cam/Orbit/binding
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    humanReadableString: LEFT MOUSE BUTTON
+    humanReadableString_singleInput: LEFT MOUSE BUTTON
+    fontReferenceText: '<style=font/Edit Pose Cam/Orbit/binding>'
+    fontCode: \uE93E
+    fontCode_singleInput: \uE93E
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=Edit Pose Cam/Snap_Hidden>'
+    bindingName: Edit Pose Cam/Snap_Hidden
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBRACKET">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="RIGHTBRACKET">'
+    humanReadableString: RIGHTBRACKET
+    humanReadableString_singleInput: RIGHTBRACKET
+    fontReferenceText: '<style=font/Edit Pose Cam/Snap_Hidden>'
+    fontCode: \uE961
+    fontCode_singleInput: \uE961
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=UI/Submit>'
+    bindingName: UI/Submit
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="ENTER">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="ENTER">'
+    humanReadableString: ENTER
+    humanReadableString_singleInput: ENTER
+    fontReferenceText: '<style=font/UI/Submit>'
+    fontCode: \uE91E
+    fontCode_singleInput: \uE91E
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=UI/Submit2>'
+    bindingName: UI/Submit2
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    humanReadableString: SPACE
+    humanReadableString_singleInput: SPACE
+    fontReferenceText: '<style=font/UI/Submit2>'
+    fontCode: \uE967
+    fontCode_singleInput: \uE967
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=UI/Cancel>'
+    bindingName: UI/Cancel
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="ESCAPE">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="ESCAPE">'
+    humanReadableString: ESCAPE
+    humanReadableString_singleInput: ESCAPE
+    fontReferenceText: '<style=font/UI/Cancel>'
+    fontCode: \uE920
+    fontCode_singleInput: \uE920
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=UI/Click_hidden>'
+    bindingName: UI/Click_hidden
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTBUTTON">'
+    humanReadableString: LEFT MOUSE BUTTON
+    humanReadableString_singleInput: LEFT MOUSE BUTTON
+    fontReferenceText: '<style=font/UI/Click_hidden>'
+    fontCode: \uE93E
+    fontCode_singleInput: \uE93E
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=DialogueSystem/TogglePanel>'
+    bindingName: DialogueSystem/TogglePanel
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="SPACE">'
+    humanReadableString: SPACE
+    humanReadableString_singleInput: SPACE
+    fontReferenceText: '<style=font/DialogueSystem/TogglePanel>'
+    fontCode: \uE967
+    fontCode_singleInput: \uE967
+  - isComposite: 0
+    isPartOfComposite: 0
+    tmproReferenceText: '<style=DialogueSystem/FastForward>'
+    bindingName: DialogueSystem/FastForward
+    inputStyleString: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    inputStyleString_singleInput: '<sprite="Keyboard and Mouse_Grey" name="LEFTCTRL">'
+    humanReadableString: LEFTCTRL
+    humanReadableString_singleInput: LEFTCTRL
+    fontReferenceText: '<style=font/DialogueSystem/FastForward>'
+    fontCode: \uE919
+    fontCode_singleInput: \uE919
+  inputStyleGamepadDataList: []

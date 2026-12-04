@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMaterialesParaRopa_defaultRopaMasculino
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Camisa_ Old Custom Blanco1
+    m_stringId: tvalle.clothing.camisa_oldcustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisa_ Old Custom Blanco1
+    nombreCorto: azul con rayas
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: cc08180dbb1fad74ca2e14f341271e9e
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.malecamisa
+    paraPrendasID:
+    - tvalle.clothing.malecamisa
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 3
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Pantalon Flojo Con Correa_ Old Custom Blanco1
+    m_stringId: tvalle.clothing.pantalonflojoconcorrea_oldcustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Pantalon Flojo Con Correa_ Old Custom Blanco1
+    nombreCorto: blue jeans
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 73c35cb2f9e45484db2cdc765e282faf
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.malepantalonflojocorrea
+    paraPrendasID:
+    - tvalle.clothing.malepantalonflojocorrea
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 3
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Boxers_ Old Custom Blanco1
+    m_stringId: tvalle.clothing.boxers_oldcustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Boxers_ Old Custom Blanco1
+    nombreCorto: boxes grises oscuros
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: d56f21b625e367140afaeb6a53e3ce96
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.maleboxers
+    paraPrendasID:
+    - tvalle.clothing.maleboxers
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 3
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Slip_ons_ Old Custom Blanco1
+    m_stringId: tvalle.clothing.slip_ons_oldcustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Slip_ons_ Old Custom Blanco1
+    nombreCorto: slip_ons azules
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: eb7b4eec710200a48953aae3587fe1ad
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.maleslip_ons
+    paraPrendasID:
+    - tvalle.clothing.maleslip_ons
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 3
+    chanceMaterial: 100

@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 136618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  m_Layer: 20
+  m_Name: EntrevistaPresentacion
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1d4912c0d8585a44b5834e1b92bc135, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  once: 0
+  conversation: 'Escenas/Entrevista: Presentacion b'
+  condition:
+    luaConditions:
+    - Actor["Player"].PeneAfuera == false
+    - CurrentCharDePoolEsConocida() == false
+    questConditions: []
+    acceptedTags: []
+    acceptedGameObjects: []
+    luaWizardIndex: -1
+    lastEvaluationValue: 0
+  skipIfNoValidEntries: 0
+  exclusive: 1
+  conversant: {fileID: 0}
+  useConversationTitlePicker: 1
+  selectedDatabase: {fileID: 0}
+  actor: {fileID: 0}
+  trigger: 32
+  stopConversationOnTriggerExit: 0
+--- !u!136 &136618682377417806
+CapsuleCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  m_Radius: 0.25
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: -0.24, z: 0}
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74b79b4f024835647ba18be5cac4b63f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  m_activado: 0
+  checkFrequency: 1
+  m_IActivable: {fileID: 114243736805655561}
+  debugDrawRadius: 0
+  debugDrawAnglePosition: 0
+  debugDrawAngleLookAt: 0
+  checkRadius: 10
+  activacionPositionCheckAngle: 45
+  activacionLookCheckAngle: 360
+  desactivacionPositionCheckAngle: 60
+  desactivacionLookCheckAngle: 360
+  localDirection: {x: 0, y: 0, z: 1}
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04d56ba6f5656b441afff25342ea5594, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  m_CustomUpdate: 0
+  m_Update: 6
+  m_InitType: 0
+  localOffset: {x: 0, y: 0, z: 0}
+  localRotOffset: {x: 0, y: 0, z: 0}
+  m_defaultLocalOffset: {x: 0, y: 0, z: 0}
+  m_defaultLocalRotOffset: {x: 0, y: 0, z: 0, w: 0}
+  m_defaultLocalScale: {x: 0, y: 0, z: 0}
+  m_target: {fileID: 0}
+  followPosition: 1
+  followScale: 1
+  followLossyScale: 1
+  followRotation: 1
+  m_boneToFollow: 10
+  m_customAnimator: {fileID: 0}
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9621e071e694d64294cbde46ef76665, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  prioridad: 0
+  overrideUseMessage:
+  maxUseDistance: 3
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d6c57b04ccb7814f99947f853b9ae95, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  m_autoBind: 0
+  m_mode: 0
+  m_updateEvent: 1
+  m_current: 0
+  invertirActivable: 0
+  m_defaultActiveState: 1
+  m_binded: 0
+  m_modificable:
+    m_mods: []
+    defaultValueDeModificadorAlInstanciar: 0
+  m_targets:
+  - {fileID: 136618682377417806}

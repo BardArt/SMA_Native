@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Shoes_CustomBlanco1
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Botas Custom Blanco1
+    m_stringId: tvalle.clothing.botascustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Botas Custom Blanco1
+    nombreCorto: White Custom 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 041bd46fc98129a4ba58a4ecfd87e6f3
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.boots
+    paraPrendasID:
+    - tvalle.clothing.boots
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Loafers Custom Blanco1
+    m_stringId: tvalle.clothing.loaferscustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Loafers Custom Blanco1
+    nombreCorto: White Custom 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 4beeb74046e6f4647ab00f6c913a7d3e
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.loafers
+    paraPrendasID:
+    - tvalle.clothing.loafers
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Sandals Custom Blanco1
+    m_stringId: tvalle.clothing.sandalscustomblanco1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sandals Custom Blanco1
+    nombreCorto: White Custom 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 14030cc4f58fc2b4e94db8b9a2aa7284
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.sandals
+    paraPrendasID:
+    - tvalle.clothing.sandals
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100

@@ -1,0 +1,3218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4621510681728303}
+  - component: {fileID: 114632457200066912}
+  - component: {fileID: 114634108722742392}
+  m_Layer: 0
+  m_Name: Chat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1730242686860875
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4302127217294661}
+  - component: {fileID: 114969106005120503}
+  m_Layer: 0
+  m_Name: 'Loader:'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1724804207875695
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4642988549198181}
+  - component: {fileID: 114946936116752871}
+  - component: {fileID: 114711914853252429}
+  - component: {fileID: 114918264173551851}
+  m_Layer: 0
+  m_Name: SayHello
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1618682377417806
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4587397909062814}
+  - component: {fileID: 114875609422105747}
+  - component: {fileID: 114371939378208658}
+  - component: {fileID: 114694121525821480}
+  m_Layer: 0
+  m_Name: SayHelloHired
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1703437598541787
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4320256170494724}
+  - component: {fileID: 114017697238300914}
+  - component: {fileID: 114733206282342372}
+  - component: {fileID: 114217368724061974}
+  m_Layer: 0
+  m_Name: You Look...
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1884547391421755
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4089843903986396}
+  - component: {fileID: 114672306508523268}
+  - component: {fileID: 114808113985169905}
+  - component: {fileID: 114060945828524476}
+  m_Layer: 0
+  m_Name: What are your preferences?
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1099118695303065
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4900271049623953}
+  - component: {fileID: 114472185465350827}
+  - component: {fileID: 114518489005915545}
+  - component: {fileID: 114220653531496868}
+  m_Layer: 0
+  m_Name: Let's Do Some Posing...
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1243736805655561
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4841364053301648}
+  - component: {fileID: 114967328832014496}
+  - component: {fileID: 114291844617409189}
+  - component: {fileID: 114344419225485095}
+  m_Layer: 0
+  m_Name: Let's Do Some Lingerie Modeling...
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1061268324235159
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4919942235722503}
+  - component: {fileID: 114107629493147155}
+  - component: {fileID: 114833703512093738}
+  - component: {fileID: 114632746491512912}
+  m_Layer: 0
+  m_Name: Let's Do Some Erotic Modeling...
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1587765826080250
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4719342369648492}
+  - component: {fileID: 114726790013014859}
+  - component: {fileID: 114436073260064126}
+  - component: {fileID: 114693329660128220}
+  m_Layer: 0
+  m_Name: Tip Her
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1709867586078768
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4801075752484240}
+  - component: {fileID: 114000955326284023}
+  - component: {fileID: 114397768327470545}
+  - component: {fileID: 114571718729274231}
+  m_Layer: 0
+  m_Name: Need More Money?
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1044625135789424
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4581786255902400}
+  - component: {fileID: 114477046003934300}
+  - component: {fileID: 114045458335737618}
+  - component: {fileID: 114722951815217645}
+  - component: {fileID: 114924050743934937}
+  m_Layer: 0
+  m_Name: Pay her for oral sex
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1589667821646929
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4215879266689626}
+  - component: {fileID: 114689364072382846}
+  - component: {fileID: 114043919389829319}
+  - component: {fileID: 114743393880019028}
+  - component: {fileID: 114094320201520353}
+  m_Layer: 0
+  m_Name: Pay her for sex
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1372920208702427
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4026196548002408}
+  - component: {fileID: 114572839542275309}
+  - component: {fileID: 114279359913592680}
+  - component: {fileID: 114384403120170545}
+  - component: {fileID: 114149520701623706}
+  m_Layer: 0
+  m_Name: Pay her for anal sex
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1025901758691103
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4292246286975720}
+  - component: {fileID: 114693062532245359}
+  - component: {fileID: 114630643969539439}
+  - component: {fileID: 114370222726513266}
+  m_Layer: 0
+  m_Name: 'Cheat: Touch Consensual '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1985305603660343
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4574304967836189}
+  - component: {fileID: 114009931292380359}
+  - component: {fileID: 114393105877652414}
+  - component: {fileID: 114799762105739359}
+  m_Layer: 0
+  m_Name: 'Cheat: Intercouse Consensual'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1705390221481576
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4829625606037309}
+  - component: {fileID: 114574190619683098}
+  - component: {fileID: 114552309709192268}
+  - component: {fileID: 114571878917323452}
+  m_Layer: 0
+  m_Name: 'Cheat: Tipping Consensual'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1977153420339851
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4534704304255049}
+  - component: {fileID: 114651560128206891}
+  - component: {fileID: 114964469411310401}
+  - component: {fileID: 114208575754630950}
+  m_Layer: 0
+  m_Name: 'Cheat: Humping Consensual'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1336590748365959
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4431740505123533}
+  - component: {fileID: 114356319167443197}
+  - component: {fileID: 114976365255789935}
+  - component: {fileID: 114699617135816954}
+  m_Layer: 0
+  m_Name: 'Cheat: Cumming Consensual'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1256069497284392
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4264357844037074}
+  - component: {fileID: 114499726237547504}
+  - component: {fileID: 114658330495870062}
+  - component: {fileID: 114703931505913403}
+  - component: {fileID: 114121005239445321}
+  m_Layer: 0
+  m_Name: Massage.Shoulder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1161607090078389
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4806657225351454}
+  - component: {fileID: 114704330047573733}
+  - component: {fileID: 114085275382694935}
+  - component: {fileID: 114231814100211528}
+  - component: {fileID: 114194081240383615}
+  m_Layer: 0
+  m_Name: Massage.Feet
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1002669891404536
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4354824845356902}
+  - component: {fileID: 114770005084341472}
+  - component: {fileID: 114123703392571528}
+  - component: {fileID: 114855482821919830}
+  - component: {fileID: 114492842699383957}
+  m_Layer: 0
+  m_Name: Practice.Start
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &1470112387431263
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4150646884989824}
+  - component: {fileID: 114880619614767448}
+  - component: {fileID: 114167524263268962}
+  - component: {fileID: 114641631609468814}
+  - component: {fileID: 114533803739292891}
+  m_Layer: 0
+  m_Name: Practice.Resume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &1313026266067498
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4601984538237284}
+  - component: {fileID: 114785330607447594}
+  - component: {fileID: 114007513189690300}
+  - component: {fileID: 114690175861776792}
+  m_Layer: 0
+  m_Name: UpdatePortrait
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4621510681728303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4302127217294661}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114632457200066912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 846211b2d369c8145817187290490518, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Chat
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114969106005120503}
+        m_TargetAssemblyTypeName: Assets.TValle.IU.Runtime.Interacciones.THS.Donas.LoaderDeTHSDona, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114969106005120503}
+        m_TargetAssemblyTypeName: Assets.TValle.IU.Runtime.Interacciones.THS.Donas.LoaderDeTHSDona, TValle.IU
+        m_MethodName: DrawFromSelection
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &114634108722742392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b76aec9aa32834d98be50eaf7900da, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4302127217294661
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4642988549198181}
+  - {fileID: 4587397909062814}
+  - {fileID: 4320256170494724}
+  - {fileID: 4089843903986396}
+  - {fileID: 4900271049623953}
+  - {fileID: 4841364053301648}
+  - {fileID: 4919942235722503}
+  - {fileID: 4719342369648492}
+  - {fileID: 4801075752484240}
+  - {fileID: 4581786255902400}
+  - {fileID: 4215879266689626}
+  - {fileID: 4026196548002408}
+  - {fileID: 4292246286975720}
+  - {fileID: 4574304967836189}
+  - {fileID: 4829625606037309}
+  - {fileID: 4534704304255049}
+  - {fileID: 4431740505123533}
+  - {fileID: 4264357844037074}
+  - {fileID: 4806657225351454}
+  - {fileID: 4354824845356902}
+  - {fileID: 4150646884989824}
+  - {fileID: 4601984538237284}
+  m_Father: {fileID: 4621510681728303}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114969106005120503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b5b36c787a92c04da81b539dec4869a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  aceptarText: Accept
+  m_previus: {fileID: 0}
+  config:
+    usaAceptarBoton: 0
+    usaGoBackBoton: 1
+--- !u!4 &4642988549198181
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114946936116752871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Say Hello
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114711914853252429}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Oficina/Hello/inicio
+--- !u!114 &114711914853252429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114918264173551851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724804207875695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aef444f6694931f4680a6ac8f41ef26f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4587397909062814
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114875609422105747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Say Hello
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114371939378208658}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Oficina/HelloHired/inicio
+--- !u!114 &114371939378208658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114694121525821480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618682377417806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8edf736270f2a049940fb480aa12b3c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4320256170494724
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114017697238300914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: You Look...
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114733206282342372}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/YouLook
+--- !u!114 &114733206282342372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114217368724061974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703437598541787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3997b785eb35f4299cc86bd7936453, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4089843903986396
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114672306508523268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: What Are Your Preferences?
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114808113985169905}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/Preferencias/Carrera
+--- !u!114 &114808113985169905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114060945828524476
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884547391421755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be19af324ae62554cae906a2b9a5db99, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4900271049623953
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099118695303065}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114472185465350827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099118695303065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Let's Do Some Posing...
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114518489005915545}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Preferencias/FotosAPoses
+--- !u!114 &114518489005915545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099118695303065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114220653531496868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099118695303065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4824ed0a6e0a43442895346e2cff2237, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4841364053301648
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243736805655561}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114967328832014496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243736805655561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Let's Do Some Lingerie Modeling...
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114291844617409189}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Preferencias/PosesAUndress
+--- !u!114 &114291844617409189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243736805655561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114344419225485095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1243736805655561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6361c652431686d4f8653bfb2a21f6a9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4919942235722503
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061268324235159}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114107629493147155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061268324235159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Let's Do Some Erotic Modeling...
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114833703512093738}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Preferencias/UndressATouching
+--- !u!114 &114833703512093738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061268324235159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114632746491512912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061268324235159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 841410df3a6b76742848e1c7ed4d7387, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4719342369648492
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587765826080250}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114726790013014859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587765826080250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9766a5d6002d30e49bdc438f8ac97054, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Tip Her
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114436073260064126}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversationNoHired: Escenas/Oficina/Sobornos/Tip/Inicio
+  m_conversationHired: Escenas/Oficina/Sobornos/TipHired/Inicio
+--- !u!114 &114436073260064126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587765826080250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114693329660128220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587765826080250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69d5ac43743f445449fb68bf91b124c9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4801075752484240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709867586078768}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114000955326284023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709867586078768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Need More Money?
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114397768327470545}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/Sobornos/Sobornable1
+--- !u!114 &114397768327470545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709867586078768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114571718729274231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709867586078768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4efbd11eeace87c4495b6125a4b54d7b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4581786255902400
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 9
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114477046003934300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0284761ae1c517144a662ddcfa0bcfa4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Pay Her For Oral Sex
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114045458335737618}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/Sobornos/Oral
+  m_cantidadVariableName: CANTIDAD_DE_PAGO
+  m_preguntaText: What's your budget?
+  mostrarNumberHandlers:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114924050743934937}
+        m_TargetAssemblyTypeName: Assets.TValle.Pro.Entrevista.Runtime.Sobornaje.DialogueSystem.RequiereCantidadDePagoPorSexoOral, TValle.Pro.Entrevista
+        m_MethodName: Requiere
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &114045458335737618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114722951815217645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d4a7f84cdc479246a2fed4017f8e696, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114924050743934937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1044625135789424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 824f0148e6f23494dbc07f130a69fd43, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4215879266689626
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114689364072382846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0284761ae1c517144a662ddcfa0bcfa4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Pay Her For Sex
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114043919389829319}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/Sobornos/Vaginal
+  m_cantidadVariableName: CANTIDAD_DE_PAGO
+  m_preguntaText: What's your budget?
+  mostrarNumberHandlers:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114094320201520353}
+        m_TargetAssemblyTypeName: Assets.TValle.Pro.Entrevista.Runtime.Sobornaje.DialogueSystem.RequiereCantidadDePagoPorSexo, TValle.Pro.Entrevista
+        m_MethodName: Requiere
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &114043919389829319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114743393880019028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5bcc4c1fd911d04cb75df70197c95a3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114094320201520353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1589667821646929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a10c118a6a38e614896819ec2ed56087, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4026196548002408
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114572839542275309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0284761ae1c517144a662ddcfa0bcfa4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Pay Her For Anal Sex
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114279359913592680}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Entrevista/Sobornos/Anal
+  m_cantidadVariableName: CANTIDAD_DE_PAGO
+  m_preguntaText: What's your budget?
+  mostrarNumberHandlers:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114149520701623706}
+        m_TargetAssemblyTypeName: Assets.TValle.Pro.Entrevista.Runtime.Sobornaje.DialogueSystem.RequiereCantidadDePagoPorSexoAnal, TValle.Pro.Entrevista
+        m_MethodName: Requiere
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &114279359913592680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114384403120170545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61944d7fab6a0ef4e8b177738f73663b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114149520701623706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372920208702427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 309adcf5f07777849b17fde4227098db, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4292246286975720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025901758691103}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114693062532245359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025901758691103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: 'Cheat: Caresses'
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114630643969539439}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: CanI/Cheat_TouchConsensual/Inicio
+--- !u!114 &114630643969539439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025901758691103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114370222726513266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025901758691103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30628e336cf2b044958b35ca18f3e1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4574304967836189
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985305603660343}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114009931292380359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985305603660343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: 'Cheat: Intercouse'
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114393105877652414}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: CanI/Cheat_IntercouseConsensual/Inicio
+--- !u!114 &114393105877652414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985305603660343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114799762105739359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985305603660343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30628e336cf2b044958b35ca18f3e1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4829625606037309
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705390221481576}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114574190619683098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705390221481576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: 'Cheat: Tipping'
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114552309709192268}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: CanI/Cheat_TippingConsensual/Inicio
+--- !u!114 &114552309709192268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705390221481576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114571878917323452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705390221481576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30628e336cf2b044958b35ca18f3e1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4534704304255049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977153420339851}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 15
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114651560128206891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977153420339851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: 'Cheat: Humping'
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114964469411310401}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: CanI/Cheat_HumpConsensual/Inicio
+--- !u!114 &114964469411310401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977153420339851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114208575754630950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977153420339851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30628e336cf2b044958b35ca18f3e1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4431740505123533
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336590748365959}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 16
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114356319167443197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336590748365959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: 'Cheat: Cumming'
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114976365255789935}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: CanI/Cheat_CummingConsensual/Inicio
+--- !u!114 &114976365255789935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336590748365959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114699617135816954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336590748365959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30628e336cf2b044958b35ca18f3e1e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4264357844037074
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 17
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114499726237547504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Massage Shoulders
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114658330495870062}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114121005239445321}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsOverrideDescription, TValle.IU
+        m_MethodName: OnCheckIsOverrideDescription
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Oficina/Massage/Hombros
+--- !u!114 &114658330495870062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114703931505913403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f8d28a3244b64b4798c1267cb5ced73, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114121005239445321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256069497284392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2def26ff767119f46a6ac01b3328ce36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4806657225351454
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 18
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114704330047573733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Massage feet
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114085275382694935}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114194081240383615}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsOverrideDescription, TValle.IU
+        m_MethodName: OnCheckIsOverrideDescription
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Escenas/Oficina/Massage/Pies
+--- !u!114 &114085275382694935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 0
+--- !u!114 &114231814100211528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bf2a633bac95e34b97b683610a8ad6f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114194081240383615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1161607090078389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2def26ff767119f46a6ac01b3328ce36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4354824845356902
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 19
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114770005084341472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Let's practice
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114123703392571528}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114855482821919830}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsOverrideDescription, TValle.IU
+        m_MethodName: OnCheckIsOverrideDescription
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Practice/Oficina/Start
+--- !u!114 &114123703392571528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114855482821919830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2def26ff767119f46a6ac01b3328ce36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114492842699383957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002669891404536}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 574bb74ad716a1044a3362434df1f399, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4150646884989824
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 20
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114880619614767448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Resume Practice
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114167524263268962}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114641631609468814}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsOverrideDescription, TValle.IU
+        m_MethodName: OnCheckIsOverrideDescription
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Practice/Oficina/Resume
+--- !u!114 &114167524263268962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114641631609468814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2def26ff767119f46a6ac01b3328ce36, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!114 &114533803739292891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1470112387431263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d445f0d13f7731544a4f79a0450df83c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+--- !u!4 &4601984538237284
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1313026266067498}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4302127217294661}
+  m_RootOrder: 21
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114785330607447594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1313026266067498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9950b75e5f5f5b344a29fa5023e5d024, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  forzeGreyOut: 0
+  defaultText: Update Portrait
+  textos: []
+  textosV2: []
+  onCheckGreyOutEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 114007513189690300}
+        m_TargetAssemblyTypeName: Assets._ReusableScripts.UI.Interacciones.Donas.GenericCheckerIsGrayOut, TValle.IU
+        m_MethodName: OnCheckGreyOut
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument:
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnCheckDescriptionOverridedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionClicked:
+    m_PersistentCalls:
+      m_Calls: []
+  onOpcionSelectionChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onAceptar:
+    m_PersistentCalls:
+      m_Calls: []
+  onGoBack:
+    m_PersistentCalls:
+      m_Calls: []
+  onShowed:
+    m_PersistentCalls:
+      m_Calls: []
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  m_conversation: Jobs/Hire/UpdateProtrait
+--- !u!114 &114007513189690300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1313026266067498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae56292cc124c67408d7fb1c6e20562b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  greyedOutEsHidden: 1
+--- !u!114 &114690175861776792
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1313026266067498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ac20d4ceb56da43853fa730639d87f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1

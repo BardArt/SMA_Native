@@ -1,0 +1,242 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3246790be7bdb741a97feda82f38aaf, type: 3}
+  m_Name: MapaDeFemaleBlendShapes
+  m_EditorClassIdentifier:
+  FACE_Eye_Almond_Inner_p: FACE_Eye Almond Inner p
+  FACE_Eye_Almond_Inner_n: FACE_Eye Almond Inner n
+  FACE_Eye_Crows_Feet: FACE_Eye Crows Feet
+  FACE_Eye_Double_eyelid_type_n: FACE_Eye Double eyelid type n
+  FACE_Eye_Double_eyelid_type_p: FACE_Eye Double eyelid type p
+  FACE_Eye_DownTurned_Eye: FACE_Eye DownTurned Eye
+  FACE_Eye_Height_Inner_n: FACE_Eye Height Inner n
+  FACE_Eye_Height_Inner_p: FACE_Eye Height Inner p
+  FACE_Eye_Height_Outer_n: FACE_Eye Height Outer n
+  FACE_Eye_Height_Outer_p: FACE_Eye Height Outer p
+  FACE_Eye_Inner_Depth_n: FACE_Eye Inner Depth n
+  FACE_Eye_Inner_Depth_p: FACE_Eye Inner Depth p
+  FACE_Eye_Lacrimals_Pinch_n: FACE_Eye Lacrimals Pinch n
+  FACE_Eye_Lacrimals_Pinch_p: FACE_Eye Lacrimals Pinch p
+  FACE_Eye_Lower_Eyelashes_Length: FACE_Eye Lower Eyelashes Length
+  FACE_Eye_Round: FACE_Eye Round
+  FACE_Eye_Thin: FACE_Eye Thin
+  FACE_Eye_Upper_Eyelashes_Length: FACE_Eye Upper Eyelashes Length
+  FACE_Eye_Wrinkle_Inner_n: FACE_Eye Wrinkle Inner n
+  FACE_Eye_Wrinkle_Inner_p: FACE_Eye Wrinkle Inner p
+  FACE_Eyelid_Bottom_Define: FACE_Eyelid Bottom Define
+  FACE_Eyelid_Bottom_Out_Height_n: FACE_Eyelid Bottom Out Height n
+  FACE_Eyelid_Bottom_Out_Height_p: FACE_Eyelid Bottom Out Height p
+  FACE_Eyelid_Heavy: FACE_Eyelid Heavy
+  FACE_Eyelid_Lower_Height_n: FACE_Eyelid Lower Height n
+  FACE_Eyelid_Lower_Height_p: FACE_Eyelid Lower Height p
+  FACE_Eyelid_Smooth_n: FACE_Eyelid Smooth n
+  FACE_Eyelid_Smooth_p: FACE_Eyelid Smooth p
+  FACE_Eyelid_Top_Flat: FACE_Eyelid Top Flat
+  FACE_Eyelid_Top_In_Height_n: FACE_Eyelid Top In Height n
+  FACE_Eyelid_Top_In_Height_p: FACE_Eyelid Top In Height p
+  FACE_Eyelid_Upper_Height_n: FACE_Eyelid Upper Height n
+  FACE_Eyelid_Upper_Height_p: FACE_Eyelid Upper Height p
+  FACE_Cheek_Bones_Bulge: FACE_Cheek Bones Bulge
+  FACE_Cheek_Bones_Height_n: FACE_Cheek Bones Height n
+  FACE_Cheek_Bones_Height_p: FACE_Cheek Bones Height p
+  FACE_Cheek_Bones_Size_p: FACE_Cheek Bones Size p
+  FACE_Cheek_Bones_Size_n: FACE_Cheek Bones Size n
+  FACE_Cheek_Depth_p: FACE_Cheek Depth p
+  FACE_Cheek_Depth_n: FACE_Cheek Depth n
+  FACE_Cheek_Dimple_Crease: FACE_Cheek Dimple Crease
+  FACE_Cheek_Face_Flat_p: FACE_Cheek Face Flat p
+  FACE_Cheek_Face_Flat_n: FACE_Cheek Face Flat n
+  FACE_Cheek_Mouth_Sphincter: FACE_Cheek Mouth Sphincter
+  FACE_Cheek_Sink: FACE_Cheek Sink
+  FACE_Crease_Inner_Cheek: FACE_Crease Inner Cheek
+  FACE_Crease_Lower_Cheek: FACE_Crease Lower Cheek
+  FACE_Nose_Aquiline_nose: FACE_Nose Aquiline nose
+  FACE_Nose_Bridge_Depth_p: FACE_Nose Bridge Depth p
+  FACE_Nose_Bridge_Depth_n: FACE_Nose Bridge Depth n
+  FACE_Nose_Bridge_Flatten: FACE_Nose Bridge Flatten
+  FACE_Nose_Bridge_Height_p: FACE_Nose Bridge Height p
+  FACE_Nose_Bridge_Height_n: FACE_Nose Bridge Height n
+  FACE_Nose_Bridge_Skew_p: FACE_Nose Bridge Skew p
+  FACE_Nose_Bridge_Skew_n: FACE_Nose Bridge Skew n
+  FACE_Nose_Bridge_Slope_p: FACE_Nose Bridge Slope p
+  FACE_Nose_Bridge_Slope_n: FACE_Nose Bridge Slope n
+  FACE_Nose_Bump_p: FACE_Nose Bump p
+  FACE_Nose_Bump_n: FACE_Nose Bump n
+  FACE_Nose_Chisel_Nose_n: FACE_Nose Chisel Nose n
+  FACE_Nose_Chisel_Nose_p: FACE_Nose Chisel Nose p
+  FACE_Nose_Dorsal_Hump: FACE_Nose Dorsal Hump
+  FACE_Nose_Flat: FACE_Nose Flat
+  FACE_Nose_Philtrum_Concave_p: FACE_Nose Philtrum Concave p
+  FACE_Nose_Philtrum_Concave_n: FACE_Nose Philtrum Concave n
+  FACE_Nose_Pinch_p: FACE_Nose Pinch p
+  FACE_Nose_Pinch_n: FACE_Nose Pinch n
+  FACE_Nose_Ridge_p: FACE_Nose Ridge p
+  FACE_Nose_Ridge_n: FACE_Nose Ridge n
+  FACE_Nose_Ridge_Width_p: FACE_Nose Ridge Width p
+  FACE_Nose_Ridge_Width_n: FACE_Nose Ridge Width n
+  FACE_Nose_Scale: FACE_Nose Scale
+  FACE_Nose_Septum_Depth: FACE_Nose Septum Depth
+  FACE_Nose_Septum_Height_p: FACE_Nose Septum Height p
+  FACE_Nose_Septum_Height_n: FACE_Nose Septum Height n
+  FACE_Nose_Septum_Width_p: FACE_Nose Septum Width p
+  FACE_Nose_Septum_Width_n: FACE_Nose Septum Width n
+  FACE_Nose_Tip_Depth_p: FACE_Nose Tip Depth p
+  FACE_Nose_Tip_Depth_n: FACE_Nose Tip Depth n
+  FACE_Nose_Tip_Flat: FACE_Nose Tip Flat
+  FACE_Nose_Tip_Height_p: FACE_Nose Tip Height p
+  FACE_Nose_Tip_Height_n: FACE_Nose Tip Height n
+  FACE_Nose_Tip_Round: FACE_Nose Tip Round
+  FACE_Nose_Tip_Slope_p: FACE_Nose Tip Slope p
+  FACE_Nose_Tip_Slope_n: FACE_Nose Tip Slope n
+  FACE_Nose_Tip_Tone_p: FACE_Nose Tip Tone p
+  FACE_Nose_Tip_Tone_n: FACE_Nose Tip Tone n
+  FACE_Nose_Tip_Width_p: FACE_Nose Tip Width p
+  FACE_Nose_Tip_Width_n: FACE_Nose Tip Width n
+  FACE_Nose_Twist_p: FACE_Nose Twist p
+  FACE_Nose_Twist_n: FACE_Nose Twist n
+  FACE_Nostril_Angle_p: FACE_Nostril Angle p
+  FACE_Nostril_Angle_n: FACE_Nostril Angle n
+  FACE_Nostril_Depth_n: FACE_Nostril Depth n
+  FACE_Nostril_Flesh_Size_p: FACE_Nostril Flesh Size p
+  FACE_Nostril_Flesh_Size_n: FACE_Nostril Flesh Size n
+  FACE_Nostril_Height_p: FACE_Nostril Height p
+  FACE_Nostril_Height_n: FACE_Nostril Height n
+  FACE_Nostril_Scale_p: FACE_Nostril Scale p
+  FACE_Nostril_Scale_n: FACE_Nostril Scale n
+  FACE_Nostril_Type_A_p: FACE_Nostril Type A p
+  FACE_Nostril_Type_A_n: FACE_Nostril Type A n
+  FACE_Nostrils_Width_p: FACE_Nostrils Width p
+  FACE_Nostrils_Width_n: FACE_Nostrils Width n
+  FACE_Lip_Edge_Define_p: FACE_Lip Edge Define p
+  FACE_Lip_Edge_Define_n: FACE_Lip Edge Define n
+  FACE_Lip_Lower_Depth: FACE_Lip Lower Depth
+  FACE_Lip_Lower_Size_p: FACE_Lip Lower Size p
+  FACE_Lip_Lower_Size_n: FACE_Lip Lower Size n
+  FACE_Lip_Lower_Width_p: FACE_Lip Lower Width p
+  FACE_Lip_Lower_Width_n: FACE_Lip Lower Width n
+  FACE_Lip_Tone_p: FACE_Lip Tone p
+  FACE_Lip_Tone_n: FACE_Lip Tone n
+  FACE_Lip_Top_Peak_p: FACE_Lip Top Peak p
+  FACE_Lip_Top_Peak_n: FACE_Lip Top Peak n
+  FACE_Lip_Upper_Curves_p: FACE_Lip Upper Curves p
+  FACE_Lip_Upper_Curves_n: FACE_Lip Upper Curves n
+  FACE_Lip_Upper_Lip_Groove_Angle_p: FACE_Lip Upper Lip Groove Angle p
+  FACE_Lip_Upper_Lip_Groove_Angle_n: FACE_Lip Upper Lip Groove Angle n
+  FACE_Lip_Upper_Lip_Groove_Depth: FACE_Lip Upper Lip Groove Depth
+  FACE_Lip_Upper_Lip_Groove_Tone_n: FACE_Lip Upper Lip Groove Tone n
+  FACE_Lip_Upper_Lip_Groove_Tone_p: FACE_Lip Upper Lip Groove Tone p
+  FACE_Lip_Upper_Lip_Groove_Width_p: FACE_Lip Upper Lip Groove Width p
+  FACE_Lip_Upper_Lip_Groove_Width_n: FACE_Lip Upper Lip Groove Width n
+  FACE_Lip_Upper_Lip_Middle_Fill: FACE_Lip Upper Lip Middle Fill
+  FACE_Lip_Upper_Size_p: FACE_Lip Upper Size p
+  FACE_Lip_Upper_Size_n: FACE_Lip Upper Size n
+  FACE_Lips_Heart: FACE_Lips Heart
+  FACE_Mouth_Angle_p: FACE_Mouth Angle p
+  FACE_Mouth_Angle_n: FACE_Mouth Angle n
+  FACE_Mouth_Corner_Of_The_Mouth_p: FACE_Mouth Corner Of The Mouth p
+  FACE_Mouth_Corner_Of_The_Mouth_n: FACE_Mouth Corner Of The Mouth n
+  FACE_Mouth_Curves_p: FACE_Mouth Curves p
+  FACE_Mouth_Curves_n: FACE_Mouth Curves n
+  FACE_Mouth_Width_p: FACE_Mouth Width p
+  FACE_Mouth_Width_n: FACE_Mouth Width n
+  FACE_Brow__Wrinkle: FACE_Brow  Wrinkle
+  FACE_Brow_Lower_n: FACE_Brow Lower n
+  FACE_Brow_Lower_p: FACE_Brow Lower p
+  FACE_Brow_Near_Brown_n: FACE_Brow Near Brown n
+  FACE_Brow_Near_Brown_p: FACE_Brow Near Brown p
+  FACE_Brow_Width_p: FACE_Brow Width p
+  FACE_Brow_Width_n: FACE_Brow Width n
+  FACE_Brown_Angle_p: FACE_Brown Angle p
+  FACE_Brown_Angle_n: FACE_Brown Angle n
+  FACE_Brown_Depth_p: FACE_Brown Depth p
+  FACE_Brown_Depth_n: FACE_Brown Depth n
+  FACE_Chin__Width: FACE_Chin  Width
+  FACE_Chin_Cleft: FACE_Chin Cleft
+  FACE_Chin_Crease_p: FACE_Chin Crease p
+  FACE_Chin_Crease_n: FACE_Chin Crease n
+  FACE_Chin_Depth_p: FACE_Chin Depth p
+  FACE_Chin_Depth_n: FACE_Chin Depth n
+  FACE_Chin_Length_p: FACE_Chin Length p
+  FACE_Chin_Length_n: FACE_Chin Length n
+  FACE_Chin_Recede_p: FACE_Chin Recede p
+  FACE_Chin_Recede_n: FACE_Chin Recede n
+  FACE_Chin_Square_p: FACE_Chin Square p
+  FACE_Chin_Square_n: FACE_Chin Square n
+  FACE_Jaw_Angle_p: FACE_Jaw Angle p
+  FACE_Jaw_Angle_n: FACE_Jaw Angle n
+  FACE_Jaw_Corner_Width_p: FACE_Jaw Corner Width p
+  FACE_Jaw_Corner_Width_n: FACE_Jaw Corner Width n
+  FACE_Jaw_Curve_p: FACE_Jaw Curve p
+  FACE_Jaw_Curve_n: FACE_Jaw Curve n
+  FACE_Jaw_Define: FACE_Jaw Define
+  FACE_Jaw_Line_Depth_p: FACE_Jaw Line Depth p
+  FACE_Jaw_Line_Depth_n: FACE_Jaw Line Depth n
+  FACE_Jaw_Size_p: FACE_Jaw Size p
+  FACE_Jaw_Size_n: FACE_Jaw Size n
+  FACE_Sharp_Chin: FACE_Sharp Chin
+  FACE_Heart_p: FACE_Heart p
+  FACE_Heart_n: FACE_Heart n
+  FACE_Narrow_p: FACE_Narrow p
+  FACE_Narrow_n: FACE_Narrow n
+  FACE_Old: FACE_Old
+  FACE_Round_p: FACE_Round p
+  FACE_Round_n: FACE_Round n
+  FACE_Square_p: FACE_Square p
+  FACE_Square_n: FACE_Square n
+  FACE_Young: FACE_Young
+  BODY_Niple_OutSize_p: BODY_Niple_OutSize_p
+  BODY_Niple_OutSize_n: BODY_Niple_OutSize_n
+  BODY_Niple_Punta_Definicion: BODY_Niple_Punta_Definicion
+  BODY_Niple_Base_Definicion: BODY_Niple_Base_Definicion
+  BODY_VagLav_Ancho_Bajos: BODY_VagLav_Ancho_Bajos
+  BODY_VagLav_Ancho_Medios: BODY_VagLav_Ancho_Medios
+  BODY_VagLav_Ancho_Altos: BODY_VagLav_Ancho_Altos
+  BODY_VagLav_Altura_p: BODY_VagLav_Altura p
+  BODY_VagLav_Altura_n: BODY_VagLav_Altura n
+  BODY_VagLav_Close_l: BODY_VagLav_Close l
+  BODY_VagLav_Close_r: BODY_VagLav_Close r
+  BODY_VagLav_Open_l: BODY_VagLav_Open l
+  BODY_VagLav_Open_r: BODY_VagLav_Open r
+  BODY_VagLav_AnchoDentro_Bajos: BODY_VagLav_AnchoDentro_Bajos
+  BODY_VagLav_AnchoDentro_Medios: BODY_VagLav_AnchoDentro_Medios
+  BODY_VagLav_AnchoDentro_Altos: BODY_VagLav_AnchoDentro_Altos
+  BODY_VagLav_Irregularidad_a: BODY_VagLav_Irregularidad a
+  BODY_VagLav_Irregularidad_b: BODY_VagLav_Irregularidad b
+  BODY_VagLav_Irregularidad_c: BODY_VagLav_Irregularidad c
+  BODY_VagLav_Desgaste: BODY_VagLav_Desgaste
+  BODY_VagHole_Contraste_p: BODY_VagHole_Contraste p
+  BODY_VagHole_Contraste_n: BODY_VagHole_Contraste n
+  BODY_VagHole_Irregularidad_a: BODY_VagHole_Irregularidad a
+  BODY_VagHole_Irregularidad_b: BODY_VagHole_Irregularidad b
+  BODY_VagHole_Irregularidad_c: BODY_VagHole_Irregularidad c
+  BODY_VagHole_Abierto: BODY_VagHole_Abierto
+  BODY_VagHole_Cerrado: BODY_VagHole_Cerrado
+  BODY_AnusHole_Irregularidad_a: BODY_AnusHole_Irregularidad a
+  BODY_AnusHole_Irregularidad_b: BODY_AnusHole_Irregularidad b
+  BODY_AnusHole_Irregularidad_c: BODY_AnusHole_Irregularidad c
+  BODY_AnusHole_Arrugas: BODY_AnusHole_Arrugas
+  BODY_AnusHole_Irregularidad_d: BODY_AnusHole_Irregularidad d
+  BODY_AnusHole_Profundidad: BODY_AnusHole_Profundidad
+  BODY_Vag_Anus_Coneccion: BODY_Vag_Anus_Coneccion
+  BODY_Fat_p: BODY_Fat p
+  BODY_Fat_n: BODY_Fat n
+  FACE_Fente_Ancho_pn: FACE_Fente Ancho pn
+  FACE_Fente_Adelante_pn: FACE_Fente Adelante pn
+  PEZON_tipo_Zero: PEZON_Typo_Zero
+  PEZON_tipo_A_Normales: PEZON_Typo_A_Normal
+  PEZON_tipo_A: PEZON_Typo_A
+  PEZON_tipo_A_Extra: PEZON_Typo_A_Extra
+  PEZON_tipo_B: PEZON_Typo_B
+  PEZON_tipo_B_Extra: PEZON_Typo_B Extra
+  PEZON_tipo_C: PEZON_Typo_C
+  PEZON_tipo_D: PEZON_Typo_D
+  PEZON_tipo_D_Extra: PEZON_Typo_D_Extra

@@ -1,0 +1,262 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c979c4f42df8aae4ca84ca88c96208c6, type: 3}
+  m_Name: MapaDeHitParts
+  m_EditorClassIdentifier:
+  partes:
+    torzo:
+      name: HitAnim.Torzo
+      m_bone: Spine02
+      skinConfig:
+        clonarMateriales: 0
+        usarTessellation: 0
+        usarVertExmotion: 0
+        usarVertExmotionVB: 1
+        canBeBakedIntoACollider: 0
+        canTriangleSurfaceAttachment: 1
+        copiaShapesDe:
+        - body
+        copiaShapesDeMale: []
+        forceNoNormalRecalculation: 1
+        recalculadores:
+    cabeza:
+      name: HitAnim.Head
+      m_bone: Head
+      skinConfig:
+        clonarMateriales: 0
+        usarTessellation: 0
+        usarVertExmotion: 0
+        usarVertExmotionVB: 1
+        canBeBakedIntoACollider: 0
+        canTriangleSurfaceAttachment: 1
+        copiaShapesDe:
+        - body
+        copiaShapesDeMale: []
+        forceNoNormalRecalculation: 1
+        recalculadores:
+    brazos:
+      r:
+        name: HitAnim.Brazo.R
+        m_bone: Upperarm_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Brazo.L
+        m_bone: Upperarm_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    anteBrazos:
+      r:
+        name: HitAnim.AnteBrazo.R
+        m_bone: Forearm_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.AnteBrazo.L
+        m_bone: Forearm_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    senos000:
+      r:
+        name: HitAnim.Seno.R.000
+        m_bone: PHYSICSPecho_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Seno.L.000
+        m_bone: PHYSICSPecho_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    senos001:
+      r:
+        name: HitAnim.Seno.R.001
+        m_bone: PHYSICSPecho_R_001
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Seno.L.001
+        m_bone: PHYSICSPecho_L_001
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    nalgas:
+      r:
+        name: HitAnim.Nalga.R
+        m_bone: SCALERGlute_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Nalga.L
+        m_bone: SCALERGlute_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    piernas:
+      r:
+        name: HitAnim.Pierna.R
+        m_bone: Thigh_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Pierna.L
+        m_bone: Thigh_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+    canillas:
+      r:
+        name: HitAnim.Canilla.R
+        m_bone: Calf_R
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:
+      l:
+        name: HitAnim.Canilla.L
+        m_bone: Calf_L
+        skinConfig:
+          clonarMateriales: 0
+          usarTessellation: 0
+          usarVertExmotion: 0
+          usarVertExmotionVB: 1
+          canBeBakedIntoACollider: 0
+          canTriangleSurfaceAttachment: 1
+          copiaShapesDe:
+          - body
+          copiaShapesDeMale: []
+          forceNoNormalRecalculation: 1
+          recalculadores:

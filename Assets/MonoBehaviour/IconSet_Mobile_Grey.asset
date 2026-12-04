@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c15c44e4d82472d49b4450da3f3d3ce4, type: 3}
+  m_Name: IconSet_Mobile_Grey
+  m_EditorClassIdentifier:
+  iconSetName: Mobile Set Grey
+  deviceDisplayColor: {r: 0.37111375, g: 0.8207547, b: 0.26713243, a: 1}
+  fontAsset: {fileID: 0}
+  unboundData:
+    textMeshStyleTag:
+    sprite: {fileID: 21300000, guid: df19614652d54bb44b887924e2416539, type: 2}
+    fontCode:
+  fallbackData:
+    textMeshStyleTag: FallbackSprite
+    sprite: {fileID: 21300000, guid: 5a4dff774a3e83746a6077ef7eeb8c69, type: 2}
+    fontCode:
+  customContextIcons:
+  - customInputContextSprite: {fileID: 21300000, guid: 0facdd17e4e523d4b951adac65372b23, type: 2}
+    fontCode:
+    textMeshStyleTag: Joystick
+  - customInputContextSprite: {fileID: 21300000, guid: 31bfc07a149caa842aa451f3b2b388f7, type: 2}
+    fontCode:
+    textMeshStyleTag: Joystick_Up
+  - customInputContextSprite: {fileID: 21300000, guid: d3aed2c14f4ed5745b86397eb8c01988, type: 2}
+    fontCode:
+    textMeshStyleTag: Joystick_Left
+  - customInputContextSprite: {fileID: 21300000, guid: 6891314638f566d4c86763b18935756f, type: 2}
+    fontCode:
+    textMeshStyleTag: Joystick_Down
+  - customInputContextSprite: {fileID: 21300000, guid: 301921f773c6de54998ff4d4c9301aaf, type: 2}
+    fontCode:
+    textMeshStyleTag: Joystick_Right
+  - customInputContextSprite: {fileID: 21300000, guid: f0a80f9332e13c84c9d60f042d477cac, type: 2}
+    fontCode:
+    textMeshStyleTag: Action_1
+  - customInputContextSprite: {fileID: 21300000, guid: 43cf50bbd0ecc3a48b6a726666cdfe53, type: 2}
+    fontCode:
+    textMeshStyleTag: Action_2
+  - customInputContextSprite: {fileID: 21300000, guid: f79031b5acdfde542aa8987b7eaba8b2, type: 2}
+    fontCode:
+    textMeshStyleTag: Action_3
+  - customInputContextSprite: {fileID: 21300000, guid: 3146a9ac4b39221438df3dcef89890db, type: 2}
+    fontCode:
+    textMeshStyleTag: Action_4
+  - customInputContextSprite: {fileID: 21300000, guid: 8532e5d5aa5e094429770410d142d0d0, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_Tap
+  - customInputContextSprite: {fileID: 21300000, guid: 34606739a1e37be4daefa6aeea018e5b, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_DoubleTap
+  - customInputContextSprite: {fileID: 21300000, guid: f1cc5e71264f830489fef5987aaaafe9, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_Hold
+  - customInputContextSprite: {fileID: 21300000, guid: 4353691c1e8316f40b13bc0200cb0f2c, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_Drag
+  - customInputContextSprite: {fileID: 21300000, guid: bbddfd9f9016c844ca682eeab32a0a1d, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_ScrollHorizontal
+  - customInputContextSprite: {fileID: 21300000, guid: a280926e7dbb7bb4a883641e4770fb20, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_ScrollVertical
+  - customInputContextSprite: {fileID: 21300000, guid: ee72c12b9572c434b857a3b01129f657, type: 2}
+    fontCode:
+    textMeshStyleTag: Gesture_Zoom
+  inputKeys: []

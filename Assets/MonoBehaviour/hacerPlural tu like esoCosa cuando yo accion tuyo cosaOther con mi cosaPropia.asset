@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e75190678afca674fb7a5aac3e5342f2, type: 3}
+  m_Name: hacerPlural tu like esoCosa cuando yo accion tuyo cosaOther con mi cosaPropia
+  m_EditorClassIdentifier:
+  m_items:
+  - text: ' {hacerPlural} {tu} like {esoCosa} {cuando} {yo} {accion} {tuyo} {cosaOther} {con} {mi} {cosaPropia}?'
+    chance: 50
+  - text: '{prefijo}  {hacerPlural} {tu} like {esoCosa} {cuando} {yo} {accion} {tuyo} {cosaOther} {con} {mi} {cosaPropia}?'
+    chance: 1
+  - text: '{sufijo},  {hacerPlural} {tu} like {esoCosa} {cuando} {yo} {accion} {tuyo} {cosaOther} {con} {mi} {cosaPropia}?'
+    chance: 1
+  - text: '{prefijo}  {hacerPlural} {tu} like {esoCosa} {cuando} {yo} {accion} {tuyo} {cosaOther} {con} {mi} {cosaPropia}? {sufijo}'
+    chance: 1
+  - text: ' {hacerPlural} {tu} like {esoCosa} {cuando} {yo} {accion} {tuyo} {cosaOther} {con} {mi} {cosaPropia}? {sufijo}'
+    chance: 1
+  m_id: 2066989268
+  m_Localizacion: -1

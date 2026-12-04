@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1043e08cdc375146bdb853794c4c0fd, type: 3}
+  m_Name: ProbeVolumeData
+  m_EditorClassIdentifier:
+  m_Version: 5
+  cells:
+  - position: {x: 0, y: -1, z: -1}
+    index: 577
+    probeCount: 4352
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: 0}
+    index: 707
+    probeCount: 9472
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 2
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -1}
+    index: 590
+    probeCount: 26112
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 4
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: 0}
+    index: 720
+    probeCount: 56832
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 7
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: -1}
+    index: 576
+    probeCount: 5184
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: 0}
+    index: 706
+    probeCount: 38208
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 5
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: 1}
+    index: 836
+    probeCount: 2304
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -1}
+    index: 589
+    probeCount: 31104
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 4
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: 0}
+    index: 719
+    probeCount: 229248
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 28
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: 1}
+    index: 849
+    probeCount: 13824
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 2
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: -1}
+    index: 575
+    probeCount: 768
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: 0}
+    index: 705
+    probeCount: 4864
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -1}
+    index: 588
+    probeCount: 4608
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: 0}
+    index: 718
+    probeCount: 29184
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 4
+    hasTwoScenarios: 0
+    shBands: 2
+  cellCounts:
+  - bricksCount: 68
+    probesCount: 4352
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 148
+    probesCount: 9472
+    offsetsCount: 0
+    chunksCount: 2
+  - bricksCount: 408
+    probesCount: 26112
+    offsetsCount: 0
+    chunksCount: 4
+  - bricksCount: 888
+    probesCount: 56832
+    offsetsCount: 0
+    chunksCount: 7
+  - bricksCount: 81
+    probesCount: 5184
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 597
+    probesCount: 38208
+    offsetsCount: 0
+    chunksCount: 5
+  - bricksCount: 36
+    probesCount: 2304
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 486
+    probesCount: 31104
+    offsetsCount: 0
+    chunksCount: 4
+  - bricksCount: 3582
+    probesCount: 229248
+    offsetsCount: 0
+    chunksCount: 28
+  - bricksCount: 216
+    probesCount: 13824
+    offsetsCount: 0
+    chunksCount: 2
+  - bricksCount: 12
+    probesCount: 768
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 76
+    probesCount: 4864
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 72
+    probesCount: 4608
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 456
+    probesCount: 29184
+    offsetsCount: 0
+    chunksCount: 4
+  totalCellCounts:
+    bricksCount: 7126
+    probesCount: 456064
+    offsetsCount: 0
+    chunksCount: 62
+  maxCellPosition: {x: 7, y: 4, z: 10}
+  minCellPosition: {x: -5, y: -5, z: -5}
+  globalBounds:
+    m_Center: {x: 24.300003, y: 0, z: 48.600006}
+    m_Extent: {x: 105.3, y: 81, z: 129.6}
+  bands: 2
+  chunkSizeInBricks: 128
+  m_AssetFullPath: Packages/tvalle.sma.escenas/Office Modular/Modern2Office/ProbeVolumeData.asset
+  cellSizeInBricks: 27
+  simplificationLevels: 3
+  minDistanceBetweenProbes: 0.2

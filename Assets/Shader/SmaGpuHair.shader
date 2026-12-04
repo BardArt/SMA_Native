@@ -1,0 +1,177 @@
+Shader "SMA/GPU Hair"
+{
+    Properties
+    {
+        [MainColor] _BaseColor("Color", Color) = (1, 1, 1, 1)
+        [MainTexture] _BaseColorMap("Base map", 2D) = "white" {}
+        [Normal] _NormalMap("Normal map", 2D) = "bump" {}
+        _NormalScale("Normal scale", Range(0, 2)) = 0.3333
+        _MaskMap("Mask map", 2D) = "white" {}
+        _SmoothnessRemapMin("Minimum smoothness", Range(0, 1)) = 0
+        _SmoothnessRemapMax("Maximum smoothness", Range(0, 1)) = 0.359
+        _MetallicRemapMin("Minimum metallic", Range(0, 1)) = 0.377
+        _MetallicRemapMax("Maximum metallic", Range(0, 1)) = 1
+        _AORemapMin("Minimum ambient occlusion", Range(0, 1)) = 0
+        _AORemapMax("Maximum ambient occlusion", Range(0, 1)) = 1
+        _Anisotropy("Anisotropy", Range(-1, 1)) = -0.94
+        _CoatMask("Coat mask", Range(0, 1)) = 0.015
+        _TavoInitialThickCurveStart("Root thickness ramp", Range(0, 1)) = 0.33
+        _TavoInitialThickMinCurveValue("Minimum root thickness", Range(0, 1)) = 0
+        _TavoInitialCurvePower("Root thickness power", Float) = 4
+        _TavoEndCurvePower("Tip thickness power", Float) = 6
+        _TavoDefaultStandWidth("Default strand width", Float) = 0.004
+        _TavoNormalBlendEnd("Root normal blend length", Range(0, 1)) = 0.1
+        _TavoWeightStaticNormal("Radial normal weight", Range(0, 1)) = 0.333
+        _TavoWeightToFaceCamera("Camera-facing normal weight", Range(0, 1)) = 0.2
+        [HideInInspector] _LightCenter("Hair center", Vector) = (0, 0, 0, 0)
+        [HideInInspector] _TessFactor("Tessellation factors", Vector) = (0, 0, 0, 0)
+        [HideInInspector] _StandWidth("Strand width", Float) = 0
+        [HideInInspector] _WavinessAxis("Waviness axis", Vector) = (0, 0, 0, 0)
+        [HideInInspector] _Length("Guide lengths", Vector) = (1, 1, 0.98, 0)
+        [HideInInspector] _Size("Guide count and size", Vector) = (0, 0, 0, 0)
+        [HideInInspector] _DoubleSidedConstants("Double sided normals", Vector) = (1, 1, -1, 0)
+        [HideInInspector] _UVMappingMask("Base UV channel", Vector) = (1, 0, 0, 0)
+        [HideInInspector] _AlphaRemapMin("Minimum alpha", Float) = 0
+        [HideInInspector] _AlphaRemapMax("Maximum alpha", Float) = 1
+        [HideInInspector] _EmissiveColor("Emission", Color) = (0, 0, 0, 1)
+        [HideInInspector] _EmissiveExposureWeight("Emission exposure weight", Float) = 1
+        [HideInInspector] _StencilRef("Forward stencil reference", Int) = 0
+        [HideInInspector] _StencilWriteMask("Forward stencil mask", Int) = 6
+        [HideInInspector] _StencilRefDepth("Depth stencil reference", Int) = 8
+        [HideInInspector] _StencilWriteMaskDepth("Depth stencil mask", Int) = 9
+        [HideInInspector] _StencilRefGBuffer("GBuffer stencil reference", Int) = 10
+        [HideInInspector] _StencilWriteMaskGBuffer("GBuffer stencil mask", Int) = 15
+        [HideInInspector] _StencilRefMV("Motion vector stencil reference", Int) = 40
+        [HideInInspector] _StencilWriteMaskMV("Motion vector stencil mask", Int) = 41
+    }
+
+    HLSLINCLUDE
+    #pragma target 5.0
+    #pragma only_renderers d3d11 vulkan
+    #pragma vertex HairVertex
+    #pragma hull HairHull
+    #pragma domain HairDomain
+    #pragma geometry HairGeometry
+    #pragma fragment Frag
+
+    #define _DOUBLESIDED_ON
+    #define _NORMALMAP
+    #define _NORMALMAP_TANGENT_SPACE
+    #define _MASKMAP
+    #define _MATERIAL_FEATURE_ANISOTROPY
+    #define _MATERIAL_FEATURE_CLEAR_COAT
+    #define _DEFERRED_CAPABLE_MATERIAL
+    #define _DISABLE_DECALS
+
+    #include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+    #include "Packages/com.unity.render-pipelines.high-definition/Runtime/ShaderLibrary/ShaderVariables.hlsl"
+    #include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/ShaderPass.cs.hlsl"
+    #include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/FragInputs.hlsl"
+    #include "Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/LitProperties.hlsl"
+    ENDHLSL
+
+    SubShader
+    {
+        Tags { "RenderPipeline" = "HDRenderPipeline" "RenderType" = "HDLitShader" }
+        Cull Off
+        ZWrite On
+
+        Pass
+        {
+            Name "GBuffer"
+            Tags { "LightMode" = "GBuffer" }
+            Stencil
+            {
+                Ref [_StencilRefGBuffer]
+                WriteMask [_StencilWriteMaskGBuffer]
+                Comp Always
+                Pass Replace
+            }
+
+            HLSLPROGRAM
+            #pragma multi_compile_fragment _ LIGHT_LAYERS
+            #pragma multi_compile_fragment _ SHADOWS_SHADOWMASK
+            #pragma multi_compile_fragment PROBE_VOLUMES_OFF PROBE_VOLUMES_L1 PROBE_VOLUMES_L2
+            #define SHADERPASS SHADERPASS_GBUFFER
+            #include "SmaGpuHairPass.hlsl"
+            ENDHLSL
+        }
+
+        Pass
+        {
+            Name "ShadowCaster"
+            Tags { "LightMode" = "ShadowCaster" }
+            ColorMask 0
+
+            HLSLPROGRAM
+            #define SHADERPASS SHADERPASS_SHADOWS
+            #include "SmaGpuHairPass.hlsl"
+            ENDHLSL
+        }
+
+        Pass
+        {
+            Name "DepthOnly"
+            Tags { "LightMode" = "DepthOnly" }
+            Stencil
+            {
+                Ref [_StencilRefDepth]
+                WriteMask [_StencilWriteMaskDepth]
+                Comp Always
+                Pass Replace
+            }
+
+            HLSLPROGRAM
+            #pragma multi_compile_fragment _ WRITE_NORMAL_BUFFER
+            #pragma multi_compile_fragment _ WRITE_MSAA_DEPTH
+            #define SHADERPASS SHADERPASS_DEPTH_ONLY
+            #include "SmaGpuHairPass.hlsl"
+            ENDHLSL
+        }
+
+        Pass
+        {
+            Name "MotionVectors"
+            Tags { "LightMode" = "MotionVectors" }
+            Stencil
+            {
+                Ref [_StencilRefMV]
+                WriteMask [_StencilWriteMaskMV]
+                Comp Always
+                Pass Replace
+            }
+
+            HLSLPROGRAM
+            #pragma multi_compile_fragment _ WRITE_NORMAL_BUFFER
+            #pragma multi_compile_fragment _ WRITE_MSAA_DEPTH
+            #pragma multi_compile_fragment _ WRITE_DECAL_BUFFER
+            #define SHADERPASS SHADERPASS_MOTION_VECTORS
+            #include "SmaGpuHairPass.hlsl"
+            ENDHLSL
+        }
+
+        Pass
+        {
+            Name "Forward"
+            Tags { "LightMode" = "Forward" }
+            Stencil
+            {
+                Ref [_StencilRef]
+                WriteMask [_StencilWriteMask]
+                Comp Always
+                Pass Replace
+            }
+
+            HLSLPROGRAM
+            #pragma multi_compile_fragment _ SHADOWS_SHADOWMASK
+            #pragma multi_compile_fragment PROBE_VOLUMES_OFF PROBE_VOLUMES_L1 PROBE_VOLUMES_L2
+            #pragma multi_compile_fragment SCREEN_SPACE_SHADOWS_OFF SCREEN_SPACE_SHADOWS_ON
+            #pragma multi_compile_fragment SHADOW_LOW SHADOW_MEDIUM SHADOW_HIGH
+            #pragma multi_compile_fragment AREA_SHADOW_MEDIUM AREA_SHADOW_HIGH
+            #pragma multi_compile_fragment USE_FPTL_LIGHTLIST USE_CLUSTERED_LIGHTLIST
+            #define SHADERPASS SHADERPASS_FORWARD
+            #include "SmaGpuHairPass.hlsl"
+            ENDHLSL
+        }
+    }
+}

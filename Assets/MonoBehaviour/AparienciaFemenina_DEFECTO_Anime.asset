@@ -1,0 +1,770 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adff698f3f85d324490cf91840b37840, type: 3}
+  m_Name: AparienciaFemenina_DEFECTO_Anime
+  m_EditorClassIdentifier:
+  m_paraInteractuar: {fileID: 0}
+  m_paraCopiarRandomRange: 0
+  m_masterMap: {fileID: 11400000, guid: 11fbb9b55d5e49740bb718d620c1f794, type: 2}
+  m_overridingMaps: []
+  m_modificadoresPropios:
+  - alteradorName: Morpher_FACE_Heart
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 11
+    modificadores:
+    - 0.65
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Narrow
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 12
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_Ceja_L
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 17
+    modificadores:
+    - 1
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_Ceja_R
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 18
+    modificadores:
+    - 1
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Desplazador_Ceja_L
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 19
+    modificadores:
+    - 0.5
+    - 0.35
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Desplazador_Ceja_R
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 20
+    modificadores:
+    - 0.5
+    - 0.35
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Brow Lower
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 22
+    modificadores:
+    - 0
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Brow Near Brown
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 23
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Brow Width
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 24
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Brown Angle
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 25
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Brown Depth
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 26
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Desplazador_Ojo_L
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 27
+    modificadores:
+    - 0
+    - 0.5
+    - 0
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Desplazador_Ojo_R
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 28
+    modificadores:
+    - 0
+    - 0.5
+    - 0
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_Ojo_L
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 29
+    modificadores:
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_Ojo_R
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 30
+    modificadores:
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Round
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 36
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Almond Inner
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 38
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Height Inner
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 39
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Lacrimals Pinch
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 41
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Double eyelid type
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 44
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eyelid Smooth
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 46
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eyelid Upper Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 47
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eyelid Lower Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 50
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eyelid Top In Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 52
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eyelid Bottom Out Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 53
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Lower Eyelashes Length
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 54
+    modificadores:
+    - 0.35
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Eye Upper Eyelashes Length
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 55
+    modificadores:
+    - 0.65
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Cheek Bones Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 57
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Cheek Face Flat
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 65
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_Nariz_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 66
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Desplazador_Nariz_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 67
+    modificadores:
+    - 0.5
+    - 0.25
+    - 0.5
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    - 0.5
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Bridge Depth
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 71
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Bridge Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 72
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Ridge Width
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 73
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Ridge
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 78
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Tip Height
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 86
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Tip Slope
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 87
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Nose Philtrum Concave
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 98
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Mouth Angle
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 101
+    modificadores:
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Mouth Corner Of The Mouth
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 102
+    modificadores:
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Mouth Curves
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 103
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Mouth Width
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 104
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Lip Upper Size
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 113
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Lip Top Peak
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 114
+    modificadores:
+    - 0.75
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Lip Lower Size
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 117
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Morpher_FACE_Jaw Size
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 1
+    volatil: 0
+    index: 124
+    modificadores:
+    - 0.25
+    symetria: 0.666
+    m_initials:
+    - 0.5
+    m_initialsLoaded: 1
+  - alteradorName: Reemplazador_StyloDeCabello_
+    indexCount: 18
+    indexMaxCount: 1000
+    sensible: 1
+    volatil: 0
+    index: 133
+    modificadores:
+    - 0.0069999998
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Scaler_CerdasDeCabello_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 134
+    modificadores:
+    - 0
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Interpolador_Tip_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 138
+    modificadores:
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Textureador_MainPiel_
+    indexCount: 63
+    indexMaxCount: 1000
+    sensible: 1
+    volatil: 0
+    index: 244
+    modificadores:
+    - 0.056999996
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Coloreador_MainPiel_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 245
+    modificadores:
+    - 0
+    - 0
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    - 0
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Textureador_Ceja_L
+    indexCount: 32
+    indexMaxCount: 1000
+    sensible: 1
+    volatil: 0
+    index: 251
+    modificadores:
+    - 0.006
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Textureador_Ceja_R
+    indexCount: 32
+    indexMaxCount: 1000
+    sensible: 1
+    volatil: 0
+    index: 252
+    modificadores:
+    - 0.006
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Coloreador_Cejas_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 256
+    modificadores:
+    - 0
+    - 0.33
+    - 1
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    - 0
+    - 0
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Coloreador_StyloDeCabello_
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 264
+    modificadores:
+    - 0
+    - 0.33
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    - 0
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Textureador_Iris_R
+    indexCount: 15
+    indexMaxCount: 100
+    sensible: 1
+    volatil: 0
+    index: 267
+    modificadores:
+    - 0.873
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Textureador_Iris_L
+    indexCount: 15
+    indexMaxCount: 100
+    sensible: 1
+    volatil: 0
+    index: 268
+    modificadores:
+    - 0.84300005
+    symetria: 0.666
+    m_initials:
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Coloreador_Iris_R
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 271
+    modificadores:
+    - 0.1
+    - 1
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    - 0
+    - 0
+    m_initialsLoaded: 1
+  - alteradorName: Coloreador_Iris_L
+    indexCount: 0
+    indexMaxCount: 0
+    sensible: 0
+    volatil: 0
+    index: 272
+    modificadores:
+    - 0.1
+    - 1
+    - 1
+    symetria: 0.666
+    m_initials:
+    - 0
+    - 0
+    - 0
+    m_initialsLoaded: 1
+  m_aComparar: {fileID: 0}

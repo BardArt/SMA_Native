@@ -1,0 +1,227 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c20e29042018d324e900beae112d5913, type: 3}
+  m_Name: PhotoshootJobMap
+  m_EditorClassIdentifier:
+  m_displayId: TValle.Jobs.Photoshoot
+  m_id: tvalle.jobs.photoshoot
+  organization: TValle
+  category: Jobs
+  fullName: Photoshoot
+  inGameNames:
+  - language: 1
+    name: Photography Session
+    isPlural: 0
+  - language: 2
+    name: Sesión Fotográfica
+    isPlural: 0
+  - language: 3
+    name: 摄影拍摄
+    isPlural: 0
+  - language: 4
+    name: 攝影拍攝
+    isPlural: 0
+  - language: 5
+    name: Фотосессия
+    isPlural: 0
+  version: 1
+  displayAuthorsOnUsed: 0
+  authors: []
+  mainScene:
+    m_AssetGUID: 34a19b0bdb0d2e84398a4d7c93178e98
+    m_SubObjectName:
+    m_SubObjectType:
+  lightingAndGeometricsScenes:
+    keys:
+    - Act1
+    values:
+    - m_AssetGUID: 34f4fb19693a6f34ca46966efc936cb5
+      m_SubObjectName:
+      m_SubObjectType:
+  additionalScenes:
+    keys: []
+    values: []
+  portrait:
+    m_AssetGUID: 6abe7c43bb21529448718fa6758bdced
+    m_SubObjectName:
+    m_SubObjectType:
+  extrasResources:
+    keys: []
+    values: []
+  otherPlayerType: 0
+  otherPlayersFromPoolsAmount: -1
+  generalObjectivesTextMap: {fileID: 11400000, guid: 024a84f11d0fe4446ada6bf084a3d6fa, type: 2}
+  levels:
+  - incomePerSession: 100
+    objectivesTextMap: {fileID: 11400000, guid: d64c4cfac619f8d48a7c19a200a089f9, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 1
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Casual Wear
+      desciption: The Model agrees to participate in a photoshoot session wearing casual clothing, as determined by the Client or Agency. The Model is expected to follow styling directions and maintain a professional demeanor throughout the session.
+    - language: 2
+      name: Ropa Casual
+      desciption: La Modelo acepta participar en una sesión fotográfica vistiendo ropa casual, según lo determine el Cliente o la Agencia. Se espera que la Modelo siga las indicaciones de estilismo y mantenga una actitud profesional durante toda la sesión.
+    - language: 3
+      name: 休闲装
+      desciption: 模特同意穿着由客户或经纪公司确定的休闲服装参加摄影拍摄。模特应遵循造型指导，并在整个拍摄过程中保持专业态度。
+    - language: 4
+      name: 休閒裝
+      desciption: 模特兒同意穿著由客戶或經紀公司決定的休閒服裝參加攝影拍攝。模特兒應遵循造型指示，並在整個拍攝過程中保持專業態度。
+    - language: 5
+      name: Повседневная одежда
+      desciption: Модель соглашается участвовать в фотосессии в повседневной одежде, определённой Клиентом или Агентством. Модель обязуется следовать указаниям стилиста и сохранять профессиональное поведение на протяжении всей съёмки.
+  - incomePerSession: 250
+    objectivesTextMap: {fileID: 11400000, guid: cadda7cd37baed346aabab78b4dfbf02, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 1
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Underwear & Lingerie
+      desciption: The Model agrees to wear underwear or lingerie as specified by the Client or Agency for the photoshoot. The Model understands that the session may involve posing in intimate apparel and agrees to maintain professionalism at all times.
+    - language: 2
+      name: Ropa Interior y Lencería
+      desciption: La Modelo acepta usar ropa interior o lencería según lo especificado por el Cliente o la Agencia para la sesión fotográfica. La Modelo entiende que la sesión puede implicar posar con prendas íntimas y acepta mantener una actitud profesional en todo momento.
+    - language: 3
+      name: 内衣与情趣内衣
+      desciption: 模特同意在摄影拍摄中按照客户或经纪公司的要求穿着内衣或性感内衣。模特了解拍摄过程中可能需要穿着贴身服装进行摆姿，并同意始终保持专业态度。
+    - language: 4
+      name: 內衣與性感內衣
+      desciption: 模特兒同意在攝影拍攝中按照客戶或經紀公司的要求穿著內衣或性感內衣。模特兒了解拍攝過程中可能需要穿著貼身服裝擺姿，並同意始終保持專業態度。
+    - language: 5
+      name: Нижнее бельё и эротическое бельё
+      desciption: Модель соглашается носить нижнее бельё или эротическое бельё, указанное Клиентом или Агентством для фотосессии. Модель понимает, что во время съёмки может потребоваться позирование в интимной одежде, и обязуется всегда сохранять профессиональное поведение.
+  - incomePerSession: 500
+    objectivesTextMap: {fileID: 11400000, guid: 7efaf979bef3a5d4993a96300149e60b, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 1
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Artistic Nude
+      desciption: The Model agrees to participate in an artistic nude photoshoot, which requires full or partial nudity as per the project’s requirements. The Model acknowledges that the images will be used solely for the agreed-upon purposes and will be captured in a professional and respectful manner.
+    - language: 2
+      name: Desnudo Artístico
+      desciption: La Modelo acepta participar en una sesión de desnudo artístico, que requiere desnudez total o parcial según los requisitos del proyecto. La Modelo reconoce que las imágenes se utilizarán únicamente para los fines acordados y que serán capturadas de manera profesional y respetuosa.
+    - language: 3
+      name: 艺术裸照
+      desciption: 模特同意参加艺术裸照拍摄，根据项目要求可能需要全裸或部分裸露。模特确认这些照片仅用于双方约定的用途，并将以专业且尊重的方式进行拍摄。
+    - language: 4
+      name: 藝術裸照
+      desciption: 模特兒同意參加藝術裸照拍攝，根據專案要求可能需要全裸或部分裸露。模特兒確認這些照片僅用於雙方約定的用途，並將以專業且尊重的方式進行拍攝。
+    - language: 5
+      name: Художественная обнажённая съёмка
+      desciption: Модель соглашается участвовать в художественной фотосессии с обнажением, которая предусматривает полную или частичную наготу в соответствии с требованиями проекта. Модель подтверждает, что изображения будут использоваться исключительно в согласованных целях и будут создаваться в профессиональной и уважительной обстановке.
+  - incomePerSession: 750
+    objectivesTextMap: {fileID: 11400000, guid: 33a4f29e1ae8f0d4e891270dbc4ddd2c, type: 2}
+    customColor: {r: 1, g: 0.66999996, b: 0.66999996, a: 1}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 1
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 1
+    requiresHardcoreInterest: 0
+    requiresJobId: tvalle.jobs.spa
+    requiresJobLvl: 2
+    inGameDescription:
+    - language: 1
+      name: Intimacy-Focused Series
+      desciption: The Model agrees to participate in a photoshoot requiring close interaction with the subject. The Model acknowledges that the imagery will emphasize proximity and personal attention, conveyed in a professional and artistic manner.
+    - language: 2
+      name: Serie Centrada en la Intimidad
+      desciption: La Modelo acepta participar en una sesión fotográfica que requiere una interacción cercana con el sujeto. La Modelo reconoce que las imágenes enfatizarán la proximidad y la atención personal, representadas de manera profesional y artística.
+    - language: 3
+      name: 亲密互动系列
+      desciption: 模特同意参加需要与拍摄对象进行亲密互动的摄影拍摄。模特确认影像将着重表现双方的接近与个人关注，并以专业和艺术的方式呈现。
+    - language: 4
+      name: 親密互動系列
+      desciption: 模特兒同意參加需要與拍攝對象進行親密互動的攝影拍攝。模特兒確認影像將著重呈現雙方的接近與個人關注，並以專業和藝術的方式呈現。
+    - language: 5
+      name: Серия с акцентом на близость
+      desciption: Модель соглашается участвовать в фотосессии, требующей тесного взаимодействия с партнёром по съёмке. Модель признаёт, что изображения будут подчёркивать близость и личное внимание, передаваемые в профессиональной и художественной манере.
+  - incomePerSession: 1000
+    objectivesTextMap: {fileID: 11400000, guid: bf93a83067501a5458e0d1e8303f4c26, type: 2}
+    customColor: {r: 1, g: 0.66999996, b: 0.66999996, a: 1}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 1
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 1
+    requiresJobId: tvalle.jobs.standardizedpatient
+    requiresJobLvl: 4
+    inGameDescription:
+    - language: 1
+      name: Intercourse-Focused Series
+      desciption: The Model agrees to participate in a photoshoot requiring full physical engagement with the subject. The Model acknowledges that the imagery will emphasize internal connection and complete intimate contact, conveyed in a professional and artistic manner.
+    - language: 2
+      name: Serie Centrada en las Relaciones Íntimas
+      desciption: La Modelo acepta participar en una sesión fotográfica que requiere una interacción física completa con el sujeto. La Modelo reconoce que las imágenes enfatizarán la conexión íntima y el contacto cercano, representados de manera profesional y artística.
+    - language: 3
+      name: 亲密关系主题系列
+      desciption: 模特同意参加需要与拍摄对象进行充分身体互动的摄影拍摄。模特确认影像将着重表现内在联系和完整的亲密接触，并以专业和艺术的方式呈现。
+    - language: 4
+      name: 親密關係主題系列
+      desciption: 模特兒同意參加需要與拍攝對象進行充分身體互動的攝影拍攝。模特兒確認影像將著重呈現內在聯繫和完整的親密接觸，並以專業和藝術的方式呈現。
+    - language: 5
+      name: Серия с акцентом на интимную близость
+      desciption: Модель соглашается участвовать в фотосессии, требующей полного физического взаимодействия с партнёром по съёмке. Модель признаёт, что изображения будут подчёркивать внутреннюю связь и полную интимную близость, передаваемые в профессиональной и художественной манере.
+  - incomePerSession: 1000
+    objectivesTextMap: {fileID: 11400000, guid: bf93a83067501a5458e0d1e8303f4c26, type: 2}
+    customColor: {r: 1, g: 0.66999996, b: 0.66999996, a: 1}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 1
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 1
+    requiresJobId: tvalle.jobs.standardizedpatient
+    requiresJobLvl: 4
+    inGameDescription:
+    - language: 1
+      name: Indulgence-Focused Series
+      desciption: The Model agrees to participate in a photoshoot requiring full and alternative physical engagement with the subject. The Model acknowledges that the imagery will emphasize complete internal contact of a more private nature, conveyed in a professional and artistic manner.
+    - language: 2
+      name: Serie Centrada en la Indulgencia
+      desciption: La Modelo acepta participar en una sesión fotográfica que requiere una interacción física completa y de carácter alternativo con el sujeto. La Modelo reconoce que las imágenes enfatizarán un contacto interno completo de naturaleza más privada, representado de manera profesional y artística.
+    - language: 3
+      name: 感官享受主题系列
+      desciption: 模特同意参加需要与拍摄对象进行充分且特殊身体互动的摄影拍摄。模特确认影像将着重表现更为私密性质的完整内部接触，并以专业和艺术的方式呈现。
+    - language: 4
+      name: 感官享受主題系列
+      desciption: 模特兒同意參加需要與拍攝對象進行充分且特殊身體互動的攝影拍攝。模特兒確認影像將著重呈現更為私密性質的完整內部接觸，並以專業和藝術的方式呈現。
+    - language: 5
+      name: Серия с акцентом на чувственное удовольствие
+      desciption: Модель соглашается участвовать в фотосессии, требующей полного и особого физического взаимодействия с партнёром по съёмке. Модель признаёт, что изображения будут подчёркивать полный внутренний контакт более интимного характера, передаваемый в профессиональной и художественной манере.
+  mainLogic: Assets.TValle.Pro.Entrevista.Runtime.Trabajos.PhotoshootJob, TValle.Pro.Entrevista, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  IsUnlockedLogic:

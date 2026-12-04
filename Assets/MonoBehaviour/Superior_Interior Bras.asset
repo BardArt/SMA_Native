@@ -1,0 +1,301 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: Superior_Interior Bras
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Bra PushUp Nipple Exposed
+    m_stringId: tvalle.clothing.brapushupnippleexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra PushUp Nipple Exposed
+    nombreCorto: Bra
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.brapushup
+    prefabAddress:
+      m_AssetGUID: 14c4ad7c8c95f3b4589524a956a83ce0
+      m_SubObjectName: BraTipo1.ExposeNipples
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 1
+    cubreFlag: 262144
+    paraSexo: 2
+    tipoDePrenda: 2
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 11
+      subPrendaIDString: tvalle.clothing.brapushupnippleandshouldersexposed
+      shapeName: BraTipo1.ExposeNipples.ExposeShoulders
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: BraTipo1.ExposeNipples.ExposeShoulders.Fix.a
+    - id: 12
+      subPrendaIDString: tvalle.clothing.brapushupnippleandshouldersexposed
+      shapeName: BraTipo1.ExposeNipples.ExposeShoulders
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: BraTipo1.ExposeNipples.ExposeShoulders.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.66
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 0.5
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Bra Strapless Nipple Exposed
+    m_stringId: tvalle.clothing.brastraplessnippleexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra Strapless Nipple Exposed
+    nombreCorto: Bra
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.brastrapless
+    prefabAddress:
+      m_AssetGUID: c9b062fc48e771742b9f40887ca14a0b
+      m_SubObjectName: BraTipo2.ExposeNipples
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 1
+    cubreFlag: 0
+    paraSexo: 2
+    tipoDePrenda: 2
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.33
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 0.4
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Bra PushUp Nipple And Shoulders Exposed
+    m_stringId: tvalle.clothing.brapushupnippleandshouldersexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra PushUp Nipple And Shoulders Exposed
+    nombreCorto: Bra
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.brapushup
+    prefabAddress:
+      m_AssetGUID: ddc0656d76ed33c43a754bd44305c1c8
+      m_SubObjectName: BraTipo1.ExposeNipples.ExposeShoulders
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 1
+    cubreFlag: 0
+    paraSexo: 2
+    tipoDePrenda: 2
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 0.666
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

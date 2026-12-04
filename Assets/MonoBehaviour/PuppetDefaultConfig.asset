@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f8ffc278353906408ef09d63625a91e, type: 3}
+  m_Name: PuppetDefaultConfig
+  m_EditorClassIdentifier:
+  puppetConfig:
+    state: 0
+    stateSettings:
+      killDuration: 1
+      deadMuscleWeight: 0.01
+      deadMuscleDamper: 2
+      maxFreezeSqrVelocity: 0.02
+      freezePermanently: 0
+      enableAngularLimitsOnKill: 1
+      enableInternalCollisionsOnKill: 1
+    startMode:
+      mode: 0
+      blendTime: 0.1
+    delayedMode: []
+    fixTargetTransforms: 1
+    solverIterationCount: 60
+    mappingWeight: 1
+    pinWeight: 1
+    muscleWeight: 1
+    muscleSpring: 150
+    muscleDamper: 50
+    pinPow: 4
+    pinDistanceFalloff: 5
+    updateJointAnchors: 1
+    angularLimits: 0
+    internalCollisions: 0

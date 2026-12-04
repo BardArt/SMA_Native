@@ -1,0 +1,483 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.AmbienteSonidoModSegunConfig" preserve="all" />
+    <type fullname="Assets.Productos.Juegos.Reception.Scripts.Entrevistas.IndirectLightDeEntrevista" preserve="all" />
+  </assembly>
+  <assembly fullname="Assembly-D_C_Dependientes_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.AI.InteraccionPersonalidadData" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.UI.InteraccionStrings" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.MaleHandInteractionTarget" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Penes.GrabbableToy" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Props.GrabbableDefinedPropConSensores" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Props.GuiaDeGrabbableProp" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Skins.Semen.EmisorDeSemenChainSetAsLube" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Skins.Semen.EmisorDeSemenChainSetAsWater" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.AI.InteraccionPersonalidadData/ParPerTipoDificultad" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.UI.InteraccionStrings/Persona" preserve="nothing" serialized="true" />
+    <type fullname="Assets.CustomPoses.CustomPoseTransformData/PoseSignature" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Assembly-D_C_Dependientes_ReSc.DialogueSys, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.DialogueSystem.GenericUsable" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.DialogueSystem.Interacciones.GenericUsableDeInteraccion" preserve="all" />
+  </assembly>
+  <assembly fullname="Assembly-D_E_Chuchi_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.Estimulos.Adders.Penes.TocanteObjectToToyAdder" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.UI.BarraDeDeseoBoca" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.UI.BarraDeDeseoEntrepierna" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.UI.BarraDeDeseoTrasero" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.UI.CharacterUISetter" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Animations.PoseBlendingByFemeninityAndHeight" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.TocanteObjeto" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Penes.Adders.Sonidos.SonidoProductorToToyParts" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Interactables.GuiaVisualInteractable/Config" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.AI.UmbralesV2.UmbralBasico/Estado" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Assembly-D_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.Bones.CopyBonesState" preserve="all" />
+    <type fullname="Assets._ReusableScripts.Globales.LuzEnEscena" preserve="all" />
+    <type fullname="Assets._ReusableScripts.Sonidos.SonidoProductor" preserve="all" />
+  </assembly>
+  <assembly fullname="Base.BeachGirl.HDRP, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.Base.BeachGirl.HDRP.UpdateVolumeWithConfigs" preserve="all" />
+  </assembly>
+  <assembly fullname="Base.Behaviours, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.Miscellaneous.Checkers.TriggerRanges" preserve="all" />
+    <type fullname="Assets.Base.Behaviours.BonesMirror" preserve="all" />
+    <type fullname="Assets.Base.Behaviours.Runtime.Bones.PoseBlending" preserve="all" />
+    <type fullname="Assets.Base.Behaviours.Runtime.Bones.PoseSource" preserve="all" />
+    <type fullname="Assets.Base.Behaviours.Runtime.Bones.PoseTarget" preserve="all" />
+    <type fullname="SelectMeInEditor" preserve="all" />
+    <type fullname="Assets._ReusableScripts.Miscellaneous.Checkers.TriggerRanges/CharacterPosition" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.Miscellaneous.Checkers.TriggerRanges/CharacterRange" preserve="nothing" serialized="true" />
+    <type fullname="Assets.Base.Behaviours.Runtime.Bones.PoseBlending/Source" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Base.Bones, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.Bones.V2.BoneFollower" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.TransFollowers.FollowAnimatorBone" preserve="all" />
+    <type fullname="Assets.Base.Bones.Runtime.V2.ConstraintsV2.Users.ChildOfGuiaPhysicsUser" preserve="all" />
+    <type fullname="Assets.Base.Bones.Runtime.V2.ConstraintsV2.Users.ChildOfGuiaUser" preserve="all" />
+  </assembly>
+  <assembly fullname="Base.Globales, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.TrasnformCopier" preserve="all" />
+  </assembly>
+  <assembly fullname="Base.Joints, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.EmulatedSphereTrigger" preserve="all" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.ManualCollisionBody" preserve="all" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.ManualCollisionBody/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets.JointDriveConfiguration" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Puntos.PuntoGenerico/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.RecalculableJointBase/LimitacionDeMotionConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointAnglesAdmin/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointAnglesAdmin/Configuracion/Target" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointAxisAdmin/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointBodyAdmin/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/Configuracion/FixigOptions" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/Configuracion/TargetPosition" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/Configuracion/TargetPosition/FreeTargetOptions" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/Configuracion/TargetPosition/PorcentajeOptions" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/TargetPositionAnchorTipo" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDistancesAdmin/TargetPositionMode" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointDrivesAdminV2/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointEmulatedContraintsV2/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.JointMotionsAdmin/Configuracion" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.PhysicsScripts.LimitarPolaridadDeAxis/Configuracion" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Base.Plugins, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.Plugins.TPlugins.TavoPacks.TavoCustomClases.Scripts.Nota" preserve="all" />
+    <type fullname="Assets.ValorModificable" preserve="nothing" serialized="true" />
+    <type fullname="Assets.ModificableDeBool" preserve="nothing" serialized="true" />
+    <type fullname="Assets.ModificadorDeBool" preserve="nothing" serialized="true" />
+    <type fullname="Assets.ModificadorDeBool/Data" preserve="nothing" serialized="true" />
+    <type fullname="Assets.ModificadorDeFloat" preserve="nothing" serialized="true" />
+    <type fullname="Assets.ModificadorDeFloatBase/Data" preserve="nothing" serialized="true" />
+    <type fullname="Assets.StringKeyUnityValueDictionary" preserve="nothing" serialized="true" />
+    <type fullname="Assets.Vector" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Base.RootMotion, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="RootMotion.FinalIK.InteractionTarget" preserve="all" />
+    <type fullname="RootMotion.Dynamics.Muscle/GroupCompleto" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.FullBodyBipedEffector" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.InteractionObject/InteractionEvent" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.InteractionObject/Multiplier" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.InteractionObject/WeightCurve" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.InteractionObject/WeightCurve/Type" preserve="nothing" serialized="true" />
+    <type fullname="RootMotion.FinalIK.InteractionObject/Message" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Base.RootMotion.BeachGirl, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.Checkers.InteraccionCheckCollider" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.Checkers.InteraccionRayCastChecker" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.InteraccionAdderOnRange" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.InteraccionCheckers" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.InteracionPrimariaExterna" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteractionObjects.InteractionObjectConCustomEffectors" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.Targets.InteractionTargetTValle" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.InteractionObjectV2" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Interacciones.PoseQueExponePartes" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.InteracionMalePrimariaExterna" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.InteracionSegundariaExterna" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.RecostarseInteraccionAdderOnRange" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.SillaRecostable" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.SillaRecostableFueraDeRangoDeAltura" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.TargetsDynamicos.ChainBendGoalDeInteraccion" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.TargetsDynamicos.TargetDynamicoLegsVsGravityOnColliders" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.TargetsDynamicos.TargetDynamicoLimbEnPose" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.Interacciones.Utilidades.BlendInteractionRootJustBeforeExecuting" preserve="all" />
+    <type fullname="Assets.Base.RootMotion.BeachGirl.Runtime.FinalIk.CustomTargets.InteractionSkeletonRoot" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.Checkers.Abstracts.InteraccionChecker/Checking" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones.Interaccion/StartConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteraccionEffectorParInfo" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteraccionEstado" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteraccionInfo" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteraccionStartParams" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.Interacciones.InteraccionStartParamsModificadores" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.InteractionObjectV2Base/CurvaForCustomEffector/Type" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.InteractionObjectV2Base/MultiplicadorNormal" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.InteractionObjectV2Base/CurvaForCustomEffector" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk.InteractionObjectV2Base/MultiplierVersion2" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Base.SingletonesAndSystemasGlobales, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.SingletonesAndSystemasGlobales.AbstractLayer.ColleccionDeSingletonesDeScene" preserve="all" />
+  </assembly>
+  <assembly fullname="BlueDotStudios.Hospital, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Door_Automatic" preserve="all" />
+  </assembly>
+  <assembly fullname="SMA.Tra, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="SMADialoguesTraduccion" preserve="all" />
+    <type fullname="SMADialoguesTraduccionLineas" preserve="all" />
+    <type fullname="SMAGenericTraduccion" preserve="all" />
+    <type fullname="SMAGenericTraduccionLineas" preserve="all" />
+    <type fullname="SMAUITraduccionLineas" preserve="all" />
+    <type fullname="SMAGenericTranslationKey" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.BeachGirl, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.ScenaManagers.GoTo.GoToTarget" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.PenetradorRenderers" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Penises.PenisLinearChainRenderer" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Characteres.Props.DummyCharacterParaProps" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.GoTo.SillaGoToTarget" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.CollecionDeGuiasSlaveChildOf" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaGlasesHelper" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaInteracionesDeRopaHelper" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaTongueHelper" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Males.CharacterToyAdder" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts.Penes.DummyCharacterParaPene" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Semens.EmisorDeSemenChain" preserve="all" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Dependentes.ScenaManagers.GoToScenaManager/GoTo" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaGlasesHelper/Guias" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaInteracionesDeRopaHelper/Guias" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Guias.GuiasParaTongueHelper/Guias" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Semens.EmisorDeSemenChain/NextEmisionConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Runtime.Semens.SemenPunto/Config" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Penises.PenisPoint/Configuracion" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.BeachGirl.Characters.Male, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.TValle.BeachGirl.Characters.Male.Runtime.IKInteractions.InteraccionPrimariaMaleDeshabilitante" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Characters.Male.Runtime.IKInteractions.InteraccionPrimariaMaleDeshabilitantePuppetMods" preserve="all" />
+    <type fullname="Assets.TValle.BeachGirl.Characters.Male.Runtime.IKInteractions.InteraccionPrimariaMaleDeshabilitante/Config" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.BeachGirl.Characters.Male.Runtime.IKInteractions.InteraccionPrimariaMaleDeshabilitante/CurrentUser" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.IU, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets._ReusableScripts.UI.Nombrable" preserve="all" />
+    <type fullname="Assets._ReusableScripts.UI.Nombrable/Item" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.MeshCalcules.BeachGirl, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.TValle.MeshCalcules.BeachGirl.Runtime.ShapingSkinningPoints.SysLocSkinShapeVertexPointsUpdater" preserve="all" />
+  </assembly>
+  <assembly fullname="TValle.MeshCalcules.ShapingSkinningPoints, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.VertexPoints.SkinningShaping.SystemasLocales.SysLocSkinShapeVertexPoints" preserve="all" />
+    <type fullname="Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.VertexPoints.SkinningShaping.SystemasLocales.SysLocSkinShapeVertexTransforms" preserve="all" />
+    <type fullname="Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.VertexPoints.PointData" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.VertexPoints.SkinningShaping.PointInfo" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.VertexPoints.Vertice" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.Pro.Entrevista, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Modelaje.Mapas.AutoPoseMap" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.AI.ReactoresDeEstimulos.InyectorDeCalculoDePinchazoConJeringa" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.BuffAndDebuff.JeringaBuffCaster" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.BulbEnemaAction" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.Jeringa" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.JeringaAction" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.LubeTubeAction" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.Thermometer" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.ToyConLuz" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.UltrasonidoOrgansActivation" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.UltrasonidoTrasnVagCamera" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Props.SpeculumsAction" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.BalanceShow" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.Camilla" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.CamillaBigGotosPositionsToClientBody" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.CamillaGotosPositionsToClientBodyParts" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.CamillaPoseTraslateHandJobInteractionsToGoto" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.Globales.ColleccionDeCamillas" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.Globales.SpaSounds" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.SpaDebugger" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaGineMedica" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaGineMedicaGoToTarget" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaGineRecostable" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaMedica" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaMedicaGoToTarget" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.CamillaRecostable" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.Globales.ColleccionDeObjetosSP" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.MesitaParaHerramientasConSlots" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.StandardizedPatientDebugger" preserve="all" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatient.Globales.ColleccionDeObjetosSP/Par" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.CamillaBigGotosPositionsToClientBody/GOTOData" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.Spa.CamillaGotosPositionsToClientBodyParts/GOTOData" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.AI.ReactoresDeEstimulos.InyectorDeCalculoDePinchazoConJeringa/CollisionData" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.AI.ReactoresDeEstimulos.InyectorDeCalculoDePinchazoConJeringa/DolorConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Penes.AI.ReactoresDeEstimulos.InyectorDeCalculoDePinchazoConJeringa/PinchazoCalculoInyectado" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Props.SpeculumsAction/PointConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.Pro.Entrevista.Runtime.Props.SpeculumsAction/PointData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReference" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.AI.Navigation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Unity.AI.Navigation.NavMeshSurface" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.LensFlareComponentSRP" preserve="all" />
+    <type fullname="UnityEngine.Rendering.LensFlareDataSRP" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ProbeVolume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumeAsset" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumePerSceneData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.AnimationCurveParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.BitArray128" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedIntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.CubemapParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.FloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.FloatRangeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.MinFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.NoInterpClampedIntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.NoInterpIntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.NoInterpMinFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.NoInterpVector2Parameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ProbeReferenceVolume/Cell" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumeAsset/CellCounts" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumePerSceneData/PerScenarioData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumePerSceneData/SerializablePerScenarioDataItem" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumeSHBands" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Texture2DParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Vector3Parameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.LensFlareDataElementSRP" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.SRPLensFlareBlendMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.SRPLensFlareDistribution" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.SRPLensFlareType" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.TextureCurve" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Vector2Parameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.VolumeParameter`1[UnityEngine.Rendering.HighDefinition.HDRISky/DistortionMode]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.LayerMaskParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.MinIntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Texture3DParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Vector4Parameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.HighDefinition.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Rendering.HighDefinition.MaterialExternalReferences" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.Bloom" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ContactShadows" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DepthOfField" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DiffusionProfileList" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DiffusionProfileSettings" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.Exposure" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FilmGrain" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.Fog" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDAdditionalCameraData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDAdditionalLightData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDAdditionalReflectionData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDRISky" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDShadowSettings" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.IndirectLightingController" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.LiftGammaGain" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.MotionBlur" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.PhysicallyBasedSky" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.PlanarReflectionProbe" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ReflectionProxyVolumeComponent" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ScreenSpaceAmbientOcclusion" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ShadowsMidtonesHighlights" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.StaticLightingSky" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.Tonemapping" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.VisualEnvironment" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ProbeVolumesOptions" preserve="all" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DiffusionProfile" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.APVLeakReductionModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.AdaptationModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.BloomResolutionParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.BoolScalableSettingValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettings/BufferClearing" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettings/Culling" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettings/Frustum" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettings/Volumes" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraSettingsOverride" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CascadeEndBorderParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CascadePartitionSplitParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CubeReflectionResolution" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DiffusionProfileSettingsParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.EnvUpdateParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ExposureModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FogTypeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FrameSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FrameSettingsOverrideMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDProbe/RenderData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.InfluenceVolume" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.IntScalableSettingValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.LuminanceSourceParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.MeteringModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ObsoleteCaptureSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ObsoleteFrameSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ObsoleteLightLoopSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.PhysicallyBasedSkyModelParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.PlanarReflectionAtlasResolution" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings/CubeReflectionResolutionScalableSettingValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings/Frustum" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings/Lighting" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings/PlanarReflectionAtlasResolutionScalableSettingValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettings/ProxySettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProbeSettingsOverride" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ProxyVolume" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.ScalableSettingLevelParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.SkyAmbientModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.SkyIntensityParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.TargetMidGrayParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.BackplateTypeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.WindOrientationParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.WindParameter/WindParamaterValue" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.WindSpeedParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.CameraClampModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DepthOfFieldModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.DepthOfFieldResolutionParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FallbackHDRTonemapParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FilmGrainLookupParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FocusDistanceModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FogColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FogControlParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.FogDenoisingModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDPhysicalCamera" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.HDRACESPresetParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.IndirectLightingController/LightLayerEnumParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.HighDefinition.TonemappingModeParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.LegacyResourcesProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshPro" preserve="all" />
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AI.NavMeshData" preserve="all" />
+    <type fullname="UnityEngine.AI.NavMeshObstacle" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.Avatar" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioReverbZone" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightingSettings" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LightProbes" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.ReflectionProbe" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.RenderTexture" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.PhysicMaterial" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="Base.CustomMonoBehaviours">
+    <type fullname="Assets.CustomMonobehaviourBase/CustomUpdatedConfig" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.BeachGirl.Estimulos">
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.EstimuloTactil" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.EstimuloTactil/DataTactilBase" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.InteracionEstimulanteBasica/Data" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.InteracionEstimulanteBasica/DataPartes" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.InteracionEstimulanteBasica/DataPrioridadesPartes" preserve="nothing" serialized="true" />
+    <type fullname="Assets._ReusableScripts.CuchiCuchi.Estimulos.InteracionEstimulanteBasica/DataReferences" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.MeshCalcules">
+    <type fullname="Assets.Scripts.MeshCalcules.SkeletonContexto" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TValle.SystemasConstraints">
+    <type fullname="Assets.SystemasConstraints.StretchToConstraints.Abstracts.StretchToConfig" preserve="nothing" serialized="true" />
+    <type fullname="Assets.TValle.SystemasConstraints.RunTime.ChildOfConstraints.Abstracts.ChildOfConfig" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Mathematics">
+    <type fullname="Unity.Mathematics.float2" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Mathematics.float3" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Mathematics.float4" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Mathematics.quaternion" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>

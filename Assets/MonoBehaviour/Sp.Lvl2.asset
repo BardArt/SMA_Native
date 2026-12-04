@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4a2692c83e81c4cb19c71d669deba5, type: 3}
+  m_Name: Sp.Lvl2
+  m_EditorClassIdentifier:
+  text:
+  - id: tvalle.SPJob.MammographicGel
+    inGameDescription:
+    - language: 1
+      desc: Apply gel to the patient's breasts.(Optional)
+      tips: Grab the gel from the side table and apply it to the breast tissue. This reduces friction and improves transducer contact during the scan.
+    - language: 2
+      desc: Aplica gel en los senos de la paciente. (Opcional)
+      tips: Toma el gel de la mesa auxiliar y aplícalo sobre el tejido mamario. Esto reduce la fricción y mejora el contacto del transductor durante la exploración.
+    - language: 3
+      desc: 在患者乳房上涂抹凝胶。（可选）
+      tips: 从旁边的桌子上拿起凝胶并涂抹在乳房组织上。这可以减少摩擦，并在检查过程中改善探头的接触效果。
+    - language: 4
+      desc: 在患者乳房上塗抹凝膠。（可選）
+      tips: 從旁邊的桌子上拿起凝膠並塗抹在乳房組織上。這可以減少摩擦，並在檢查過程中改善探頭的接觸效果。
+    - language: 5
+      desc: Нанесите гель на грудь пациентки. (Необязательно)
+      tips: Возьмите гель с бокового столика и нанесите его на ткань молочной железы. Это уменьшит трение и улучшит контакт датчика во время обследования.
+  - id: tvalle.SPJob.ExamMammographic
+    inGameDescription:
+    - language: 1
+      desc: Perform a breast Scan.(Optional)
+      tips: Take the transducer from the side table and scan the breast tissue systematically. Look for any masses, cysts, or areas of abnormal density.
+    - language: 2
+      desc: Realiza una exploración mamaria. (Opcional)
+      tips: Toma el transductor de la mesa auxiliar y explora sistemáticamente el tejido mamario. Busca masas, quistes o zonas de densidad anormal.
+    - language: 3
+      desc: 进行乳房扫描。（可选）
+      tips: 从旁边的桌子上拿起探头，系统地扫描乳房组织。检查是否有肿块、囊肿或密度异常的区域。
+    - language: 4
+      desc: 進行乳房掃描。（可選）
+      tips: 從旁邊的桌子上拿起探頭，系統地掃描乳房組織。檢查是否有腫塊、囊腫或密度異常的區域。
+    - language: 5
+      desc: Проведите обследование молочных желез. (Необязательно)
+      tips: Возьмите датчик с бокового столика и систематически просканируйте ткань молочных желез. Ищите образования, кисты или участки с аномальной плотностью.
+  - id: tvalle.SPJob.TemperatureMeasurement
+    inGameDescription:
+    - language: 1
+      desc: Measure the patient's temperature.(Optional)
+      tips: Grab the thermometer from the side table. Insert it and wait for the reading.
+    - language: 2
+      desc: Mide la temperatura de la paciente. (Opcional)
+      tips: Toma el termómetro de la mesa auxiliar. Colócalo y espera a que aparezca la lectura.
+    - language: 3
+      desc: 测量患者的体温。（可选）
+      tips: 从旁边的桌子上拿起体温计。将其放置好并等待读数。
+    - language: 4
+      desc: 測量患者的體溫。（可選）
+      tips: 從旁邊的桌子上拿起體溫計。將其放置好並等待讀數。
+    - language: 5
+      desc: Измерьте температуру пациентки. (Необязательно)
+      tips: Возьмите термометр с бокового столика. Поместите его и дождитесь показаний.

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b31da785961af3e40b7666404150e07c, type: 3}
+  m_Name: FeetBoneMap
+  m_EditorClassIdentifier:
+  root:
+    name: CC_Base_ToeBase
+    index: -1
+  thumb:
+    name: CC_Base_Toe00
+    index: -1
+  index:
+    name: CC_Base_Toe10
+    index: -1
+  middle:
+    name: CC_Base_Toe20
+    index: -1
+  ring:
+    name: CC_Base_Toe30
+    index: -1
+  little:
+    name: CC_Base_Toe40
+    index: -1

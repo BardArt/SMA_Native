@@ -1,0 +1,32 @@
+namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers.Interacciones
+{
+	public enum InteraccionSegundariaName
+	{
+		None,
+		descanzarManoDerechaEnVientre,
+		usarTelefonoManoIzquierda,
+		taparSenosConManoIzquierda,
+		taparSenosConManoDerecha,
+		taparColaConManoIzquierda,
+		taparColaConManoDerecha,
+		taparVagConManoIzquierda,
+		taparVagConManoDerecha,
+		cruzarBrazos,
+		mirarAtrasAbajoIzquierda,
+		mirarAtrasAbajoDerecha,
+		pointAtDerecha,
+		InteractuarRopaDerecha,
+		InteractuarRopaIzquierda,
+		InteractuarRopaDerechaIzquierda,
+		massageStartHandR,
+		grabHandR,
+		apoyarHandR,
+		massageStartHandL,
+		grabHandL,
+		apoyarHandL,
+		lockBodyButHandL,
+		lockBodyButHandR,
+		massageMotionHandL,
+		massageMotionHandR
+	}
+}

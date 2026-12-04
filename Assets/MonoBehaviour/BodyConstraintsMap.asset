@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f9c12bbf29b57d4fbffc7f94ee35b61, type: 3}
+  m_Name: BodyConstraintsMap
+  m_EditorClassIdentifier:
+  thighFixer:
+    name: Tavo_UpLegFix
+    index: -1
+  thighFixerTarget:
+    name: CC_Base_Calf
+    index: -1
+  calfFixer:
+    name: Tavo_Knee_Fix
+    index: -1
+  calfFixerTarget:
+    name: CC_Base_CalfTwist02
+    index: -1
+  thighTwist01:
+    name: CC_Base_ThighTwist01
+    index: -1
+  thighTwist02:
+    name: CC_Base_ThighTwist02
+    index: -1
+  calfTwist01:
+    name: CC_Base_CalfTwist01
+    index: -1
+  calfTwist02:
+    name: CC_Base_CalfTwist02
+    index: -1
+  upperarmTwist01:
+    name: CC_Base_UpperarmTwist01
+    index: -1
+  upperarmTwist02:
+    name: CC_Base_UpperarmTwist02
+    index: -1
+  forearmTwist01:
+    name: CC_Base_ForearmTwist01
+    index: -1
+  forearmTwist02:
+    name: CC_Base_ForearmTwist02
+    index: -1
+  clavicleFixer:
+    name: DEF_Clavicle
+    index: 1
+  clavicleTarget:
+    name: CC_Base_Upperarm
+    index: -1
+  elbowFollow:
+    name: CC_Base_Elbow
+    index: -1
+  elbowFollowTarget:
+    name: CC_Base_Upperarm
+    index: -1
+  kneeFollow:
+    name: CC_Base_Knee
+    index: -1
+  kneeFollowTarget:
+    name: CC_Base_Thigh
+    index: -1
+  glutenFollow:
+    name: GluteControl
+    index: -1
+  glutenFollowTarget:
+    name: CC_Base_Thigh
+    index: -1
+  ribs:
+    name: CC_Base_Ribs
+    index: -1
+  ribsTarget:
+    name: PHYSICS_Pecho
+    index: -1
+  senoBaseBase:
+    name: PeChoBase
+    index: -1
+  senoBaseBaseTarget:
+    name: CC_Base_Ribs
+    index: -1

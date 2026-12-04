@@ -1,0 +1,206 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e826cb903573dd46852d0b425901c58, type: 3}
+  m_Name: FemaleMainSkinsConfigs  MapaSingleton
+  m_EditorClassIdentifier:
+  head:
+    clonarMateriales: 0
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name:
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  body:
+    clonarMateriales: 1
+    usarTessellation: 1
+    usarVertExmotion: 1
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores: 01000000020000000500000006000000
+    m_name: body
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  scalp:
+    clonarMateriales: 1
+    usarTessellation: 1
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe:
+    - body
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: cueroCabelludo
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  cejas:
+    clonarMateriales: 1
+    usarTessellation: 1
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe:
+    - body
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: cejas
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  ojos:
+    clonarMateriales: 1
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: ojos
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  lengua:
+    clonarMateriales: 1
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: lengua
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  dientes:
+    clonarMateriales: 1
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: dientes
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  pesones:
+    clonarMateriales: 0
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe: []
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name:
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 0
+      overridingLayer: 0
+  xRayPelvis:
+    clonarMateriales: 0
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe:
+    - body
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: xRayPelvis
+    ignorarTessellationEn: []
+    phongSmoothingMod: 0
+    layerConfig:
+      overrideLayer: 1
+      overridingLayer: 3
+  xRayBoca:
+    clonarMateriales: 0
+    usarTessellation: 0
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe:
+    - body
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: xRayBoca
+    ignorarTessellationEn: []
+    phongSmoothingMod: 0
+    layerConfig:
+      overrideLayer: 1
+      overridingLayer: 3
+  pubes:
+    clonarMateriales: 1
+    usarTessellation: 1
+    usarVertExmotion: 0
+    usarVertExmotionVB: 1
+    canBeBakedIntoACollider: 0
+    canTriangleSurfaceAttachment: 1
+    copiaShapesDe:
+    - body
+    copiaShapesDeMale: []
+    forceNoNormalRecalculation: 0
+    recalculadores:
+    m_name: pubes
+    ignorarTessellationEn: []
+    phongSmoothingMod: 1
+    layerConfig:
+      overrideLayer: 1
+      overridingLayer: 30

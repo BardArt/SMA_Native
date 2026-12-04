@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4a2692c83e81c4cb19c71d669deba5, type: 3}
+  m_Name: Sp.Lvl1
+  m_EditorClassIdentifier:
+  text:
+  - id: tvalle.SPJob.ApplyGelBelly
+    inGameDescription:
+    - language: 1
+      desc: Apply Gel to the patient's abdomen.(Optional)
+      tips: Grab the gel from the side table and apply it to the abdominal area. This reduces friction and discomfort during the scan.
+    - language: 2
+      desc: Aplica gel en el abdomen de la paciente. (Opcional)
+      tips: Toma el gel de la mesa auxiliar y aplícalo en la zona abdominal. Esto reduce la fricción y las molestias durante la exploración.
+    - language: 3
+      desc: 在患者腹部涂抹凝胶。（可选）
+      tips: 从旁边的桌子上拿起凝胶并涂抹在腹部区域。这可以减少检查过程中的摩擦和不适。
+    - language: 4
+      desc: 在患者腹部塗抹凝膠。（可選）
+      tips: 從旁邊的桌子上拿起凝膠並塗抹在腹部區域。這可以減少檢查過程中的摩擦和不適。
+    - language: 5
+      desc: Нанесите гель на живот пациентки. (Необязательно)
+      tips: Возьмите гель с бокового столика и нанесите его на область живота. Это уменьшит трение и дискомфорт во время обследования.
+  - id: tvalle.SPJob.ExamAbdominalRadiographic
+    inGameDescription:
+    - language: 1
+      desc: Perform an abdominal Scan with focus on the colon.(Optional)
+      tips: Grab the transducer and scan the patient's abdominal area. Focus on the colon and look for any abnormalities such as bowel wall thickening, inflammation, or signs of obstruction.
+    - language: 2
+      desc: Realiza una exploración abdominal enfocada en el colon. (Opcional)
+      tips: Toma el transductor y explora la zona abdominal de la paciente. Concéntrate en el colon y busca anomalías como engrosamiento de la pared intestinal, inflamación o signos de obstrucción.
+    - language: 3
+      desc: 进行腹部扫描，重点检查结肠。（可选）
+      tips: 拿起探头扫描患者的腹部区域。重点检查结肠，寻找肠壁增厚、炎症或梗阻迹象等异常情况。
+    - language: 4
+      desc: 進行腹部掃描，重點檢查結腸。（可選）
+      tips: 拿起探頭掃描患者的腹部區域。重點檢查結腸，尋找腸壁增厚、炎症或梗阻跡象等異常情況。
+    - language: 5
+      desc: Проведите сканирование живота с акцентом на толстую кишку. (Необязательно)
+      tips: Возьмите датчик и просканируйте область живота пациентки. Сосредоточьтесь на толстой кишке и ищите такие отклонения, как утолщение стенки кишечника, воспаление или признаки непроходимости.
+  - id: tvalle.SPJob.ExamClinicalBreast
+    inGameDescription:
+    - language: 1
+      desc: Palpate the patient's breasts.(Optional)
+      tips: Using your fingers, press and palpate the breast tissue in a systematic pattern. Feel for any lumps, masses, or fibrocystic changes.
+    - language: 2
+      desc: Palpa los senos de la paciente. (Opcional)
+      tips: Usa los dedos para presionar y palpar el tejido mamario siguiendo un patrón sistemático. Busca bultos, masas o cambios fibroquísticos.
+    - language: 3
+      desc: 触诊患者的乳房。（可选）
+      tips: 用手指按照系统的方式按压并触诊乳房组织。检查是否有肿块、包块或纤维囊性改变。
+    - language: 4
+      desc: 觸診患者的乳房。（可選）
+      tips: 用手指按照系統的方式按壓並觸診乳房組織。檢查是否有腫塊、包塊或纖維囊性變化。
+    - language: 5
+      desc: Проведите пальпацию груди пациентки. (Необязательно)
+      tips: Пальцами надавливайте и ощупывайте ткань молочных желез систематически. Проверьте наличие уплотнений, образований или фиброзно-кистозных изменений.

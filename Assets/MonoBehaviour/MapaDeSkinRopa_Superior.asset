@@ -1,0 +1,707 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_Superior
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Shirt
+    m_stringId: tvalle.clothing.shirt
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Shirt
+    nombreCorto: Shirt
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 69316b8069538b14483a3d9ce561dc72
+      m_SubObjectName: Shirt
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11272963
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 28
+      subPrendaIDString: tvalle.clothing.shirtchestexposed
+      shapeName: Shirt.ExposeChest
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Shirt.ExposeChest.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.1
+      modificadorDeLargoDePunta: 0.9
+      modificadorDeShapeDePezonV2: 0.66
+      distanciar: 0.666
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Camisole
+    m_stringId: tvalle.clothing.camisole
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisole
+    nombreCorto: Camisole
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 163c28d76259d5f4eb82fb4befccedb6
+      m_SubObjectName: Camisote
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11272195
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 9
+      subPrendaIDString: tvalle.clothing.camisolebreastexposed
+      shapeName: Camisote.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Camisote.ExposeBreast.Fix.a
+    - id: 10
+      subPrendaIDString: tvalle.clothing.camisolebreastexposed
+      shapeName: Camisote.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Camisote.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.025
+      modificadorDeLargoDePunta: 0.975
+      modificadorDeShapeDePezonV2: 0.66
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Camisole Strapless
+    m_stringId: tvalle.clothing.camisolestrapless
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisole Strapless
+    nombreCorto: Camisole
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 897f39b20e39b9044a5c94cae2fd1823
+      m_SubObjectName: CamisoteSinTiras
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11010051
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 8
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 9
+      subPrendaIDString: tvalle.clothing.camisolestraplessbreastexposed
+      shapeName: CamisoteSinTiras.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: CamisoteSinTiras.ExposeBreast.Fix.a
+    - id: 10
+      subPrendaIDString: tvalle.clothing.camisolestraplessbreastexposed
+      shapeName: CamisoteSinTiras.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: CamisoteSinTiras.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.2
+      modificadorDeLargoDePunta: 0.66
+      modificadorDeShapeDePezonV2: -1
+      distanciar: 0.5
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Short Henley LongSleeve
+    m_stringId: tvalle.clothing.shorthenleylongsleeve
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Short Henley LongSleeve
+    nombreCorto: Cropped Henley Shirt
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: b73aac6b64bf3d846bbdc9698e8c3bb2
+      m_SubObjectName: Henley Longsleeve.Corto
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11272963
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 6
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 24
+      subPrendaIDString: tvalle.clothing.shorthenleylongsleevebellyexposed
+      shapeName: Henley Longsleeve.Corto.ExposeBelly
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Henley Longsleeve.Corto.ExposeBelly.Fix.a
+    - id: 26
+      subPrendaIDString: tvalle.clothing.shorthenleylongsleevebellyexposed
+      shapeName: Henley Longsleeve.Corto.ExposeBelly
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Henley Longsleeve.Corto.ExposeBelly.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.05
+      modificadorDeLargoDePunta: 0.95
+      modificadorDeShapeDePezonV2: 0.66
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Henley LongSleeve
+    m_stringId: tvalle.clothing.henleylongsleeve
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Henley LongSleeve
+    nombreCorto: Henley Shirt
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 9d440986c509c9b4ba3fca05601c0b7b
+      m_SubObjectName: Henley Longsleeve.Largo
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11272963
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 6
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 24
+      subPrendaIDString: tvalle.clothing.henleylongsleevebellyexposed
+      shapeName: Henley Longsleeve.Largo.ExposeBelly
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Henley Longsleeve.Largo.ExposeBelly.Fix.a
+    - id: 26
+      subPrendaIDString: tvalle.clothing.henleylongsleevebellyexposed
+      shapeName: Henley Longsleeve.Largo.ExposeBelly
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Henley Longsleeve.Largo.ExposeBelly.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 0100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1.05
+      modificadorDeLargoDePunta: 0.95
+      modificadorDeShapeDePezonV2: 0.66
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1043e08cdc375146bdb853794c4c0fd, type: 3}
+  m_Name: ProbeVolumeData
+  m_EditorClassIdentifier:
+  m_Version: 5
+  cells:
+  - position: {x: -1, y: -1, z: -1}
+    index: 0
+    probeCount: 5632
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -1}
+    index: 2
+    probeCount: 55616
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 7
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -1}
+    index: 3
+    probeCount: 4992
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  cellCounts:
+  - bricksCount: 88
+    probesCount: 5632
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 869
+    probesCount: 55616
+    offsetsCount: 0
+    chunksCount: 7
+  - bricksCount: 78
+    probesCount: 4992
+    offsetsCount: 0
+    chunksCount: 1
+  totalCellCounts:
+    bricksCount: 1035
+    probesCount: 66240
+    offsetsCount: 0
+    chunksCount: 9
+  maxCellPosition: {x: 0, y: 0, z: -1}
+  minCellPosition: {x: -1, y: -1, z: -1}
+  globalBounds:
+    m_Center: {x: 0, y: 0, z: -8.1}
+    m_Extent: {x: 16.2, y: 16.2, z: 8.1}
+  bands: 2
+  chunkSizeInBricks: 128
+  m_AssetFullPath: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1Geometri/ProbeVolumeData.asset
+  cellSizeInBricks: 27
+  simplificationLevels: 3
+  minDistanceBetweenProbes: 0.2

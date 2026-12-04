@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: SomeOther
+  m_EditorClassIdentifier:
+  ID: someOther
+  nombre: Some Other Modeling Agency
+  blockeada: 0
+  risk: -2
+  descripcion: Sup! I'm just some other dude doing some modeling agency work, just like you. I'll take those bitches! Just send them to me.
+  incomeConfig:
+    m_incomeDebug: 5
+    incomePercentage: 0.05
+    rewardTier: 0
+    bonusMod: 2
+    antiBonusMod: 0.9
+  mensajes:
+    unLocked:
+      msg:
+    inicio:
+      positivo: I just checked on this bitch named {0},
+      negativo: I just checked on this bitch named {0},
+    cuerpoModeloNoAsistioEntrevista:
+      msg: No wait.. I didn't. That bitch didn't even show up.
+    cuerpoSinRequerimientos:
+      msg: Like I was telling you, I'll take anything...
+    final:
+      positivo: Thank you, brother, I'll be specting more bitches this way.
+      negativo: Thank you, brother, I'll be specting more bitches this way.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 1
+      TipoDePersonajeEsPlural: 0
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas:
+  requerimientos: []
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.difficulty.favorabilityRequirementTactile
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: I will always be amazed at how soft boobs are.
+    postMensajesDeBonus:
+      msg: I just gave her a boob massage. She wasn't impressed.
+  - rutaV2: interpretacionDeAss.difficulty.favorabilityRequirementTactile
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Asses are so gross. I don't know why I like touching them so much.
+    postMensajesDeBonus:
+      msg: You'll know what's up once they let you touch their asses.
+  - rutaV2: interpretacionDeMouth.difficulty.favorabilityRequirementCoital
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Why would anyone want to suck dick? dicks are gross.
+    postMensajesDeBonus:
+      msg: There is nothing better than a blow job to remove the fishy smell.
+  - rutaV2: interpretacionDeAnus.difficulty.favorabilityRequirementCoital
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Why do these bitches like it in the ass? Are they trying to get me hooked on something?
+    postMensajesDeBonus:
+      msg: 'Anus status: fucked (I mean hers!)'
+  - rutaV2: interpretacionDeVag.difficulty.favorabilityRequirementCoital
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Damn bro, I just fucked her. Please keep sending me sluts.
+    postMensajesDeBonus:
+      msg: Easy to get along with these whores.
+  - rutaV2: interpretacionDePersonalidad.traits.submissive
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: -1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: This bitche is crazy. She said "yes", then after doing what I asked her to do, she wanted to leave, saying that she actually didn't want to do what she just did. What the fuck?
+    postMensajesDeBonus:
+      msg: Submissive bitches let you do anything.
+  antiBonuses:
+  - rutaV2: interpretacionDePersonalidad.traits.rude
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 0
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Some bitches are really mean, aren't they?
+    postMensajesDeBonus:
+      msg: Damn, this bitch is an actual bitch.

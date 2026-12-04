@@ -1,0 +1,28 @@
+#pragma kernel CSComputeMatrices
+
+struct BoneWeight
+{
+    uint4 Indices;
+    float4 Weights;
+};
+
+uint transformsLength;
+RWStructuredBuffer<BoneWeight> weights;
+RWStructuredBuffer<float4x4> bones;
+RWStructuredBuffer<float4x4> transforms;
+
+[numthreads(1024, 1, 1)]
+void CSComputeMatrices(uint3 ThreadId : SV_DispatchThreadID)
+{
+    uint vertex = ThreadId.x;
+    if (vertex >= transformsLength)
+    {
+        return;
+    }
+
+    BoneWeight weight = weights[vertex];
+    transforms[vertex] = bones[weight.Indices.x] * weight.Weights.x
+                       + bones[weight.Indices.y] * weight.Weights.y
+                       + bones[weight.Indices.z] * weight.Weights.z
+                       + bones[weight.Indices.w] * weight.Weights.w;
+}

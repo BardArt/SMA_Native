@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: escort
+  m_EditorClassIdentifier:
+  ID: escort
+  nombre: HoneyGirls
+  blockeada: 1
+  risk: -2
+  descripcion: We know having satisfied clients is key to being one of the best agencies in the country. So we work hard and push ourselves every day. Our goal is to provide unforgettable moments of pleasure with the best models. Maintaining excellence is hard. SugarGirls strives to keep moving forward and offer more to customers. Managers, escorts, and other staff work together for client satisfaction.
+  incomeConfig:
+    m_incomeDebug: 300
+    incomePercentage: 3
+    rewardTier: 1
+    bonusMod: 1.75
+    antiBonusMod: 0.5714
+  mensajes:
+    unLocked:
+      msg: There are rumors going around that some of the girls arriving at your agency are willing to do what it takes to please complete strangers. If you were to send some of them our way, we might be able to begin working together.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: We couldn't wait to meet with her and offer her the position we were hoping to fill. She was invited to the interview; however, she did not show up.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: On behalf of "{0}" agency, we would like to express our gratitude and let you know that, moving forward, we hope to maintain our productive working relationship with you.
+      negativo: Despite the fact that things did not go as planned with this model, we continue to look ahead and hold out hope that things will improve very soon.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 8
+      direccion: 0
+      tag:
+      estimulante: 8
+      tipoDeRespuesta: 0
+      estimuladas: 20000000
+  requerimientos:
+  - rutaV2: interpretacionDeVag.difficulty.favorabilityRequirementCoital
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Our customers had no trouble having sexual encounters with her, so it's safe to say that they got their money's worth out of the service.
+      negativo: We had to fire her because she refused over and over again to have sexual relations with our customers, which was very upsetting and traumatic for them.
+  antiRequerimientos:
+  - rutaV2: interpretacionDePersonalidad.traits.rude
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      msg: She was rude to our customers, which resulted in a significant loss for our company and ultimately led to her termination.
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It would appear that models with larger busts are more successful in satisfying the needs of our clients. We kindly request that you keep sending us models who have large breasts.
+    postMensajesDeBonus:
+      msg: Our customers have a tremendous amount of passion and affection for her massive tits.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It would appear that models with larger, more voluptuous asses are more successful in meeting the requirements set forth by our customers. We would appreciate it very much if you could keep sending us models who have large derrieres.
+    postMensajesDeBonus:
+      msg: Her clients were overjoyed to have the opportunity to bang her massive derriere.
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Some of our customers report that it was the first time they had sex with a physically attractive woman. We beg you to continue sending us women who have such lean bodies.
+    postMensajesDeBonus:
+      msg: Our clients are thrilled to be able to have sex with a gym girl, and we are happy to accommodate their wishes.
+  - rutaV2: interpretacionDeVag.anchura
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Some of our clients have expressed an interest in starting a romantic relationship with some of our models, which has led to an increase in the number of times they visit them. It appears that the vaginas of all of these models are extremely tight. Who would have thought it was that simple?
+    postMensajesDeBonus:
+      msg: Every client she meets is happy because of her tight vagina, which greatly increases our revenue.
+  - rutaV2: interpretacionDeAnus.difficulty.favorabilityRequirementCoital
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our customers are willing to pay a premium to get it into the small hole. You should keep sending us girls who are willing to put their assholes on the line for us.
+    postMensajesDeBonus:
+      msg: Due to her willingness to allow customers to fuck her in the ass, we'll be able to charge a premium for her services.
+  - rutaV2: interpretacionDePersonalidad.traits.submissive
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: The submissive and supportive attitude that she has toward our customers has been well received.
+    postMensajesDeBonus:
+      msg: The submissive and supportive attitude that she has toward our customers has been well received.
+  - rutaV2: interpretacionDePersonalidad.traits.respectful
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: The way she treats our customers with respect and care has been very well received.
+    postMensajesDeBonus:
+      msg: The way she treats our customers with respect and care has been very well received.
+  - rutaV2: interpretacionDePersonalidad.traits.perverted
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our customers are pleased with her perverted and horny personality.
+    postMensajesDeBonus:
+      msg: Our customers are pleased with her perverted and horny personality.
+  antiBonuses:
+  - rutaV2: interpretacionDeMouth.difficulty.favorabilityRequirementCoital
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: She's not into sucking strangers' cocks, which could hurt our business. It would be ideal if you could provide us with some ladies who have no hesitation regarding blow jobs.
+    postMensajesDeBonus:
+      msg: She's not going to suck our clients' dicks, which is bad but tolerable.
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 0
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Clients tell us that they don't see the point in paying for sex with a fat woman because they can do it with their wives.
+    postMensajesDeBonus:
+      msg: Cos of her volume, she has a lower number of potential customers, making it difficult for her to generate income.

@@ -1,0 +1,783 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_Underwear_Inferior
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Boyshorts
+    m_stringId: tvalle.clothing.boyshorts
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Boyshorts
+    nombreCorto: Boyshorts
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 3094df3595ecab849847cb122d8d7890
+      m_SubObjectName: Boyshorts
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 32828
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 6
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 8
+      subPrendaIDString: tvalle.clothing.boyshortsvaginaandanusexposed
+      shapeName: Boyshorts.ExposeVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Boyshorts.ExposeVagAnus.Fix.a
+    - id: 3
+      subPrendaIDString: tvalle.clothing.boyshortsassexposed
+      shapeName: Boyshorts.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Boyshorts.ExposeAss.Fix.a
+    - id: 4
+      subPrendaIDString: tvalle.clothing.boyshortsassexposed
+      shapeName: Boyshorts.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Boyshorts.ExposeAss.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1.33
+    vagConfig:
+      estrechuraVertical: 0.2
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 0.2
+    anusConfig:
+      modificadorDeDesgaste: 0.2
+  - m_stringDisplayId: TValle.Clothing.Boyshorts-Thong
+    m_stringId: tvalle.clothing.boyshortsthong
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Boyshorts-Thong
+    nombreCorto: Boyshorts
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 2bc7234f7b8827849b88f21dc9e010df
+      m_SubObjectName: Boyshorts-Thong
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 32812
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 8
+      subPrendaIDString: tvalle.clothing.boyshortsthongvaginaandanusexposed
+      shapeName: Boyshorts-Thong.ExposeVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Boyshorts-Thong.ExposeVagAnus.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 0.95
+    vagConfig:
+      estrechuraVertical: 0.2
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 0.2
+    anusConfig:
+      modificadorDeDesgaste: 0.5
+  - m_stringDisplayId: TValle.Clothing.G-String
+    m_stringId: tvalle.clothing.gstring
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: G-String
+    nombreCorto: G-String
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: c4b76586c0b686e42b4b7c814c39de14
+      m_SubObjectName: G-String
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 32812
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 8
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 6
+      subPrendaIDString: tvalle.clothing.gstringassvaginaandanusexposed
+      shapeName: G-String.ExposeAssVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: G-String.ExposeAssVagAnus.Fix.a
+    - id: 8
+      subPrendaIDString: tvalle.clothing.gstringvaginaandanusexposed
+      shapeName: G-String.ExposeVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: G-String.ExposeVagAnus.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0.1
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 0.33
+    anusConfig:
+      modificadorDeDesgaste: 0.9
+  - m_stringDisplayId: TValle.Clothing.Thong
+    m_stringId: tvalle.clothing.thong
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Thong
+    nombreCorto: Thong
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 0cac147e16254fe45a25ffafe882ca49
+      m_SubObjectName: Thong
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 32812
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 6
+      subPrendaIDString: tvalle.clothing.thongassvaginaandanusexposed
+      shapeName: Thong.ExposeAssVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Thong.ExposeAssVagAnus.Fix.a
+    - id: 8
+      subPrendaIDString: tvalle.clothing.thongvaginaandanusexposed
+      shapeName: Thong.ExposeVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Thong.ExposeVagAnus.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0.15
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 0.25
+    anusConfig:
+      modificadorDeDesgaste: 0.8
+  - m_stringDisplayId: TValle.Clothing.Underwear Classic
+    m_stringId: tvalle.clothing.underwearclassic
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Underwear Classic
+    nombreCorto: Underwear
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: f8a43c1f2fc07fb40ad596af23a2571d
+      m_SubObjectName: Underwear Classic
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 1
+    posicion: 2
+    cubreFlag: 32828
+    paraSexo: 2
+    tipoDePrenda: 1
+    itemQuality: 6
+    semenDistanceCastAdd: 0
+    interacciones:
+    - id: 3
+      subPrendaIDString: tvalle.clothing.underwearclassicassexposed
+      shapeName: Underwear Classic.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Underwear Classic.ExposeAss.Fix.a
+    - id: 4
+      subPrendaIDString: tvalle.clothing.underwearclassicassexposed
+      shapeName: Underwear Classic.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Underwear Classic.ExposeAss.Fix.a
+    - id: 8
+      subPrendaIDString: tvalle.clothing.underwearclassicvaginaandassexposed
+      shapeName: Underwear Classic.ExposeVagAnus
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Underwear Classic.ExposeVagAnus.Fix.a
+    probabilidadConfig:
+      chance: 100
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 05000000060000000300000004000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1.66
+    vagConfig:
+      estrechuraVertical: 0.2
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 0.1
+    anusConfig:
+      modificadorDeDesgaste: 0.1

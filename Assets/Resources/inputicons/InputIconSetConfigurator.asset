@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0bb95c72cba551498c6ed795f17e97a, type: 3}
+  m_Name: InputIconSetConfigurator
+  m_EditorClassIdentifier:
+  isActualManager: 1
+  keyboardIconSet: {fileID: 11400000, guid: 8c8818529cf6c03459a55fb2be220a22, type: 2}
+  ps3IconSet: {fileID: 11400000, guid: 091488c8b7ac7664c8363ab8065c8e31, type: 2}
+  ps4IconSet: {fileID: 11400000, guid: 5d40cb5e09ba491448cd21b42bb46017, type: 2}
+  ps5IconSet: {fileID: 11400000, guid: 206f3e8fa4ea15c49bd77821e6b0fa01, type: 2}
+  switchIconSet: {fileID: 11400000, guid: b2d15bf02fa5c7340af95f6c6fbb44bb, type: 2}
+  xBoxIconSet: {fileID: 11400000, guid: 69be98121eb97b340bc7262d714b2cb0, type: 2}
+  mobileIconSet: {fileID: 11400000, guid: dcee158a0a7b69947b181043e8951f51, type: 2}
+  overwriteIconSet: {fileID: 0}
+  fallbackGamepadIconSet: {fileID: 11400000, guid: 69be98121eb97b340bc7262d714b2cb0, type: 2}
+  disconnectedDeviceSettings:
+    disconnectedDisplayName: Disconnected
+    disconnectedDisplayColor: {r: 0, g: 0, b: 0, a: 1}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: hdrpshaders
+  m_EditorClassIdentifier: 
+  m_GroupName: hdrpshaders
+  m_Data:
+    m_SerializedData: []
+  m_GUID: fa1acaac1187c5d41840afd9bbadd914
+  m_SerializeEntries:
+  - m_GUID: 6e4ae4064600d784cac1e41a9e6f2e59
+    m_Address: Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/Lit.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 756bac9090102564582875f4c7e30202
+    m_Address: Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/LitTessellation.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5b39373b85a4c748b3f1e6108806820
+    m_Address: Packages/tvalle.sma.escenas/Texturas/Ground Emission.hdr
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65487d3ee19a56643b190b2b6982db5d
+    m_Address: Packages/tvalle.sma.escenas/Texturas/StarSky.tif
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 2aaeb092d358e2146ad0dc152b1bb9f5, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6052cbcac56e27148a33215b7d67b596, type: 2}
+    - {fileID: 11400000, guid: d3dad63a4ecaf16468e16d0ba92f4427, type: 2}

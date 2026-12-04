@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Superior_Blanco_Cotton
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Camisa Cotton Blanco
+    m_stringId: tvalle.clothing.camisacottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisa Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 3c08a5d2ac567ea42ae1d959c4fdf276
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.shirt
+    paraPrendasID:
+    - tvalle.clothing.shirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Camisole Cotton Blanco
+    m_stringId: tvalle.clothing.camisolecottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisole Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: a5bd0b4d6f8c1a64f92f39402c4f0f91
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.camisole
+    paraPrendasID:
+    - tvalle.clothing.camisole
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Camisole Sin Tiras Cotton Blanco
+    m_stringId: tvalle.clothing.camisolesintirascottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Camisole Sin Tiras Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: a5bd0b4d6f8c1a64f92f39402c4f0f91
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.camisolestrapless
+    paraPrendasID:
+    - tvalle.clothing.camisolestrapless
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Short Henley Longsleeve Cotton Blanco
+    m_stringId: tvalle.clothing.shorthenleylongsleevecottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Short Henley Longsleeve Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 8a339118bcb90654baeec7d0b14e2461
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.shorthenleylongsleeve
+    paraPrendasID:
+    - tvalle.clothing.shorthenleylongsleeve
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Henley Longsleeve Cotton Blanco
+    m_stringId: tvalle.clothing.henleylongsleevecottonblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Henley Longsleeve Cotton Blanco
+    nombreCorto: White Cotton
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 8a339118bcb90654baeec7d0b14e2461
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.henleylongsleeve
+    paraPrendasID:
+    - tvalle.clothing.henleylongsleeve
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 7
+    chanceMaterial: 100

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Underwear_Inferior_CustomTransparenteBlanco0
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Thong Custom Blanco Transparencia0
+    m_stringId: tvalle.clothing.thongcustomblancotransparencia0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Thong Custom Blanco Transparencia0
+    nombreCorto: White Custom Transparent
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 98dcdabcebcd80747aea42e038d61136
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.thong
+    paraPrendasID:
+    - tvalle.clothing.thong
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 1
+    itemQuality: 10
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Underwear Classic Custom Blanco Transparencia0
+    m_stringId: tvalle.clothing.underwearclassiccustomblancotransparencia0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Underwear Classic Custom Blanco Transparencia0
+    nombreCorto: White Custom Transparent
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 98dcdabcebcd80747aea42e038d61136
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.underwearclassic
+    paraPrendasID:
+    - tvalle.clothing.underwearclassic
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 1
+    itemQuality: 10
+    chanceMaterial: 100

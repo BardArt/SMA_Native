@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72f7d4c0f212c664180b470aae0c20dc, type: 3}
+  m_Name: IdentificablePersonalidadFemeninos_DEFECTO
+  m_EditorClassIdentifier:
+  m_Conjuntos:
+  - rid: 4345524081700634702
+  - rid: 4345524081700634703
+  - rid: 4345524081700634704
+  - rid: 4345524081700634705
+  - rid: 4345524081700634706
+  - rid: 4345524081700634707
+  base: {fileID: 11400000, guid: 186105c95617adc4580a03d039debff4, type: 2}
+  m_fitnes: 0
+  m_nivel: 0
+  m_ID: default
+  references:
+    version: 2
+    RefIds:
+    - rid: 4345524081700634702
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: angerManagement
+        m_fitnes: 0
+    - rid: 4345524081700634703
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: painTolerance
+        m_fitnes: 0
+    - rid: 4345524081700634704
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: slutness
+        m_fitnes: 0
+    - rid: 4345524081700634705
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: exhibitionism
+        m_fitnes: 0
+    - rid: 4345524081700634706
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: servicing
+        m_fitnes: 0
+    - rid: 4345524081700634707
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: summarizing
+        m_fitnes: 0

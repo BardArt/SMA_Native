@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: darked
+  m_EditorClassIdentifier:
+  ID: darked
+  nombre: Darked.com
+  blockeada: 1
+  risk: -2
+  descripcion: Our management staff makes it very simple for models to immediately get on their first porn shoot and accomplish any goals they have set for themselves. They will be assisted by a talent management business that has <B>enormous</B> industry knowledge. We require porn actresses who have Caucasian physical traits.
+  incomeConfig:
+    m_incomeDebug: 250
+    incomePercentage: 2.5
+    rewardTier: 1
+    bonusMod: 1.5
+    antiBonusMod: 0.666
+  mensajes:
+    unLocked:
+      msg: Some models are rumored to be joining your agency who might be interested in filming explicit pornographic content. We'd appreciate it if you sent us some of the Caucasian models that can withstand a big, fat examination.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: It's a shame that she didn't show up for our booked appointment because I was really looking forward to examining her.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: I'm writing to thank you on behalf of "{0}" and to say that I hope we can keep working together in the near future.
+      negativo: It's really bad that things didn't work out with this model, but there will be many more opportunities in the future. There is always some fresh model out there that is just waiting to be found.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 3
+      TipoDePersonajeEsPlural: 0
+      tipoDeEstimulo: 8
+      direccion: 0
+      tag:
+      estimulante: 8
+      tipoDeRespuesta: 0
+      estimuladas: 20000000
+  requerimientos:
+  - rutaV2: interpretacionDeRaza.nordic
+    valorPrimario: 0
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 1
+    valorTerciario: 2
+    mensajesDeRequerimiento:
+      positivo: Great! Because she is of Caucasian descent, our bull will be extremely happy to get the opportunity to breed with her.
+      negativo: Due to her lack of whiteness, our bull was unable to get things hard enough to shoot. So we fired her.
+  - rutaV2: interpretacionDeVag.profundidad
+    valorPrimario: 2
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: She wouldn't complain if we shot till we were satisfied with the results, and we could go all the way.
+      negativo: As soon as she started complaining and whining about how uncomfortable it was to work with our bull since he was so big, we had to halt shooting and fire her.
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It shows that larger busted actresses are more successful in attracting audiences. Please continue to bring us actresses that are comparable to this one.
+    postMensajesDeBonus:
+      msg: Our viewers have a lot of admiration for her enormous tits.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Women with huge asses commonly appear in our films. That you continue to send us actresses with these characteristics is a plus.
+    postMensajesDeBonus:
+      msg: Fans were pleased to see that she had a big ass to show off.
+  - rutaV2: interpretacionDeBodySuperficial.altura
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our bull appeared to be of gigantic size! With her, it appeared that her short stature was the reason.
+    postMensajesDeBonus:
+      msg: Thanks to her small stature, the magnitude of our bull's size was highlighted even more dramatically.
+  - rutaV2: interpretacionDePersonalidad.traits.perverted
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our viewers are pleased with her perverted and horny personality.
+    postMensajesDeBonus:
+      msg: Our viewers are pleased with her perverted and horny personality.
+  antiBonuses:
+  - rutaV2: interpretacionDeVag.anchura
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: I'm not sure if I should marry her or employ her for our next shoot because she's so tight that the bull won't be able to hold back.
+    postMensajesDeBonus:
+      msg: She made the bull come way too early. We had to wait till our bull had regained some of its strength before we could resume shooting.

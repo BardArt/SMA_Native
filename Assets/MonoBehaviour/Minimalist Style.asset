@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60f9163410a15a94f91451938b8328cb, type: 3}
+  m_Name: Minimalist Style
+  m_EditorClassIdentifier:
+  minButtonCount: 2
+  maxButtonCount: 15
+  RadialMenuStyles:
+  - buttonCount: 2
+    normalSprite: {fileID: 21300000, guid: 537854ed98a1c7444ae6d0a8b551c45f, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 55ce2b2ef803aa440a3abf7886d266bb, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 537854ed98a1c7444ae6d0a8b551c45f, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 55ce2b2ef803aa440a3abf7886d266bb, type: 2}
+    disabledSprite: {fileID: 21300000, guid: db5ffc8eb2bb9f8408c456ab22308916, type: 2}
+  - buttonCount: 3
+    normalSprite: {fileID: 21300000, guid: d9c84b6872b4e13428f4f6db9f1c7fd1, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 748064005f54bc9438b72f09981070c0, type: 2}
+    pressedSprite: {fileID: 21300000, guid: d9c84b6872b4e13428f4f6db9f1c7fd1, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 748064005f54bc9438b72f09981070c0, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 42aa4b6b04370064aa853f9e1f1bdcc0, type: 2}
+  - buttonCount: 4
+    normalSprite: {fileID: 21300000, guid: 75b73a1688cb27746adc3a25a2f27f87, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 2224ab2e3829f204f9e0e3b2ab8fc94b, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 75b73a1688cb27746adc3a25a2f27f87, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 2224ab2e3829f204f9e0e3b2ab8fc94b, type: 2}
+    disabledSprite: {fileID: 21300000, guid: a3b30441561a20a4b8d1491bd9d363e2, type: 2}
+  - buttonCount: 5
+    normalSprite: {fileID: 21300000, guid: f8684f5c669debc41afe3b75ec79f1ec, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 0d1791ebdbceeb246bdd5194cd0a6fc5, type: 2}
+    pressedSprite: {fileID: 21300000, guid: f8684f5c669debc41afe3b75ec79f1ec, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 0d1791ebdbceeb246bdd5194cd0a6fc5, type: 2}
+    disabledSprite: {fileID: 21300000, guid: e66c1dfa0b7d9b74cad40b7392947664, type: 2}
+  - buttonCount: 6
+    normalSprite: {fileID: 21300000, guid: 89046a714cfbb3148b5ea5f5e1b480e5, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: a65cffc8a2a68924791a92cd2b945352, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 89046a714cfbb3148b5ea5f5e1b480e5, type: 2}
+    selectedSprite: {fileID: 21300000, guid: a65cffc8a2a68924791a92cd2b945352, type: 2}
+    disabledSprite: {fileID: 21300000, guid: d0dc2e1e3e0cb204e82038c176606fd6, type: 2}
+  - buttonCount: 7
+    normalSprite: {fileID: 21300000, guid: 21cf937a82bc2004584dfb2cd9a518ad, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 22e8a6dbb6c11404e972548fe5d4f720, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 21cf937a82bc2004584dfb2cd9a518ad, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 22e8a6dbb6c11404e972548fe5d4f720, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 306220a8d49d57f45bbc9118c068865d, type: 2}
+  - buttonCount: 8
+    normalSprite: {fileID: 21300000, guid: d09361e6bef550f4681f8e18a1a71341, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: e5bb7da0c908c1d46b2d584bc64e0445, type: 2}
+    pressedSprite: {fileID: 21300000, guid: d09361e6bef550f4681f8e18a1a71341, type: 2}
+    selectedSprite: {fileID: 21300000, guid: e5bb7da0c908c1d46b2d584bc64e0445, type: 2}
+    disabledSprite: {fileID: 21300000, guid: d60e4e67b7139494c9e07cd2612bb08f, type: 2}
+  - buttonCount: 9
+    normalSprite: {fileID: 21300000, guid: d1db8f359df5ec147b009049295fb91f, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: e1b445c987b88b04ead6606fbd1c107b, type: 2}
+    pressedSprite: {fileID: 21300000, guid: d1db8f359df5ec147b009049295fb91f, type: 2}
+    selectedSprite: {fileID: 21300000, guid: e1b445c987b88b04ead6606fbd1c107b, type: 2}
+    disabledSprite: {fileID: 21300000, guid: fbf43d23c2499c64a91d2fe034a7608e, type: 2}
+  - buttonCount: 10
+    normalSprite: {fileID: 21300000, guid: 1887d77117f47e848b172954522b84cf, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 6d5d754f023cd114eb0f48253f189919, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 1887d77117f47e848b172954522b84cf, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 6d5d754f023cd114eb0f48253f189919, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 9d0718670d971f949944c34d1d2e06eb, type: 2}
+  - buttonCount: 11
+    normalSprite: {fileID: 21300000, guid: e8a5aa6bad5a56a4a853e4eff38640c2, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: a97e8509857e25a46af9a8f3170e4094, type: 2}
+    pressedSprite: {fileID: 21300000, guid: e8a5aa6bad5a56a4a853e4eff38640c2, type: 2}
+    selectedSprite: {fileID: 21300000, guid: a97e8509857e25a46af9a8f3170e4094, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 971ed6477e9d0704cbed49001b5a96b3, type: 2}
+  - buttonCount: 12
+    normalSprite: {fileID: 21300000, guid: e7b24c29baaaa1747a01cbec24c147bb, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: d3780f1c1cf954b4e8c38347307e6463, type: 2}
+    pressedSprite: {fileID: 21300000, guid: e7b24c29baaaa1747a01cbec24c147bb, type: 2}
+    selectedSprite: {fileID: 21300000, guid: d3780f1c1cf954b4e8c38347307e6463, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 59e810288040aca41bed480361008c26, type: 2}
+  - buttonCount: 13
+    normalSprite: {fileID: 21300000, guid: 37e3e635f99b7dd4e83ce05f9ad218a3, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 1a2b4559e3fc57c48aefba8ee2c00321, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 37e3e635f99b7dd4e83ce05f9ad218a3, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 1a2b4559e3fc57c48aefba8ee2c00321, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 7e37bcf28a87ab441a2793ec7f28e9df, type: 2}
+  - buttonCount: 14
+    normalSprite: {fileID: 21300000, guid: 7ab68a09a47fee74c817529c44fbd005, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: f7c4feb0e7704354293b7c7261c365da, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 7ab68a09a47fee74c817529c44fbd005, type: 2}
+    selectedSprite: {fileID: 21300000, guid: f7c4feb0e7704354293b7c7261c365da, type: 2}
+    disabledSprite: {fileID: 21300000, guid: b78c0bde05af07d419b25e241e95dd8e, type: 2}
+  - buttonCount: 15
+    normalSprite: {fileID: 21300000, guid: 2a05d937ffb80344c97dc9c27a43b4c2, type: 2}
+    highlightedSprite: {fileID: 21300000, guid: 06604915b66ebf144a19294853a4e260, type: 2}
+    pressedSprite: {fileID: 21300000, guid: 2a05d937ffb80344c97dc9c27a43b4c2, type: 2}
+    selectedSprite: {fileID: 21300000, guid: 06604915b66ebf144a19294853a4e260, type: 2}
+    disabledSprite: {fileID: 21300000, guid: 22646112293175a4690561f9abe3c51a, type: 2}

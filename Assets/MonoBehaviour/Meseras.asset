@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: Meseras
+  m_EditorClassIdentifier:
+  ID: meseras
+  nombre: Waiter & Waitress Recruitment
+  blockeada: 0
+  risk: -2
+  descripcion: "We seek individuals who can carry food and drinks from point A to point B. Is that hard?\nThey must also be polite and not obnoxious."
+  incomeConfig:
+    m_incomeDebug: 30.000002
+    incomePercentage: 0.3
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg:
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg:
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo:
+      negativo:
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas:
+  requerimientos:
+  - rutaV2: interpretacionDePersonalidad.traits.respectful
+    valorPrimario: 0
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 1
+    valorTerciario: 2
+    mensajesDeRequerimiento:
+      positivo: She is quite polite, which is exactly what we're searching for, and she also didn't drop any of the dishes.
+      negativo: Clients will be dissatisfied if we don't hire someone who treats them with respect.
+  antiRequerimientos:
+  - rutaV2: interpretacionDePersonalidad.traits.rude
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      msg: Some of the diners depart before their food or drinks are served because of her rude behavior.
+  bonuses:
+  - rutaV2: interpretacionDePersonalidad.traits.exhibitionist
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: In order to enhance sales, our clients have requested that we hire more servers with the same level of cleavage as the current personnel. ( ͡° ͜ʖ ͡°)
+    postMensajesDeBonus:
+      msg: Because she dresses in short skirts and isn't hesitant to show a little skin, she makes our clients' businesses more productive.
+  antiBonuses: []

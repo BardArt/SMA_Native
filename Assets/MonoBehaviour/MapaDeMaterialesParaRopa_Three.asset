@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMaterialesParaRopa_Three
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Slacks_Tra Style Classic
+    m_stringId: tvalle.clothingmalematerials.slacks_trastyleclassic
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Slacks_Tra Style Classic
+    nombreCorto: Classic
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 9942bf0e5a99b7e44bd0db1dd1ce4ac8
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.slacks
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Business Suit_Tra Style Classic
+    m_stringId: tvalle.clothingmalematerials.businesssuit_trastyleclassic
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Business Suit_Tra Style Classic
+    nombreCorto: Classic
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 58a97925aab7cdc4d83ee9a863444538
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.businesssuit
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Leather shoes_Tra White
+    m_stringId: tvalle.clothingmalematerials.leathershoes_trawhite
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Leather shoes_Tra White
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: c608cd6b91d86d446ae4825f141ebbbc
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.leathershoes
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Open_collar_long_sleeves_shirt_Tra White
+    m_stringId: tvalle.clothingmalematerials.open_collar_long_sleeves_shirt_trawhite
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Open_collar_long_sleeves_shirt_Tra White
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: f40c7469a95b42f449d5a6f919b4130f
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.opencollarlongsleevesshirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 5
+    chanceMaterial: 100

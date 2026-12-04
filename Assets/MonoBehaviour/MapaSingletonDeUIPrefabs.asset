@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43e8dd2ddb2b0cc4b86d3bafc11c7e35, type: 3}
+  m_Name: MapaSingletonDeUIPrefabs
+  m_EditorClassIdentifier:
+  separador: {fileID: 1709254077376921, guid: 0ac5b9abde30b0e418d17a3ed5b449b7, type: 2}
+  espacio: {fileID: 1709254077376921, guid: cdf64f550b22eda4f936eb52db5f42d6, type: 2}
+  botonDePanel: {fileID: 114243736805655561, guid: 98e6f6cc4e02881458dd8c0b33f82fd6, type: 2}
+  botonDePanelConfirmable: {fileID: 114243736805655561, guid: 8c6439bb5e59828458d4f2442f182c27, type: 2}
+  titulo: {fileID: 114703437598541787, guid: 28fb879e5b9021648bce877e6c0bdf1e, type: 2}
+  label: {fileID: 114884547391421755, guid: 7da92bb4b871b114fa4cbbf6c475009c, type: 2}
+  labelPar: {fileID: 114044625135789424, guid: 7dac2f432e06b094289b3059606bf10b, type: 2}
+  labelConrtoLAbelLargoPar: {fileID: 114709867586078768, guid: 7069910397b31684dae28d482777e5cb, type: 2}
+  infoLabel: {fileID: 114589667821646929, guid: 8ed21f55f1841fe4193389ea23a07994, type: 2}
+  levelLabelLargo: {fileID: 114587765826080250, guid: d842ed8a71e39144fac91361f159537a, type: 2}
+  levelInfo: {fileID: 114372920208702427, guid: cb3288d54800e354d88fc0da8dc93890, type: 2}
+  reputacionInfo: {fileID: 114002669891404536, guid: ebeae4e0663d18c4087d734c38ef592a, type: 2}
+  Imagen: {fileID: 114099118695303065, guid: c898031cf5f16aa4593e7cc2076dbc05, type: 2}
+  deslizable: {fileID: 114985305603660343, guid: a78a935daa60787449e8a66e39b85574, type: 2}
+  deslizableConToolTip: {fileID: 114025901758691103, guid: e6e55e41fc4ee0544a18df6634651e1e, type: 2}
+  deslizableHelpBoton: {fileID: 114977153420339851, guid: 67ffdfcff02f4e540afcb002b4f50840, type: 2}
+  deslizableLabelCorto: {fileID: 114372920208702427, guid: 862c6210e6cd7584eae832a8d92aecf8, type: 2}
+  inputToolTip: {fileID: 114589667821646929, guid: 9fbd36cc1f77c1944ab06b3e7302c340, type: 2}
+  desplegable: {fileID: 114002669891404536, guid: a603ad5156ac7e3439e11b69ce556b7b, type: 2}
+  desplegableHelpBoton: {fileID: 114470112387431263, guid: c34ccf508ab1f8d41b69f3003c293fe6, type: 2}
+  desplegableConToolTip: {fileID: 114002669891404536, guid: 0661cd52b1538c34ebe1924c527c9cc1, type: 2}
+  desplegableCompacto: {fileID: 114256069497284392, guid: d539c7843f439bf4b8095aeba8a126f2, type: 2}
+  desplegableLabelCorto: {fileID: 114161607090078389, guid: c58657d09c2ba164fad14dda11157a4c, type: 2}
+  clickableLabelDescriptable: {fileID: 114587765826080250, guid: d1f4645002a76464a9be7a32a3ef9873, type: 2}
+  clickableLabel: {fileID: 114099118695303065, guid: 571fdba8fea85df4280802b420e6e03c, type: 2}
+  clickableLabelConValor: {fileID: 114099118695303065, guid: fecbde1c984e81344b737348c96b3d36, type: 2}
+  clickableFavoritableLabel: {fileID: 114709867586078768, guid: f1b4605c287f1fb488c7ac432db45791, type: 2}
+  clickableLabelDescriptableCompacto: {fileID: 114709867586078768, guid: 0a652b04c8a855945b96495ec78a5c5d, type: 2}
+  toggle: {fileID: 114589667821646929, guid: 158bc00dcb11f79419e37821b4599623, type: 2}
+  colorToggle: {fileID: 114589667821646929, guid: 01f99f95f373635489a5cd91abf73203, type: 2}
+  analogueCalibration: {fileID: 114672306508523268, guid: 73cc514070db39d4a984329347827dda, type: 2}
+  pareonPanelButton: {fileID: 114884547391421755, guid: a269af02c932b5c408e00724bfea7f16, type: 2}
+  discordPanelButton: {fileID: 114884547391421755, guid: 0c65ed2ba16dc3f4cadd2b9038a6bb56, type: 2}
+  labelYDesciption: {fileID: 114587765826080250, guid: 0553f902e42a5db47bcc7e253da5d2b2, type: 2}
+  hairTroubleshooting: {fileID: 114470112387431263, guid: 1424b95939ae2a242b0455d3e8c4d777, type: 2}
+  selectablePortrait: {fileID: 114044625135789424, guid: 57482209cf0170b4abecfeed847482cb, type: 2}
+  selectablePosePortrait: {fileID: 114044625135789424, guid: c45643a460f19b647b774705d4e2126b, type: 2}
+  selectableOfficePortrait: {fileID: 114044625135789424, guid: 954c2ffcd437c3248937649fc15b3eb1, type: 2}
+  selectableGesturePortrait: {fileID: 114044625135789424, guid: 5985f1b584873e74d9510816e1395c67, type: 2}
+  selectableMakeoverPortrait: {fileID: 114589667821646929, guid: f3a04de2c7b73304b85558fe9dc9cc08, type: 2}
+  selectableOutfitPortrait: {fileID: 114044625135789424, guid: 647aba55d88560241a0879080c8dd980, type: 2}
+  selectableProfilePortrait: {fileID: 114044625135789424, guid: 8337288ae0d6f1241a0645eb5925dc75, type: 2}
+  selectableWorkingModelPortrait: {fileID: 114044625135789424, guid: dedd225e4c5e3c544b3704ad28467af6, type: 2}
+  selectableFavoritableGenericPortrait: {fileID: 114589667821646929, guid: 268360e92ede37e46b88e78db32f0b82, type: 2}
+  selectableJobPortrait: {fileID: 114044625135789424, guid: 9b38fa7d8d37dfd4ca88ed92bab47c24, type: 2}
+  profileIndependiente: {fileID: 114946936116752871, guid: ebed5977db404d444b02843f3f3fd78c, type: 2}
+  gameplayObjective: {fileID: 114977153420339851, guid: 640a7352ad326ae48aa96e7d4d8f1b89, type: 2}
+  inIcMultiple: {fileID: 114161607090078389, guid: 551ae6af73ce14c4fbb8c7b159bf7223, type: 2}
+  inIcSingle: {fileID: 114977153420339851, guid: 0fadac56f0a893d4bbacfc1416ffeb56, type: 2}
+  inIcCombo1: {fileID: 114002669891404536, guid: 6e9871c681ec2f645956fd2327a87916, type: 2}
+  controlBoton: {fileID: 114243736805655561, guid: 0e23e22e91bad044eb67253aaf33b486, type: 2}
+  controlBotonIconToolTip: {fileID: 114061268324235159, guid: 893fe32b94a3e404986e80f6dd09ab00, type: 2}
+  scrollablePanel: {fileID: 114025901758691103, guid: f6b0688eb2079cd44bbb805005d4a6bf, type: 2}
+  scrollablePanelDeItemsConBuscador: {fileID: 114632457200066912, guid: 51e67246f9ae67d40bcbdea544b2d21f, type: 2}
+  scrollablePanelDePortraitsConBuscador: {fileID: 114632457200066912, guid: 3b55c74a1f7a8ed4595ef9bf21d84530, type: 2}
+  nestedContainer: {fileID: 114985305603660343, guid: 9a792e5f558a2bd43a3e9fb7713f8d7d, type: 2}
+  nestedContainerConTitulo: {fileID: 114977153420339851, guid: 43c5527d4ee68f3469b91e795a1b8f69, type: 2}
+  panel1by1: {fileID: 114372920208702427, guid: d6597d94832b80d478ee9f17ea3572f8, type: 2}
+  panel1by3: {fileID: 114589667821646929, guid: f601b52d4656e1f4781a1c05d09c5321, type: 2}
+  panel1by3Detalles: {fileID: 114589667821646929, guid: 3f8ee39886e52914ba870d4bf718a0d4, type: 2}
+  scrollablePortraitPanel: {fileID: 114336590748365959, guid: 771783b4350830049b48f96b4289a6bb, type: 2}
+  scrollablePosePortraitPanel: {fileID: 114336590748365959, guid: 5e97351c683ca2d47b357b33548afb30, type: 2}
+  scrollableGesturePortraitPanel: {fileID: 114336590748365959, guid: 435b701fc7ed617428789352815ffce4, type: 2}
+  scrollableMakeoverPortraitPanel: {fileID: 114336590748365959, guid: 8003b401789a6ba4986b93858f90aab6, type: 2}
+  scrollableOutfitPortraitPanel: {fileID: 114336590748365959, guid: a708e72886ba6484d95e02be8cb86a2c, type: 2}
+  scrollableProfilePortraitPanel: {fileID: 114336590748365959, guid: c21fd5f4362dcd341ad842b6ad756fb7, type: 2}
+  scrollableWorkingModelsPortraitsPanel: {fileID: 114336590748365959, guid: a6408f619202e5941a29c8082b54d3e7, type: 2}
+  scrollableJobPortraitPanel: {fileID: 114336590748365959, guid: 30ea6462d5d766c40a10eb0b88666a16, type: 2}
+  scrollableOfficePortraitPanel: {fileID: 114336590748365959, guid: 49b983ce87fa8584eb7bc7fdc20ee983, type: 2}
+  objectivesPanel: {fileID: 114025901758691103, guid: 752291d629a78d8428fc379568c44569, type: 2}
+  colorContainer: {fileID: 114985305603660343, guid: 6cdb004b9a01b7b4ab4a07596f5482d2, type: 2}
+  autoRatingProfilesEditor: {fileID: 114632746491512912, guid: fd0639922793afb449dd86ae5690384c, type: 2}
+  autoRatingProfilesDeGruposPanel: {fileID: 114998495239010246, guid: 7444da4b8b686aa478a136adc038bcc7, type: 2}
+  thanksPanel: {fileID: 114977153420339851, guid: 6a4919fb3a3e9f34189a031ea94e5a14, type: 2}
+  panelBackgroundsSelection: {fileID: 21300000, guid: 2582d3864ef76c74ca1b3c8b87eb6984, type: 2}
+  panelBackgroundsWindow: {fileID: 21300000, guid: 11f66199fddc2284591d161f5473c2c8, type: 2}

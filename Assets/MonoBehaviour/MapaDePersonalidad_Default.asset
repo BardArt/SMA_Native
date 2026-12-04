@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f3cfd80c2389e94e9b87aac70055426, type: 3}
+  m_Name: MapaDePersonalidad_Default
+  m_EditorClassIdentifier:
+  rasgos:
+    m_abstraccion: 50
+    m_preocupacion: 50
+    m_dominancia: 50
+    m_estabilidadEmocional: 50
+    m_vivacidad: 50
+    m_aperturaAlCambio: 50
+    m_perfectionismo: 50
+    m_privacidad: 50
+    m_razonamiento: 50
+    m_concienciaNormativa: 50
+    m_confianzaEnUnoMismo: 50
+    m_sensibilidad: 50
+    m_atrevimientoSocial: 50
+    m_tension: 50
+    m_vigilancia: 50
+    m_calidez: 50
+    m_resilianza: 50
+    m_ModificablesDEBUG: []
+  traits: []
+  facialDirection: {x: -0.9961484, y: -0.08768312}
+  bocalDirection: {x: -0.7876306, y: 0.6161479}
+  maxConsentPorGustos:
+    musculos: 20
+    slender: 20
+    madurez: 10
+    bodyFat: 10
+    juventud: 15
+    altura: 20
+    lujos: 60
+    paquete: 10
+  consentPorSessiones:
+    maxConsentPorSessiones: 66
+    visualMod: 0.333
+    tactilMod: 1
+    coitalMod: 3
+  modificableDeConsentPorSessiones:
+    m_mods: []
+    defaultValueDeModificadorAlInstanciar: 1

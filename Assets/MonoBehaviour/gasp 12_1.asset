@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c720b53926792674c9a5d43a48c9a358, type: 3}
+  m_Name: gasp 12
+  m_EditorClassIdentifier:
+  clip: {fileID: 8300000, guid: ba20880221c08a14aa4946411acd96f8, type: 3}
+  expresionEnTexto: hmm!
+  volMod: 1
+  pitchMod: 1
+  expresionesDeLaBoca:
+  - m_startTime: 0
+    duration: 0
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 1
+    gestoPrimario: 2
+    gestoSegundario: 0
+  - m_startTime: 0.49
+    duration: 0
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 0
+    gestoSegundario: 0
+  - m_startTime: 0.73
+    duration: 0
+    tipoDeRespiracion: 1
+    modoDeRespiracion: 0
+    gestoPrimario: 0
+    gestoSegundario: 0

@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b1f53752d806e1479c0a0c4b68d7f24, type: 3}
+  m_Name: MapaSingletonDeFemalePezonesTextures
+  m_EditorClassIdentifier:
+  m_Conjuntos:
+  - radioAureolaSubjetivo: 0.6
+    sizePezonSubjetivo: 0.5
+    shape: PEZON_tipo_A_Normales
+    difuse:
+      address:
+        m_AssetGUID: 7d8153ddc943d384d989c92fb9ea92f2
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: e884364739e02d141b2a7453aa9fe546
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.1
+    sizePezonSubjetivo: 0.5
+    shape: PEZON_tipo_A
+    difuse:
+      address:
+        m_AssetGUID: 6557e3c45d7f37949b71fd8899829a59
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: 1d1ce2abc3e7e83468e7d99fe0bb2416
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.9
+    sizePezonSubjetivo: 0.5
+    shape: PEZON_tipo_A_Extra
+    difuse:
+      address:
+        m_AssetGUID: faa8dbe597cc55b4b903e421cb290594
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: a9320bdd2ee21f84a93825c615e33e90
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.5
+    sizePezonSubjetivo: 0.4
+    shape: PEZON_tipo_B
+    difuse:
+      address:
+        m_AssetGUID: 5f19b62369b9f104faa77c4f59129e15
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: 499cb129b4e81ae4b8564ac019cb5d66
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.9
+    sizePezonSubjetivo: 0.5
+    shape: PEZON_tipo_B_Extra
+    difuse:
+      address:
+        m_AssetGUID: 40fc3dd12bcdd61488eb228a97762104
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: 5802d48790738b341a06bf75cd46df41
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.6
+    sizePezonSubjetivo: 0.75
+    shape: PEZON_tipo_C
+    difuse:
+      address:
+        m_AssetGUID: 02ce9c0b344018b42b5593efc2312e28
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: 8cb8e30c3b98ca64d9387f3a8432117f
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.4
+    sizePezonSubjetivo: 0.6
+    shape: PEZON_tipo_D
+    difuse:
+      address:
+        m_AssetGUID: 22e44c5185628b246918b18726fb26f0
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: ecbcf9efba40f764698c36c4b88f2fe5
+        m_SubObjectName:
+        m_SubObjectType:
+  - radioAureolaSubjetivo: 0.75
+    sizePezonSubjetivo: 0.9
+    shape: PEZON_tipo_D_Extra
+    difuse:
+      address:
+        m_AssetGUID: 7ed18bc4038699d4d808e8a8285dbe91
+        m_SubObjectName:
+        m_SubObjectType:
+    normal:
+      address:
+        m_AssetGUID: 8608c43e6a5444043902b3314f9889a5
+        m_SubObjectName:
+        m_SubObjectType:

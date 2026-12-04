@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e165725721b6f784099cb6b6d2a214d0, type: 3}
+  m_Name: IconSet_PS4
+  m_EditorClassIdentifier:
+  iconSetName: PS4
+  deviceDisplayColor: {r: 0.23113209, g: 0.42533067, b: 1, a: 1}
+  fontAsset: {fileID: 11400000, guid: ee3270c01bbd7d846999ee7d49d5aafc, type: 2}
+  unboundData:
+    textMeshStyleTag:
+    sprite: {fileID: 21300000, guid: df19614652d54bb44b887924e2416539, type: 2}
+    fontCode: E91A
+  fallbackData:
+    textMeshStyleTag: FallbackSprite
+    sprite: {fileID: 21300000, guid: 5a4dff774a3e83746a6077ef7eeb8c69, type: 2}
+    fontCode: E919
+  customContextIcons:
+  - customInputContextSprite: {fileID: 21300000, guid: 5567fb03fb2377448a13d16fc3037a2b, type: 2}
+    fontCode: E91C
+    textMeshStyleTag: Start
+  - customInputContextSprite: {fileID: 21300000, guid: c7383be3551401343973de77119b0291, type: 2}
+    fontCode: E91D
+    textMeshStyleTag: Select
+  - customInputContextSprite: {fileID: 21300000, guid: 00c1a864b8d366d4a901279e3d5f68da, type: 2}
+    fontCode: E91F
+    textMeshStyleTag: TouchpadButton
+  - customInputContextSprite: {fileID: 21300000, guid: 1b664736537997e40a4b41e81f4f6607, type: 2}
+    fontCode: E91E
+    textMeshStyleTag: System
+  - customInputContextSprite: {fileID: 21300000, guid: 8964ae88610e3254cb94a577b9bcf42e, type: 2}
+    fontCode: E900
+    textMeshStyleTag: Cancel
+  - customInputContextSprite: {fileID: 21300000, guid: e9e165709e418134cb6971b065ce1005, type: 2}
+    fontCode: E902
+    textMeshStyleTag: Submit
+  lStick:
+    textMeshStyleTag: Left Stick
+    sprite: {fileID: 21300000, guid: 790b31c0fe6353d4397d08e239907438, type: 2}
+    fontCode: E90B
+  lStick_Up:
+    textMeshStyleTag: Left Stick/Up
+    sprite: {fileID: 21300000, guid: 88dc164ebfd896740ae072eb0e7632d7, type: 2}
+    fontCode: E910
+  lStick_Down:
+    textMeshStyleTag: Left Stick/Down
+    sprite: {fileID: 21300000, guid: 837405254e02d2646b1966c84e002afd, type: 2}
+    fontCode: E90D
+  lStick_Left:
+    textMeshStyleTag: Left Stick/Left
+    sprite: {fileID: 21300000, guid: 581cd37083ea55142891c60ad442bce9, type: 2}
+    fontCode: E90E
+  lStick_Right:
+    textMeshStyleTag: Left Stick/Right
+    sprite: {fileID: 21300000, guid: f95f8b7c6a32d6440a462d1f372d4343, type: 2}
+    fontCode: E90F
+  lStick_Click:
+    textMeshStyleTag: Left Stick Press
+    sprite: {fileID: 21300000, guid: 8a74027f8e63a0b4b9050c57729e527a, type: 2}
+    fontCode: E90C
+  rStick:
+    textMeshStyleTag: Right Stick
+    sprite: {fileID: 21300000, guid: 73d30190374070546ab48473dfe27df3, type: 2}
+    fontCode: E913
+  rStick_Up:
+    textMeshStyleTag: Right Stick/Up
+    sprite: {fileID: 21300000, guid: 90b4eeb86ed2356488328c60867a8cfd, type: 2}
+    fontCode: E918
+  rStick_Down:
+    textMeshStyleTag: Right Stick/Down
+    sprite: {fileID: 21300000, guid: 1c1ace45985f9fd47a9e69b1b247a18e, type: 2}
+    fontCode: E915
+  rStick_Left:
+    textMeshStyleTag: Right Stick/Left
+    sprite: {fileID: 21300000, guid: 92c745aab4587074896f682c97262da2, type: 2}
+    fontCode: E916
+  rStick_Right:
+    textMeshStyleTag: Right Stick/Right
+    sprite: {fileID: 21300000, guid: be061c4cb23fd484984d26ec8ac119fd, type: 2}
+    fontCode: E917
+  rStick_Click:
+    textMeshStyleTag: Right Stick Press
+    sprite: {fileID: 21300000, guid: 4218f8e593d041543a3b1b2d264a93c1, type: 2}
+    fontCode: E914
+  dPad:
+    textMeshStyleTag: D-Pad
+    sprite: {fileID: 21300000, guid: 6ccb6fcfaab8589419996c955f8f3930, type: 2}
+    fontCode: E904
+  dPad_Up:
+    textMeshStyleTag: D-Pad/Up
+    sprite: {fileID: 21300000, guid: 086dae86031191d4abfefedfad2fedcb, type: 2}
+    fontCode: E908
+  dPad_Down:
+    textMeshStyleTag: D-Pad/Down
+    sprite: {fileID: 21300000, guid: 0b439df62387954488ccf6c4e42acbfc, type: 2}
+    fontCode: E905
+  dPad_Left:
+    textMeshStyleTag: D-Pad/Left
+    sprite: {fileID: 21300000, guid: 92ca4f72cfea5d647a641639db0b72d2, type: 2}
+    fontCode: E906
+  dPad_Right:
+    textMeshStyleTag: D-Pad/Right
+    sprite: {fileID: 21300000, guid: 2cf5d912d0341474e8293eba966ef5ae, type: 2}
+    fontCode: E907
+  north:
+    textMeshStyleTag: Button North
+    sprite: {fileID: 21300000, guid: 65f7b43f7d7a5644fa490dc8cc47a1e6, type: 2}
+    fontCode: E901
+  south:
+    textMeshStyleTag: Button South
+    sprite: {fileID: 21300000, guid: e9e165709e418134cb6971b065ce1005, type: 2}
+    fontCode: E902
+  west:
+    textMeshStyleTag: Button West
+    sprite: {fileID: 21300000, guid: e2418aeb98850144b99aaa6143639716, type: 2}
+    fontCode: E903
+  east:
+    textMeshStyleTag: Button East
+    sprite: {fileID: 21300000, guid: 8964ae88610e3254cb94a577b9bcf42e, type: 2}
+    fontCode: E900
+  l1:
+    textMeshStyleTag: Left Shoulder
+    sprite: {fileID: 21300000, guid: afc1dea6367b16642ae97988b2ad3e97, type: 2}
+    fontCode: E909
+  l2:
+    textMeshStyleTag: Left Trigger
+    sprite: {fileID: 21300000, guid: b9c391ac73b8cb14d8a3512dddff9074, type: 2}
+    fontCode: E90A
+  r1:
+    textMeshStyleTag: Right Shoulder
+    sprite: {fileID: 21300000, guid: 2f5e43b0aefcb95428e3c3e8c1a43870, type: 2}
+    fontCode: E911
+  r2:
+    textMeshStyleTag: Right Trigger
+    sprite: {fileID: 21300000, guid: 00219fab2edea6b4590f0e3702670fad, type: 2}
+    fontCode: E912

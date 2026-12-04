@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca16ed5f51f5487468739af081359bf2, type: 3}
+  m_Name: MapaSingletonDeMaleMateriales
+  m_EditorClassIdentifier:
+  cuerpo: Skin_Body
+  cabeza: Skin_Head
+  pestañas: Eyelash
+  uñasManos: Fingernail
+  uñasPies: Toenail
+  ojo: Eye
+  cornea: Cornea
+  dientesSuperior: UpperTeeth
+  dientesInferior: LowerTeeth
+  lengua: Tongue
+  pene: PeneMAt
+  peneInner: Penis_MEdio_Ma
+  peneHead: Penis_HEad_Mat
+  peneXRay: PeneXRayMaterial
+  fingerXRay: Finger.Xray
+  peneXRayInter: PeneXRayMaterial Internals
+  fingerXRayInter: Finger.Xray Internals

@@ -1,0 +1,1043 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_TubeDress
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Tube Dress
+    m_stringId: tvalle.clothing.tubedress
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11042835
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 9
+      subPrendaIDString: tvalle.clothing.tubedressbreastexposed
+      shapeName: Tube Dress.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeBreast.Fix.a
+    - id: 10
+      subPrendaIDString: tvalle.clothing.tubedressbreastexposed
+      shapeName: Tube Dress.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeBreast.Fix.a
+    - id: 13
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandassexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.Fix.a
+    - id: 14
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandassexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.Fix.a
+    - id: 24
+      subPrendaIDString: tvalle.clothing.tubedresscrotchexposed
+      shapeName: Tube Dress.ExposeCrotch
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.Fix.a
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 2
+      modificadorDeLargoDePunta: 0.25
+      modificadorDeShapeDePezonV2: -1
+      distanciar: 0.5
+    nalgasConfig:
+      modificadorDeFirmeza: 2
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Tube Dress Crotch Exposed
+    m_stringId: tvalle.clothing.tubedresscrotchexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress Crotch Exposed
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress.ExposeCrotch
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11010067
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 13
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandassexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.Fix.a
+    - id: 14
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandassexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.Fix.a
+    - id: 9
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeBreast.Fix.a
+    - id: 10
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 2
+      modificadorDeLargoDePunta: 0.25
+      modificadorDeShapeDePezonV2: -1
+      distanciar: 0.5
+    nalgasConfig:
+      modificadorDeFirmeza: 1.5
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Tube Dress Breast Exposed
+    m_stringId: tvalle.clothing.tubedressbreastexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress Breast Exposed
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress.ExposeBreast
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11042832
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 24
+      subPrendaIDString: tvalle.clothing.tubedresscrotchandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeBreast.Fix.a
+    - id: 13
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    - id: 14
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1.5
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Tube Dress Crotch And Breast Exposed
+    m_stringId: tvalle.clothing.tubedresscrotchandbreastexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress Crotch And Breast Exposed
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress.ExposeCrotch.ExposeBreast
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11010064
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 13
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    - id: 14
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Tube Dress Crotch And Ass Exposed
+    m_stringId: tvalle.clothing.tubedresscrotchandassexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress Crotch And Ass Exposed
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress.ExposeCrotch.ExposeAss
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11010051
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones:
+    - id: 9
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    - id: 10
+      subPrendaIDString: tvalle.clothing.tubedresscrotchassandbreastexposed
+      shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      fixes:
+      - inOut1x1Curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0
+            inSlope: 6.5054545
+            outSlope: 6.5054545
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.034078807
+          - serializedVersion: 3
+            time: 0.5
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.092651844
+            outWeight: 0.33333334
+          - serializedVersion: 3
+            time: 1
+            value: 0.8
+            inSlope: -0.39999998
+            outSlope: -0.39999998
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.33333334
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        shapeName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast.Fix.a
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 2
+      modificadorDeLargoDePunta: 0.25
+      modificadorDeShapeDePezonV2: -1
+      distanciar: 0.5
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Tube Dress Crotch, Ass And Breast Exposed
+    m_stringId: tvalle.clothing.tubedresscrotchassandbreastexposed
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Tube Dress Crotch, Ass And Breast Exposed
+    nombreCorto: Tube Dress
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 1
+    nombreEsPlural: 0
+    cantidadDeMateriales: 1
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName:
+    customScripts: []
+    idParaMaterialesString: tvalle.clothing.tubedress
+    prefabAddress:
+      m_AssetGUID: 857da5147e676eb4c8655bdc30871b5b
+      m_SubObjectName: Tube Dress.ExposeCrotch.ExposeAss.ExposeBreast
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    skinsToColliders: []
+    layer: 3
+    posicion: 1
+    cubreFlag: 11010048
+    paraSexo: 2
+    tipoDePrenda: 4
+    itemQuality: 11
+    semenDistanceCastAdd: 0.01
+    interacciones: []
+    probabilidadConfig:
+      chance: 0
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 1
+      usarVertExmotion: 1
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 0
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe:
+      - body
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 0
+      recalculadores: 050000000600000003000000040000000100000002000000
+    shoesConfig:
+      puedeTenerMedias: 1
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

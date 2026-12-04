@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ed136af121983c4c9d46735724d2ea4, type: 3}
+  m_Name: IdentificableAparienciaFemeninos_DEFECTO
+  m_EditorClassIdentifier:
+  m_Conjuntos:
+  - rid: 4345524081700634687
+  - rid: 4345524081700634688
+  - rid: 4345524081700634689
+  - rid: 4345524081700634690
+  - rid: 4345524081700634691
+  - rid: 4345524081700634692
+  - rid: 4345524081700634693
+  - rid: 4345524081700634694
+  - rid: 4345524081700634695
+  - rid: 4345524081700634696
+  - rid: 4345524081700634697
+  - rid: 4345524081700634698
+  - rid: 4345524081700634699
+  - rid: 4345524081700634700
+  - rid: 4345524081700634701
+  base: {fileID: 11400000, guid: 11fbb9b55d5e49740bb718d620c1f794, type: 2}
+  m_fitnes: 0
+  m_nivel: 0
+  m_ID: default
+  references:
+    version: 2
+    RefIds:
+    - rid: 4345524081700634687
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: height
+        m_fitnes: 0
+    - rid: 4345524081700634688
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: body
+        m_fitnes: 0
+    - rid: 4345524081700634689
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: skin
+        m_fitnes: 0
+    - rid: 4345524081700634690
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: hair
+        m_fitnes: 0
+    - rid: 4345524081700634691
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: head
+        m_fitnes: 0
+    - rid: 4345524081700634692
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: face
+        m_fitnes: 0
+    - rid: 4345524081700634693
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: eyes
+        m_fitnes: 0
+    - rid: 4345524081700634694
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: nose
+        m_fitnes: 0
+    - rid: 4345524081700634695
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: mouth
+        m_fitnes: 0
+    - rid: 4345524081700634696
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: breast
+        m_fitnes: 0
+    - rid: 4345524081700634697
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: arms
+        m_fitnes: 0
+    - rid: 4345524081700634698
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: waist_hip
+        m_fitnes: 0
+    - rid: 4345524081700634699
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: crotch
+        m_fitnes: 0
+    - rid: 4345524081700634700
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: buttocks
+        m_fitnes: 0
+    - rid: 4345524081700634701
+      type: {class: ConjuntoEspecificoGenerico, ns: Assets.TValle.BeachGirl.Genetica.Alteradores.Runtime.Conjuntos, asm: TValle.BeachGirl.Genetica.Alteradores}
+      data:
+        m_nombreDeConjunto: legs
+        m_fitnes: 0

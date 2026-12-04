@@ -1,0 +1,1310 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 781cc897cf8675041a751163b51f97dd, type: 3}
+  m_Name: HDRenderPipelineGlobalSettings
+  m_EditorClassIdentifier:
+  m_DefaultVolumeProfile: {fileID: 11400000, guid: 461da6fe46bd91b4ba1043488001f5c2, type: 2}
+  m_RenderingPathDefaultCameraFrameSettings:
+    bitDatas:
+      data1: 72198262773251949
+      data2: 18374686491214315544
+    lodBias: 1
+    lodBiasMode: 0
+    lodBiasQualityLevel: 0
+    maximumLODLevel: 0
+    maximumLODLevelMode: 0
+    maximumLODLevelQualityLevel: 0
+    sssQualityMode: 0
+    sssQualityLevel: 1
+    sssCustomSampleBudget: 40
+    msaaMode: 9
+    materialQuality: 0
+  m_RenderingPathDefaultBakedOrCustomReflectionFrameSettings:
+    bitDatas:
+      data1: 139708800725837
+      data2: 18374686479671623704
+    lodBias: 1
+    lodBiasMode: 0
+    lodBiasQualityLevel: 0
+    maximumLODLevel: 0
+    maximumLODLevelMode: 0
+    maximumLODLevelQualityLevel: 0
+    sssQualityMode: 0
+    sssQualityLevel: 0
+    sssCustomSampleBudget: 20
+    msaaMode: 1
+    materialQuality: 0
+  m_RenderingPathDefaultRealtimeReflectionFrameSettings:
+    bitDatas:
+      data1: 139923391782733
+      data2: 18374686479671623704
+    lodBias: 1
+    lodBiasMode: 0
+    lodBiasQualityLevel: 0
+    maximumLODLevel: 0
+    maximumLODLevelMode: 0
+    maximumLODLevelQualityLevel: 0
+    sssQualityMode: 0
+    sssQualityLevel: 0
+    sssCustomSampleBudget: 20
+    msaaMode: 1
+    materialQuality: 0
+  m_RenderPipelineResources: {fileID: 11400000, guid: cc20efed2f9743b42a6157c67f92e433, type: 2}
+  m_RenderPipelineRayTracingResources: {fileID: 0}
+  beforeTransparentCustomPostProcesses: []
+  beforePostProcessCustomPostProcesses: []
+  afterPostProcessBlursCustomPostProcesses: []
+  afterPostProcessCustomPostProcesses: []
+  beforeTAACustomPostProcesses: []
+  lightLayerName0: Light Layer default
+  lightLayerName1: Light Layer 1
+  lightLayerName2: Light Layer 2
+  lightLayerName3: Light Layer 3
+  lightLayerName4: Light Layer 4
+  lightLayerName5: Light Layer 5
+  lightLayerName6: Light Layer 6
+  lightLayerName7: Light Layer 7
+  decalLayerName0: Decal Layer default
+  decalLayerName1: Decal Layer 1
+  decalLayerName2: Decal Layer 2
+  decalLayerName3: Decal Layer 3
+  decalLayerName4: Decal Layer 4
+  decalLayerName5: Decal Layer 5
+  decalLayerName6: Decal Layer 6
+  decalLayerName7: Decal Layer 7
+  lensAttenuationMode: 0
+  colorGradingSpace: 0
+  m_ObsoleteDiffusionProfileSettingsList:
+  - {fileID: 11400000, guid: 46dc829c0d49e5d4d9b96f6a694bbe39, type: 2}
+  - {fileID: 11400000, guid: 5d5ba858b3d02c544b3a81d9d73f6290, type: 2}
+  - {fileID: 11400000, guid: db6246cc80365e94e8516311f884086b, type: 2}
+  - {fileID: 11400000, guid: 92119388ece825647ba5039062efc187, type: 2}
+  - {fileID: 11400000, guid: 37d8d7d829ca4244788c5b7924194426, type: 2}
+  - {fileID: 11400000, guid: e0f5e7f81fa844746b839262673e07e3, type: 2}
+  - {fileID: 11400000, guid: 26d27a4c765aae244986c6a296a0a77e, type: 2}
+  rendererListCulling: 0
+  DLSSProjectId: 000000
+  useDLSSCustomProjectId: 0
+  supportProbeVolumes: 0
+  supportRuntimeDebugDisplay: 0
+  autoRegisterDiffusionProfiles: 0
+  apvScenesData:
+    serializedBounds:
+    - sceneGUID: 0df3fb7a58973094dbea8392efc1fb91
+      bounds:
+        m_Center: {x: 0, y: 0, z: -8.1}
+        m_Extent: {x: 16.2, y: 16.2, z: 8.1}
+    - sceneGUID: 43c53608ce2cef44f8028aa5bbd23f1e
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 81, y: 81, z: 81}
+    - sceneGUID: 34f4fb19693a6f34ca46966efc936cb5
+      bounds:
+        m_Center: {x: 0, y: 2.6999998, z: 2.6999998}
+        m_Extent: {x: 10.800001, y: 8.1, z: 13.500001}
+    - sceneGUID: d907a7ab1481a7a4a82f7625c4a50484
+      bounds:
+        m_Center: {x: -8.1, y: 8.1, z: -8.100002}
+        m_Extent: {x: 24.300001, y: 24.300001, z: 40.5}
+    - sceneGUID: ae597dfa47d50b347b561587624869c5
+      bounds:
+        m_Center: {x: -8.1, y: 8.1, z: -8.100002}
+        m_Extent: {x: 24.300001, y: 24.300001, z: 40.5}
+    - sceneGUID: 983d5e0b519b47141a1f763dae5679a4
+      bounds:
+        m_Center: {x: 32.4, y: 0, z: 24.300001}
+        m_Extent: {x: 16.2, y: 16.2, z: 13.500002}
+    - sceneGUID: c990b98ad20c9c343a7318790381c9a5
+      bounds:
+        m_Center: {x: 32.4, y: 0, z: 24.300001}
+        m_Extent: {x: 16.2, y: 16.2, z: 13.500002}
+    - sceneGUID: cf335193acca1674bbcc5a48a042e8e0
+      bounds:
+        m_Center: {x: -5.4000015, y: 0, z: 8.100001}
+        m_Extent: {x: 16.2, y: 16.2, z: 13.500002}
+    - sceneGUID: c51089a188b559142ba7c2649724e8c9
+      bounds:
+        m_Center: {x: 8.1, y: 62.1, z: 8.1}
+        m_Extent: {x: 8.1, y: 2.7000046, z: 8.1}
+    - sceneGUID: 730717acb7519184990e38fa21f644fe
+      bounds:
+        m_Center: {x: 8.1, y: 62.1, z: 8.1}
+        m_Extent: {x: 8.1, y: 2.7000046, z: 8.1}
+    - sceneGUID: 3cc3109f17fa93745b9b6ad2fc95d791
+      bounds:
+        m_Center: {x: 40.500008, y: 24.3, z: -16.199997}
+        m_Extent: {x: 72.90001, y: 40.5, z: 64.8}
+    - sceneGUID: 2338335a30744eb4cb635b3f316a1574
+      bounds:
+        m_Center: {x: 24.300003, y: 24.3, z: 72.9}
+        m_Extent: {x: 105.3, y: 40.5, z: 105.3}
+    - sceneGUID: fe06beefc1c3577459f291b79d4f3b1b
+      bounds:
+        m_Center: {x: 24.300003, y: 24.3, z: 72.9}
+        m_Extent: {x: 105.3, y: 40.5, z: 105.3}
+    - sceneGUID: c39cd7ca6c4ee6044815b5fce19b5f27
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    - sceneGUID: 0af8116d555ca8a418dfb3b8537cee60
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    - sceneGUID: 29878df7045ebc14db712495ad7d7231
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    - sceneGUID: 976f5d1063da0b04786b18fa9a19002d
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    - sceneGUID: eefa8658ebaffc24eb400f6e3e545993
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    - sceneGUID: e822bbfd87d69fb4abdd6c2842855136
+      bounds:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 16.2, y: 16.2, z: 16.2}
+    serializedHasVolumes:
+    - sceneGUID: 0df3fb7a58973094dbea8392efc1fb91
+      hasProbeVolumes: 1
+    - sceneGUID: c21b2a43dd26e3e4ba689d320068cb74
+      hasProbeVolumes: 0
+    - sceneGUID: 3579be3d02cfeb748b65bee126dde746
+      hasProbeVolumes: 0
+    - sceneGUID: e822bbfd87d69fb4abdd6c2842855136
+      hasProbeVolumes: 0
+    - sceneGUID: 976f5d1063da0b04786b18fa9a19002d
+      hasProbeVolumes: 0
+    - sceneGUID: 2e5b7ab39383b404a9bf6fdbba9afba2
+      hasProbeVolumes: 0
+    - sceneGUID: 2adc3e68aea26c94c8be0440405425c9
+      hasProbeVolumes: 0
+    - sceneGUID: 771c8543cb0573f46a20f924b7d95f3b
+      hasProbeVolumes: 0
+    - sceneGUID: 43c53608ce2cef44f8028aa5bbd23f1e
+      hasProbeVolumes: 1
+    - sceneGUID: dfeb2df5e770dfc42ad9e449a90ca15a
+      hasProbeVolumes: 0
+    - sceneGUID: 26e6a5da01a3fbd44a509c78b14b107c
+      hasProbeVolumes: 0
+    - sceneGUID: fb9ac896b35c39a4595e101857f8749a
+      hasProbeVolumes: 0
+    - sceneGUID: c89f2be7e7fc5804295f254fa80a5989
+      hasProbeVolumes: 0
+    - sceneGUID: 34f4fb19693a6f34ca46966efc936cb5
+      hasProbeVolumes: 1
+    - sceneGUID: 34a19b0bdb0d2e84398a4d7c93178e98
+      hasProbeVolumes: 0
+    - sceneGUID: 2a93f0a62399a314292dc7ede6bbfff2
+      hasProbeVolumes: 0
+    - sceneGUID: 02d0889e999509e4eb2f56e23f2e6505
+      hasProbeVolumes: 0
+    - sceneGUID: d907a7ab1481a7a4a82f7625c4a50484
+      hasProbeVolumes: 1
+    - sceneGUID: ec290be30f6e8794a8ab6ef872fc1586
+      hasProbeVolumes: 0
+    - sceneGUID: eefa8658ebaffc24eb400f6e3e545993
+      hasProbeVolumes: 0
+    - sceneGUID: ae597dfa47d50b347b561587624869c5
+      hasProbeVolumes: 1
+    - sceneGUID: 1c79a67b00007db4d8e473d3d09b3d70
+      hasProbeVolumes: 0
+    - sceneGUID: 2af0d2b57c9f5c948807f5c7efa28574
+      hasProbeVolumes: 0
+    - sceneGUID: 29878df7045ebc14db712495ad7d7231
+      hasProbeVolumes: 0
+    - sceneGUID: 983d5e0b519b47141a1f763dae5679a4
+      hasProbeVolumes: 1
+    - sceneGUID: c990b98ad20c9c343a7318790381c9a5
+      hasProbeVolumes: 1
+    - sceneGUID: 387afa3f06838c64a9a1d4888ec9fabf
+      hasProbeVolumes: 0
+    - sceneGUID: a1e8787fb1f5ae54dba783a4caebcf73
+      hasProbeVolumes: 0
+    - sceneGUID: ae41a7c4931fedd4a9f45b82af801799
+      hasProbeVolumes: 0
+    - sceneGUID: 3253439994d2cb043a4c3d0d06d7d531
+      hasProbeVolumes: 0
+    - sceneGUID: cf335193acca1674bbcc5a48a042e8e0
+      hasProbeVolumes: 1
+    - sceneGUID: 3d389681b53e2404695b164300436ae9
+      hasProbeVolumes: 0
+    - sceneGUID: 7e7aa7254b1f66e4e9f148168fbeaf93
+      hasProbeVolumes: 0
+    - sceneGUID: be55139bed204ff4ea16272b0cf1aecf
+      hasProbeVolumes: 0
+    - sceneGUID: 4b9a34942ec2d8243be64c240e83cd42
+      hasProbeVolumes: 0
+    - sceneGUID: c51089a188b559142ba7c2649724e8c9
+      hasProbeVolumes: 1
+    - sceneGUID: 730717acb7519184990e38fa21f644fe
+      hasProbeVolumes: 1
+    - sceneGUID: 052f451d7e557d8429c402ff38127dac
+      hasProbeVolumes: 0
+    - sceneGUID: 092683bb57c051547b5cff3475d1aafc
+      hasProbeVolumes: 0
+    - sceneGUID: da6b9d499fa0502478667cb4b8f16f54
+      hasProbeVolumes: 0
+    - sceneGUID: 08e8103d07089c349b25992a2fe1ac04
+      hasProbeVolumes: 0
+    - sceneGUID: 04c927abc68076341bd9bb0b0d47f80f
+      hasProbeVolumes: 0
+    - sceneGUID: 3cc3109f17fa93745b9b6ad2fc95d791
+      hasProbeVolumes: 1
+    - sceneGUID: 3ca4ab22ad838b1499e10159cd8056fb
+      hasProbeVolumes: 0
+    - sceneGUID: 2338335a30744eb4cb635b3f316a1574
+      hasProbeVolumes: 1
+    - sceneGUID: 0af8116d555ca8a418dfb3b8537cee60
+      hasProbeVolumes: 1
+    - sceneGUID: fe06beefc1c3577459f291b79d4f3b1b
+      hasProbeVolumes: 1
+    - sceneGUID: c39cd7ca6c4ee6044815b5fce19b5f27
+      hasProbeVolumes: 1
+    serializedProfiles:
+    - sceneGUID: 0df3fb7a58973094dbea8392efc1fb91
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: c21b2a43dd26e3e4ba689d320068cb74
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 3579be3d02cfeb748b65bee126dde746
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: e822bbfd87d69fb4abdd6c2842855136
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 976f5d1063da0b04786b18fa9a19002d
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 2e5b7ab39383b404a9bf6fdbba9afba2
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 2adc3e68aea26c94c8be0440405425c9
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 771c8543cb0573f46a20f924b7d95f3b
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 43c53608ce2cef44f8028aa5bbd23f1e
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: dfeb2df5e770dfc42ad9e449a90ca15a
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 26e6a5da01a3fbd44a509c78b14b107c
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: fb9ac896b35c39a4595e101857f8749a
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: c89f2be7e7fc5804295f254fa80a5989
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 34f4fb19693a6f34ca46966efc936cb5
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 34a19b0bdb0d2e84398a4d7c93178e98
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 2a93f0a62399a314292dc7ede6bbfff2
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 02d0889e999509e4eb2f56e23f2e6505
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: d907a7ab1481a7a4a82f7625c4a50484
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: ec290be30f6e8794a8ab6ef872fc1586
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: eefa8658ebaffc24eb400f6e3e545993
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: ae597dfa47d50b347b561587624869c5
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 1c79a67b00007db4d8e473d3d09b3d70
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 2af0d2b57c9f5c948807f5c7efa28574
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 29878df7045ebc14db712495ad7d7231
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 983d5e0b519b47141a1f763dae5679a4
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: c990b98ad20c9c343a7318790381c9a5
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 387afa3f06838c64a9a1d4888ec9fabf
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: a1e8787fb1f5ae54dba783a4caebcf73
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: ae41a7c4931fedd4a9f45b82af801799
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 3253439994d2cb043a4c3d0d06d7d531
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: cf335193acca1674bbcc5a48a042e8e0
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 3d389681b53e2404695b164300436ae9
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 7e7aa7254b1f66e4e9f148168fbeaf93
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: be55139bed204ff4ea16272b0cf1aecf
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 4b9a34942ec2d8243be64c240e83cd42
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: c51089a188b559142ba7c2649724e8c9
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 730717acb7519184990e38fa21f644fe
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 052f451d7e557d8429c402ff38127dac
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 092683bb57c051547b5cff3475d1aafc
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: da6b9d499fa0502478667cb4b8f16f54
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 08e8103d07089c349b25992a2fe1ac04
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 04c927abc68076341bd9bb0b0d47f80f
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 3cc3109f17fa93745b9b6ad2fc95d791
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 3ca4ab22ad838b1499e10159cd8056fb
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 2338335a30744eb4cb635b3f316a1574
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: 0af8116d555ca8a418dfb3b8537cee60
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: fe06beefc1c3577459f291b79d4f3b1b
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    - sceneGUID: c39cd7ca6c4ee6044815b5fce19b5f27
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+    serializedBakeSettings:
+    - sceneGUID: 0df3fb7a58973094dbea8392efc1fb91
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: c21b2a43dd26e3e4ba689d320068cb74
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 3579be3d02cfeb748b65bee126dde746
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: e822bbfd87d69fb4abdd6c2842855136
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 976f5d1063da0b04786b18fa9a19002d
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 2e5b7ab39383b404a9bf6fdbba9afba2
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 2adc3e68aea26c94c8be0440405425c9
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 771c8543cb0573f46a20f924b7d95f3b
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 43c53608ce2cef44f8028aa5bbd23f1e
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: dfeb2df5e770dfc42ad9e449a90ca15a
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 26e6a5da01a3fbd44a509c78b14b107c
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: fb9ac896b35c39a4595e101857f8749a
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: c89f2be7e7fc5804295f254fa80a5989
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 34f4fb19693a6f34ca46966efc936cb5
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 34a19b0bdb0d2e84398a4d7c93178e98
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 2a93f0a62399a314292dc7ede6bbfff2
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 02d0889e999509e4eb2f56e23f2e6505
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: d907a7ab1481a7a4a82f7625c4a50484
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: ec290be30f6e8794a8ab6ef872fc1586
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: eefa8658ebaffc24eb400f6e3e545993
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: ae597dfa47d50b347b561587624869c5
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 1c79a67b00007db4d8e473d3d09b3d70
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 2af0d2b57c9f5c948807f5c7efa28574
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 29878df7045ebc14db712495ad7d7231
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 983d5e0b519b47141a1f763dae5679a4
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: c990b98ad20c9c343a7318790381c9a5
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 387afa3f06838c64a9a1d4888ec9fabf
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: a1e8787fb1f5ae54dba783a4caebcf73
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: ae41a7c4931fedd4a9f45b82af801799
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 3253439994d2cb043a4c3d0d06d7d531
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: cf335193acca1674bbcc5a48a042e8e0
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 3d389681b53e2404695b164300436ae9
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 7e7aa7254b1f66e4e9f148168fbeaf93
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: be55139bed204ff4ea16272b0cf1aecf
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 4b9a34942ec2d8243be64c240e83cd42
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: c51089a188b559142ba7c2649724e8c9
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 730717acb7519184990e38fa21f644fe
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 052f451d7e557d8429c402ff38127dac
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 092683bb57c051547b5cff3475d1aafc
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: da6b9d499fa0502478667cb4b8f16f54
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 08e8103d07089c349b25992a2fe1ac04
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 04c927abc68076341bd9bb0b0d47f80f
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 3cc3109f17fa93745b9b6ad2fc95d791
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 3ca4ab22ad838b1499e10159cd8056fb
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 2338335a30744eb4cb635b3f316a1574
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: 0af8116d555ca8a418dfb3b8537cee60
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: fe06beefc1c3577459f291b79d4f3b1b
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    - sceneGUID: c39cd7ca6c4ee6044815b5fce19b5f27
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+    serializedBakingSets:
+    - name: Default
+      sceneGUIDs:
+      - 0df3fb7a58973094dbea8392efc1fb91
+      - 976f5d1063da0b04786b18fa9a19002d
+      - e822bbfd87d69fb4abdd6c2842855136
+      - c21b2a43dd26e3e4ba689d320068cb74
+      - 2adc3e68aea26c94c8be0440405425c9
+      - 2e5b7ab39383b404a9bf6fdbba9afba2
+      - 771c8543cb0573f46a20f924b7d95f3b
+      - 43c53608ce2cef44f8028aa5bbd23f1e
+      - dfeb2df5e770dfc42ad9e449a90ca15a
+      - 26e6a5da01a3fbd44a509c78b14b107c
+      - fb9ac896b35c39a4595e101857f8749a
+      - c89f2be7e7fc5804295f254fa80a5989
+      - 34f4fb19693a6f34ca46966efc936cb5
+      - 34a19b0bdb0d2e84398a4d7c93178e98
+      - 2a93f0a62399a314292dc7ede6bbfff2
+      - 02d0889e999509e4eb2f56e23f2e6505
+      - d907a7ab1481a7a4a82f7625c4a50484
+      - ec290be30f6e8794a8ab6ef872fc1586
+      - eefa8658ebaffc24eb400f6e3e545993
+      - ae597dfa47d50b347b561587624869c5
+      - 1c79a67b00007db4d8e473d3d09b3d70
+      - 2af0d2b57c9f5c948807f5c7efa28574
+      - 29878df7045ebc14db712495ad7d7231
+      - 983d5e0b519b47141a1f763dae5679a4
+      - c990b98ad20c9c343a7318790381c9a5
+      - 387afa3f06838c64a9a1d4888ec9fabf
+      - a1e8787fb1f5ae54dba783a4caebcf73
+      - ae41a7c4931fedd4a9f45b82af801799
+      - 3253439994d2cb043a4c3d0d06d7d531
+      - cf335193acca1674bbcc5a48a042e8e0
+      - 3d389681b53e2404695b164300436ae9
+      - 7e7aa7254b1f66e4e9f148168fbeaf93
+      - be55139bed204ff4ea16272b0cf1aecf
+      - 4b9a34942ec2d8243be64c240e83cd42
+      - c51089a188b559142ba7c2649724e8c9
+      - 730717acb7519184990e38fa21f644fe
+      - 052f451d7e557d8429c402ff38127dac
+      - 092683bb57c051547b5cff3475d1aafc
+      - da6b9d499fa0502478667cb4b8f16f54
+      - 08e8103d07089c349b25992a2fe1ac04
+      - 04c927abc68076341bd9bb0b0d47f80f
+      - 3cc3109f17fa93745b9b6ad2fc95d791
+      - 3ca4ab22ad838b1499e10159cd8056fb
+      - 2338335a30744eb4cb635b3f316a1574
+      - 0af8116d555ca8a418dfb3b8537cee60
+      - fe06beefc1c3577459f291b79d4f3b1b
+      - c39cd7ca6c4ee6044815b5fce19b5f27
+      settings:
+        m_Version: 1
+        dilationSettings:
+          enableDilation: 1
+          dilationDistance: 0.2
+          dilationValidityThreshold: 0.050000012
+          dilationIterations: 5
+          squaredDistWeighting: 1
+        virtualOffsetSettings:
+          useVirtualOffset: 0
+          outOfGeoOffset: 0.01
+          searchMultiplier: 0.2
+          rayOriginBias: -0.001
+          maxHitsPerRay: 10
+          collisionMask:
+            serializedVersion: 2
+            m_Bits: 4294967295
+      profile: {fileID: 11400000, guid: 2e975747602597d4ebeb80fddadf67c2, type: 2}
+      lightingScenarios:
+      - Default
+    m_LightingScenario: Default
+  m_Version: 5
+  m_ShaderVariantLogLevel: 0
+  m_ExportShaderVariants: 1

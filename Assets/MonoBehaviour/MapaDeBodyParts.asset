@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1350da8e34abf242874489169efc3e6, type: 3}
+  m_Name: MapaDeBodyParts
+  m_EditorClassIdentifier:
+  cabeza:
+    cabeza: Hit.Cabeza
+    cuello: Hit.Cuello
+    mandibula: Hit.Mandibula
+    boca: Hit.Boca
+    bocaInterno: Hit.BocaInterior
+    nariz: Hit.Nariz
+    mejillas:
+      name: Hit.Mejilla
+      index: -1
+    ojos:
+      name: Hit.Ojo
+      index: -1
+    ojosInterno:
+      name: Hit.OjoInterno
+      index: -1
+    cejas:
+      name: Hit.Ceja
+      index: -1
+    cienes:
+      name: Hit.Cien
+      index: -1
+    frente: Hit.Frente
+  cuerpo:
+    pecho: Hit.Pecho
+    espalda: Hit.Espalda
+    hombros:
+      name: Hit.Hombro
+      index: -1
+    axilas:
+      name: Hit.Axila
+      index: -1
+    brazos:
+      name: Hit.Brazo
+      index: -1
+    anteBrazos:
+      name: Hit.AnteBrazo
+      index: -1
+    manos:
+      name: Hit.Mano
+      index: -1
+    senos:
+      name: Hit.Seno
+      index: -1
+    pezones:
+      name: Hit.Pezon
+      index: -1
+    abdomen: Hit.Abdomen
+    cintura: Hit.Cintura
+    caderas:
+      name: Hit.Cadera
+      index: -1
+    coxis: Hit.Coxis
+    vientre: Hit.Vientre
+    nalgas:
+      name: Hit.Nalga
+      index: -1
+    vagina: Hit.vag
+    perineo: Hit.Perineo
+    anoHole: Hit.AnoHole
+    vagHole: Hit.VagHole
+    hombligo: Hit.Hombligo
+    piernas:
+      name: Hit.Pierna
+      index: -1
+    rodillas:
+      name: Hit.Rodilla
+      index: -1
+    canillas:
+      name: Hit.Canilla
+      index: -1
+    pies:
+      name: Hit.Pie
+      index: -1

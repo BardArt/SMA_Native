@@ -1,0 +1,29 @@
+using System;
+using System.CodeDom.Compiler;
+using System.Diagnostics;
+using System.Xml.Serialization;
+
+namespace PixelCrushers.DialogueSystem.Articy.Articy_2_4
+{
+	[Serializable]
+	[DebuggerStepThrough]
+	[GeneratedCode("xsd", "2.0.50727.3038")]
+	[XmlType(Namespace = "http://www.nevigo.com/schemas/articydraft/2.4/XmlContentExport_FullProject.xsd")]
+	public class AllowedCategory
+	{
+		private AssetCategoryType nameField;
+
+		[XmlAttribute]
+		public AssetCategoryType Name
+		{
+			get
+			{
+				return nameField;
+			}
+			set
+			{
+				nameField = value;
+			}
+		}
+	}
+}

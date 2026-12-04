@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!55 &1
+PhysicsManager:
+  serializedVersion: 14
+  m_ObjectHideFlags: 0
+  m_Gravity: {x: 0, y: -9.81, z: 0}
+  m_DefaultMaterial: {fileID: 13400000, guid: 65400aa37f0781f45a0da3110e457254, type: 2}
+  m_BounceThreshold: 2
+  m_DefaultMaxDepenetrationVelocity: 100
+  m_SleepThreshold: 0.005
+  m_DefaultContactOffset: 0.0075
+  m_DefaultSolverIterations: 12
+  m_DefaultSolverVelocityIterations: 1
+  m_QueriesHitBackfaces: 0
+  m_QueriesHitTriggers: 1
+  m_EnableAdaptiveForce: 1
+  m_ClothInterCollisionDistance: 0.01
+  m_ClothInterCollisionStiffness: 1
+  m_ContactsGeneration: 1
+  m_LayerCollisionMatrix: 818ba208800000008001000080000000800000008000000080000201ffffffff8509a80c810ae00c809402028183020080b402028010000080c0020081dca60980000000c1dca609808006008001080080000000818302008002000081830200c080020180140000800300008183020080000000800000008000000080000000
+  m_SimulationMode: 2
+  m_AutoSyncTransforms: 0
+  m_ReuseCollisionCallbacks: 1
+  m_InvokeCollisionCallbacks: 1
+  m_ClothInterCollisionSettingsToggle: 1
+  m_ClothGravity: {x: 0, y: -9.81, z: 0}
+  m_ContactPairsMode: 0
+  m_BroadphaseType: 0
+  m_WorldBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 250, y: 250, z: 250}
+  m_WorldSubdivisions: 8
+  m_FrictionType: 0
+  m_EnableEnhancedDeterminism: 0
+  m_EnableUnifiedHeightmaps: 1
+  m_ImprovedPatchFriction: 0
+  m_SolverType: 0
+  m_DefaultMaxAngularSpeed: 7

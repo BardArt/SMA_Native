@@ -1,0 +1,2607 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1043e08cdc375146bdb853794c4c0fd, type: 3}
+  m_Name: ProbeVolumeData
+  m_EditorClassIdentifier:
+  m_Version: 5
+  cells:
+  - position: {x: -2, y: -1, z: -4}
+    index: 185
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: -3}
+    index: 315
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: -2}
+    index: 445
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: -1}
+    index: 575
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: 0}
+    index: 705
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: -1, z: 1}
+    index: 835
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -5}
+    index: 68
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -4}
+    index: 198
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -3}
+    index: 328
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -2}
+    index: 458
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: -1}
+    index: 588
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: 0}
+    index: 718
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 0, z: 1}
+    index: 848
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 1, z: -3}
+    index: 341
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 1, z: -2}
+    index: 471
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 1, z: -1}
+    index: 601
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -2, y: 1, z: 0}
+    index: 731
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: -4}
+    index: 186
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: -3}
+    index: 316
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: -2}
+    index: 446
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: -1}
+    index: 576
+    probeCount: 16128
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 2
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: 0}
+    index: 706
+    probeCount: 9984
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 2
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: -1, z: 1}
+    index: 836
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -5}
+    index: 69
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -4}
+    index: 199
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -3}
+    index: 329
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -2}
+    index: 459
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: -1}
+    index: 589
+    probeCount: 99200
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 13
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: 0}
+    index: 719
+    probeCount: 58752
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 8
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 0, z: 1}
+    index: 849
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 1, z: -3}
+    index: 342
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 1, z: -2}
+    index: 472
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 1, z: -1}
+    index: 602
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: -1, y: 1, z: 0}
+    index: 732
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: -5}
+    index: 57
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: -4}
+    index: 187
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: -3}
+    index: 317
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: -2}
+    index: 447
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: -1}
+    index: 577
+    probeCount: 17472
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 3
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: 0}
+    index: 707
+    probeCount: 10816
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 2
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: -1, z: 1}
+    index: 837
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -5}
+    index: 70
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -4}
+    index: 200
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -3}
+    index: 330
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -2}
+    index: 460
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: -1}
+    index: 590
+    probeCount: 103936
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 13
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: 0}
+    index: 720
+    probeCount: 81856
+    minSubdiv: 0
+    maxSubdiv: 0
+    indexChunkCount: 90
+    shChunkCount: 10
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 0, z: 1}
+    index: 850
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 1, z: -3}
+    index: 343
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 0, y: 1, z: -2}
+    index: 473
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: -5}
+    index: 58
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: -4}
+    index: 188
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: -3}
+    index: 318
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: -2}
+    index: 448
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: -1}
+    index: 578
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: 0}
+    index: 708
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: -1, z: 1}
+    index: 838
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: -5}
+    index: 71
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: -4}
+    index: 201
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: -3}
+    index: 331
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: -2}
+    index: 461
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: -1}
+    index: 591
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: 0}
+    index: 721
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 0, z: 1}
+    index: 851
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 1, z: -2}
+    index: 474
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 1, y: 1, z: -1}
+    index: 604
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: -5}
+    index: 59
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: -4}
+    index: 189
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: -3}
+    index: 319
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: -2}
+    index: 449
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: -1}
+    index: 579
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: 0}
+    index: 709
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: -1, z: 1}
+    index: 839
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: -5}
+    index: 72
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: -4}
+    index: 202
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: -3}
+    index: 332
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: -2}
+    index: 462
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: -1}
+    index: 592
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: 0}
+    index: 722
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 2, y: 0, z: 1}
+    index: 852
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: -5}
+    index: 60
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: -4}
+    index: 190
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: -3}
+    index: 320
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: -2}
+    index: 450
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: -1}
+    index: 580
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: 0}
+    index: 710
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: 1}
+    index: 840
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: -1, z: 2}
+    index: 970
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: -5}
+    index: 73
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: -4}
+    index: 203
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: -3}
+    index: 333
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: -2}
+    index: 463
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: -1}
+    index: 593
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: 0}
+    index: 723
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: 1}
+    index: 853
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 0, z: 2}
+    index: 983
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: -5}
+    index: 86
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: -4}
+    index: 216
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: -3}
+    index: 346
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: -2}
+    index: 476
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: -1}
+    index: 606
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: 0}
+    index: 736
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: 1}
+    index: 866
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 1, z: 2}
+    index: 996
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: -4}
+    index: 229
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: -3}
+    index: 359
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: -2}
+    index: 489
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: -1}
+    index: 619
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: 0}
+    index: 749
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: 1}
+    index: 879
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 3, y: 2, z: 2}
+    index: 1009
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: -5}
+    index: 61
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: -4}
+    index: 191
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: -3}
+    index: 321
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: -2}
+    index: 451
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: -1}
+    index: 581
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: 0}
+    index: 711
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: 1}
+    index: 841
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: -1, z: 2}
+    index: 971
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: -5}
+    index: 74
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: -4}
+    index: 204
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: -3}
+    index: 334
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: -2}
+    index: 464
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: -1}
+    index: 594
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: 0}
+    index: 724
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: 1}
+    index: 854
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 0, z: 2}
+    index: 984
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: -5}
+    index: 87
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: -4}
+    index: 217
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: -3}
+    index: 347
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: -2}
+    index: 477
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: -1}
+    index: 607
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: 0}
+    index: 737
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: 1}
+    index: 867
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 1, z: 2}
+    index: 997
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: -4}
+    index: 230
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: -3}
+    index: 360
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: -2}
+    index: 490
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: -1}
+    index: 620
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: 0}
+    index: 750
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: 1}
+    index: 880
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 4, y: 2, z: 2}
+    index: 1010
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: -3}
+    index: 322
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: -2}
+    index: 452
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: -1}
+    index: 582
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: 0}
+    index: 712
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: 1}
+    index: 842
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: -1, z: 2}
+    index: 972
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: -5}
+    index: 75
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: -4}
+    index: 205
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: -3}
+    index: 335
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: -2}
+    index: 465
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: -1}
+    index: 595
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: 0}
+    index: 725
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: 1}
+    index: 855
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 0, z: 2}
+    index: 985
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: -5}
+    index: 88
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: -4}
+    index: 218
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: -3}
+    index: 348
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: -2}
+    index: 478
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: -1}
+    index: 608
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: 0}
+    index: 738
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: 1}
+    index: 868
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 1, z: 2}
+    index: 998
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: -5}
+    index: 101
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: -4}
+    index: 231
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: -3}
+    index: 361
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: -2}
+    index: 491
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: -1}
+    index: 621
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: 0}
+    index: 751
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 2, z: 1}
+    index: 881
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 3, z: -5}
+    index: 114
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 3, z: -4}
+    index: 244
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 3, z: -3}
+    index: 374
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 3, z: -2}
+    index: 504
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 5, y: 3, z: 1}
+    index: 894
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: -1, z: -1}
+    index: 583
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: -1, z: 0}
+    index: 713
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: -1, z: 1}
+    index: 843
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: -5}
+    index: 76
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: -4}
+    index: 206
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: -3}
+    index: 336
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: -2}
+    index: 466
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: -1}
+    index: 596
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: 0}
+    index: 726
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 0, z: 1}
+    index: 856
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: -5}
+    index: 89
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: -4}
+    index: 219
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: -3}
+    index: 349
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: -1}
+    index: 609
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: 0}
+    index: 739
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 1, z: 1}
+    index: 869
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 2, z: -5}
+    index: 102
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 2, z: -4}
+    index: 232
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 2, z: -3}
+    index: 362
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 3, z: -5}
+    index: 115
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 3, z: -4}
+    index: 245
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  - position: {x: 6, y: 3, z: -3}
+    index: 375
+    probeCount: 64
+    minSubdiv: 3
+    maxSubdiv: 0
+    indexChunkCount: 0
+    shChunkCount: 1
+    hasTwoScenarios: 0
+    shBands: 2
+  cellCounts:
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 252
+    probesCount: 16128
+    offsetsCount: 0
+    chunksCount: 2
+  - bricksCount: 156
+    probesCount: 9984
+    offsetsCount: 0
+    chunksCount: 2
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1550
+    probesCount: 99200
+    offsetsCount: 0
+    chunksCount: 13
+  - bricksCount: 918
+    probesCount: 58752
+    offsetsCount: 0
+    chunksCount: 8
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 273
+    probesCount: 17472
+    offsetsCount: 0
+    chunksCount: 3
+  - bricksCount: 169
+    probesCount: 10816
+    offsetsCount: 0
+    chunksCount: 2
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1624
+    probesCount: 103936
+    offsetsCount: 0
+    chunksCount: 13
+  - bricksCount: 1279
+    probesCount: 81856
+    offsetsCount: 0
+    chunksCount: 10
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  - bricksCount: 1
+    probesCount: 64
+    offsetsCount: 0
+    chunksCount: 1
+  totalCellCounts:
+    bricksCount: 6411
+    probesCount: 410304
+    offsetsCount: 0
+    chunksCount: 243
+  maxCellPosition: {x: 7, y: 4, z: 10}
+  minCellPosition: {x: -5, y: -5, z: -5}
+  globalBounds:
+    m_Center: {x: 24.300003, y: 0, z: 48.600006}
+    m_Extent: {x: 105.3, y: 81, z: 129.6}
+  bands: 2
+  chunkSizeInBricks: 128
+  m_AssetFullPath: Packages/tvalle.sma.escenas/Spa/SpaCenterMorning/ProbeVolumeData.asset
+  cellSizeInBricks: 27
+  simplificationLevels: 3
+  minDistanceBetweenProbes: 0.2

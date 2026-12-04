@@ -1,0 +1,1008 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: SMA Actions
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: Player
+    m_Id: 42de3cbc-d3c7-4967-aaba-1aded80ca219
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Look
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: acd94953-a707-4b1f-8762-8328045dcdf6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Walk
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 8f336a7b-0197-4356-bd82-ac5b1dc0c4b5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: MainPanel
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9ef838d5-1fac-4189-8e44-415648b5a0fd
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Interact
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 7a4ca1aa-8b5e-4c8e-8cac-8e67686abc33
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: AnalogueSlider
+      m_Type: 0
+      m_ExpectedControlType: Axis
+      m_Id: 2d43ad36-d03c-4357-8220-5e6ab68accb6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: HoldToGrab
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 54afcd8a-ee47-49c9-b27a-cdf3de4a692a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToLook
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 1632c8b1-e5f7-422e-b2e7-1a747ee3ccc5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToCrouch
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 09537fdf-e51d-4672-ad92-51c292a50a77
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToFast
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ad6cfb8d-f33a-41f8-bb79-5aa05a5e47e4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToSlow
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 7239cc2f-a66d-4e00-9f89-3609ea63ae36
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToSyncBodyAndHead
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: c5a18394-3741-4846-bc4d-cbc8966c940d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToggleClothing
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: edb76188-8ac1-4b4c-aeef-c5b35715d02d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToggleObjectives
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: c6b99c14-e12b-4a4a-83c4-c99f4ea4624f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool1
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 1d927d75-91b1-477d-8594-d2bb182389d3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool2
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: f49ffcd0-2345-4a40-803b-8924daf14670
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool3
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9f524740-1524-4683-aed4-a645eb76a84a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool4
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 2ec6dbf0-e219-48ed-8cd1-791473d058c7
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool5
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: a38aaefb-2c6b-4873-a5c4-7b00451df490
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool6
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 52e070ef-9dd9-459a-b083-0cfd52513f9e
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool7
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: fb38c629-c3b5-415c-acd3-7478cab60c53
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool8
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 1f9d1bdf-a8c0-452c-a9f3-d277319bd648
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool9
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 6a752fb1-a9f1-4ff9-91a7-7464c271d998
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tool10
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9ad9a0f3-63b9-4851-be1e-597d3d50fc02
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToolModeChange
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 02a62cb6-5b0f-49d4-915b-b469b53ae594
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: LowerCrouch
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 61afae03-dc74-404d-9890-1284034ebba8
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: RaiseCrouch
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 01d107fe-cbc0-45a4-82bb-4697c77caf1b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: ToggleTransparent
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: eaf90139-4fb1-4357-a2e3-924c316ee6e3
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: WASD
+      m_Id: 86888d3c-f0ca-47ac-a7d1-9d17fb2dc21a
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Walk
+      m_Flags: 4
+    - m_Name: up
+      m_Id: b8473e1b-2666-4691-a5cb-2d86b07439ef
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Walk
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 97440584-2d53-4700-8a4a-7f4f6fbff9da
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Walk
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 25efa055-0b4b-4a3f-81d5-c2b02b28295e
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Walk
+      m_Flags: 8
+    - m_Name: right
+      m_Id: d3ec4123-1228-4304-bf48-09be75d8db39
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Walk
+      m_Flags: 8
+    - m_Name:
+      m_Id: e01c8c4b-85d0-4146-bdb4-36e6f609bbff
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Interact
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4596aba6-cb25-4d6d-b603-39c2121cf84d
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToCrouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9dc89662-fa37-499f-aaf6-6b305ea57fd8
+      m_Path: '<Keyboard>/leftShift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToFast
+      m_Flags: 0
+    - m_Name:
+      m_Id: 23772efb-75cc-41d8-aa50-b6cadf0f8aee
+      m_Path: '<Keyboard>/1'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool1
+      m_Flags: 0
+    - m_Name:
+      m_Id: 39336f50-05f7-4c57-a58b-c28ce8678256
+      m_Path: '<Keyboard>/2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 317d22cc-02d3-4dc1-95d3-7df45ff8baae
+      m_Path: '<Keyboard>/3'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool3
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1664e840-4607-475d-bf0b-a34e7cdbe376
+      m_Path: '<Keyboard>/4'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool4
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4c109951-04ab-4d00-891b-7dcbb1a6d70a
+      m_Path: '<Keyboard>/5'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool5
+      m_Flags: 0
+    - m_Name:
+      m_Id: 13c18ff0-150e-46a4-b0bb-433c0e4d4915
+      m_Path: '<Keyboard>/6'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool6
+      m_Flags: 0
+    - m_Name:
+      m_Id: d2990d25-2507-4584-9735-b3f364028726
+      m_Path: '<Keyboard>/7'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool7
+      m_Flags: 0
+    - m_Name:
+      m_Id: 974823f2-0064-4c87-9782-7d1a038b31a8
+      m_Path: '<Keyboard>/8'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool8
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4081007c-16e3-4a5b-a84c-208bd6fe31fa
+      m_Path: '<Keyboard>/9'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool9
+      m_Flags: 0
+    - m_Name:
+      m_Id: 271e9a50-faea-47e5-9539-99f75f600079
+      m_Path: '<Keyboard>/0'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Tool10
+      m_Flags: 0
+    - m_Name:
+      m_Id: a5fcd623-e78f-469d-b012-50c33fd440dc
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToSlow
+      m_Flags: 0
+    - m_Name:
+      m_Id: f41e107d-7bcf-4523-a8df-aa6678d703fe
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToSyncBodyAndHead
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8aba8f36-ec2b-488a-bc98-9c1c10659400
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToLook
+      m_Flags: 0
+    - m_Name:
+      m_Id: e2478ac9-c07e-4759-9082-961d0ec64903
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToGrab
+      m_Flags: 0
+    - m_Name:
+      m_Id: ac69d916-05df-402d-b388-c60858f50497
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: ToolModeChange
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: 6afb0821-1a26-488a-b9cf-c0b065b78f63
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: AnalogueSlider
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: dbcf729c-c110-4a67-a049-1f85b96ea06e
+      m_Path: '<Mouse>/scroll/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: AnalogueSlider
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: d2d33980-cf34-4452-aa33-e51a12ccaa23
+      m_Path: '<Mouse>/scroll/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: AnalogueSlider
+      m_Flags: 8
+    - m_Name:
+      m_Id: e71a7fe5-550a-4536-93b2-cc3d559ad606
+      m_Path: '<Keyboard>/tab'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: MainPanel
+      m_Flags: 0
+    - m_Name:
+      m_Id: 47371098-8e32-44a7-9993-4ab45b40357a
+      m_Path: '<Keyboard>/o'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: ToggleObjectives
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5e181022-4900-4368-8ab1-f29befebd2f6
+      m_Path: '<Keyboard>/p'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: ToggleClothing
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2616f9c2-88ae-47b7-a840-abf7b7990f3e
+      m_Path: '<Keyboard>/c'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: LowerCrouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: b97cc3b7-6cfd-4447-b85f-041c16ed73da
+      m_Path: '<Keyboard>/v'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: RaiseCrouch
+      m_Flags: 0
+    - m_Name:
+      m_Id: c610ed11-c2f6-4d73-a32e-3975a0ba2104
+      m_Path: '<Mouse>/delta'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Look
+      m_Flags: 0
+    - m_Name:
+      m_Id: 4d2c9d92-5d90-4eb4-a76f-4d45f91510d2
+      m_Path: '<Keyboard>/t'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: ToggleTransparent
+      m_Flags: 0
+  - m_Name: Edit Pose
+    m_Id: 96869428-eca5-446d-a77c-2f7fcab5958a
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Interact
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 1028ea18-909e-427f-a38c-d88682d76fbc
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SelectBone
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: ba271fbe-d58f-4fce-b800-c08239ea7ce6
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: HoldToDisableIKs
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 11d584f6-5b52-4f81-b587-d565f72d9d7a
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SwitchToRotate
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: d8fe89f8-ca87-450c-80ab-2603b63af721
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SwitchToMove
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 8921bebe-cbef-46fa-b177-e362860292ae
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: SwitchToScale_hidden
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 3749ae4a-444b-4b9a-9660-cd4aa3851a1d
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Undo
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: cd5c2d0a-7e6d-42c6-a615-83792150c814
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Redo
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: d2486fd5-15f9-4156-bf47-58690cf83468
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: f99c5736-aa3c-4ef3-b967-61b9c7499a0c
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: HoldToDisableIKs
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7c2ea0ed-02be-48cf-a363-152e9df87cbf
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: SwitchToRotate
+      m_Flags: 0
+    - m_Name:
+      m_Id: b3119295-cb2f-458c-9dd2-bf9943a9e18c
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: SwitchToMove
+      m_Flags: 0
+    - m_Name:
+      m_Id: 190284e5-3d5a-4e91-839b-d8a96482a2ef
+      m_Path: '<Keyboard>/z'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Undo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 28e49838-9102-4126-b7d0-180f0e1a7b04
+      m_Path: '<Keyboard>/y'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Redo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5cd3ae1b-2b33-4b6d-b262-a881a00f36e2
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: SelectBone
+      m_Flags: 0
+    - m_Name:
+      m_Id: a44f9575-a21f-45a3-8c4a-4aded7872073
+      m_Path: '<Keyboard>/f'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Interact
+      m_Flags: 0
+    - m_Name:
+      m_Id: 9bc373ef-a4d4-4f5a-beb4-17336dae2b87
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: SwitchToScale_hidden
+      m_Flags: 0
+  - m_Name: Edit Pose Cam
+    m_Id: 2b156c41-491c-47d5-ad4b-c8a0d38a59b9
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Fly
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: ea72ae4e-780f-4936-981c-6756a1d5eea0
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Look
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 2bbba6a7-527e-42f8-b8be-f4390d6581c5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Zoom
+      m_Type: 0
+      m_ExpectedControlType: Axis
+      m_Id: 8a6f41b7-34b0-405f-bc84-d559b3333b60
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Look Around
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 03c42a95-5e41-40db-8a74-c21b8ac33a13
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Pan
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: e4e5e13e-f3ba-4de0-b233-a9dfd5bf52a9
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FlyUp
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 88e6e797-adcc-4dee-9ecf-926af8c1fef9
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FlyDown
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: a4ac0381-23ba-4412-b6cf-8cbc16b4be79
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FlyFaster
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 2f2c2180-5ed1-4ae0-bed3-d668a73f4572
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FlySlower
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 9ff5b2cf-646c-447a-9083-97ecce66f588
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FocusCamera
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: da367a3a-60d5-46f8-ab32-fb4107140254
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Orbit
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: bf5c9241-d212-4d6e-92ac-344b5f7e4d57
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Snap_Hidden
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 280c7d62-83e5-464e-87c0-408bbbff10aa
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: One Modifier
+      m_Id: 95483538-2d03-4d43-9843-977ce0458731
+      m_Path: OneModifier
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Orbit
+      m_Flags: 4
+    - m_Name: modifier
+      m_Id: 66deadb7-3a2a-4fad-84e7-65e3329347e5
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Orbit
+      m_Flags: 8
+    - m_Name: binding
+      m_Id: e6f1b3be-6a04-4a31-bada-07767ac0be81
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Orbit
+      m_Flags: 8
+    - m_Name:
+      m_Id: 091b1be0-8ace-4f1c-a993-1a93f5649e97
+      m_Path: '<Keyboard>/e'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FlyUp
+      m_Flags: 0
+    - m_Name:
+      m_Id: e392f4a3-2f30-4b51-8cf5-a97474df83c4
+      m_Path: '<Keyboard>/q'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FlyDown
+      m_Flags: 0
+    - m_Name:
+      m_Id: 5429e85c-c089-4283-a6c8-ad2332c7b05f
+      m_Path: '<Mouse>/rightButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Look Around
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2800294b-355b-4d59-81a3-1d94ac3cf334
+      m_Path: '<Mouse>/middleButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Pan
+      m_Flags: 0
+    - m_Name:
+      m_Id: beaf894e-b0ba-4560-a2b1-152f7b3e0bca
+      m_Path: '<Keyboard>/g'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FocusCamera
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3b846ca2-4363-40f5-99b5-785a68f06e0c
+      m_Path: '<Mouse>/delta'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Look
+      m_Flags: 0
+    - m_Name: 1D Axis
+      m_Id: 8c0c2318-487d-4b68-93a5-765b5262e90e
+      m_Path: 1DAxis
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Zoom
+      m_Flags: 4
+    - m_Name: negative
+      m_Id: 3edf9c92-9992-4526-b371-e3138782b240
+      m_Path: '<Mouse>/scroll/down'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Zoom
+      m_Flags: 8
+    - m_Name: positive
+      m_Id: 8cf13662-713b-48d5-aa62-fea31c207f14
+      m_Path: '<Mouse>/scroll/up'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Zoom
+      m_Flags: 8
+    - m_Name:
+      m_Id: 054e854e-5859-422d-9961-f18d7e4e278c
+      m_Path: '<Keyboard>/rightBracket'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Snap_Hidden
+      m_Flags: 0
+    - m_Name:
+      m_Id: f3f06918-d2e7-4cbe-a50d-7ecdb9ff11b1
+      m_Path: '<Keyboard>/leftShift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FlyFaster
+      m_Flags: 0
+    - m_Name:
+      m_Id: e720cd13-82c7-45ae-8690-acd234a2bdbf
+      m_Path: '<Keyboard>/leftAlt'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FlySlower
+      m_Flags: 0
+    - m_Name: WASD
+      m_Id: 1c148266-dc22-47f7-b7cc-a0268452df36
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Fly
+      m_Flags: 4
+    - m_Name: up
+      m_Id: df01bd1b-2f2a-4257-8707-d98602e06657
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Fly
+      m_Flags: 8
+    - m_Name: down
+      m_Id: 34ff2ef8-6a96-4e72-a6a0-87854cd3137f
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Fly
+      m_Flags: 8
+    - m_Name: left
+      m_Id: 84a6fc62-6a64-49b1-af99-053e8cc997a1
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Fly
+      m_Flags: 8
+    - m_Name: right
+      m_Id: d35929d1-5636-4e0b-9a9e-2db6b0518dac
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Fly
+      m_Flags: 8
+  - m_Name: UI
+    m_Id: 8530fa1b-97f3-4de4-8ee9-53df07d2b0f4
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Submit
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: c8a4090e-cbf4-4d64-af88-c5254dde2ebf
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Submit2
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 79e7d86a-c02e-4c7c-ae0a-060f44b43555
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Cancel
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 373e4517-4549-4287-a14f-30587c3f2f26
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Click_hidden
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 8e603de2-4043-4c8c-af50-f612c177c114
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: a5d758e4-3e2c-4eb1-8e08-eec57f762c46
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Submit
+      m_Flags: 0
+    - m_Name:
+      m_Id: 6423cf14-5340-4c66-bcc5-bb50da15a067
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Cancel
+      m_Flags: 0
+    - m_Name:
+      m_Id: ba6dc9ac-4033-4026-a87f-00eb2f3a1d22
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Submit2
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2746927d-2699-4f30-baa1-bda95cb0f37f
+      m_Path: '<Mouse>/leftButton'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: Click_hidden
+      m_Flags: 0
+  - m_Name: DialogueSystem
+    m_Id: 19568913-08ed-42ae-9826-92dd30cd82b7
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: TogglePanel
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: dfe99250-dc10-4f30-bd74-0816e5926245
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: FastForward
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: 8369a489-b7e6-4dcd-b39a-d0e3e0926868
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: 712f7153-c9b9-4caf-89cd-d2cbd40722ac
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: TogglePanel
+      m_Flags: 0
+    - m_Name:
+      m_Id: a7071d4e-1057-417b-a45d-eac2094ba5d0
+      m_Path: '<Keyboard>/leftCtrl'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard and Mouse
+      m_Action: FastForward
+      m_Flags: 0
+  m_ControlSchemes:
+  - m_Name: Keyboard and Mouse
+    m_BindingGroup: Keyboard and Mouse
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 0
+    - m_ControlPath: '<Mouse>'
+      m_Flags: 0

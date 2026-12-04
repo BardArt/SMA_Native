@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c20e29042018d324e900beae112d5913, type: 3}
+  m_Name: StandardizedPatientJobMap
+  m_EditorClassIdentifier:
+  m_displayId: TValle.Jobs.StandardizedPatient
+  m_id: tvalle.jobs.standardizedpatient
+  organization: TValle
+  category: Jobs
+  fullName: StandardizedPatient
+  inGameNames:
+  - language: 1
+    name: Standardized Patient Program
+    isPlural: 0
+  - language: 2
+    name: Programa de Pacientes Estandarizados
+    isPlural: 0
+  - language: 3
+    name: 标准化患者项目
+    isPlural: 0
+  - language: 4
+    name: 標準化病人計畫
+    isPlural: 0
+  - language: 5
+    name: Программа стандартизированных пациентов
+    isPlural: 0
+  version: 1
+  displayAuthorsOnUsed: 0
+  authors: []
+  mainScene:
+    m_AssetGUID: 0af8116d555ca8a418dfb3b8537cee60
+    m_SubObjectName:
+    m_SubObjectType:
+  lightingAndGeometricsScenes:
+    keys:
+    - Act1
+    - Act1FASTDEBUG
+    values:
+    - m_AssetGUID: 2338335a30744eb4cb635b3f316a1574
+      m_SubObjectName:
+      m_SubObjectType:
+    - m_AssetGUID: c39cd7ca6c4ee6044815b5fce19b5f27
+      m_SubObjectName:
+      m_SubObjectType:
+  additionalScenes:
+    keys: []
+    values: []
+  portrait:
+    m_AssetGUID: 4435d6130e7c8a04a9c5557c89768baf
+    m_SubObjectName:
+    m_SubObjectType:
+  extrasResources:
+    keys: []
+    values: []
+  otherPlayerType: 0
+  otherPlayersFromPoolsAmount: -1
+  generalObjectivesTextMap: {fileID: 11400000, guid: 7d9096d245296b049b9df59feefc7139, type: 2}
+  levels:
+  - incomePerSession: 50
+    objectivesTextMap: {fileID: 11400000, guid: 25ae72d05b113e54cad39b14522bba03, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: General Examination
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Examen General
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 常规检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 一般檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Общее обследование
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 100
+    objectivesTextMap: {fileID: 11400000, guid: 1b5676e89e88fca4ab3f6899d7d97e93, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Abdominal Imaging & Breast Examination
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Diagnóstico por Imagen Abdominal y Examen Mamario
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 腹部影像检查与乳房检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 腹部影像檢查與乳房檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Визуализация органов брюшной полости и обследование молочных желёз
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 150
+    objectivesTextMap: {fileID: 11400000, guid: f9737ce3d87c999468697af893874888, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Mammography & Thermometry
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Mamografía y Termometría
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 乳房X线摄影与体温测量
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 乳房X光攝影與體溫測量
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Маммография и термометрия
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 200
+    objectivesTextMap: {fileID: 11400000, guid: 9ea3721e6e5f72541a3ddfbb76094dd3, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Digital (Finger) Vaginal Examination & Digital (Finger) Rectal Examination
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Examen Vaginal Digital (Dedos) y Examen Rectal Digital (Dedos)
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 阴道指检与直肠指检
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 陰道指診與直腸指診
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Пальцевое влагалищное и пальцевое ректальное исследование
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 300
+    objectivesTextMap: {fileID: 11400000, guid: 62898aedf90830243a1057ad9b2eb56f, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Vaginal Wall Inspection & Anoscopy
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Inspección de las Paredes Vaginales y Anoscopia
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 阴道壁检查与肛门镜检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 陰道壁檢查與肛門鏡檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Осмотр стенок влагалища и аноскопия
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 300
+    objectivesTextMap: {fileID: 11400000, guid: b480d4becde34a845a102d772f261550, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Cervical Inspection & Proctoscopy
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Inspección del Cuello Uterino y Proctoscopia
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 宫颈检查与直肠镜检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 子宮頸檢查與直腸鏡檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Осмотр шейки матки и проктоскопия
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 300
+    objectivesTextMap: {fileID: 11400000, guid: 0888ab3387ecc6f46a3804793c24171e, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Vaginal Fornix Inspection & Rectoscopy
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Inspección del Fórnix Vaginal y Rectoscopia
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 阴道穹窿检查与直肠镜检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 陰道穹窿檢查與直腸鏡檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Осмотр сводов влагалища и ректоскопия
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  - incomePerSession: 300
+    objectivesTextMap: {fileID: 11400000, guid: 6405ddbd8fd3291498374e1ae8bd2ae6, type: 2}
+    customColor: {r: 0, g: 0, b: 0, a: 0}
+    requiresModelingCareer: 0
+    requiresLingerieModeling: 0
+    requiresEroticModeling: 0
+    requiresNonSexualInterest: 0
+    requiresSoftcoreInterest: 0
+    requiresHardcoreInterest: 0
+    requiresJobId:
+    requiresJobLvl: 0
+    inGameDescription:
+    - language: 1
+      name: Video Vaginoscopy & Video Rectoscopy
+      desciption: The Model agrees to act as a Standardized Patient for medical training. The Model consents to a full physical examination, including inspection, palpation, percussion, auscultation, injections, medical imaging, and vaginal or rectal examinations with endoscopy. All interactions are strictly educational. Compensation will be issued upon satisfactory completion of the session.
+    - language: 2
+      name: Videovaginoscopia y Videorrectoscopia
+      desciption: La Modelo acepta actuar como Paciente Estandarizada para la formación médica. La Modelo da su consentimiento para un examen físico completo, que incluye inspección, palpación, percusión, auscultación, inyecciones, estudios de diagnóstico por imágenes y exámenes vaginales o rectales mediante endoscopia. Todas las interacciones son estrictamente educativas. La compensación se otorgará tras completar satisfactoriamente la sesión.
+    - language: 3
+      name: 视频阴道镜检查与视频直肠镜检查
+      desciption: 模特同意作为标准化患者参与医学培训。模特同意接受全面的身体检查，包括视诊、触诊、叩诊、听诊、注射、医学影像检查，以及使用内窥镜进行阴道或直肠检查。所有互动均严格限于教育用途。完成本次培训并达到要求后，将支付相应报酬。
+    - language: 4
+      name: 視訊陰道鏡檢查與視訊直腸鏡檢查
+      desciption: 模特兒同意作為標準化病人參與醫學訓練。模特兒同意接受完整的身體檢查，包括視診、觸診、叩診、聽診、注射、醫學影像檢查，以及使用內視鏡進行陰道或直腸檢查。所有互動均嚴格限於教育用途。完成本次訓練並達到要求後，將支付相應報酬。
+    - language: 5
+      name: Видеовагиноскопия и видеоректоскопия
+      desciption: Модель соглашается выступать в качестве стандартизированного пациента в рамках медицинского обучения. Модель даёт согласие на полное физическое обследование, включая осмотр, пальпацию, перкуссию, аускультацию, инъекции, медицинскую визуализацию, а также вагинальные или ректальные обследования с использованием эндоскопии. Все взаимодействия имеют исключительно образовательный характер. Вознаграждение выплачивается после удовлетворительного завершения сеанса.
+  mainLogic: Assets.TValle.Pro.Entrevista.Runtime.Trabajos.Jobs.StandardizedPatientJob, TValle.Pro.Entrevista, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  IsUnlockedLogic:

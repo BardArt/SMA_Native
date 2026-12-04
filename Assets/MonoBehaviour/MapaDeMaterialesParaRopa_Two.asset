@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMaterialesParaRopa_Two
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Plaid_Punk_Shirt_Pbr White
+    m_stringId: tvalle.clothingmalematerials.plaid_punk_shirt_pbrwhite
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Plaid_Punk_Shirt_Pbr White
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 448dad1653acb714b9b7b155fa8c49b5
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.plaidpunkshirt
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 4
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Basketball Shoes_Tra White
+    m_stringId: tvalle.clothingmalematerials.basketballshoes_trawhite
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Basketball Shoes_Tra White
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 386424d5c079f39448d973fb903391f3
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.basketballshoes
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 4
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.ClothingMaleMaterials.Cargo pant_Tra White
+    m_stringId: tvalle.clothingmalematerials.cargopant_trawhite
+    organizacion: TValle
+    categoria: ClothingMaleMaterials
+    nombreCompleto: Cargo pant_Tra White
+    nombreCorto: White Shine
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 4861a4f41d4881d42851c85af633444b
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID:
+    paraPrendasID:
+    - tvalle.clothingmale.cargopant
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 4
+    chanceMaterial: 100

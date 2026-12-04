@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b71c146fd4f75e04ba2ce66b22d043eb, type: 3}
+  m_Name: PrivacidadGrupo
+  m_EditorClassIdentifier:
+  m_f:
+    m_grupo: 1
+    m_valor:
+      partes: 10000000230000001400000013000000
+  m_e:
+    m_grupo: 2
+    m_valor:
+      partes: 050000000e0000000f00000001000000070000001100000024000000
+  m_d:
+    m_grupo: 4
+    m_valor:
+      partes: 040000000b000000150000000a00000027000000000000000c0000000d000000
+  m_c:
+    m_grupo: 8
+    m_valor:
+      partes: 1200000008000000060000002200000003000000020000002500000019000000210000002600000009000000
+  m_b:
+    m_grupo: 16
+    m_valor:
+      partes: 180000001b0000001a000000160000001d00000017000000
+  m_a:
+    m_grupo: 32
+    m_valor:
+      partes: 200000001c0000001e000000
+  m_aPlus:
+    m_grupo: 64
+    m_valor:
+      partes: 1f0000002900000028000000

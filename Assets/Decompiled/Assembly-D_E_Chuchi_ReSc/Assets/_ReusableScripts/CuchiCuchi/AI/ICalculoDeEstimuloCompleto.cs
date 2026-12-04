@@ -1,0 +1,6 @@
+namespace Assets._ReusableScripts.CuchiCuchi.AI
+{
+	public interface ICalculoDeEstimuloCompleto : ICalculoDeInteracionEstimulanteConEstado, ICalculoDeInteracionEstimulante, ICalculoDeEstimulo, ICalculoDeEstimuloConEstado, ICalculoDeEstimuloGenerando, ICalculoDeInteracionEstimulanteDeParteEstimulante, ICalculoDeEstimuloDeParteEstimulante
+	{
+	}
+}

@@ -1,0 +1,237 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fdc36670c095024f8f4d72485aff801, type: 3}
+  m_Name: MapaDeSkinRopa_Gafas
+  m_EditorClassIdentifier:
+  m_piezas:
+  - m_stringDisplayId: TValle.Clothing.Cat Eye Lens
+    m_stringId: tvalle.clothing.cateyelens
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Cat Eye Lens
+    nombreCorto: Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 4
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Ropa.Glases.GlasesSkin, Assembly-D_E_Chuchi_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Gafas1
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Armature
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    skinsToColliders:
+    - rendererAddress:
+        m_AssetGUID: 1febab8f46d6bed4abc817baf05e8623
+        m_SubObjectName: Gafas1.Hit
+        m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      tipoDeMontura: 1
+    layer: 5
+    posicion: 4
+    cubreFlag: 131072
+    paraSexo: 2
+    tipoDePrenda: 10
+    itemQuality: 6
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 3
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 1
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe: []
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 0
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Square Lens
+    m_stringId: tvalle.clothing.squarelens
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Square Lens
+    nombreCorto: Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 4
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Ropa.Glases.GlasesSkin, Assembly-D_E_Chuchi_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Gafas2
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Armature
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    skinsToColliders:
+    - rendererAddress:
+        m_AssetGUID: 1febab8f46d6bed4abc817baf05e8623
+        m_SubObjectName: Gafas2.Hit
+        m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      tipoDeMontura: 1
+    layer: 5
+    posicion: 4
+    cubreFlag: 131072
+    paraSexo: 2
+    tipoDePrenda: 10
+    itemQuality: 7
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 3
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 1
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe: []
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 0
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1
+  - m_stringDisplayId: TValle.Clothing.Round Lens
+    m_stringId: tvalle.clothing.roundlens
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Round Lens
+    nombreCorto: Lens
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    nombreEsSingular: 0
+    nombreEsPlural: 1
+    cantidadDeMateriales: 4
+    comoInstanciar: 0
+    tipo:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Ropa.Glases.GlasesSkin, Assembly-D_E_Chuchi_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    customScripts: []
+    idParaMaterialesString:
+    prefabAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Gafas3
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_inGamePrefab: {fileID: 0}
+    armatureAddress:
+      m_AssetGUID: 7ebff21faf2f72b4b98496b608a27f5e
+      m_SubObjectName: Armature
+      m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    skinsToColliders:
+    - rendererAddress:
+        m_AssetGUID: 1febab8f46d6bed4abc817baf05e8623
+        m_SubObjectName: Gafas3.Hit
+        m_SubObjectType: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      tipoDeMontura: 1
+    layer: 5
+    posicion: 4
+    cubreFlag: 131072
+    paraSexo: 2
+    tipoDePrenda: 10
+    itemQuality: 8
+    semenDistanceCastAdd: 0
+    interacciones: []
+    probabilidadConfig:
+      chance: 3
+    skinConfig:
+      clonarMateriales: 0
+      usarTessellation: 0
+      usarVertExmotion: 0
+      usarVertExmotionVB: 1
+      canBeBakedIntoACollider: 1
+      canTriangleSurfaceAttachment: 1
+      copiaShapesDe: []
+      copiaShapesDeMale: []
+      forceNoNormalRecalculation: 1
+      recalculadores:
+    shoesConfig:
+      puedeTenerMedias: 0
+      toeHeigth: 0
+      heelHeigth: 0
+      toePoseWeigth: 1
+      heelPoseWeigth: 1
+    senosConfig:
+      modificadorDeFirmeza: 1
+      modificadorDeLargoDePunta: 1
+      modificadorDeShapeDePezonV2: 1
+      distanciar: 1
+    nalgasConfig:
+      modificadorDeFirmeza: 1
+    vagConfig:
+      estrechuraVertical: 0
+      estrechuraHorizontal: 0
+      modificadorDeDesgaste: 1
+    anusConfig:
+      modificadorDeDesgaste: 1

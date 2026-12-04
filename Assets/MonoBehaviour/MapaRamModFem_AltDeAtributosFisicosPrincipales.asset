@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b606d745c5d08a4bbceacab092843df, type: 3}
+  m_Name: MapaRamModFem_AltDeAtributosFisicosPrincipales
+  m_EditorClassIdentifier:
+  m_mods:
+  - AlteradorNombre: Scaler_Nalga_L
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.54620296
+      m_lastValueResult: 0.15008941
+      m_name: Scaler_Nalga_L
+      m_index: 0
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.35952693
+      m_lastValueResult: 0.4999806
+      m_name: Scaler_Nalga_L
+      m_index: 1
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.5758034
+      m_lastValueResult: 0.5000001
+      m_name: Scaler_Nalga_L
+      m_index: 2
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.12551662
+      m_lastValueResult: 0.45049256
+      m_name: Scaler_Nalga_L
+      m_index: 3
+  - AlteradorNombre: Scaler_Nalga_R
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.6374794
+      m_lastValueResult: 0.15107614
+      m_name: Scaler_Nalga_R
+      m_index: 0
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.5008546
+      m_lastValueResult: 0.5
+      m_name: Scaler_Nalga_R
+      m_index: 1
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.41034085
+      m_lastValueResult: 0.49999946
+      m_name: Scaler_Nalga_R
+      m_index: 2
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.44654307
+      m_lastValueResult: 0.5
+      m_name: Scaler_Nalga_R
+      m_index: 3
+  - AlteradorNombre: Desplazador_Nalga_L
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.08720139
+      m_lastValueResult: 0.14398645
+      m_name: Desplazador_Nalga_L
+      m_index: 2
+  - AlteradorNombre: Desplazador_Nalga_R
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.5014344
+      m_lastValueResult: 0.25000152
+      m_name: Desplazador_Nalga_R
+      m_index: 2
+  - AlteradorNombre: Scaler_PiernaSuperior_L
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.6264324
+      m_lastValueResult: 0.35904256
+      m_name: Scaler_PiernaSuperior_L
+      m_index: 0
+  - AlteradorNombre: Scaler_PiernaInferior_L
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.8334761
+      m_lastValueResult: 0.49798635
+      m_name: Scaler_PiernaInferior_L
+      m_index: 0
+  - AlteradorNombre: Scaler_PiernaSuperior_R
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.7433281
+      m_lastValueResult: 0.4027377
+      m_name: Scaler_PiernaSuperior_R
+      m_index: 0
+  - AlteradorNombre: Scaler_PiernaInferior_R
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.06417161
+      m_lastValueResult: 0.13474284
+      m_name: Scaler_PiernaInferior_R
+      m_index: 0
+  - AlteradorNombre: Scaler_Seno_L
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.73318315
+      m_lastValueResult: 0.4017061
+      m_name: Scaler_Seno_L
+      m_index: 0
+  - AlteradorNombre: Scaler_Seno_R
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.62885785
+      m_lastValueResult: 0.34920394
+      m_name: Scaler_Seno_R
+      m_index: 0
+  - AlteradorNombre: Scala_Puppet_
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.39999795
+      m_lastValueResult: 0.4
+      m_name: Scala_Puppet_
+      m_index: 0
+  - AlteradorNombre: Morpher_BODY_fat_
+    mods:
+    - m_data:
+        modificador: 1
+        clampA: {x: -1, y: -1}
+        clampB: {x: -1, y: -1}
+        clampC: {x: -1, y: -1}
+      m_lastValueEntrante: 0.45673734
+      m_lastValueResult: 0.49999997
+      m_name: Morpher_BODY_fat_
+      m_index: 0
+  m_minMod: 0
+  m_maxMod: 1

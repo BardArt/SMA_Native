@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_SP_CustomBlanco0
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Patient Gown Custom0
+    m_stringId: tvalle.clothing.patientgowncustom0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Gown Custom0
+    nombreCorto: Custom0
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 23e24e88b6cf2894c87e22658c381ecf
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.triplebracelet
+    paraPrendasID:
+    - tvalle.clothing.patientgown
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 10
+    chanceMaterial: 0.1
+  - m_stringDisplayId: TValle.Clothing.Patient Toga Bra Custom0
+    m_stringId: tvalle.clothing.patienttogabracustom0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Toga Bra Custom0
+    nombreCorto: Custom0
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 2dc5128d60e678e4e9fec3000897f9ed
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.triplebracelet
+    paraPrendasID:
+    - tvalle.clothing.patienttogabra
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 11
+    chanceMaterial: 0.1
+  - m_stringDisplayId: TValle.Clothing.Patient Toga Panty Custom0
+    m_stringId: tvalle.clothing.patienttogapantycustom0
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Patient Toga Panty Custom0
+    nombreCorto: Custom0
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 9cf6671dbb22e2b4ea11bc766a4b8f50
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.triplebracelet
+    paraPrendasID:
+    - tvalle.clothing.patienttogapanty
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 0
+    esTransparente: 0
+    itemQuality: 11
+    chanceMaterial: 0.1

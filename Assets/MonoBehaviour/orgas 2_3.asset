@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c720b53926792674c9a5d43a48c9a358, type: 3}
+  m_Name: orgas 2
+  m_EditorClassIdentifier:
+  clip: {fileID: 8300000, guid: 85f2b05fe8a6f124cb501f6376c01164, type: 3}
+  expresionEnTexto: oh oh ohh! ohhh! ohh!
+  volMod: 1
+  pitchMod: 1
+  expresionesDeLaBoca:
+  - m_startTime: 0
+    duration: 0.3
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 14
+    gestoSegundario: 0
+  - m_startTime: 0.3
+    duration: 0.59999996
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 16
+    gestoSegundario: 5
+  - m_startTime: 0.9
+    duration: 0.38
+    tipoDeRespiracion: 1
+    modoDeRespiracion: 0
+    gestoPrimario: 11
+    gestoSegundario: 0
+  - m_startTime: 1.28
+    duration: 1.3399999
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 14
+    gestoSegundario: 0
+  - m_startTime: 2.62
+    duration: 1.0800002
+    tipoDeRespiracion: 1
+    modoDeRespiracion: 0
+    gestoPrimario: 11
+    gestoSegundario: 0
+  - m_startTime: 3.7
+    duration: 1.1000001
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 14
+    gestoSegundario: 0
+  - m_startTime: 4.8
+    duration: 0.87700653
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 0
+    gestoSegundario: 0

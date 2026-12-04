@@ -1,0 +1,1358 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb4ce22dcbe0acb4e97078909f6eb18e, type: 3}
+  m_Name: MapaRamModFem_AltModIntEmoxEmo
+  m_EditorClassIdentifier:
+  m_mods:
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDeDolorSegunArousal, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5402594
+        m_lastValueResult: 0.46096942
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.33056632
+        m_lastValueResult: 0.3882746
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.22942975
+        m_lastValueResult: 0.32742208
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.3292792
+        m_lastValueResult: 0.41460267
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.34566024
+        m_lastValueResult: 0.39297575
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.76425433
+        m_lastValueResult: 0.62120944
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.30324748
+        m_lastValueResult: 0.39958715
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionAnchura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9373727
+        m_lastValueResult: 0.8812876
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionAnchura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.38126892
+        m_lastValueResult: 0.39955816
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionAnchura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.26062432
+        m_lastValueResult: 0.36841732
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionApertura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.78670025
+        m_lastValueResult: 0.6492892
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionApertura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9139018
+        m_lastValueResult: 0.84016836
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionApertura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.37652534
+        m_lastValueResult: 0.43406525
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionMovimiento
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.087517984
+        m_lastValueResult: 0.15591043
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionMovimiento
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.58058053
+        m_lastValueResult: 0.45458347
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionMovimiento
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7601594
+        m_lastValueResult: 0.62386113
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionProfundidad
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.85609925
+        m_lastValueResult: 0.7467385
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionProfundidad
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.8162285
+        m_lastValueResult: 0.68878865
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_arousal_porPenetracionProfundidad
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDeDolorSegunPlacer, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.78917694
+        m_lastValueResult: 0.6583573
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.49439758
+        m_lastValueResult: 0.41519243
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.46177024
+        m_lastValueResult: 0.40674552
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.50393313
+        m_lastValueResult: 0.45081452
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5861699
+        m_lastValueResult: 0.45799372
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.80034447
+        m_lastValueResult: 0.6671793
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.4791214
+        m_lastValueResult: 0.446609
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionAnchura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7430276
+        m_lastValueResult: 0.5962013
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionAnchura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.2695463
+        m_lastValueResult: 0.35767215
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionAnchura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.948732
+        m_lastValueResult: 0.90219516
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionApertura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.07655538
+        m_lastValueResult: 0.1384765
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionApertura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.86287177
+        m_lastValueResult: 0.75710887
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionApertura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.6064977
+        m_lastValueResult: 0.49171475
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionMovimiento
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7019885
+        m_lastValueResult: 0.55211353
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionMovimiento
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.12490226
+        m_lastValueResult: 0.21084982
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionMovimiento
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.18591823
+        m_lastValueResult: 0.29406387
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionProfundidad
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.32426348
+        m_lastValueResult: 0.38597482
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionProfundidad
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.17429663
+        m_lastValueResult: 0.27273595
+        m_name: Personalidad_ModsDeInterSegunEmocion_dolor_Vs_placer_porPenetracionProfundidad
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDePlacerSegunArousal, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.1832775
+        m_lastValueResult: 0.29097605
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.38861078
+        m_lastValueResult: 0.40012792
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.59150606
+        m_lastValueResult: 0.4613468
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.4868992
+        m_lastValueResult: 0.44768882
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.76249886
+        m_lastValueResult: 0.61908424
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.24226108
+        m_lastValueResult: 0.33797184
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.36011365
+        m_lastValueResult: 0.4284432
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionAnchura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.13171448
+        m_lastValueResult: 0.22010912
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionAnchura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.39940375
+        m_lastValueResult: 0.40047678
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionAnchura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7956406
+        m_lastValueResult: 0.6664542
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionApertura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.13688232
+        m_lastValueResult: 0.22697882
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionApertura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.19944945
+        m_lastValueResult: 0.2995678
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionApertura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.49241096
+        m_lastValueResult: 0.44858593
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionMovimiento
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7728671
+        m_lastValueResult: 0.6317852
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionMovimiento
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.78686094
+        m_lastValueResult: 0.64949626
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionMovimiento
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5351171
+        m_lastValueResult: 0.45924324
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionProfundidad
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.19530609
+        m_lastValueResult: 0.29536524
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionProfundidad
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.2686341
+        m_lastValueResult: 0.3570736
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porPenetracionProfundidad
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5418065
+        m_lastValueResult: 0.46150735
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porVer
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.58373684
+        m_lastValueResult: 0.45649645
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porVer
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.37451735
+        m_lastValueResult: 0.3987966
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porVer
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9720081
+        m_lastValueResult: 0.9454266
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porSiendoVisto
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.18345048
+        m_lastValueResult: 0.2828665
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porSiendoVisto
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5170689
+        m_lastValueResult: 0.4231529
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_arousal_porSiendoVisto
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDePlacerSegunPlacer, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.8407295
+        m_lastValueResult: 0.72711974
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.40386075
+        m_lastValueResult: 0.40049878
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.3404298
+        m_lastValueResult: 0.39147547
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9686165
+        m_lastValueResult: 0.9390058
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.86594975
+        m_lastValueResult: 0.7618726
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.1281835
+        m_lastValueResult: 0.21533866
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.6711984
+        m_lastValueResult: 0.5369957
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionAnchura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9986309
+        m_lastValueResult: 0.99726486
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionAnchura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.18990448
+        m_lastValueResult: 0.28975767
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionAnchura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.60906893
+        m_lastValueResult: 0.49322668
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionApertura
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.083926685
+        m_lastValueResult: 0.15026523
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionApertura
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.84793246
+        m_lastValueResult: 0.73443663
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionApertura
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.100927964
+        m_lastValueResult: 0.1789364
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionMovimiento
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5839779
+        m_lastValueResult: 0.4566439
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionMovimiento
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.89490163
+        m_lastValueResult: 0.8082274
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionMovimiento
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.2914497
+        m_lastValueResult: 0.39177784
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionProfundidad
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.11553325
+        m_lastValueResult: 0.19773664
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionProfundidad
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.6451612
+        m_lastValueResult: 0.50034124
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porPenetracionProfundidad
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.33277133
+        m_lastValueResult: 0.416385
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porVer
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.6900876
+        m_lastValueResult: 0.54037946
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porVer
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.21922246
+        m_lastValueResult: 0.3184426
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porVer
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.79559433
+        m_lastValueResult: 0.6663957
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porSiendoVisto
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.3138862
+        m_lastValueResult: 0.38175607
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porSiendoVisto
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.529561
+        m_lastValueResult: 0.42827186
+        m_name: Personalidad_ModsDeInterSegunEmocion_placer_Vs_placer_porSiendoVisto
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDeConcentNecesarioSegunArousal, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.6129785
+        m_lastValueResult: 0.4955712
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.058995493
+        m_lastValueResult: 0.1093002
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.41761118
+        m_lastValueResult: 0.4009692
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.42902893
+        m_lastValueResult: 0.44390982
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.932312
+        m_lastValueResult: 0.87226623
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.72237283
+        m_lastValueResult: 0.57330984
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.760321
+        m_lastValueResult: 0.62404484
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porVer
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.30355576
+        m_lastValueResult: 0.3770222
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porVer
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.68019265
+        m_lastValueResult: 0.5309829
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porVer
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.28411308
+        m_lastValueResult: 0.38660565
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSiendoVisto
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.59423786
+        m_lastValueResult: 0.46310014
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSiendoVisto
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.34371653
+        m_lastValueResult: 0.39243418
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSiendoVisto
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.5709408
+        m_lastValueResult: 0.47324687
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorOtro
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.1069354
+        m_lastValueResult: 0.18531711
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorOtro
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9476203
+        m_lastValueResult: 0.89981693
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorOtro
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7768599
+        m_lastValueResult: 0.64334446
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorSiMismo
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9150537
+        m_lastValueResult: 0.84214354
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorSiMismo
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.14757384
+        m_lastValueResult: 0.2407678
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porSerDesvestidoPorSiMismo
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.99581397
+        m_lastValueResult: 0.99165946
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorOtro
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.60763353
+        m_lastValueResult: 0.47205812
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorOtro
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.26831582
+        m_lastValueResult: 0.35686377
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorOtro
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7512075
+        m_lastValueResult: 0.61383086
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorSiMismo
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.501293
+        m_lastValueResult: 0.41743213
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorSiMismo
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.178769
+        m_lastValueResult: 0.27773783
+        m_name: Personalidad_ModsDeInterSegunEmocion_concentToHero_Vs_arousal_porEjecucionDePosePorSiMismo
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDeRageSegunArousal, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.4616254
+        m_lastValueResult: 0.44497582
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porCaricias
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7282557
+        m_lastValueResult: 0.5796848
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porCaricias
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.79633725
+        m_lastValueResult: 0.66186064
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porCaricias
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7278941
+        m_lastValueResult: 0.58906317
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porPenetracion
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.42875546
+        m_lastValueResult: 0.40181327
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porPenetracion
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.28880206
+        m_lastValueResult: 0.36933732
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porPenetracion
+        m_index: 2
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.36032072
+        m_lastValueResult: 0.4285217
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porGolpes
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.7473127
+        m_lastValueResult: 0.6011287
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porGolpes
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.3227375
+        m_lastValueResult: 0.38538817
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_arousal_porGolpes
+        m_index: 2
+  - type:
+      m_assemblyQualifiedName: Assets._ReusableScripts.CuchiCuchi.Chars.Alteradores.AI.Holders.Emociones.ModIntervalos.SegunEmocion.AlteracionesDeModsDeIntervalosDeRageSegunPlacer, Assembly-D_D_Characters_ReSc, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    modificadores:
+    - min:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.08867157
+        m_lastValueResult: 0.15965217
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_placer_porGolpes
+        m_index: 0
+      max:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.9198128
+        m_lastValueResult: 0.8503508
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_placer_porGolpes
+        m_index: 1
+      power:
+        m_data:
+          inPowerAbove: 2
+          outPowerBelow: 2
+          modificador: 1
+          clampMin: 0
+          clampMax: 1
+        m_lastValueEntrante: 0.13038422
+        m_lastValueResult: 0.21831922
+        m_name: Personalidad_ModsDeInterSegunEmocion_rabia_Vs_placer_porGolpes
+        m_index: 2
+  m_minMod: 0
+  m_maxMod: 1

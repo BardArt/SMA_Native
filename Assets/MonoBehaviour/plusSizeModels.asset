@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: plusSizeModels
+  m_EditorClassIdentifier:
+  ID: plusSizeModels
+  nombre: Plus Size Models
+  blockeada: 1
+  risk: -2
+  descripcion: We are looking for curvy female models for our campaign aimed at average-looking people who (for some reason) want to wear small clothes.
+  incomeConfig:
+    m_incomeDebug: 100
+    incomePercentage: 1
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg: We've heard that numerous curvy models have been going to your agency; if you can't find a place for them, we'd like you to send them to us; of course, we'll pay a commission.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg: She did not appear for the scheduled appointment to become a member of our modeling agency, it was a missed opportunity.
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: We at the "{0}" would want to express our gratitude to you and look forward to continuing our collaboration with you in the not-too-distant future.
+      negativo: We are keeping our fingers crossed that the problem we reported with this model won't hurt the business relationship too much.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 6
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas: 160000001a000000
+  requerimientos:
+  - rutaV2: interpretacionDeBodySuperficial.bodyfat
+    valorPrimario: 2
+    usarValorSegundario: 1
+    valorSegundario: 1
+    usarValorTerciario: 0
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: Because of her large bones, she has the stomping attitude that our agency is seeking for, thus she is an ideal candidate for us.
+      negativo: The poor thing, can someone please give her something to eat? The poor thing has her bones lined; perhaps after consulting with a nutritionist, she will finally be able to work for us.
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Models with large busts seem to perform better in our advertisements. The idea that you keep providing us models with these qualities is convenient for us.
+    postMensajesDeBonus:
+      msg: The fact that she is endowed with large breast works in our advantage greatly.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our commercials frequently feature women with large asses. It's convenient for us that you keep supplying us with models that exhibit these characteristics.
+    postMensajesDeBonus:
+      msg: The fact that she has a big rear is a huge plus in our book.
+  - rutaV2: interpretacionDeBodySuperficial.caderaThickness
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Women with wide hips are commonly featured in our advertising. Having models with these qualities is convenient for us, so thank you for continuing to provide them.
+    postMensajesDeBonus:
+      msg: With her wide hips, she's got our full seal of approval.
+  - rutaV2: interpretacionDeBodySuperficial.cinturaThickness
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: It appears that models with smaller waists are more effective in our commercials. Having models with these attributes available from you is something we appreciate.
+    postMensajesDeBonus:
+      msg: We greatly appreciate the fact that she has a slender waist.
+  - rutaV2: interpretacionDeRaza.asian
+    valorPrimario: 2
+    usarValorSegundario: 0
+    valorSegundario: 0
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: The success of our campaigns is boosted by the use of highly Asian-looking models.
+    postMensajesDeBonus:
+      msg: She looks so Asian, that she could hold a mic to sing nonsense in Korean-English and become a super star.
+  antiBonuses: []

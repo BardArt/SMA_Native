@@ -1,0 +1,336 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f61dcd182aa1fa14a91fa8d417b52b94, type: 3}
+  m_Name: MapaSingletonDefaultInterpretacion
+  m_EditorClassIdentifier:
+  interpretacion:
+    interpretacionDePersonalidad:
+      m_patience: 0
+      m_estandaresAltos: 0
+      m_responsiveness: 0
+      m_expressiveness: 0
+      traits:
+        m_perverted: -2
+        m_honest: -2
+        m_exhibitionist: -2
+        m_extroverted: -2
+        m_optimistic: -2
+        m_respectful: -2
+        m_shy: -2
+        m_rude: -2
+        m_masochist: -2
+        m_passive: -2
+        m_submissive: -2
+    interpretacionDeGustos:
+      m_facialInitial: 0
+      m_crotchInitial: 0
+      m_assInitial: 0
+      m_facialGain: 0
+      m_crotchGain: 0
+      m_assGain: 0
+      m_deseoByVisual: 0
+      m_deseoByVerbal: 0
+      m_deseoByTouch: 0
+      m_deseoByExposure: 0
+      m_deseoByCoital: 0
+      m_deseoGainIndirecto: 0
+      m_corruptionByDesires: 0
+      m_deseosResiliance: 0
+      m_dispuestaAChupar: 0
+      m_dispuestaARiding: 0
+      m_dispuestaARidingAnal: 0
+      m_gustoPorPervertidos: 0
+      m_gustoPorTimidos: 0
+      m_gustoPorPatanes: 0
+      m_gustoPorIntelectuales: 0
+      m_gustoPorConfiados: 0
+      m_gustoPorAutistas: 0
+      m_gustoPorDinero: 0
+      m_gustoPorHumildad: 0
+      m_gustoPorGordos: 0
+      m_gustoPorViejos: 0
+      m_gustoPorDelgados: 0
+      m_gustoPorMusculosos: 0
+      m_gustoPorJovenes: 0
+    interpretacionDeHair:
+      m_length: 0
+      m_volume: 0
+      m_curls: -1
+      color:
+        m_hue: 0
+        m_saturation: 2
+        m_brightness: 0
+    interpretacionDePubicHair:
+      m_density: -1
+      color:
+        m_hue: 0
+        m_saturation: 2
+        m_brightness: -1
+    interpretacionDeBodySuperficial:
+      m_altura: 1
+      m_bodyfat: 0
+      m_ribcageThickness: 0
+      m_headsize: 0
+      m_neckThickness: 0
+      m_neckLength: 0
+      m_armsThickness: 1
+      m_forearmsThickness: 0
+      m_handsSize: 0
+      m_cinturaThickness: 0
+      m_caderaThickness: 0
+      m_caderaAltura: 0
+      m_thighgap: 0
+      m_thighThickness: 1
+      m_calfThickness: 0
+      m_feetSize: 0
+    interpretacionDeBodySkin:
+      m_skinTone: 0
+      m_tanLines: 0
+      m_uniformity: -1
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+      fingerNailColor:
+        m_hue: 0
+        m_saturation: -2
+        m_brightness: 2
+      toeNailColor:
+        m_hue: 0
+        m_saturation: -2
+        m_brightness: 2
+    interpretacionDeRostro:
+      m_facialCollapse: 0
+      m_facialAging: 0
+      m_faceThickness: 0
+      m_square: 0
+      m_heart: 0
+      m_round: 0
+      m_foreHeadWidth: 0
+      m_foreHeadProjection: 0
+    interpretacionDeFacialSkin:
+      m_makeUpCheeksAmount: -2
+      m_makeUpEyeshadowAmount: -2
+      m_makeUpMaxAmount: 2
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+    interpretacionDeEyebrows:
+      m_eyebrowsHeight: 0
+      m_eyebrowsDistance: 0
+      m_eyebrowsThickness: 0
+      m_eyebrowsLength: 0
+      m_browRidgeSize: 0
+      m_angle: 0
+      color:
+        m_hue: 0
+        m_saturation: 2
+        m_brightness: -1
+        m_opacity: 2
+    interpretacionDeEyes:
+      m_eyeSize: 0
+      m_eyeHeight: 0
+      m_eyeDistance: 0
+      m_eyeDepth: 0
+      m_eyeAmplitude: 0
+      m_angle: 0
+      m_irisSize: 0
+      m_eyelidHeavy: -2
+      m_eyelidDistance: 0
+      m_eyelidDepth: 0
+      m_upperEyelidSmooth: 0
+      m_upperEyelidHeight: 0
+      m_eyelidTopFlat: -2
+      m_eyelidTopInHeight: 0
+      m_lowerEyelidHeight: 0
+      m_eyelidBottomDefine: -2
+      m_eyelidBottomOutHeight: 0
+      m_wrinkleInner: 0
+      m_eyelashesLength: 0
+      m_lacrimalDistance: 0
+      m_lacrimalExposure: 0
+      irisColor:
+        m_hue: 7
+        m_saturation: -2
+        m_brightness: 2
+    interpretacionDeCheeks:
+      m_cheekBonesSize: 0
+      m_cheekBonesHeight: 0
+      m_cheesFat: 0
+      m_cheeksSink: -2
+    interpretacionDeNose:
+      m_noseSize: 0
+      m_noseHeight: 0
+      m_noseProyection: 0
+      m_nosePinch: 0
+      m_chisel: 0
+      m_noseBridgeThickness: 0
+      m_noseBridgeHeight: 0
+      m_noseBridgeDepth: 0
+      m_bridgeSmoothness: 0
+      m_noseRidgeBump: 0
+      m_noseRidgeSlope: 0
+      m_noseTipRoundness: -2
+      m_noseTipThickness: 0
+      m_noseTipHeight: 0
+      m_noseTipDepth: 0
+      m_tipSlope: 0
+      m_noseNostrilThickness: 0
+      m_nostrilDepth: -2
+      m_nostrilAngle: 0
+      m_nostrilSize: 0
+      m_nostrilCollapse: 0
+      m_nostrilHeight: 0
+      m_septumWidth: 0
+      m_noseSeptumHeight: 0
+      m_philtrumConcave: 0
+    interpretacionDeMouth:
+      m_mouthWidth: 0
+      m_angle: 0
+      m_cornerAngleAnchura: 0
+      m_curves: 0
+      m_heart: -2
+      m_edgeDefine: 0
+      m_topPeak: 0
+      m_upperCurves: 0
+      m_upperLipMiddleThickness: -2
+      m_mouthUpperLipThickness: 0
+      m_mouthLowerLipThickness: 0
+      m_lowerLipWidth: 0
+      m_lowerDepth: 2
+      m_grooveDepth: -2
+      m_grooveAngle: 0
+      m_grooveTone: 0
+      m_grooveWidth: 0
+      m_oralProfundidad: 0
+      m_oralAnchura: -2
+      lipstick:
+        m_hue: 0
+        m_saturation: 0
+        m_brightness: 2
+        m_opacity: 1
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+        m_favorabilityRequirementCoital: 0
+    interpretacionDeJaw:
+      m_jawSize: 0
+      m_width: 0
+      m_angle: 0
+      m_curve: 0
+      m_define: -2
+      m_lineDepth: 0
+      m_chinCleft: -2
+      m_chinLength: 0
+      m_chinDepth: 0
+      m_chinRecede: 0
+      m_chinSquare: 0
+      m_chinWidth: 0
+      m_chinCrease: 0
+    interpretacionDeSenos:
+      m_size: 0
+      m_projection: 0
+      m_distance: 0
+      m_sagginess: 0
+      m_nippleSize: 0
+      m_areolaSize: 1
+      nippleColor:
+        m_hue: 0
+        m_saturation: 1
+        m_brightness: 0
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+    interpretacionDeAss:
+      m_size: 1
+      m_projection: 0
+      m_anusGap: 0
+      m_sagginess: 0
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+    interpretacionDeVag:
+      m_lipsOpening: -2
+      m_outerLabiaThickness: 0
+      m_outerLabiaFat: 0
+      m_clitLength: 0
+      m_clitExtrude: 0
+      m_innerLabiaThickness: -2
+      m_vaginalProfundidad: 0
+      m_vaginalAnchura: 1
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+        m_favorabilityRequirementCoital: 0
+    interpretacionDeAnus:
+      m_size: 0
+      m_opening: -2
+      m_analProfundidad: 0
+      m_analAnchura: 2
+      difficulty:
+        m_painSensitivity: 0
+        m_pleasureSensitivity: 0
+        m_painGain: 0
+        m_pleasureGain: 0
+        m_anoyanceGain: 0
+        m_maxPleasure: 0
+        m_favorabilityRequirementVisual: 0
+        m_favorabilityRequirementTactile: 0
+        m_favorabilityRequirementExposure: 0
+        m_favorabilityRequirementCoital: 0
+    interpretacionDeRaza:
+      m_african: -2
+      m_nordic: -1
+      m_asian: -1
+      m_hispanic: -2
+      m_elf: -2

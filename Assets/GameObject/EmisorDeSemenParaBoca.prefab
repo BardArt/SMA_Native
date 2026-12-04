@@ -1,0 +1,229 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: EmisorDeSemenParaBoca
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: -0, y: 0.95576495, z: 0.29413176, w: 0}
+  m_LocalPosition: {x: -3.429, y: 1.6182, z: -6.66}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 145.78905, y: -0, z: 180}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dc63a26038946e418739f29251f888c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1
+  puntosConfig:
+    broadcasterUpdateEvent: 12
+    usarEmulatedConstraintsAdmin: 0
+    m_JointAnglesAdmin:
+      lowAngularXLimit: 0
+      highAngularXLimit: 0
+      angularYLimit: 0
+      angularZLimit: 0
+      target:
+        axis: {x: 0, y: 0, z: 0}
+        angle: 0
+    m_JointAxisAdmin:
+      localUpAxis: {x: 0, y: 1, z: 0}
+      localRightAxis: {x: 1, y: 0, z: 0}
+    m_JointBodyAdmin:
+      isInverted: 0
+      density: 8E-05
+      massScale: 1
+      collisionDetectionMode: 2
+      locaCenterOffMass: {x: 0, y: 0, z: 0}
+      ownRigidIsKinematic: 0
+      maxDepenetrationVelocity: 1
+      sleepThreshold: 0.005
+      useGravity: 1
+      useSetDensity: 0
+      killForcesOnFix: 0
+      maxVelocity: 1E+32
+      solverIterations: 6
+      solverVelocityIterations: 1
+      angularDrag: 0.05
+      drag: 0
+      maxAngularVelocity: 7
+    m_JointDistancesAdmin:
+      applyConnectedAnchor: 1
+      invertirConnectedAnchorPorAnchor: 0
+      isInverted: 0
+      fixigOptions:
+        fixOtherPosition: 1
+        fixOwnPosition: 1
+      targetPosition:
+        mode: 0
+        offsetEnZMod: 1
+        anchorTipo: 0
+        customTrackMod: 0.5
+        porcentajeOptions:
+          PorcentajeDistance: 0
+          PorcentajeTarget: 0
+          PorcentajeTargetMod: 1
+        freeTrackOptions:
+          minDistanceMod: 0
+          maxDistanceMod: 1
+      worldLinearLimit: 0
+      finalDistanceLimitMod: 1
+      finalTagetPoistionMod: 1
+      RestoreLocalSpaceAfterFix: 0
+      RestoreWithRigidbodiesAfterFix: 0
+      RestoreJointPositionAndRotationAfterFix: 0
+      RestoreOtherBodyPositionAndRotationAfterFix: 1
+      turnOffJointProjection: 0
+    m_JointDrivesAdminV2:
+      isInverted: 0
+      xDrive:
+        massMod: 1
+        addedMassMod: 1
+        spring: 1000
+        damper: 5
+        maximumForce: 3.402823E+38
+        addingSpringToDamperPercent: 0
+      yDrive:
+        massMod: 1
+        addedMassMod: 1
+        spring: 1000
+        damper: 5
+        maximumForce: 3.402823E+38
+        addingSpringToDamperPercent: 0
+      zDrive:
+        massMod: 1
+        addedMassMod: 1
+        spring: 1000
+        damper: 5
+        maximumForce: 3.402823E+38
+        addingSpringToDamperPercent: 0
+      xAngularDrive:
+        massMod: 1
+        addedMassMod: 1
+        spring: 50
+        damper: 0.25
+        maximumForce: 3.402823E+38
+        addingSpringToDamperPercent: 0
+      yzAngularDrive:
+        massMod: 1
+        addedMassMod: 1
+        spring: 50
+        damper: 0.25
+        maximumForce: 3.402823E+38
+        addingSpringToDamperPercent: 0
+      breakForce: Infinity
+    m_JointMotionsAdmin:
+      xMotion: 2
+      yMotion: 2
+      zMotion: 2
+      angularXMotion: 2
+      angularYMotion: 2
+      angularZMotion: 0
+    m_JointEmulatedContraintsV2:
+      iterations: 1
+      isInverted: 0
+      constraintX: 0
+      constraintY: 0
+      constraintZ: 0
+      constraintIfLocked: 0
+      linearLimitModPositivoX: 6
+      linearLimitModNegativoX: 1.5
+      linearLimitModPositivoY: 6
+      linearLimitModNegativoY: 1.5
+      linearLimitModPositivoZ: 6
+      linearLimitModNegativoZ: 1.5
+      reduccionDeDistanciaLimiteAlAplicar: 0.988
+  semenPuntoConfig:
+    colliderRadius: 0.002
+    maxVelocityOnBreak: 60
+    duracion: 120
+    stretchToConfig:
+      upwardAxis:
+        x: 0
+        y: 1
+        z: 0
+      volumenVariation:
+        x: 1.2
+        y: 1.2
+      maxScale:
+        x: 1
+        y: 1
+      minZScale: 0
+      maxZScale: 3.4028235E+38
+  next:
+    scale: 1
+    maxVelocity: 3.75
+    minVelocity: 2.5
+    impulseOutPower: 0.333
+    maxScale: 1
+    minScale: 0.333
+    scaleOutPower: 0.333
+    maxWaitToBind: 0.01
+    minWaitToBind: 0.01
+    waitToBindOutPower: 1
+    scaleRandomization: 1
+    velocityRandomization: 0.25
+    velocityDirectionRandomization: 0.2
+    waitToBindRandomization: 0
+    velocityDirectionRandomizationMinAngle: 0
+    velocityDirectionRandomizationMaxAngle: 90
+    distanceToBreakMod: 1
+    count: 30
+    corregirTrayectoria: 1
+    corregiendTrayectoriaDragAdd: 0
+    puedeHacerBindMientrasCorregeTrayectoria: 0
+    ignorarCollisionesMientrasCorregeTrayectoria: 1
+  puntoPrefab: {fileID: 1709254077376921, guid: 8a7eff71824a4b04b83d1bfbdc788245, type: 2}
+  tipo: 0
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea40d2baee59ae648b5c3cc77e6f021a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customUpdatedConfig:
+    manualStart: 0
+    yieldStart: 0
+    m_profilePerformance: 0
+  m_isAdded: 1

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Inferior_CustomCutOutBlanco1
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Pantalones Custom Blanco Cut Out1
+    m_stringId: tvalle.clothing.pantalonescustomblancocutout1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Pantalones Custom Blanco Cut Out1
+    nombreCorto: White Custom CutOut 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 0ad49a5b6d455f7468f89ba9ebe96d31
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.pants
+    paraPrendasID:
+    - tvalle.clothing.pants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Pantalones Ajustados Custom Blanco Cut Out1
+    m_stringId: tvalle.clothing.pantalonesajustadoscustomblancocutout1
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Pantalones Ajustados Custom Blanco Cut Out1
+    nombreCorto: White Custom CutOut 2
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 6bb60e929872ddc408da8bdd2efae015
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.tightpants
+    paraPrendasID:
+    - tvalle.clothing.tightpants
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100

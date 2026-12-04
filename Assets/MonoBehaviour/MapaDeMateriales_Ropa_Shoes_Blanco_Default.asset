@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Shoes_Blanco_Default
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Botas Default Blanco
+    m_stringId: tvalle.clothing.botasdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Botas Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 1016d8befa99ca740bfc4ae43c19f1b6
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.boots
+    paraPrendasID:
+    - tvalle.clothing.boots
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Flip Flops Default Blanco
+    m_stringId: tvalle.clothing.flipflopsdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Flip Flops Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 9a90f78e59e7d404b8c53f8f88b00cba
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.flipflops
+    paraPrendasID:
+    - tvalle.clothing.flipflops
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Loafers Default Blanco
+    m_stringId: tvalle.clothing.loafersdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Loafers Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 6697f0c4a32639745b53331d07453fa0
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.loafers
+    paraPrendasID:
+    - tvalle.clothing.loafers
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Sandals Default Blanco
+    m_stringId: tvalle.clothing.sandalsdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sandals Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 7d4b0bad6466cb641858c45a95eaa157
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.sandals
+    paraPrendasID:
+    - tvalle.clothing.sandals
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Slip Ons Default Blanco
+    m_stringId: tvalle.clothing.sliponsdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Slip Ons Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 08fbd21f8ebfa8f45a81b9d3ac56f3b2
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.slipons
+    paraPrendasID:
+    - tvalle.clothing.slipons
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Sneakers Default Blanco
+    m_stringId: tvalle.clothing.sneakersdefaultblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Sneakers Default Blanco
+    nombreCorto: White
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: 27ef1766055c6014f85397b04f8cd992
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.sneakers
+    paraPrendasID:
+    - tvalle.clothing.sneakers
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 6
+    chanceMaterial: 100

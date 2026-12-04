@@ -1,0 +1,8 @@
+using Assets.SystemasConstraints.MaintainRatioBetweenTwoPointsConstraints.Abstracts;
+
+namespace Assets.SystemasConstraints.MaintainRatioBetweenTwoPointsConstraints.Implementations
+{
+	public class SystemaMainMaintainRatioBetweenTwoPoints : SystemaBaseMaintainRatioBetweenTwoPoints<SystemaMainMaintainRatioBetweenTwoPoints, ISystemaMainMaintainRatioBetweenTwoPointsUser>
+	{
+	}
+}

@@ -1,0 +1,11 @@
+using Assets.SingletonesAndSystemasGlobales.AbstractLayer;
+using Assets.SystemasConstraints.MaintainRatioBetweenTwoPointsConstraints.Abstracts.Constraints;
+using Assets._ReusableScripts.Bones.V2.ConstraintsV2.Systemas;
+using Assets._ReusableScripts.Bones.V2.ConstraintsV2.Systemas.Users;
+
+namespace Assets._ReusableScripts.Bones.V2.ConstraintsV2.Users
+{
+	public class MaintainRatioBetweenTwoPointsPhysicsUserForSkeleton : MaintainRatioBetweenTwoPointsBaseUserForSkeleton<MaintainRatioBetweenTwoPointsPhysicsUserForSkeleton, ISystemaPhysicsMaintainRatioBetweenTwoPointsUser, SystemaPhysicsMaintainRatioBetweenTwoPoints>, ISystemaPhysicsMaintainRatioBetweenTwoPointsUser, IUserDeSystema<SystemaPhysicsMaintainRatioBetweenTwoPoints>, IUserDeSystema
+	{
+	}
+}

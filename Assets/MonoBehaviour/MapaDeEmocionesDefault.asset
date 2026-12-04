@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d613d5ba8a35a61439c8d52a69d1d8ac, type: 3}
+  m_Name: MapaDeEmocionesDefault
+  m_EditorClassIdentifier:
+  gruposDePartesHumanas:
+    seinsibilidad: {fileID: 11400000, guid: daee38f2061ce9a4a919172ce185d48f, type: 2}
+    erogeno: {fileID: 11400000, guid: 1f39313f59bafec489f57e09e7437e20, type: 2}
+    erogenoVisual: {fileID: 11400000, guid: 91cef807d1c49a243ab9068a12f371f2, type: 2}
+    privacidad: {fileID: 11400000, guid: 26fe4e61a47f29a4b9ec27d8f0787884, type: 2}
+    privacidadVisual: {fileID: 11400000, guid: f5e62dbec51a689418a6bae18ea4e0dc, type: 2}
+  gruposDePartesEstimulantes:
+    seinsibilidad: {fileID: 11400000, guid: 161ea3e2a654f7e4c8c26c04e81e206a, type: 2}
+    erogeno: {fileID: 11400000, guid: cb94cd988b5ca754f8beb096bec99411, type: 2}
+    privacidad: {fileID: 11400000, guid: d5990ee629062ba4b82f83716159a6d4, type: 2}
+  maxEmocionValuePorGrupo:
+    placer: {fileID: 11400000, guid: fdbe2cb20edc3ea49b8e7a254be1dc1b, type: 2}
+    placerModificacionAlArousalMaximo: {fileID: 11400000, guid: 545b8e60dffc6bb41b1bbcdcc652051c, type: 2}
+  umbralData:
+    placer_Caricias:
+      porCaricias: {fileID: 11400000, guid: 2043ac68042561948a85245cb6b14c06, type: 2}
+    placer_Penetracion:
+      porPenetracion: {fileID: 11400000, guid: 050871078255fda47952c5649fbd57b4, type: 2}
+      porPenetracionApertura: {fileID: 11400000, guid: ba1f568cff6e6c04abf59cf9072b7726, type: 2}
+      porPenetracionMovimiento: {fileID: 11400000, guid: 00a8b120b9405f1438643a17d58b8707, type: 2}
+      porProfundidadVaginal: {fileID: 11400000, guid: faae123eb1d27234ab1fe25a4910b863, type: 2}
+      porProfundidadVaginalV2: {fileID: 11400000, guid: c7a93010919f02340937b16456f5f965, type: 2}
+      porAnchuraVaginal: {fileID: 11400000, guid: 2017b300a03118c4893f8f34aa5efdea, type: 2}
+      porProfundidadAnal: {fileID: 11400000, guid: fc79d3a92b9dd0b49b0652996304a116, type: 2}
+      porProfundidadAnalV2: {fileID: 11400000, guid: 6b1a711fb5a6e8a4287f0255a1662c0a, type: 2}
+      porAnchuraAnal: {fileID: 11400000, guid: a1f1d9b7ab7e5924197db34b405fb7ca, type: 2}
+      porPenetracionFacialProfundidad: {fileID: 11400000, guid: fb29919800b31154ca9f4694c079d71f, type: 2}
+      porPenetracionFacialProfundidadV2: {fileID: 11400000, guid: e5677230eab30ae40bdee2d38bec4dce, type: 2}
+      porPenetracionFacialAnchura: {fileID: 11400000, guid: e004ab0089dc1c049892ced9ed7119ee, type: 2}
+    placer_Vision:
+      mirando: {fileID: 11400000, guid: 34648e1f0d0d74946bdbd7080d7c804f, type: 2}
+      siendoMirado: {fileID: 11400000, guid: 639c2633530b1e94ebd00839fede7a65, type: 2}
+    rage_Caricias:
+      porCaricias: {fileID: 11400000, guid: 6fc3f3406fdeea347b940cfb5ea29828, type: 2}
+      porGolpes: {fileID: 11400000, guid: b9c4a8319d3c7a9488419f1f8271c36d, type: 2}
+    rage_Penetracion:
+      porPenetracion: {fileID: 11400000, guid: ee7ed823768c7ed4691f3d5bcc04cd47, type: 2}
+    rage_Vision:
+      mirando: {fileID: 11400000, guid: 21ad9181b233224408bd006ebd5e1df7, type: 2}
+      siendoMirado: {fileID: 11400000, guid: 5e9db354b37f42249af370974b857a67, type: 2}
+    rage_Desvestidura:
+      PorOtros: {fileID: 11400000, guid: 25891ce331f95e04a96797f802d0f33e, type: 2}
+      porSiMismo: {fileID: 11400000, guid: 514cc6e6f46b46c47b999c9462154c44, type: 2}
+    rage_EjecucionDePose:
+      PorOtros: {fileID: 11400000, guid: 739ece5f8d6be9346ac6c8df248b5799, type: 2}
+      porSiMismo: {fileID: 11400000, guid: 8da51ba9a7097c942b2b3f187a4a680d, type: 2}
+    dolor_Caricias:
+      porCaricias: {fileID: 11400000, guid: 8acd619182d963e47bdea2fc7d7f407d, type: 2}
+      porGolpes: {fileID: 11400000, guid: a4aa9361f3b0d4041b951ed3a3bb9246, type: 2}
+    dolor_Penetracion:
+      porPenetracion: {fileID: 11400000, guid: f5021034cc6c0ef43ae38bbd1aef6130, type: 2}
+      porPenetracionApertura: {fileID: 11400000, guid: 0414a5a7bbb3b9a45989acca5246ef41, type: 2}
+      porPenetracionMovimiento: {fileID: 11400000, guid: 8089583fb622c78418b247aa834a1b94, type: 2}
+      porProfundidadVaginal: {fileID: 11400000, guid: 2940d749f4a3c5b4ea36bcb1d92024a0, type: 2}
+      porProfundidadVaginalV2: {fileID: 11400000, guid: 7ac4378f83806db4484791c137d355d5, type: 2}
+      porAnchuraVaginal: {fileID: 11400000, guid: 6e0efa20b137bb646b8d6754e7724459, type: 2}
+      porProfundidadAnal: {fileID: 11400000, guid: 0116341018e3622448d4ea53a6ef7d7b, type: 2}
+      porProfundidadAnalV2: {fileID: 11400000, guid: f7a7dddbcca56b5469895bbbb0b36dd6, type: 2}
+      porAnchuraAnal: {fileID: 11400000, guid: 8b15f85ac181dd249be954b3e770e5f7, type: 2}
+      porPenetracionFacialProfundidad: {fileID: 11400000, guid: cddb8f9f5abb1d14988fe241eb5b65e1, type: 2}
+      porPenetracionFacialProfundidadV2: {fileID: 11400000, guid: 847f02a46a3cb1949b9c838fe577b961, type: 2}
+      porPenetracionFacialAnchura: {fileID: 11400000, guid: 5c7d5417698ac544a9f848efcb0c1499, type: 2}
+  modificadoresDeGeneradoPorGrupo:
+    erogenoEstimulados: {fileID: 11400000, guid: 8978f87f0ff80ce478b1aac9fff3540a, type: 2}
+    erogenoEstimulantes: {fileID: 11400000, guid: c68d8f2f44738f548bece208ee3acc77, type: 2}
+    erogenoVisualEstimulados: {fileID: 11400000, guid: fcf34a6fb81d6b94f91d4052823810c1, type: 2}
+    privacidadEstimulados: {fileID: 11400000, guid: 0bf401ee6a97e2442b0940e330881578, type: 2}
+    privacidadEstimulantes: {fileID: 11400000, guid: c951c5a421b91aa489686c6c787d5b7b, type: 2}
+    privacidadVisualEstimulantes: {fileID: 11400000, guid: 330ea09c62f77fe4cb2958aef881a026, type: 2}
+    seinsibilidadEstimulados: {fileID: 11400000, guid: a13e30925cbf8f44c948af5596c8edef, type: 2}
+    seinsibilidadEstimulantes: {fileID: 11400000, guid: eb640dee0d6b2a84d9b2de4de6a4298b, type: 2}
+  modificadoresDeIntervalosSegunEmocion:
+    placer:
+      porPenetracionProfundidad:
+        vsPlacer: {fileID: 11400000, guid: d8344232cd866de498591b9416174ba1, type: 2}
+        vsArousal: {fileID: 11400000, guid: aa5e4a94c5dd0fc4782eddc9cb20f48f, type: 2}
+      porPenetracionAnchura:
+        vsPlacer: {fileID: 11400000, guid: 41373c2271a9e1d4e81ed36d694de990, type: 2}
+        vsArousal: {fileID: 11400000, guid: 3de031c57a1fef34e94c75d02c3775a4, type: 2}
+      porPenetracionMovimiento:
+        vsPlacer: {fileID: 11400000, guid: 6ec69c726b24bc444916c3d419572187, type: 2}
+        vsArousal: {fileID: 11400000, guid: a5f7e16f15bb9ea4490f3cfacff59d66, type: 2}
+      porPenetracionApertura:
+        vsPlacer: {fileID: 11400000, guid: 997e948603e6f31499f5cd5e39d134bf, type: 2}
+        vsArousal: {fileID: 11400000, guid: 8f5adf48e68bb1d46b6a5ae5d0cf0319, type: 2}
+      porPenetracion:
+        vsPlacer: {fileID: 11400000, guid: 3ef393831b8aff14fa3ff16030fb23f8, type: 2}
+        vsArousal: {fileID: 11400000, guid: a25447aaa6e73544385b8af8969105aa, type: 2}
+      porCaricias:
+        vsPlacer: {fileID: 11400000, guid: 246fcb55a54b77a4281d1e0ea4540844, type: 2}
+        vsArousal: {fileID: 11400000, guid: 461d7bc9872c86b4cb15cbb99984fb81, type: 2}
+      porVer:
+        vsPlacer: {fileID: 11400000, guid: 58bb644cf800ced45bdd4cb81339c473, type: 2}
+        vsArousal: {fileID: 11400000, guid: e39f9b1c3da535e46a9fc00a5fea50cc, type: 2}
+      porSiendoVisto:
+        vsPlacer: {fileID: 11400000, guid: 58bb644cf800ced45bdd4cb81339c473, type: 2}
+        vsArousal: {fileID: 11400000, guid: e39f9b1c3da535e46a9fc00a5fea50cc, type: 2}
+    rage:
+      porCaricias:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: b94ca9ea67db5b0499446a35b50687b1, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: 5da4aca69805b7b44ab695ab1a65c0b9, type: 2}
+        modificadorDeConcentRequeridoPorGrupoEstimulante: {fileID: 11400000, guid: 798da9d0bbfad554eb8da9f165a6f7d4, type: 2}
+        cambioVsArousal: {fileID: 11400000, guid: 66ac9e081bbbc274fa8b41a107699335, type: 2}
+      porPenetracion:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: 8b93f9e6a9eca524c8213218002defca, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: 3f28ccf04a921df469a7a66c9934d40d, type: 2}
+        modificadorDeConcentRequeridoPorGrupoEstimulante: {fileID: 11400000, guid: edf3543df20a90445ae2cc4fd3ecbf94, type: 2}
+        cambioVsArousal: {fileID: 11400000, guid: 233bb6ffe5cd79c46b702e5c6c69b750, type: 2}
+      porVer:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: 3d672c3cb281d7a42939853eac85ac8e, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: f201e05f8e92f0940a22f0f8db445bf0, type: 2}
+      porSiendoVisto:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: bde73c7cbf1c3f045ad229a8fcb42cb9, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: a77b135fcf3bb1c4f83599bde471ccc8, type: 2}
+        modificadorDeConcentRequeridoPorGrupoEstimulante: {fileID: 11400000, guid: 194fb10c42acf4f46a631df44ac7d38e, type: 2}
+        cambioVsArousal: {fileID: 11400000, guid: 57e09e090af572d48afc21603fdd2574, type: 2}
+      porSerDesvestidoPorOtro:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: 642133816d0a25b41976364542bc0d5a, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: e395e4b107b414842a6ab3633c0ecee4, type: 2}
+      porSerDesvestidoPorSiMismo:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: f2c54cf824684b64791fbf8dc9c38ca8, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: e395e4b107b414842a6ab3633c0ecee4, type: 2}
+      porEjecucionDePosePorOtro:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: 67a8209c228e4654d9ea80abcf7ac425, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: a77b135fcf3bb1c4f83599bde471ccc8, type: 2}
+      porEjecucionDePosePorSiMismo:
+        concentRequeridoPorGrupo: {fileID: 11400000, guid: 505560c9e27ac19469c0f54f18307eaf, type: 2}
+        concentVsArousal: {fileID: 11400000, guid: a77b135fcf3bb1c4f83599bde471ccc8, type: 2}
+    rage_Golpes:
+      porCaricias:
+        vsPlacer: {fileID: 11400000, guid: f20c165b0925d5c4f96312c8ca7f116c, type: 2}
+        vsArousal: {fileID: 11400000, guid: 599c8ba5e64ded64c94778b02bf5503b, type: 2}
+    dolor:
+      porCaricias:
+        vsPlacer: {fileID: 11400000, guid: 2e39ccabe19d25b40aefe4db25bc9fa7, type: 2}
+        vsArousal: {fileID: 11400000, guid: 41b6e15f72a1f0a4c8bc0c87b24e5819, type: 2}
+      porPenetracion:
+        vsPlacer: {fileID: 11400000, guid: 258961e889445c347afcefd78fe108a8, type: 2}
+        vsArousal: {fileID: 11400000, guid: 50d13e234dcf6484696a984f8eeb77c4, type: 2}
+      porPenetracionProfundidad:
+        vsPlacer: {fileID: 11400000, guid: 7a3ae8910769f0f4684d1f6f15baca45, type: 2}
+        vsArousal: {fileID: 11400000, guid: 59b23c027241d944cbd6b5cd3ec4ebf0, type: 2}
+      porPenetracionAnchura:
+        vsPlacer: {fileID: 11400000, guid: 755a1158a3d06e941a0687685aaf5cf1, type: 2}
+        vsArousal: {fileID: 11400000, guid: e7aef6cf89500f94ba8db5f8b097f618, type: 2}
+      porPenetracionMovimiento:
+        vsPlacer: {fileID: 11400000, guid: ad9d3a6777302a6418c30cbcc9c85f4e, type: 2}
+        vsArousal: {fileID: 11400000, guid: b333c05658260944299d37586b3f9cd8, type: 2}
+      porPenetracionApertura:
+        vsPlacer: {fileID: 11400000, guid: b915b845ae4cfc841a0daeebd9356847, type: 2}
+        vsArousal: {fileID: 11400000, guid: c6ae4943aaa87244b918cf758dcecad8, type: 2}
+  modificadoresDeIntervalosSegunGrupo:
+    erogeno:
+      porCaricias:
+        incremento: {fileID: 11400000, guid: 768e2c7274f64c14fbfa75d617a2dd36, type: 2}
+        expancion: {fileID: 11400000, guid: 7892874332ddf934588ed332107a43a3, type: 2}
+      porPenetracionVelAperMov:
+        incremento: {fileID: 11400000, guid: 5cc1c756949218344a2cd12b5f4040c0, type: 2}
+        expancion: {fileID: 11400000, guid: a29e02b75c4360043aec0d287da4e9e7, type: 2}
+      porPenetracionProfundidad:
+        incremento: {fileID: 11400000, guid: 773913f702937c44cac71ef0de72fdba, type: 2}
+        expancion: {fileID: 11400000, guid: c091dd32740451f41a70b62dc1ee27ff, type: 2}
+      porPenetracionAnchura:
+        incremento: {fileID: 11400000, guid: 83011f659216a6447b90d2c1f774ac3b, type: 2}
+        expancion: {fileID: 11400000, guid: a65fb3f1900d5154a94b956273249be6, type: 2}
+    privacidad:
+      incPorCaricias: {fileID: 11400000, guid: fa6bd8ff04968b0449c6a831420e380b, type: 2}
+      incPorPenetracion: {fileID: 11400000, guid: 64d6d9c1d23219f43b24ab61d4867b9a, type: 2}
+    sensibilidad:
+      porCaricias:
+        incremento: {fileID: 11400000, guid: 6c0f7416e3135a74cb70b58ccc3a13a0, type: 2}
+        expancion: {fileID: 11400000, guid: 7747ecfd68e4eb04f8c90d4749931bba, type: 2}
+      porPenetracionVelAperMov:
+        incremento: {fileID: 11400000, guid: 813215eed4c7e7f428dd0d497bd428ff, type: 2}
+        expancion: {fileID: 11400000, guid: 353f18b7765aa734491c800b2ebe7c77, type: 2}
+      porPenetracionProfundidad:
+        incremento: {fileID: 11400000, guid: 0f1970400aeadcb4e81064cf7eb95ab8, type: 2}
+        expancion: {fileID: 11400000, guid: e7ef4093e954b1f429a32a973d8d7ebe, type: 2}
+      porPenetracionAnchura:
+        incremento: {fileID: 11400000, guid: 88ec1a2ae4710fa4fb491ad8be57247e, type: 2}
+        expancion: {fileID: 11400000, guid: 5f21e0b1cca6fdd4294228596ec83f5d, type: 2}
+  modificadoresDeIntervalosSegunGrupoEstimulante:
+    erogeno:
+      porCaricias:
+        incremento: {fileID: 11400000, guid: 59103b8c3ad010c41b9b2931a3a77d90, type: 2}
+        expancion: {fileID: 11400000, guid: 365c18ff74bd8a54cbd4e2049a4e0691, type: 2}
+      porPenetracion:
+        incremento: {fileID: 11400000, guid: 6a3cf3ae7bdc986429e66e75eaef9df0, type: 2}
+        expancion: {fileID: 11400000, guid: 5451016ca0c054747964a4414c77b191, type: 2}
+    privacidad:
+      incPorCaricias: {fileID: 11400000, guid: 61c7a9c8744e4444ab9f1b83f0b0373c, type: 2}
+      incPorPenetracion: {fileID: 11400000, guid: 6eb0ea154608dd0459408fc9ba03ada3, type: 2}
+    sensibilidad:
+      porCaricias:
+        incremento: {fileID: 11400000, guid: f4eee8160c88aae43af9436231736f41, type: 2}
+        expancion: {fileID: 11400000, guid: d53cc97d231836544aa86fd24b7f5dd7, type: 2}
+      porPenetracion:
+        incremento: {fileID: 11400000, guid: 9d319d74a8f05e54ba47190d46dd7de4, type: 2}
+        expancion: {fileID: 11400000, guid: 7d437f4646f6a7649b92181aa066b66e, type: 2}

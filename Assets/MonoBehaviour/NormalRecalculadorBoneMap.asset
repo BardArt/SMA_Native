@@ -1,0 +1,267 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2e021db9ed97fb408373d48c267e13e, type: 3}
+  m_Name: NormalRecalculadorBoneMap
+  m_EditorClassIdentifier:
+  items:
+  - tipo: 2
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: Spine02
+      semiparent:
+        m_bone: PHYSICSSCALERPecho_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: DEFPecho_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      - m_vertexGroup: DEFPecho_L_001
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 7
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      - m_vertexGroup: DEFPezon_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 6
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      offsetWeightsWithScale:
+        usar: 1
+        weight: 1
+        scalerBone: PHYSICSSCALERPecho_L
+        config:
+          scaleToMin: 0.65
+          scaleToMax: 0.85
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 2
+  - tipo: 1
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: Spine02
+      semiparent:
+        m_bone: PHYSICSSCALERPecho_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: DEFPecho_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      - m_vertexGroup: DEFPecho_R_001
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 7
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      - m_vertexGroup: DEFPezon_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 6
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 1
+      offsetWeightsWithScale:
+        usar: 1
+        weight: 1
+        scalerBone: PHYSICSSCALERPecho_R
+        config:
+          scaleToMin: 0.65
+          scaleToMax: 0.85
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 2
+  - tipo: 6
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: GluteControl_L
+      semiparent:
+        m_bone: DAMPERGlute_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 1
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 3
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: DEFGlute_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 0
+      offsetWeightsWithScale:
+        usar: 0
+        weight: 1
+        scalerBone:
+        config:
+          scaleToMin: 0
+          scaleToMax: 1
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 1
+  - tipo: 5
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: GluteControl_R
+      semiparent:
+        m_bone: DAMPERGlute_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 1
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 3
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: DEFGlute_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 0
+      offsetWeightsWithScale:
+        usar: 0
+        weight: 1
+        scalerBone:
+        config:
+          scaleToMin: 0
+          scaleToMax: 1
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 1
+  - tipo: 4
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: Hip
+      semiparent:
+        m_bone: Pelvis
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: GlutenAperture_L
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 0
+      offsetWeightsWithScale:
+        usar: 0
+        weight: 1
+        scalerBone:
+        config:
+          scaleToMin: 0
+          scaleToMax: 1
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 1
+  - tipo: 3
+    parametrosV2:
+      soloSiMatrixCambiaron: 1
+      soloSiEsVisible: 1
+      buscarSemiPadreEnComun: 0
+      buscarPadreEnComun: 0
+      padreEnComunBone: Hip
+      semiparent:
+        m_bone: Pelvis
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+      vertexGroups:
+      - m_vertexGroup: GlutenAperture_R
+        m_config:
+          usarPosicion: 1
+          usarRotacion: 0
+          usarScala: 1
+          tipoDeUsoDePosicion: 0
+          tipoDeUsoDeRotacion: 0
+          tipoDeUsoDeScale: 0
+          usarParentBone: 0
+      offsetWeightsWithScale:
+        usar: 0
+        weight: 1
+        scalerBone:
+        config:
+          scaleToMin: 0
+          scaleToMax: 1
+          minOffsetWeight: 0
+          maxOffsetWeight: 1
+          outPower: 1

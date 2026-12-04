@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf424ca79022b6e428fa0029360fbf10, type: 3}
+  m_Name: ApoyoEnPelvisManosRodi(de lado back)
+  m_EditorClassIdentifier:
+  musclesConfig:
+    hips:
+      props:
+        mappingWeight: 1
+        pinWeight: 0
+        muscleWeight: 1
+        muscleDamper: 1
+        mapPosition: 1
+    spine1:
+      props:
+        mappingWeight: 1
+        pinWeight: 0
+        muscleWeight: 1
+        muscleDamper: 0.33
+        mapPosition: 0
+    spine2:
+      props:
+        mappingWeight: 1
+        pinWeight: 0
+        muscleWeight: 1
+        muscleDamper: 0.33
+        mapPosition: 0
+    neck:
+      props:
+        mappingWeight: 1
+        pinWeight: 0
+        muscleWeight: 0.6
+        muscleDamper: 0.3
+        mapPosition: 0
+    head:
+      props:
+        mappingWeight: 1
+        pinWeight: 0
+        muscleWeight: 0.1
+        muscleDamper: 0.33
+        mapPosition: 0
+    thighs:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 0
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 0
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+    calfs:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.9
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.9
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+    feets:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.5
+          muscleWeight: 0.5
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.5
+          muscleWeight: 0.5
+          muscleDamper: 1
+          mapPosition: 0
+    shoulders:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.9
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 0.9
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+    upperarms:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+    forearms:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+    hands:
+      l:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0
+      r:
+        props:
+          mappingWeight: 1
+          pinWeight: 1
+          muscleWeight: 1
+          muscleDamper: 1
+          mapPosition: 0

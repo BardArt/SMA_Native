@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4a2692c83e81c4cb19c71d669deba5, type: 3}
+  m_Name: Sp.Lvl4
+  m_EditorClassIdentifier:
+  text:
+  - id: tvalle.SPJob.AnoscopylLube
+    inGameDescription:
+    - language: 1
+      desc: Apply lubricant to the patient's anal area.(Optional)
+      tips: Grab the lubricant from the side table and apply it. This ensures a smooth and less uncomfortable insertion. (Apply it inside for best results)
+    - language: 2
+      desc: Aplica lubricante en la zona anal de la paciente. (Opcional)
+      tips: Toma el lubricante de la mesa auxiliar y aplícalo. Esto facilita la inserción y reduce las molestias. (Para obtener mejores resultados, aplícalo en el interior.)
+    - language: 3
+      desc: 在患者的肛门区域涂抹润滑剂。（可选）
+      tips: 从旁边的桌子上拿起润滑剂并涂抹。这样可以让插入更加顺利并减少不适。（为了获得最佳效果，请涂抹在内部。）
+    - language: 4
+      desc: 在患者的肛門區域塗抹潤滑劑。（可選）
+      tips: 從旁邊的桌子上拿起潤滑劑並塗抹。這樣可以讓插入更加順利並減少不適。（為了獲得最佳效果，請塗抹在內部。）
+    - language: 5
+      desc: Нанесите смазку на анальную область пациентки. (Необязательно)
+      tips: Возьмите смазку с бокового столика и нанесите её. Это обеспечит более лёгкое и комфортное введение. (Для наилучшего результата нанесите её внутрь.)
+  - id: tvalle.SPJob.Anoscopy
+    inGameDescription:
+    - language: 1
+      desc: Perform an anoscopy.(Optional)
+      tips: Grab the anoscope from the side table. Gently insert it and inspect the anal canal and lower rectum for any abnormalities.
+    - language: 2
+      desc: Realiza una anoscopia. (Opcional)
+      tips: Toma el anoscopio de la mesa auxiliar. Introdúcelo suavemente y examina el canal anal y la parte inferior del recto en busca de anomalías.
+    - language: 3
+      desc: 进行肛门镜检查。（可选）
+      tips: 从旁边的桌子上拿起肛门镜。轻轻将其插入，检查肛管和直肠下段是否有异常。
+    - language: 4
+      desc: 進行肛門鏡檢查。（可選）
+      tips: 從旁邊的桌子上拿起肛門鏡。輕輕將其插入，檢查肛管和直腸下段是否有異常。
+    - language: 5
+      desc: Проведите аноскопию. (Необязательно)
+      tips: Возьмите аноскоп с бокового столика. Осторожно введите его и осмотрите анальный канал и нижний отдел прямой кишки на наличие отклонений.
+  - id: tvalle.SPJob.VaginalWallInspectionlLube
+    inGameDescription:
+    - language: 1
+      desc: Apply lubricant to the vaginal area.(Optional)
+      tips: Grab the lubricant from the side table and apply it. This ensures a smooth and less uncomfortable insertion. (Apply it inside for best results)
+    - language: 2
+      desc: Aplica lubricante en la zona vaginal. (Opcional)
+      tips: Toma el lubricante de la mesa auxiliar y aplícalo. Esto facilita la inserción y reduce las molestias. (Para obtener mejores resultados, aplícalo en el interior.)
+    - language: 3
+      desc: 在阴道区域涂抹润滑剂。（可选）
+      tips: 从旁边的桌子上拿起润滑剂并涂抹。这样可以让插入更加顺利并减少不适。（为了获得最佳效果，请涂抹在内部。）
+    - language: 4
+      desc: 在陰道區域塗抹潤滑劑。（可選）
+      tips: 從旁邊的桌子上拿起潤滑劑並塗抹。這樣可以讓插入更加順利並減少不適。（為了獲得最佳效果，請塗抹在內部。）
+    - language: 5
+      desc: Нанесите смазку на вагинальную область. (Необязательно)
+      tips: Возьмите смазку с бокового столика и нанесите её. Это обеспечит более лёгкое и комфортное введение. (Для наилучшего результата нанесите её внутрь.)
+  - id: tvalle.SPJob.VaginalWallInspection
+    inGameDescription:
+    - language: 1
+      desc: Inspect the vaginal walls.(Optional)
+      tips: Grab the speculum from the side table. Gently insert it and inspect the vaginal walls.
+    - language: 2
+      desc: Examina las paredes vaginales. (Opcional)
+      tips: Toma el espéculo de la mesa auxiliar. Introdúcelo suavemente y examina las paredes vaginales.
+    - language: 3
+      desc: 检查阴道壁。（可选）
+      tips: 从旁边的桌子上拿起窥器。轻轻将其插入，然后检查阴道壁。
+    - language: 4
+      desc: 檢查陰道壁。（可選）
+      tips: 從旁邊的桌子上拿起窺器。輕輕將其插入，然後檢查陰道壁。
+    - language: 5
+      desc: Осмотрите стенки влагалища. (Необязательно)
+      tips: Возьмите зеркало с бокового столика. Осторожно введите его и осмотрите стенки влагалища.

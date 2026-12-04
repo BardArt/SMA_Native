@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Main/MainGameScene.unity
+    guid: c131e702741207e41af948de1fc121e6
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1Geometri.unity
+    guid: 9c99b684325294540bf2a61749bfcf0e
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Main/MainMenu.unity
+    guid: 6f9d0117b20d0014c97e252167b64a01
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/OfficePlayerGamePlayLogic.unity
+    guid: f2d4d3bdc9ae8ce4ea929ce0ed164bcd
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1InterviewVacia.unity
+    guid: 74b2fb50e8b61904eadfb82e2b9a1974
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1InterviewHeroina.unity
+    guid: fd5ac874b6644fd4892fc057ef298075
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/EntrevistaSingleMode.unity
+    guid: 61fc36a97f6d96e4db378cea04886e69
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/DesignerGamePlayLogic.unity
+    guid: 29b3a59208726ff42a99ca20f47853a9
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Main/DummyLoadingScene.unity
+    guid: a48a05062aa6ce946bd052c9a0fcc4e2
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/HeroinaRating.unity
+    guid: 4c478f43ae8e97c49836291217d69f8f
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/GamePlayLogic.unity
+    guid: 44be0036b509470478f5b3ab327e0658
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1Logic.unity
+    guid: a273e2f27c8e0dd4aadb091eb3b066c1
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office/Office1MeetingHeroina.unity
+    guid: be2bd9057c097ac48bae047963a73d12
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Alleys/CityAlleyMorning.unity
+    guid: 6be03a76ab88488409d0bb8eeeb41f34
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Alleys/CityAlleyAfternoon.unity
+    guid: 09a290cc1613bfc499656bb0b2034761
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office0/Office0Logic.unity
+    guid: 35dd19d93038b8544a4e77e5e87a81bd
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office0/Office0Vacia.unity
+    guid: cc7194f8b1b71f2409f8c921592cd87f
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office0/Office0Interview.unity
+    guid: c40178fbd90fcbf46bc9373b2cc501f2
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office0/Office0Meeting.unity
+    guid: 584e6c32c9ead1349944b03674f89128
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Office Coworking/CoworkingOfficeMorning.unity
+    guid: 96fe8fc500162a34f978ef69e220883e
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Office Coworking/CoworkingOfficeAfternoon.unity
+    guid: 7ff92e14a6aaeaa44b873d6d8862f880
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office2/Office2Logic.unity
+    guid: 0cb93590af58fde4a983469cba8a72b3
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office2/Office2Vacia.unity
+    guid: e7b077decd7360642ba50d4bb8f8b84a
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office2/Office2Interview.unity
+    guid: 2e8ba220aae5cc541a67a74faa57a71c
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office2/Office2Meeting.unity
+    guid: accc173b7cd1a9643825b3d65c5915df
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Office Modular/Modern2Office.unity
+    guid: 936ca629047ec894fb57aafe40dd9353
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office3/Office3Logic.unity
+    guid: 6bb9d8c6f559ce84ba934340acaa12cf
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office3/Office3Vacia.unity
+    guid: aa3379243122c4e499e216bba17b2c34
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office3/Office3Interview.unity
+    guid: 16ab8181cd6390843a0cd9cb49b2687f
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office3/Office3Meeting.unity
+    guid: 0ee7d5c0681207c4580dde67545e95a8
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Office Modern/ModerOfficeMorning.unity
+    guid: faf251adcf7f87b4787cbd7aba3550f9
+  - enabled: 1
+    path: Packages/tvalle.sma.escenas/Office Modern/ModerOfficeAfternoon.unity
+    guid: 12805063f78febd4391630aac2519bd6
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office4/Office4Logic.unity
+    guid: ef95f22b29d3dec49ba47d267791adaf
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office4/Office4Vacia.unity
+    guid: 9b5d1edc0fd52a949ae31415edc3b0f8
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office4/Office4Interview.unity
+    guid: ca4a1c054f0faf54da2767b47f8dee4a
+  - enabled: 1
+    path: Assets/Productos/Juegos/Reception/Scenes/Entrevistas/Office4/Office4Meeting.unity
+    guid: 9c8589f474c2298468028445054813a3
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 9dc149115267f3841baa29459b9b79ad, type: 2}

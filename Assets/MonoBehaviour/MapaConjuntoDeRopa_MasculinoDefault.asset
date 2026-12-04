@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2676646b9e2315741b089707a0a2a31f, type: 3}
+  m_Name: MapaConjuntoDeRopa_MasculinoDefault
+  m_EditorClassIdentifier:
+  piezas:
+  - ropaID: 1
+    ropaIDString: tvalle.clothing.maleboxers
+    materiales:
+    - materialSlot: 0
+      añadirUnaCopia: 1
+      color: {r: 0, g: 0, b: 0, a: 0}
+      m_materialID: 4294968297
+      m_materialIDString: tvalle.clothing.boxers_oldcustomblanco1
+      customDiffusionProfileSettings: {fileID: 0}
+  - ropaID: 4
+    ropaIDString: tvalle.clothing.malecamisa
+    materiales:
+    - materialSlot: 0
+      añadirUnaCopia: 1
+      color: {r: 0, g: 0, b: 0, a: 0}
+      m_materialID: 17179870185
+      m_materialIDString: tvalle.clothing.camisa_oldcustomblanco1
+      customDiffusionProfileSettings: {fileID: 0}
+  - ropaID: 5
+    ropaIDString: tvalle.clothing.malepantalonflojocorrea
+    materiales:
+    - materialSlot: 0
+      añadirUnaCopia: 1
+      color: {r: 0, g: 0, b: 0, a: 0}
+      m_materialID: 21474837481
+      m_materialIDString: tvalle.clothing.pantalonflojoconcorrea_oldcustomblanco1
+      customDiffusionProfileSettings: {fileID: 0}
+  - ropaID: 6
+    ropaIDString: tvalle.clothing.maleslip_ons
+    materiales:
+    - materialSlot: 0
+      añadirUnaCopia: 1
+      color: {r: 0, g: 0, b: 0, a: 0}
+      m_materialID: 25769804777
+      m_materialIDString: tvalle.clothing.slip_ons_oldcustomblanco1
+      customDiffusionProfileSettings: {fileID: 0}

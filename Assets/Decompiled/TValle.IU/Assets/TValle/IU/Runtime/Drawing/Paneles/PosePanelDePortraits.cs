@@ -1,0 +1,18 @@
+using Assets.TValle.IU.Runtime.Drawing.Abstracts;
+using Assets.TValle.IU.Runtime.Drawing.Paneles.Modelos;
+using Assets._ReusableScripts.UI.Drawing;
+using UnityEngine;
+
+namespace Assets.TValle.IU.Runtime.Drawing.Paneles
+{
+	[RequireComponent(typeof(GenericUserPanelBase))]
+	public class PosePanelDePortraits : PanelBaseSingleModel<PosePortraitsModel>
+	{
+		public PosePortraitsModel portraitsModel => m_model;
+
+		protected override void AwakeUnityEvent()
+		{
+			base.AwakeUnityEvent();
+		}
+	}
+}

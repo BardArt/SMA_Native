@@ -1,0 +1,609 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using com.ootii.Cameras;
+using com.ootii.Geometry;
+using com.ootii.Helpers;
+
+namespace com.ootii.Actors.AnimationControllers
+{
+	[MotionName("Walk Run Strafe")]
+	[MotionDescription("Forward facing strafing walk/run animations.")]
+	public class WalkRunStrafe_v2 : MotionControllerMotion, IWalkRunMotion
+	{
+		public const int PHASE_UNKNOWN = 0;
+
+		public const int PHASE_START = 1130;
+
+		public const int PHASE_STOP = 1135;
+
+		public int _FormCondition;
+
+		public string _ActivationAlias = "";
+
+		public string _ActorStances = "";
+
+		public bool _DefaultToRun;
+
+		public float _WalkSpeed;
+
+		public float _RunSpeed;
+
+		private bool mStartInMove;
+
+		private bool mStartInWalk;
+
+		private bool mStartInRun;
+
+		public bool _RotateWithInput;
+
+		public bool _RotateWithCamera = true;
+
+		public float _RotationSpeed = 180f;
+
+		public float _RotationSmoothing = 0.1f;
+
+		public int _SmoothingSamples = 10;
+
+		[SerializeField]
+		protected List<int> mActorStances = new List<int>();
+
+		protected bool mLinkRotation;
+
+		protected float mYaw;
+
+		protected float mYawTarget;
+
+		protected float mYawVelocity;
+
+		protected FloatValue mInputX = new FloatValue(0f, 10);
+
+		protected FloatValue mInputY = new FloatValue(0f, 10);
+
+		protected FloatValue mInputMagnitude = new FloatValue(0f, 15);
+
+		protected float mIdleTime;
+
+		public static int STATE_IdlePose = -1;
+
+		public static int STATE_MoveTree = -1;
+
+		public static int TRANS_AnyState_MoveTree = -1;
+
+		public static int TRANS_EntryState_MoveTree = -1;
+
+		public static int TRANS_IdlePose_MoveTree = -1;
+
+		public static int TRANS_MoveTree_IdlePose = -1;
+
+		public int FormCondition
+		{
+			get
+			{
+				return _FormCondition;
+			}
+			set
+			{
+				_FormCondition = value;
+			}
+		}
+
+		public string ActivationAlias
+		{
+			get
+			{
+				return _ActivationAlias;
+			}
+			set
+			{
+				_ActivationAlias = value;
+			}
+		}
+
+		public string ActorStances
+		{
+			get
+			{
+				return _ActorStances;
+			}
+			set
+			{
+				_ActorStances = value;
+				if (_ActorStances.Length == 0)
+				{
+					if (mActorStances != null)
+					{
+						mActorStances.Clear();
+					}
+					return;
+				}
+				if (mActorStances == null)
+				{
+					mActorStances = new List<int>();
+				}
+				mActorStances.Clear();
+				int result = 0;
+				string[] array = _ActorStances.Split(',');
+				for (int i = 0; i < array.Length; i++)
+				{
+					if (int.TryParse(array[i], out result) && !mActorStances.Contains(result))
+					{
+						mActorStances.Add(result);
+					}
+				}
+			}
+		}
+
+		public bool DefaultToRun
+		{
+			get
+			{
+				return _DefaultToRun;
+			}
+			set
+			{
+				_DefaultToRun = value;
+			}
+		}
+
+		public virtual bool IsRunActive
+		{
+			get
+			{
+				if (mMotionController.TargetNormalizedSpeed > 0f && mMotionController.TargetNormalizedSpeed <= 0.5f)
+				{
+					return false;
+				}
+				if (mMotionController._InputSource == null)
+				{
+					return _DefaultToRun;
+				}
+				if (!_DefaultToRun || mMotionController._InputSource.IsPressed(_ActionAlias))
+				{
+					if (!_DefaultToRun)
+					{
+						return mMotionController._InputSource.IsPressed(_ActionAlias);
+					}
+					return false;
+				}
+				return true;
+			}
+		}
+
+		public virtual float WalkSpeed
+		{
+			get
+			{
+				return _WalkSpeed;
+			}
+			set
+			{
+				_WalkSpeed = value;
+			}
+		}
+
+		public virtual float RunSpeed
+		{
+			get
+			{
+				return _RunSpeed;
+			}
+			set
+			{
+				_RunSpeed = value;
+			}
+		}
+
+		public bool StartInMove
+		{
+			get
+			{
+				return mStartInMove;
+			}
+			set
+			{
+				mStartInMove = value;
+			}
+		}
+
+		public bool StartInWalk
+		{
+			get
+			{
+				return mStartInWalk;
+			}
+			set
+			{
+				mStartInWalk = value;
+			}
+		}
+
+		public bool StartInRun
+		{
+			get
+			{
+				return mStartInRun;
+			}
+			set
+			{
+				mStartInRun = value;
+			}
+		}
+
+		public bool RotateWithInput
+		{
+			get
+			{
+				return _RotateWithInput;
+			}
+			set
+			{
+				_RotateWithInput = value;
+				if (_RotateWithInput)
+				{
+					_RotateWithCamera = false;
+				}
+			}
+		}
+
+		public bool RotateWithCamera
+		{
+			get
+			{
+				return _RotateWithCamera;
+			}
+			set
+			{
+				_RotateWithCamera = value;
+				if (_RotateWithCamera)
+				{
+					_RotateWithInput = false;
+				}
+			}
+		}
+
+		public float RotationSpeed
+		{
+			get
+			{
+				return _RotationSpeed;
+			}
+			set
+			{
+				_RotationSpeed = value;
+			}
+		}
+
+		public virtual float RotationSmoothing
+		{
+			get
+			{
+				return _RotationSmoothing;
+			}
+			set
+			{
+				_RotationSmoothing = value;
+			}
+		}
+
+		public int SmoothingSamples
+		{
+			get
+			{
+				return _SmoothingSamples;
+			}
+			set
+			{
+				_SmoothingSamples = value;
+				mInputX.SampleCount = _SmoothingSamples;
+				mInputY.SampleCount = _SmoothingSamples;
+				mInputMagnitude.SampleCount = _SmoothingSamples;
+			}
+		}
+
+		public override bool HasAutoGeneratedCode => true;
+
+		public override bool IsInMotionState
+		{
+			get
+			{
+				int animatorStateID = mMotionLayer._AnimatorStateID;
+				int animatorTransitionID = mMotionLayer._AnimatorTransitionID;
+				if (animatorStateID == STATE_IdlePose)
+				{
+					return true;
+				}
+				if (animatorStateID == STATE_MoveTree)
+				{
+					return true;
+				}
+				if (animatorTransitionID == TRANS_AnyState_MoveTree)
+				{
+					return true;
+				}
+				if (animatorTransitionID == TRANS_EntryState_MoveTree)
+				{
+					return true;
+				}
+				if (animatorTransitionID == TRANS_IdlePose_MoveTree)
+				{
+					return true;
+				}
+				if (animatorTransitionID == TRANS_MoveTree_IdlePose)
+				{
+					return true;
+				}
+				return false;
+			}
+		}
+
+		public WalkRunStrafe_v2()
+		{
+			_Category = 2;
+			_Priority = 7f;
+			_ActionAlias = "Run";
+		}
+
+		public WalkRunStrafe_v2(MotionController rController)
+			: base(rController)
+		{
+			_Category = 2;
+			_Priority = 7f;
+			_ActionAlias = "Run";
+		}
+
+		public override void Awake()
+		{
+			base.Awake();
+			SmoothingSamples = _SmoothingSamples;
+		}
+
+		public override bool TestActivate()
+		{
+			if (!mIsStartable)
+			{
+				return false;
+			}
+			if (!mMotionController.IsGrounded)
+			{
+				return false;
+			}
+			if (mMotionController.Stance != 0)
+			{
+				return false;
+			}
+			if (_FormCondition >= 0 && mMotionController.CurrentForm != _FormCondition)
+			{
+				return false;
+			}
+			if (mMotionController.State.InputMagnitudeTrend.Value < 0.49f)
+			{
+				return false;
+			}
+			if (_ActivationAlias.Length > 0 && (mMotionController._InputSource == null || !mMotionController._InputSource.IsPressed(_ActivationAlias)))
+			{
+				return false;
+			}
+			if (mActorStances != null && mActorStances.Count > 0 && !mActorStances.Contains(mMotionController.Stance))
+			{
+				return false;
+			}
+			return true;
+		}
+
+		public override bool TestUpdate()
+		{
+			if (mIsActivatedFrame)
+			{
+				return true;
+			}
+			if (!mMotionController.IsGrounded)
+			{
+				return false;
+			}
+			if (mMotionController.Stance != 0)
+			{
+				return false;
+			}
+			if (mInputMagnitude.Average == 0f)
+			{
+				mIdleTime += Time.deltaTime;
+				if (mIdleTime > 0.3f)
+				{
+					return false;
+				}
+			}
+			else
+			{
+				mIdleTime = 0f;
+			}
+			if (_ActivationAlias.Length > 0 && (mMotionController._InputSource == null || !mMotionController._InputSource.IsPressed(_ActivationAlias)))
+			{
+				return false;
+			}
+			if (mMotionLayer._AnimatorStateID == STATE_IdlePose)
+			{
+				return false;
+			}
+			if (mIsAnimatorActive && !IsInMotionState)
+			{
+				return false;
+			}
+			if (mActorStances != null && mActorStances.Count > 0 && !mActorStances.Contains(mMotionController.Stance))
+			{
+				return false;
+			}
+			return true;
+		}
+
+		public override bool TestInterruption(MotionControllerMotion rMotion)
+		{
+			mMotionController.ForcedInput.x = mInputX.Average;
+			mMotionController.ForcedInput.y = mInputY.Average;
+			return true;
+		}
+
+		public override bool Activate(MotionControllerMotion rPrevMotion)
+		{
+			mIdleTime = 0f;
+			mLinkRotation = false;
+			mInputX.Clear();
+			mInputY.Clear();
+			mInputMagnitude.Clear();
+			mMotionController.MaxSpeed = 5.668f;
+			mMotionController.SetAnimatorMotionPhase(mMotionLayer.AnimatorLayerIndex, 1130, rAutoClear: true);
+			if (_RotateWithCamera && mMotionController.CameraRig is BaseCameraRig)
+			{
+				BaseCameraRig obj = (BaseCameraRig)mMotionController.CameraRig;
+				obj.OnPostLateUpdate = (CameraUpdateEvent)Delegate.Remove(obj.OnPostLateUpdate, new CameraUpdateEvent(OnCameraUpdated));
+				BaseCameraRig obj2 = (BaseCameraRig)mMotionController.CameraRig;
+				obj2.OnPostLateUpdate = (CameraUpdateEvent)Delegate.Combine(obj2.OnPostLateUpdate, new CameraUpdateEvent(OnCameraUpdated));
+			}
+			return base.Activate(rPrevMotion);
+		}
+
+		public override void Deactivate()
+		{
+			if (mMotionController.CameraRig is BaseCameraRig)
+			{
+				BaseCameraRig obj = (BaseCameraRig)mMotionController.CameraRig;
+				obj.OnPostLateUpdate = (CameraUpdateEvent)Delegate.Remove(obj.OnPostLateUpdate, new CameraUpdateEvent(OnCameraUpdated));
+			}
+			base.Deactivate();
+		}
+
+		public override void UpdateRootMotion(float rDeltaTime, int rUpdateIndex, ref Vector3 rMovement, ref Quaternion rRotation)
+		{
+			rRotation = Quaternion.identity;
+			float num = (IsRunActive ? _RunSpeed : _WalkSpeed);
+			if (num > 0f)
+			{
+				rMovement.x = mMotionController.State.InputX;
+				rMovement.y = 0f;
+				rMovement.z = mMotionController.State.InputY;
+				rMovement = rMovement.normalized * (num * rDeltaTime);
+			}
+			else if (mMotionController.State.InputX == 0f && rMovement.x > -0.01f && rMovement.x < 0.01f)
+			{
+				rMovement.x = 0f;
+			}
+		}
+
+		public override void Update(float rDeltaTime, int rUpdateIndex)
+		{
+			mMovement = Vector3.zero;
+			mRotation = Quaternion.identity;
+			MotionState state = mMotionController.State;
+			float num = (IsRunActive ? 1f : 0.5f);
+			float rInputX = Mathf.Clamp(state.InputX, 0f - num, num);
+			float rInputY = Mathf.Clamp(state.InputY, 0f - num, num);
+			float rMagnitude = Mathf.Clamp(state.InputMagnitudeTrend.Value, 0f, num);
+			InputManagerHelper.ConvertToRadialInput(ref rInputX, ref rInputY, ref rMagnitude);
+			mInputX.Add(rInputX);
+			mInputY.Add(rInputY);
+			mInputMagnitude.Add(rMagnitude);
+			mMotionController.State.InputX = mInputX.Average;
+			mMotionController.State.InputY = mInputY.Average;
+			mMotionController.State.InputMagnitudeTrend.Replace(mInputMagnitude.Average);
+			if (_RotateWithCamera && !(mMotionController.CameraRig is BaseCameraRig))
+			{
+				OnCameraUpdated(rDeltaTime, rUpdateIndex, null);
+			}
+			if (!_RotateWithCamera && _RotateWithInput)
+			{
+				RotateUsingInput(rDeltaTime, ref mRotation);
+			}
+		}
+
+		private void RotateUsingInput(float rDeltaTime, ref Quaternion rRotation)
+		{
+			if (mMotionController._InputSource != null)
+			{
+				float num = 0f;
+				if (mMotionController._InputSource.IsViewingActivated)
+				{
+					num = mMotionController._InputSource.ViewX * _RotationSpeed * rDeltaTime;
+				}
+				mYawTarget += num;
+				num = ((_RotationSmoothing <= 0f) ? mYawTarget : Mathf.SmoothDampAngle(mYaw, mYawTarget, ref mYawVelocity, _RotationSmoothing)) - mYaw;
+				mYaw += num;
+				if (num != 0f)
+				{
+					rRotation = Quaternion.Euler(0f, num, 0f);
+				}
+			}
+		}
+
+		private void OnCameraUpdated(float rDeltaTime, int rUpdateIndex, BaseCameraRig rCamera)
+		{
+			if (!(mMotionController._CameraTransform == null))
+			{
+				float num = mMotionController._Transform.forward.HorizontalAngleTo(mMotionController._CameraTransform.forward, mMotionController._Transform.up);
+				if (!mLinkRotation && Mathf.Abs(num) <= _RotationSpeed * rDeltaTime)
+				{
+					mLinkRotation = true;
+				}
+				if (!mLinkRotation)
+				{
+					float b = Mathf.Abs(num);
+					num = Mathf.Sign(num) * Mathf.Min(_RotationSpeed * rDeltaTime, b);
+				}
+				Quaternion quaternion = Quaternion.AngleAxis(num, Vector3.up);
+				mActorController.Yaw *= quaternion;
+				mActorController._Transform.rotation = mActorController.Tilt * mActorController.Yaw;
+			}
+		}
+
+		public override bool IsMotionState(int rStateID)
+		{
+			if (rStateID == STATE_IdlePose)
+			{
+				return true;
+			}
+			if (rStateID == STATE_MoveTree)
+			{
+				return true;
+			}
+			return false;
+		}
+
+		public override bool IsMotionState(int rStateID, int rTransitionID)
+		{
+			if (rStateID == STATE_IdlePose)
+			{
+				return true;
+			}
+			if (rStateID == STATE_MoveTree)
+			{
+				return true;
+			}
+			if (rTransitionID == TRANS_AnyState_MoveTree)
+			{
+				return true;
+			}
+			if (rTransitionID == TRANS_EntryState_MoveTree)
+			{
+				return true;
+			}
+			if (rTransitionID == TRANS_IdlePose_MoveTree)
+			{
+				return true;
+			}
+			if (rTransitionID == TRANS_MoveTree_IdlePose)
+			{
+				return true;
+			}
+			return false;
+		}
+
+		public override void LoadAnimatorData()
+		{
+			TRANS_AnyState_MoveTree = mMotionController.AddAnimatorName("AnyState -> Base Layer.WalkRunStrafe v2-SM.Move Tree");
+			TRANS_EntryState_MoveTree = mMotionController.AddAnimatorName("Entry -> Base Layer.WalkRunStrafe v2-SM.Move Tree");
+			STATE_IdlePose = mMotionController.AddAnimatorName("Base Layer.WalkRunStrafe v2-SM.IdlePose");
+			TRANS_IdlePose_MoveTree = mMotionController.AddAnimatorName("Base Layer.WalkRunStrafe v2-SM.IdlePose -> Base Layer.WalkRunStrafe v2-SM.Move Tree");
+			STATE_MoveTree = mMotionController.AddAnimatorName("Base Layer.WalkRunStrafe v2-SM.Move Tree");
+			TRANS_MoveTree_IdlePose = mMotionController.AddAnimatorName("Base Layer.WalkRunStrafe v2-SM.Move Tree -> Base Layer.WalkRunStrafe v2-SM.IdlePose");
+		}
+	}
+}

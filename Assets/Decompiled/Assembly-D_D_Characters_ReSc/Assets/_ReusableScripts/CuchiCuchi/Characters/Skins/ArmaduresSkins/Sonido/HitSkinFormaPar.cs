@@ -1,0 +1,14 @@
+using System;
+using Assets._ReusableScripts.CuchiCuchi.Skins;
+using Assets._ReusableScripts.Sonidos;
+
+namespace Assets._ReusableScripts.CuchiCuchi.Characters.Skins.ArmaduresSkins.Sonido
+{
+	[Serializable]
+	public class HitSkinFormaPar
+	{
+		public HitPartEnum hitSkin;
+
+		public FormaDeObjetoSonoro forma;
+	}
+}

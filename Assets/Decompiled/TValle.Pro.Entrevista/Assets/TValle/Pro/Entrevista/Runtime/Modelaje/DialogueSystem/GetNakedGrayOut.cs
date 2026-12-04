@@ -1,0 +1,48 @@
+using System;
+using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
+using Assets.TValle.Pro.Entrevista.Runtime.Actividades;
+using Assets.TValle.Pro.Entrevista.Runtime.Trabajos;
+using Assets._ReusableScripts.CuchiCuchi;
+using Assets._ReusableScripts.CuchiCuchi.Characters.Memorias;
+using Assets._ReusableScripts.UI.Interacciones.Donas;
+
+namespace Assets.TValle.Pro.Entrevista.Runtime.Modelaje.DialogueSystem
+{
+	public class GetNakedGrayOut : CustomMonobehaviour, ICheckerIsGreyOut
+	{
+		public const string modelingJobID = "tvalle.jobs.photoshoot";
+
+		private MemoriaDeCharacterGeneralTemporal m_mem;
+
+		private Character m_Character;
+
+		public bool isGreyOut
+		{
+			get
+			{
+				bool num = Actividad.running?.ID == "tvalle.jobs.photoshoot";
+				float num2 = AsyncSingleton<JobsManager>.instance.GetCharacterInMemory("tvalle.jobs.photoshoot", m_Character.ID_UnicoString).FindDataFloat("Exp", 0f);
+				if (num)
+				{
+					return num2 < 2f;
+				}
+				return true;
+			}
+		}
+
+		protected override void AwakeUnityEvent()
+		{
+			base.AwakeUnityEvent();
+			m_Character = this.GetComponentEnRoot<Character>();
+			if (m_Character == null)
+			{
+				throw new ArgumentNullException("m_Character", "m_Character null reference.");
+			}
+			m_mem = this.GetComponentEnRoot<MemoriaDeCharacterGeneralTemporal>();
+			if (m_mem == null)
+			{
+				throw new ArgumentNullException("m_mem", "m_mem null reference.");
+			}
+		}
+	}
+}

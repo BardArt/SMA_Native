@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4a2692c83e81c4cb19c71d669deba5, type: 3}
+  m_Name: OffinaMassajeRelajanteObjectivesTextMap
+  m_EditorClassIdentifier:
+  text:
+  - id: tvalle.officeobj.massajeShoulders
+    inGameDescription:
+    - language: 1
+      desc: Massage the model's shoulders to relieve her fatigue.(Optional)
+      tips:
+    - language: 2
+      desc: Masajea los hombros de la modelo para aliviar su fatiga. (Opcional)
+      tips:
+    - language: 3
+      desc: 按摩模特的肩膀，缓解她的疲劳。（可选）
+      tips:
+    - language: 4
+      desc: 按摩模特的肩膀，緩解她的疲勞。（可選）
+      tips:
+    - language: 5
+      desc: Помассируйте плечи модели, чтобы снять её усталость. (Необязательно)
+      tips:
+  - id: tvalle.officeobj.massajeFeet
+    inGameDescription:
+    - language: 1
+      desc: Massage the model's feet to relieve her fatigue.(Optional)
+      tips:
+    - language: 2
+      desc: Masajea los pies de la modelo para aliviar su fatiga. (Opcional)
+      tips:
+    - language: 3
+      desc: 按摩模特的双脚，缓解她的疲劳。（可选）
+      tips:
+    - language: 4
+      desc: 按摩模特的雙腳，緩解她的疲勞。（可選）
+      tips:
+    - language: 5
+      desc: Помассируйте ступни модели, чтобы снять её усталость. (Необязательно)
+      tips:

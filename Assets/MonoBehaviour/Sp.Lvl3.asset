@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4a2692c83e81c4cb19c71d669deba5, type: 3}
+  m_Name: Sp.Lvl3
+  m_EditorClassIdentifier:
+  text:
+  - id: tvalle.SPJob.DigitalRectalLube
+    inGameDescription:
+    - language: 1
+      desc: Apply lubricant to the patient's rectal area.(Optional)
+      tips: Grab the lubricant from the side table and apply it. This ensures a smooth and less uncomfortable examination. (Apply it inside for best results)
+    - language: 2
+      desc: Aplica lubricante en la zona rectal de la paciente. (Opcional)
+      tips: Toma el lubricante de la mesa auxiliar y aplícalo. Esto facilita el examen y reduce las molestias. (Para obtener mejores resultados, aplícalo en el interior.)
+    - language: 3
+      desc: 在患者的直肠区域涂抹润滑剂。（可选）
+      tips: 从旁边的桌子上拿起润滑剂并涂抹。这样可以让检查更加顺利并减少不适。（为了获得最佳效果，请涂抹在内部。）
+    - language: 4
+      desc: 在患者的直腸區域塗抹潤滑劑。（可選）
+      tips: 從旁邊的桌子上拿起潤滑劑並塗抹。這樣可以讓檢查更加順利並減少不適。（為了獲得最佳效果，請塗抹在內部。）
+    - language: 5
+      desc: Нанесите смазку на ректальную область пациентки. (Необязательно)
+      tips: Возьмите смазку с бокового столика и нанесите её. Это обеспечит более комфортное и менее неприятное обследование. (Для наилучшего результата нанесите её внутрь.)
+  - id: tvalle.SPJob.DigitalRectalExaminatio
+    inGameDescription:
+    - language: 1
+      desc: Perform a digital rectal examination.(Optional)
+      tips: Gently insert your finger and palpate the rectal wall. Feel for any masses, irregularities, or signs of tenderness.
+    - language: 2
+      desc: Realiza un examen rectal digital. (Opcional)
+      tips: Introduce suavemente el dedo y palpa la pared rectal. Busca masas, irregularidades o signos de sensibilidad.
+    - language: 3
+      desc: 进行直肠指检。（可选）
+      tips: 轻轻插入手指并触诊直肠壁。检查是否有肿块、异常或压痛迹象。
+    - language: 4
+      desc: 進行直腸指診。（可選）
+      tips: 輕輕插入手指並觸診直腸壁。檢查是否有腫塊、異常或壓痛跡象。
+    - language: 5
+      desc: Проведите пальцевое ректальное исследование. (Необязательно)
+      tips: Осторожно введите палец и проведите пальпацию стенки прямой кишки. Проверьте наличие образований, неровностей или признаков болезненности.
+  - id: tvalle.SPJob.DigitalVaginalLube
+    inGameDescription:
+    - language: 1
+      desc: Apply lubricant to the patient's vaginal area.(Optional)
+      tips: Grab the lubricant from the side table and apply it. This ensures a smooth and less uncomfortable examination. (Apply it inside for best results)
+    - language: 2
+      desc: Aplica lubricante en la zona vaginal de la paciente. (Opcional)
+      tips: Toma el lubricante de la mesa auxiliar y aplícalo. Esto facilita el examen y reduce las molestias. (Para obtener mejores resultados, aplícalo en el interior.)
+    - language: 3
+      desc: 在患者的阴道区域涂抹润滑剂。（可选）
+      tips: 从旁边的桌子上拿起润滑剂并涂抹。这样可以让检查更加顺利并减少不适。（为了获得最佳效果，请涂抹在内部。）
+    - language: 4
+      desc: 在患者的陰道區域塗抹潤滑劑。（可選）
+      tips: 從旁邊的桌子上拿起潤滑劑並塗抹。這樣可以讓檢查更加順利並減少不適。（為了獲得最佳效果，請塗抹在內部。）
+    - language: 5
+      desc: Нанесите смазку на вагинальную область пациентки. (Необязательно)
+      tips: Возьмите смазку с бокового столика и нанесите её. Это обеспечит более комфортное и менее неприятное обследование. (Для наилучшего результата нанесите её внутрь.)
+  - id: tvalle.SPJob.DigitalVaginalExamination
+    inGameDescription:
+    - language: 1
+      desc: Perform a digital vaginal examination.(Optional)
+      tips: Gently insert your fingers and palpate the vaginal walls. Feel for any masses, irregularities, or signs of tenderness.
+    - language: 2
+      desc: Realiza un examen vaginal digital. (Opcional)
+      tips: Introduce suavemente los dedos y palpa las paredes vaginales. Busca masas, irregularidades o signos de sensibilidad.
+    - language: 3
+      desc: 进行阴道指检。（可选）
+      tips: 轻轻插入手指并触诊阴道壁。检查是否有肿块、异常或压痛迹象。
+    - language: 4
+      desc: 進行陰道指診。（可選）
+      tips: 輕輕插入手指並觸診陰道壁。檢查是否有腫塊、異常或壓痛跡象。
+    - language: 5
+      desc: Проведите пальцевое влагалищное исследование. (Необязательно)
+      tips: Осторожно введите пальцы и проведите пальпацию стенок влагалища. Проверьте наличие образований, неровностей или признаков болезненности.

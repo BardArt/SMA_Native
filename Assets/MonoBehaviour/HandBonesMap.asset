@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 042f01ae8fea37a4382d939dc57a019d, type: 3}
+  m_Name: HandBonesMap
+  m_EditorClassIdentifier:
+  thumbNub:
+    name: CC_Base_Finger02Nub
+    index: -1
+  indexNub:
+    name: CC_Base_Finger12
+    index: 1
+  middleNub:
+    name: CC_Base_Finger22
+    index: 1
+  ringNub:
+    name: CC_Base_Finger32
+    index: 1
+  littleNub:
+    name: CC_Base_Finger42
+    index: 1

@@ -1,0 +1,433 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18f8af42d7bcd2f46a7ae8218f500d6c, type: 3}
+  m_Name: IconSet_Keyboard_Grey
+  m_EditorClassIdentifier:
+  iconSetName: Keyboard and Mouse_Grey
+  deviceDisplayColor: {r: 0.13501245, g: 0.6981132, b: 0.640206, a: 1}
+  fontAsset: {fileID: 11400000, guid: 58e4398078e9f0749b28be8fecc8bdef, type: 2}
+  unboundData:
+    textMeshStyleTag:
+    sprite: {fileID: 21300000, guid: df19614652d54bb44b887924e2416539, type: 2}
+    fontCode: E96D
+  fallbackData:
+    textMeshStyleTag: FallbackSprite
+    sprite: {fileID: 21300000, guid: 5a4dff774a3e83746a6077ef7eeb8c69, type: 2}
+    fontCode: E96E
+  customContextIcons:
+  - customInputContextSprite: {fileID: 21300000, guid: 93a8761ccd731cc409fed74fd7f6208b, type: 2}
+    fontCode: E941
+    textMeshStyleTag: Position
+  - customInputContextSprite: {fileID: 21300000, guid: 58104fc0a986a1c4a94ea079a777b3cc, type: 2}
+    fontCode: E93F
+    textMeshStyleTag: Scroll
+  - customInputContextSprite: {fileID: 21300000, guid: 58104fc0a986a1c4a94ea079a777b3cc, type: 2}
+    fontCode: E93F
+    textMeshStyleTag: Scroll/Y
+  - customInputContextSprite: {fileID: 21300000, guid: 9d9d5336f4a9c274582651c49325318f, type: 2}
+    fontCode: E93F
+    textMeshStyleTag: Scroll/Up
+  - customInputContextSprite: {fileID: 21300000, guid: 8dbc3cc682cc9d94582f623107d1ceb9, type: 2}
+    fontCode: E93F
+    textMeshStyleTag: Scroll/Down
+  - customInputContextSprite: {fileID: 21300000, guid: 8a33579f002416e48bc02d2bb6b7e25c, type: 2}
+    fontCode: E93C
+    textMeshStyleTag: BackButton
+  - customInputContextSprite: {fileID: 21300000, guid: a600d4cfb91d7f6478dc45730bd2ce24, type: 2}
+    fontCode: E93D
+    textMeshStyleTag: ForwardButton
+  - customInputContextSprite: {fileID: 21300000, guid: 2544b0f575713884f919d5e4fcc73210, type: 2}
+    fontCode: E920
+    textMeshStyleTag: '{Cancel}'
+  - customInputContextSprite: {fileID: 21300000, guid: 2544b0f575713884f919d5e4fcc73210, type: 2}
+    fontCode: E920
+    textMeshStyleTag: '*/{Cancel}'
+  - customInputContextSprite: {fileID: 21300000, guid: 140e92325e88a1347aabfdca62bc1b71, type: 2}
+    fontCode: E91E
+    textMeshStyleTag: '{Submit}'
+  - customInputContextSprite: {fileID: 21300000, guid: 140e92325e88a1347aabfdca62bc1b71, type: 2}
+    fontCode: E91E
+    textMeshStyleTag: '*/{Submit}'
+  mouse:
+    textMeshStyleTag: Delta
+    sprite: {fileID: 21300000, guid: 93a8761ccd731cc409fed74fd7f6208b, type: 2}
+    fontCode: E941
+  mouse_left:
+    textMeshStyleTag: LeftButton
+    sprite: {fileID: 21300000, guid: cc67c3fb955a33c4b8217bb6a16d8bb2, type: 2}
+    fontCode: E93E
+  mouse_right:
+    textMeshStyleTag: RightButton
+    sprite: {fileID: 21300000, guid: 903a5ed051b34a341837cf28a09d34df, type: 2}
+    fontCode: E940
+  mouse_middle:
+    textMeshStyleTag: MiddleButton
+    sprite: {fileID: 21300000, guid: 58104fc0a986a1c4a94ea079a777b3cc, type: 2}
+    fontCode: E93F
+  inputKeys:
+  - textMeshStyleTag: None
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: Space
+    sprite: {fileID: 21300000, guid: 5a1617f1f1f4f8248a42d718f96c9ca7, type: 2}
+    fontCode: E967
+  - textMeshStyleTag: Enter
+    sprite: {fileID: 21300000, guid: 140e92325e88a1347aabfdca62bc1b71, type: 2}
+    fontCode: E91E
+  - textMeshStyleTag: Tab
+    sprite: {fileID: 21300000, guid: e850dcf6f57ce4c49b8b065317c944b4, type: 2}
+    fontCode: E96A
+  - textMeshStyleTag: Backquote
+    sprite: {fileID: 21300000, guid: 655687d9aec33604c9c733856f02fa1b, type: 2}
+    fontCode: E912
+  - textMeshStyleTag: Quote
+    sprite: {fileID: 21300000, guid: e23eed4ec37e2c841a6ee376b075d53c, type: 2}
+    fontCode: E95F
+  - textMeshStyleTag: Semicolon
+    sprite: {fileID: 21300000, guid: e9594fe179b480e4ebbaea5d724fec8e, type: 2}
+    fontCode: E964
+  - textMeshStyleTag: Comma
+    sprite: {fileID: 21300000, guid: da0d62b1c7c01414984f019339481fc0, type: 2}
+    fontCode: E917
+  - textMeshStyleTag: Period
+    sprite: {fileID: 21300000, guid: 3ef770b4a9eac8542aea1b273a05a6e7, type: 2}
+    fontCode: E95A
+  - textMeshStyleTag: Slash
+    sprite: {fileID: 21300000, guid: 8735bce3ce55a274cae0233efda29c67, type: 2}
+    fontCode: E966
+  - textMeshStyleTag: Backslash
+    sprite: {fileID: 21300000, guid: 3bee7b50fc8c22e42809547599ff884b, type: 2}
+    fontCode: E913
+  - textMeshStyleTag: LeftBracket
+    sprite: {fileID: 21300000, guid: 2d4dec21edb3b424a9e73caddc9acfd7, type: 2}
+    fontCode: E937
+  - textMeshStyleTag: RightBracket
+    sprite: {fileID: 21300000, guid: e3b5c5dff54770349b9378cde13afb79, type: 2}
+    fontCode: E961
+  - textMeshStyleTag: Minus
+    sprite: {fileID: 21300000, guid: 03aa938feaf05084cb1340451a7e5fcb, type: 2}
+    fontCode: E93B
+  - textMeshStyleTag: Equals
+    sprite: {fileID: 21300000, guid: 96882ac8d8bbab246b1b7160599f8e55, type: 2}
+    fontCode: E91F
+  - textMeshStyleTag: A
+    sprite: {fileID: 21300000, guid: f7b4a739efadd164d91420caed48ba74, type: 2}
+    fontCode: E90A
+  - textMeshStyleTag: B
+    sprite: {fileID: 21300000, guid: 98e2099ba20a89c4bb067e562d60f080, type: 2}
+    fontCode: E911
+  - textMeshStyleTag: C
+    sprite: {fileID: 21300000, guid: 4c05e0eb3457c53469d4b515cf81e010, type: 2}
+    fontCode: E915
+  - textMeshStyleTag: D
+    sprite: {fileID: 21300000, guid: ab23faa276e324144868dea6da61336d, type: 2}
+    fontCode: E91A
+  - textMeshStyleTag: E
+    sprite: {fileID: 21300000, guid: 4283d59006e52dd4a8fe0794756bc2a3, type: 2}
+    fontCode: E91C
+  - textMeshStyleTag: F
+    sprite: {fileID: 21300000, guid: 07a776cf5617f7a41b154795df4a45db, type: 2}
+    fontCode: E921
+  - textMeshStyleTag: G
+    sprite: {fileID: 21300000, guid: adcd47bdc91cb6d4b8ad3f7227493700, type: 2}
+    fontCode: E92F
+  - textMeshStyleTag: H
+    sprite: {fileID: 21300000, guid: 5bc9cd6f019a8934b84ebd0774ee40d5, type: 2}
+    fontCode: E930
+  - textMeshStyleTag: I
+    sprite: {fileID: 21300000, guid: de2d5a1e2599a2c4abab9330db3404d8, type: 2}
+    fontCode: E932
+  - textMeshStyleTag: J
+    sprite: {fileID: 21300000, guid: 4b30d2c3555ce0a46b527c86e3968aab, type: 2}
+    fontCode: E934
+  - textMeshStyleTag: K
+    sprite: {fileID: 21300000, guid: 2cbeba5ebf5bbe141bf1a660cc8866f6, type: 2}
+    fontCode: E935
+  - textMeshStyleTag: L
+    sprite: {fileID: 21300000, guid: c6746a25b11593e4d9d246052a78867c, type: 2}
+    fontCode: E936
+  - textMeshStyleTag: M
+    sprite: {fileID: 21300000, guid: e2df88bc5e16cbb4aa89f5b01355114e, type: 2}
+    fontCode: E938
+  - textMeshStyleTag: N
+    sprite: {fileID: 21300000, guid: 9580bec85ec90c04897574f4d5a02e91, type: 2}
+    fontCode: E942
+  - textMeshStyleTag: O
+    sprite: {fileID: 21300000, guid: 30bfc0663fc08d4429949b50360316eb, type: 2}
+    fontCode: E955
+  - textMeshStyleTag: P
+    sprite: {fileID: 21300000, guid: e268cdcc2bf5dda41a4a2902a548d324, type: 2}
+    fontCode: E956
+  - textMeshStyleTag: Q
+    sprite: {fileID: 21300000, guid: 653ac1f9865dfd743b85b02bc7f4f567, type: 2}
+    fontCode: E95D
+  - textMeshStyleTag: R
+    sprite: {fileID: 21300000, guid: 1f95f8336cad46948959fce7f41103a5, type: 2}
+    fontCode: E960
+  - textMeshStyleTag: S
+    sprite: {fileID: 21300000, guid: 1d9cac8266d6d1a4dbd1325906f6ee91, type: 2}
+    fontCode: E962
+  - textMeshStyleTag: T
+    sprite: {fileID: 21300000, guid: a197742ab82481a4d917837193b83e87, type: 2}
+    fontCode: E969
+  - textMeshStyleTag: U
+    sprite: {fileID: 21300000, guid: f4026ae27c7fc574985f23693bab1ae3, type: 2}
+    fontCode: E96C
+  - textMeshStyleTag: V
+    sprite: {fileID: 21300000, guid: db1df8b4d4959dc499da9c931aa319c2, type: 2}
+    fontCode: E96F
+  - textMeshStyleTag: W
+    sprite: {fileID: 21300000, guid: 91dc7bdf04599df408ba20b7f087fcb3, type: 2}
+    fontCode: E970
+  - textMeshStyleTag: X
+    sprite: {fileID: 21300000, guid: df2f76b644df2b045805950843222ecd, type: 2}
+    fontCode: E972
+  - textMeshStyleTag: Y
+    sprite: {fileID: 21300000, guid: bd713e1d9e0103d47b9347ee7aec362c, type: 2}
+    fontCode: E973
+  - textMeshStyleTag: Z
+    sprite: {fileID: 21300000, guid: 24830b18016489d4dbebb0b8cf27399a, type: 2}
+    fontCode: E974
+  - textMeshStyleTag: Digit1
+    sprite: {fileID: 21300000, guid: 3ea65ea5d39aeb341bcaf83a43e5edda, type: 2}
+    fontCode: E901
+  - textMeshStyleTag: Digit2
+    sprite: {fileID: 21300000, guid: b2b21b3163b03b84cbe2ab3d54fcd71e, type: 2}
+    fontCode: E902
+  - textMeshStyleTag: Digit3
+    sprite: {fileID: 21300000, guid: af13ad53733ddc14bafb8989ee572f6f, type: 2}
+    fontCode: E903
+  - textMeshStyleTag: Digit4
+    sprite: {fileID: 21300000, guid: 0244cdaed86803f48b38c4386b17183f, type: 2}
+    fontCode: E904
+  - textMeshStyleTag: Digit5
+    sprite: {fileID: 21300000, guid: f5549a60fd9434d4f9ccbb4492d93cde, type: 2}
+    fontCode: E905
+  - textMeshStyleTag: Digit6
+    sprite: {fileID: 21300000, guid: e1dd1c75c57e78643aa177a0c0e23304, type: 2}
+    fontCode: E906
+  - textMeshStyleTag: Digit7
+    sprite: {fileID: 21300000, guid: c7fffba3b315e7645b31806adb6c3135, type: 2}
+    fontCode: E907
+  - textMeshStyleTag: Digit8
+    sprite: {fileID: 21300000, guid: ffbcbf254af7c934bb5a9b3c61857f32, type: 2}
+    fontCode: E908
+  - textMeshStyleTag: Digit9
+    sprite: {fileID: 21300000, guid: 0fe3e05c2083d264eb0c1f3e539ad3e3, type: 2}
+    fontCode: E909
+  - textMeshStyleTag: Digit0
+    sprite: {fileID: 21300000, guid: 5501e76fe192cd94d84dc972598fc630, type: 2}
+    fontCode: E900
+  - textMeshStyleTag: LeftShift
+    sprite: {fileID: 21300000, guid: c9fcd445c87007d4991b07752fd66bcb, type: 2}
+    fontCode: E965
+  - textMeshStyleTag: RightShift
+    sprite: {fileID: 21300000, guid: d6a11b87f5066a647ad3fd58d90f8636, type: 2}
+    fontCode: E965
+  - textMeshStyleTag: LeftAlt
+    sprite: {fileID: 21300000, guid: f311985c3380be540a976d642c2ac3dd, type: 2}
+    fontCode: E90B
+  - textMeshStyleTag: RightAlt
+    sprite: {fileID: 21300000, guid: f311985c3380be540a976d642c2ac3dd, type: 2}
+    fontCode: E90B
+  - textMeshStyleTag: AltGr
+    sprite: {fileID: 21300000, guid: f311985c3380be540a976d642c2ac3dd, type: 2}
+    fontCode: E90B
+  - textMeshStyleTag: LeftCtrl
+    sprite: {fileID: 21300000, guid: 0849c570dbf8f3444a2d3ce656eb6f91, type: 2}
+    fontCode: E919
+  - textMeshStyleTag: RightCtrl
+    sprite: {fileID: 21300000, guid: 0849c570dbf8f3444a2d3ce656eb6f91, type: 2}
+    fontCode: E919
+  - textMeshStyleTag: LeftMeta
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: LeftWindows
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: LeftCommand
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: LeftApple
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: RightCommand
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: RightMeta
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: RightWindows
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: RightApple
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: ContextMenu
+    sprite: {fileID: 0}
+    fontCode: E96E
+  - textMeshStyleTag: Escape
+    sprite: {fileID: 21300000, guid: 2544b0f575713884f919d5e4fcc73210, type: 2}
+    fontCode: E920
+  - textMeshStyleTag: LeftArrow
+    sprite: {fileID: 21300000, guid: bf10aec8646e12e48b5dbc546736d3d6, type: 2}
+    fontCode: E90D
+  - textMeshStyleTag: RightArrow
+    sprite: {fileID: 21300000, guid: a239ee991cdbb0245ab1e8dc0d9a78e0, type: 2}
+    fontCode: E90E
+  - textMeshStyleTag: UpArrow
+    sprite: {fileID: 21300000, guid: 23a3034fa075c9c45887f5969f7c4b60, type: 2}
+    fontCode: E90F
+  - textMeshStyleTag: DownArrow
+    sprite: {fileID: 21300000, guid: a744b66eea0472b488618a46533ad9a2, type: 2}
+    fontCode: E90C
+  - textMeshStyleTag: Backspace
+    sprite: {fileID: 21300000, guid: 01967b74bfee0aa499be8b752d39dbfe, type: 2}
+    fontCode: E914
+  - textMeshStyleTag: PageDown
+    sprite: {fileID: 21300000, guid: 36ae61959c1b7a641a9a00e7f59ebe51, type: 2}
+    fontCode: E957
+  - textMeshStyleTag: PageUp
+    sprite: {fileID: 21300000, guid: 6ccc50ae5b381e046b33058f3b98a8b8, type: 2}
+    fontCode: E958
+  - textMeshStyleTag: Home
+    sprite: {fileID: 21300000, guid: 1f6abfa8bb9031c41ad0e9fc32888d07, type: 2}
+    fontCode: E931
+  - textMeshStyleTag: End
+    sprite: {fileID: 21300000, guid: 6ea3d71c1a9eaf041a032db18ce5d34f, type: 2}
+    fontCode: E91D
+  - textMeshStyleTag: Insert
+    sprite: {fileID: 21300000, guid: 55b84041a1e6a474ea3b8a7ad701289b, type: 2}
+    fontCode: E933
+  - textMeshStyleTag: Delete
+    sprite: {fileID: 21300000, guid: c2a4e504ecaf0934e91d0ffee78d5984, type: 2}
+    fontCode: E91B
+  - textMeshStyleTag: CapsLock
+    sprite: {fileID: 21300000, guid: f99821eff1fccab40b7a45b39e78d9bc, type: 2}
+    fontCode: E916
+  - textMeshStyleTag: NumLock
+    sprite: {fileID: 21300000, guid: b463ab9e32ccf4843ae80a8e6ab2ddcb, type: 2}
+    fontCode: E943
+  - textMeshStyleTag: PrintScreen
+    sprite: {fileID: 21300000, guid: 32b63af862ee59e449dc9e8cba89c5b7, type: 2}
+    fontCode: E95C
+  - textMeshStyleTag: ScrollLock
+    sprite: {fileID: 21300000, guid: e92312a9503b64048b16dc6d5a10f089, type: 2}
+    fontCode: E963
+  - textMeshStyleTag: Pause
+    sprite: {fileID: 21300000, guid: 2e6307456151fdc42959d2182b4b7749, type: 2}
+    fontCode: E959
+  - textMeshStyleTag: NumpadEnter
+    sprite: {fileID: 21300000, guid: ec4fcafdc086344498b7540c70232739, type: 2}
+    fontCode: E94F
+  - textMeshStyleTag: NumpadDivide
+    sprite: {fileID: 21300000, guid: 5d148668270195340aa3cfa243c29cd8, type: 2}
+    fontCode: E94E
+  - textMeshStyleTag: NumpadMultiply
+    sprite: {fileID: 21300000, guid: d4caf5829584fcc4182b2682d36aded0, type: 2}
+    fontCode: E952
+  - textMeshStyleTag: NumpadPlus
+    sprite: {fileID: 21300000, guid: e5a5b941f501c6b40832b71439c099d0, type: 2}
+    fontCode: E954
+  - textMeshStyleTag: NumpadMinus
+    sprite: {fileID: 21300000, guid: 64d60e86c23630947bb962535fbe2a32, type: 2}
+    fontCode: E951
+  - textMeshStyleTag: NumpadPeriod
+    sprite: {fileID: 21300000, guid: 578099a0f0f9bd0479a12ddfc2570d78, type: 2}
+    fontCode: E953
+  - textMeshStyleTag: NumpadEquals
+    sprite: {fileID: 21300000, guid: 2a15b267274d7974586322c8d8f9422e, type: 2}
+    fontCode: E950
+  - textMeshStyleTag: Numpad0
+    sprite: {fileID: 21300000, guid: d75af6f087be4cc419ee9b3acd870276, type: 2}
+    fontCode: E944
+  - textMeshStyleTag: Numpad1
+    sprite: {fileID: 21300000, guid: 19e5fcc183ed1b944b2780bb3667a0d9, type: 2}
+    fontCode: E945
+  - textMeshStyleTag: Numpad2
+    sprite: {fileID: 21300000, guid: 9cf69c6bf6ae95a42ac259acaaa0a098, type: 2}
+    fontCode: E946
+  - textMeshStyleTag: Numpad3
+    sprite: {fileID: 21300000, guid: 7c5e36fccd766a14bb9489d3bcc3347f, type: 2}
+    fontCode: E947
+  - textMeshStyleTag: Numpad4
+    sprite: {fileID: 21300000, guid: 281fd7684ec7fe14088ebb29771825e4, type: 2}
+    fontCode: E948
+  - textMeshStyleTag: Numpad5
+    sprite: {fileID: 21300000, guid: 2030845170824c842986089a524f0145, type: 2}
+    fontCode: E949
+  - textMeshStyleTag: Numpad6
+    sprite: {fileID: 21300000, guid: a9b1eab8b6ee6bc48892946ea0dfcc10, type: 2}
+    fontCode: E94A
+  - textMeshStyleTag: Numpad7
+    sprite: {fileID: 21300000, guid: ab02f617098d57a4d938731073cdb72e, type: 2}
+    fontCode: E94B
+  - textMeshStyleTag: Numpad8
+    sprite: {fileID: 21300000, guid: fd6e04fd2342df84dbe8ed3eff26541a, type: 2}
+    fontCode: E94C
+  - textMeshStyleTag: Numpad9
+    sprite: {fileID: 21300000, guid: cb808d3f70f886e4cb0c43613206f937, type: 2}
+    fontCode: E94D
+  - textMeshStyleTag: F1
+    sprite: {fileID: 21300000, guid: 914366ba1eef7a64f8f164f2e449d5ff, type: 2}
+    fontCode: E922
+  - textMeshStyleTag: F2
+    sprite: {fileID: 21300000, guid: b69e2d9a423c92c4aa2111b3b318399f, type: 2}
+    fontCode: E923
+  - textMeshStyleTag: F3
+    sprite: {fileID: 21300000, guid: a142d7fec9b26f848ba4b53cce75b611, type: 2}
+    fontCode: E924
+  - textMeshStyleTag: F4
+    sprite: {fileID: 21300000, guid: f5235b67e49426e4eaab9c26dc727145, type: 2}
+    fontCode: E925
+  - textMeshStyleTag: F5
+    sprite: {fileID: 21300000, guid: e0a60f3f5d35cc04387668ff12e15299, type: 2}
+    fontCode: E926
+  - textMeshStyleTag: F6
+    sprite: {fileID: 21300000, guid: 325f3a56aa90d8c4b89d5158d9c957dd, type: 2}
+    fontCode: E927
+  - textMeshStyleTag: F7
+    sprite: {fileID: 21300000, guid: fade8195a2a50674bbf9b1617f6af57a, type: 2}
+    fontCode: E928
+  - textMeshStyleTag: F8
+    sprite: {fileID: 21300000, guid: df1f6de1e0929344888fbabea76288d8, type: 2}
+    fontCode: E929
+  - textMeshStyleTag: F9
+    sprite: {fileID: 21300000, guid: ca1cb02ac48501943b1076c8372aeac8, type: 2}
+    fontCode: E92A
+  - textMeshStyleTag: F10
+    sprite: {fileID: 21300000, guid: d8fb82061f17b3549b5b1e05113a5782, type: 2}
+    fontCode: E92B
+  - textMeshStyleTag: F11
+    sprite: {fileID: 21300000, guid: 5447c9fcea9019744b5e3d2786a9a6af, type: 2}
+    fontCode: E92C
+  - textMeshStyleTag: F12
+    sprite: {fileID: 21300000, guid: 9964d411a2304c240839dd288b9484aa, type: 2}
+    fontCode: E92D
+  - textMeshStyleTag: OEM1
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: OEM2
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: OEM3
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: OEM4
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: OEM5
+    sprite: {fileID: 0}
+    fontCode: E96D
+  - textMeshStyleTag: IMESelected
+    sprite: {fileID: 0}
+    fontCode: E96D

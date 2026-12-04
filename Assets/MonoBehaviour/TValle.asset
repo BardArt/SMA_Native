@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ee9bb94deb295c42b1381c954d5067c, type: 3}
+  m_Name: TValle
+  m_EditorClassIdentifier:
+  slicedSprite: {fileID: 21300000, guid: 7e9492f689f1ced4c985233de01ab5eb, type: 2}
+  color: {r: 1, g: 0.62048835, b: 0.589, a: 0.5019608}
+  fontAsset: {fileID: 11400000, guid: 4b586ddc63c2b6b4e8a1aab8afdf94da, type: 2}
+  defaultColor: {r: 1, g: 1, b: 1, a: 1}
+  fontStyles:
+  - tag: '`'
+    color: {r: 0.43529412, g: 0.43529412, b: 0.43529412, a: 0}
+    bold: 0
+    italic: 0
+    underline: 0
+    strikethrough: 0
+  - tag: ~
+    color: {r: 0.990566, g: 0.5692542, b: 0.31305623, a: 0}
+    bold: 1
+    italic: 0
+    underline: 0
+    strikethrough: 0
+  - tag: '@'
+    color: {r: 1, g: 1, b: 1, a: 1}
+    bold: 0
+    italic: 0
+    underline: 0
+    strikethrough: 0
+  - tag: $
+    color: {r: 0.43867922, g: 0.9521255, b: 1, a: 0}
+    bold: 1
+    italic: 0
+    underline: 0
+    strikethrough: 0

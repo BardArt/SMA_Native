@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ea65eba8d3030419b66d4fdaa60cbe, type: 3}
+  m_Name: SMA_CharactersPrefabsGetter
+  m_EditorClassIdentifier:
+  m_femaleCharacterDefault: {fileID: 1709254077376921, guid: 17508853b022b184fbf58ecb113b8c3d, type: 2}
+  m_maleCharacterDefault: {fileID: 1709254077376921, guid: 449a66cb0e6bbcf4f8c9bb66fda36af3, type: 2}
+  m_cameraRig: {fileID: 1709254077376921, guid: 7a7a0b2c35247c847b096b2b37db7953, type: 2}

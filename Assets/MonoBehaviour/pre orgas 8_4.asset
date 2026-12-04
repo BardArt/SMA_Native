@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c720b53926792674c9a5d43a48c9a358, type: 3}
+  m_Name: pre orgas 8
+  m_EditorClassIdentifier:
+  clip: {fileID: 8300000, guid: b4841120041062446b3ccd78a90d3dfa, type: 3}
+  expresionEnTexto: Argh!
+  volMod: 1
+  pitchMod: 1
+  expresionesDeLaBoca:
+  - m_startTime: 0
+    duration: 0.24
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 13
+    gestoSegundario: 0
+  - m_startTime: 0.24
+    duration: 0.11
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 12
+    gestoSegundario: 0
+  - m_startTime: 0.35
+    duration: 0.2231746
+    tipoDeRespiracion: 0
+    modoDeRespiracion: 0
+    gestoPrimario: 0
+    gestoSegundario: 0

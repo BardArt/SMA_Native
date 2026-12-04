@@ -1,0 +1,13 @@
+{
+  "name": "Base.Configs",
+  "references": [
+    "Base.CustomMonoBehaviours",
+    "Base.Globales",
+    "Base.Plugins",
+    "Base.SingletonesAndSystemasGlobales",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Core.Runtime",
+    "UnityEngine.UI"
+  ],
+  "allowUnsafeCode": true
+}

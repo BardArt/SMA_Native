@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f02ba2d58bc59f4ab6671e9fff466e1, type: 3}
+  m_Name: SpineBoneMap
+  m_EditorClassIdentifier:
+  cuello:
+    bone1: CC_Base_NeckTwist01
+    bone2: CC_Base_NeckTwist02
+    bone3:
+  columna:
+    bone1: CC_Base_Spine01
+    bone2: CC_Base_Spine02
+    bone3:

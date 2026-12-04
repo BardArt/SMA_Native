@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4411f832e17ced47915d0a1234dbb65, type: 3}
+  m_Name: MapaDeMateriales_Ropa_Underwear_Superior_Blanco_Spandex
+  m_EditorClassIdentifier:
+  m_materiales:
+  - m_stringDisplayId: TValle.Clothing.Bra Spandex Blanco
+    m_stringId: tvalle.clothing.braspandexblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra Spandex Blanco
+    nombreCorto: White Spandex
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: a051bb073d6317a47946d297ccba65a9
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.brapushup
+    paraPrendasID:
+    - tvalle.clothing.brapushup
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100
+  - m_stringDisplayId: TValle.Clothing.Bra Sin Tiras Spandex Blanco
+    m_stringId: tvalle.clothing.brasintirasspandexblanco
+    organizacion: TValle
+    categoria: Clothing
+    nombreCompleto: Bra Sin Tiras Spandex Blanco
+    nombreCorto: White Spandex
+    version: 1.0
+    displayAutorsOnUsed: 0
+    autores:
+    - name: TValle
+      URL: https://www.patreon.com/T_ValleGames
+    address:
+      m_AssetGUID: a051bb073d6317a47946d297ccba65a9
+      m_SubObjectName:
+      m_SubObjectType:
+    paraPrendaID: tvalle.clothing.brastrapless
+    paraPrendasID:
+    - tvalle.clothing.brastrapless
+    diffusionProfile:
+      m_AssetGUID:
+      m_SubObjectName:
+      m_SubObjectType:
+    indexes: 00000000
+    puedeTenerCustomColor: 1
+    esTransparente: 0
+    itemQuality: 9
+    chanceMaterial: 100

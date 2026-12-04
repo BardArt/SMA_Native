@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: eslocaltip
+  m_EditorClassIdentifier: 
+  m_GroupName: eslocaltip
+  m_Data:
+    m_SerializedData: []
+  m_GUID: df49d0498b095ee4596b9f3286bda9d2
+  m_SerializeEntries:
+  - m_GUID: e2bfcdcee87776f42a782e9e3c88a926
+    m_Address: Packages/com.tvalle.localization/Objects/TipDiags/Spanish/DiagsExtraFromMaps.tra.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ES LOCAL Tip
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 2aaeb092d358e2146ad0dc152b1bb9f5, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 38c747572c7d5c54585aaa276057dc25, type: 2}
+    - {fileID: 11400000, guid: 89be87b701d94b24caf397e52ae5a00d, type: 2}

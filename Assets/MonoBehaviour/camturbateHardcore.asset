@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d8912a94035ad4eb7011813af50c18, type: 3}
+  m_Name: camturbateHardcore
+  m_EditorClassIdentifier:
+  ID: camturbateHardcore
+  nombre: Camturbate Hardcore
+  blockeada: 1
+  risk: -2
+  descripcion: "We have a need to fill our whore farms. There is no need for you to be concerned because, in the country in which we are located, this kind of activity is entirely within the law. Anyone who is willing to get fucked in front of the camera is allowed to join.\n\n<I>The act of masturbating while sending us money online</i>"
+  incomeConfig:
+    m_incomeDebug: 300
+    incomePercentage: 3
+    rewardTier: 1
+    bonusMod: 1.25
+    antiBonusMod: 0.75
+  mensajes:
+    unLocked:
+      msg: It has been brought to our attention that a few of your models appear to have no problem getting fucked. These models can be of use to us in our efforts to exploit the cam whore industry. We will make a little gift as a way to show our appreciation for you sending them to us.
+    inicio:
+      positivo:
+      negativo:
+    cuerpoModeloNoAsistioEntrevista:
+      msg:
+    cuerpoSinRequerimientos:
+      msg:
+    final:
+      positivo: The "{0}" Enterprise would like to extend its most heartfelt gratitude to you and request that you maintain your partnership in whore exploitation.
+      negativo: Let's not let the troubles we've been having with these low-class whores damage our business connection.
+  aI:
+    equivalentes:
+    - tipoDePersonaje: 1
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 8
+      direccion: 0
+      tag:
+      estimulante: 8
+      tipoDeRespuesta: 0
+      estimuladas: 200000001f00000009000000
+    - tipoDePersonaje: 4
+      TipoDePersonajeEsPlural: 1
+      tipoDeEstimulo: 3
+      direccion: 0
+      tag:
+      estimulante: 256
+      tipoDeRespuesta: 2
+      estimuladas: 1600000017000000200000001a0000001f000000
+  requerimientos:
+  - rutaV2: interpretacionDeVag.difficulty.favorabilityRequirementCoital
+    valorPrimario: -2
+    usarValorSegundario: 1
+    valorSegundario: -1
+    usarValorTerciario: 1
+    valorTerciario: 0
+    mensajesDeRequerimiento:
+      positivo: When our male model smacked her on cam, our customers were happy with how things turned out.
+      negativo: We had to fire her because she wouldn't go along with our model's sexual advances.
+  antiRequerimientos: []
+  bonuses:
+  - rutaV2: interpretacionDeSenos.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Large-busted models appear to perform better in our industry. We find it convenient that you keep giving us models with these characteristics.
+    postMensajesDeBonus:
+      msg: Her huge breasts really benefit us.
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: 1
+    usarValorSegundario: 1
+    valorSegundario: 2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Our customers usually request women with big fat asses. We like that you keep giving us models that show these features.
+    postMensajesDeBonus:
+      msg: We think that the fact that she has a big ass is one of her best qualities.
+  antiBonuses:
+  - rutaV2: interpretacionDeAss.size
+    valorPrimario: -1
+    usarValorSegundario: 1
+    valorSegundario: -2
+    usarValorTerciario: 0
+    valorTerciario: 0
+    postMensajesAlDesblokear:
+      msg: Unfortunately, our research has shown that the majority of our clients choose buttocks that are large and fat.
+    postMensajesDeBonus:
+      msg: It's really a shame that he has such a puny little butt.

@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!72 &7200000
+ComputeShader:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Integrate
+  variants:
+  - serializedVersion: 2
+    targetRenderer: 2
+    targetLevel: 0
+    kernels:
+    - serializedVersion: 3
+      name: CSIntegrate
+      uniqueVariants:
+      - serializedVersion: 2
+        cbVariantIndices: 00000000
+        cbs:
+        - name: $Globals
+          generatedName:
+          bindPoint: 0
+          samplerBindPoint: -1
+          texDimension: -1
+        textures: []
+        builtinSamplers: []
+        inBuffers: []
+        outBuffers:
+        - name: particles
+          generatedName:
+          bindPoint: 0
+          samplerBindPoint: -1
+          texDimension: -1
+        code: 445842435784263269d6d6dfafcceb9cf5f5c4bb01000000b0020000030000002c0000003c0000004c0000004953474e0800000000000000080000004f53474e080000000000000008000000534845585c02000050000500970000006a08000159000004468e200000000000030000009e00000400e0110000000000280000005f0000021200020068000002040000009b0000040004000001000000010000005000000712001000000000000a0002000a80200000000000000000001f0004030a001000000000003e00000115000001a700008a0243018083991900f2001000000000000a000200014000000000000046ee110000000000a700008a0243018083991900f2001000010000000a000200014000001000000026ed110000000000a700008a024301808399190042001000020000000a000200014000002000000006e01100000000000000000972001000030000004682200000000000010000004682200000000000020000003800000982001000020000001a80200000000000000000001a80200000000000000000003800000772001000030000004602100003000000f60f100002000000360000053200100002000000c600100001000000360000059200100001000000f6031000000000003200000d7200100001000000460210804100000002000000024000006666663f6666663f6666663f00000000460210000100000000000008720010000100000046021000000000004602108041000000010000003200000a72001000010000004602100001000000f68f20000000000002000000460210000300000000000007720010000100000046021000000000004602100001000000a8000008f2e01100000000000a0002000140000000000000460e100001000000a800000832e01100000000000a000200014000001000000096051000000000003e000001
+        threadGroupSize: 000400000100000001000000
+        requirements: 16385
+        keywords: []
+        isCompiled: 1
+      variantIndices:
+      - : 0
+      globalKeywords: []
+      localKeywords: []
+      dynamicKeywords: []
+    constantBuffers:
+    - name: $Globals
+      byteSize: 48
+      params:
+      - name: particlesLength
+        type: 5
+        offset: 0
+        arraySize: 0
+        rowCount: 1
+        colCount: 1
+      - name: dt
+        type: 0
+        offset: 4
+        arraySize: 0
+        rowCount: 1
+        colCount: 1
+      - name: gravity
+        type: 0
+        offset: 16
+        arraySize: 0
+        rowCount: 1
+        colCount: 3
+      - name: wind
+        type: 0
+        offset: 32
+        arraySize: 0
+        rowCount: 1
+        colCount: 3
+      - name: invDrag
+        type: 0
+        offset: 44
+        arraySize: 0
+        rowCount: 1
+        colCount: 1
+    resourcesResolved: 1
+    compilerPlatform: 0
+    needsReflectionData: 0
+  m_CompilationContext:
+    buildTarget:
+      platform: 0
+      subTarget: 0
+      extendedPlatform: 0
+      isEditor: 0
+    platformGroup: 0
+    sourceFileName:
+    source:
+    sourceFile:
+    kernels: []
+    kernelMacros: []
+    compilationFlags: 0
+    supportedAPIs: 0
+    useDxcAPIs: 0
+    neverUseDxcAPIs: 0
+    includeHash0: 0
+    includeHash1: 0
+    includeHash2: 0
+    includeHash3: 0
+  errors: []
