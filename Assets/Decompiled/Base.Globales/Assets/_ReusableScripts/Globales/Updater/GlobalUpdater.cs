@@ -1373,8 +1373,10 @@ namespace Assets._ReusableScripts.Globales.Updater
 
 		private void OnCorrutinaEnded(UpdateType updateType, MonoBehaviour owner, Corrutina ended, Exception error)
 		{
-			m_endedEnEventoWating.Add(ended);
-			m_endedEnEvento.Add((updateType, owner, ended, error));
+			if (m_endedEnEventoWating.Add(ended))
+			{
+				m_endedEnEvento.Add((updateType, owner, ended, error));
+			}
 		}
 
 		private void CheckCorrutinaEnded()

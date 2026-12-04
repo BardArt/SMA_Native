@@ -2,8 +2,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.ResourceManagement.AsyncOperations;
-using UnityEngine.ResourceManagement.ResourceProviders;
 
 namespace Assets
 {
@@ -162,26 +160,13 @@ namespace Assets
 				if (m_rutineStack.Count == 0)
 				{
 					Stop();
-					return;
 				}
-				if (enumerator is AsyncOperationHandle<SceneInstance>)
-				{
-					return;
-				}
+
+				return;
 			}
-			else
-			{
-				m_rutineStack.Push(enumerator);
-			}
-			object obj = null;
-			try
-			{
-				obj = enumerator.Current;
-			}
-			catch (Exception ex)
-			{
-				throw ex;
-			}
+
+			m_rutineStack.Push(enumerator);
+			var obj = enumerator.Current;
 			if (obj != null)
 			{
 				m_yieldInstruction = obj as TValleYieldInstruction;

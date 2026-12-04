@@ -6,6 +6,7 @@ using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 using UnityEngine.ResourceManagement.AsyncOperations;
+using UnityEngine.ResourceManagement.ResourceLocations;
 
 namespace Assets.TValle.Adresables.Runtime.Globales
 {
@@ -46,46 +47,78 @@ namespace Assets.TValle.Adresables.Runtime.Globales
 			{
 				throw new InvalidOperationException();
 			}
-			if (!m_parDeAdres.TryGetValue(adress.RuntimeKey, out var par))
+			var key = adress.RuntimeKey;
+			if (!m_parDeAdres.TryGetValue(key, out var par))
 			{
 				par = new Par
 				{
 					adres = adress,
 					count = 0,
-					operation = Addressables.LoadAssetAsync<T>(adress)
+					operation = LoadAsset<T>(adress)
 				};
-				m_parDeAdres.Add(adress.RuntimeKey, par);
+				m_parDeAdres.Add(key, par);
 				if (Application.isEditor)
 				{
 					m_referencias.Add(par);
 				}
 			}
-			if (!par.operation.IsValid())
-			{
-				Debug.LogError("OJO la operacion no fue valida", this);
-			}
 			if (!par.operation.IsDone)
 			{
 				yield return par.operation;
 			}
-			UnityEngine.Object obj = par.operation.Result as UnityEngine.Object;
-			if (obj == null)
+			if (!par.operation.IsValid())
 			{
-				Debug.LogError("operation Result was null", this);
 				CheckRelease(par, adress);
 				yield break;
 			}
-			T val = obj as T;
-			if (val == null)
+
+			var asset = par.operation.Result as T;
+			if (asset == null)
 			{
-				Debug.LogError("Asset Reference No Es De Tipo T", this);
+				Debug.LogError($"Unable to load {typeof(T).Name} from {key}.", this);
 				CheckRelease(par, adress);
+				yield break;
 			}
-			else
+
+			assetOutput(asset);
+			parOutput?.Invoke(par);
+		}
+
+		private static AsyncOperationHandle<T> LoadAsset<T>(AssetReference Adress) where T : UnityEngine.Object
+		{
+			var subObjectName = Adress.SubObjectName;
+			if (typeof(T) != typeof(GameObject) || string.IsNullOrEmpty(subObjectName))
 			{
-				assetOutput(val);
-				parOutput?.Invoke(par);
+				return Addressables.LoadAssetAsync<T>(Adress);
 			}
+
+			var resourceManager = Addressables.ResourceManager;
+			var locations = Addressables.LoadResourceLocationsAsync(Adress.AssetGUID, typeof(GameObject));
+			var operation = resourceManager.CreateChainOperation<T, IList<IResourceLocation>>(locations, resolved =>
+			{
+				var location = resolved.Result?.FirstOrDefault();
+				if (location == null || !location.InternalId.EndsWith(".prefab", StringComparison.OrdinalIgnoreCase))
+				{
+					return Addressables.LoadAssetAsync<T>(Adress);
+				}
+
+				var prefabOperation = Addressables.LoadAssetAsync<GameObject>(location);
+				var childOperation = resourceManager.CreateChainOperation<T, GameObject>(prefabOperation, loaded =>
+				{
+					// Prefab children are stored in the hierarchy and share the prefab's dependencies.
+					var prefab = loaded.Result;
+					var child = prefab != null
+						? prefab.GetComponentsInChildren<Transform>(true).FirstOrDefault(transform => transform.parent != null && transform.name == subObjectName)
+						: null;
+					return child != null
+						? resourceManager.CreateCompletedOperation(child.gameObject as T, null)
+						: Addressables.LoadAssetAsync<T>(Adress);
+				});
+				Addressables.Release(prefabOperation);
+				return childOperation;
+			});
+			Addressables.Release(locations);
+			return operation;
 		}
 
 		public IEnumerator Instanciate<T>(AssetReference adress, bool instanceNameIsAssetName, Action<T> output, Transform parent = null, bool? worldPositionStays = null) where T : UnityEngine.Object
@@ -145,14 +178,18 @@ namespace Assets.TValle.Adresables.Runtime.Globales
 
 		private void CheckRelease(Par par, AssetReference adress)
 		{
-			if (par.count <= 0)
+			var key = adress.RuntimeKey;
+			if (par.count <= 0 && m_parDeAdres.TryGetValue(key, out var current) && current == par)
 			{
-				m_parDeAdres.Remove(adress.RuntimeKey);
+				m_parDeAdres.Remove(key);
 				if (Application.isEditor)
 				{
 					m_referencias.Remove(par);
 				}
-				Addressables.Release(par.operation);
+				if (par.operation.IsValid())
+				{
+					Addressables.Release(par.operation);
+				}
 			}
 		}
 	}
