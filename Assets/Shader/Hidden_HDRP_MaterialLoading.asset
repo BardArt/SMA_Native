@@ -19,11 +19,11 @@ Shader:
           Hash: 087f79937052736449d68563e52a4fd0
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2

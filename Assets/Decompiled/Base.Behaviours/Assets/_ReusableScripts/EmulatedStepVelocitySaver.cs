@@ -89,7 +89,7 @@ namespace Assets._ReusableScripts
 			m_usaRigidBody = m_rigid != null;
 			if (m_usaRigidBody)
 			{
-				Vector3 velocity = m_rigid.velocity;
+				Vector3 velocity = m_rigid.linearVelocity;
 				m_updateVelocity = velocity * Time.deltaTime;
 			}
 		}
@@ -106,7 +106,7 @@ namespace Assets._ReusableScripts
 			m_updatePositions.Add(base.transform.position);
 			if (!m_updatePositions.fulled && m_usaRigidBody)
 			{
-				m_updateVelocity = m_rigid.velocity * Time.deltaTime;
+				m_updateVelocity = m_rigid.linearVelocity * Time.deltaTime;
 			}
 			if (debugLog)
 			{
@@ -118,7 +118,7 @@ namespace Assets._ReusableScripts
 		{
 			if (m_usaRigidBody)
 			{
-				m_fixedUpdateVelocityMetrosPorSegundo = m_rigid.velocity;
+				m_fixedUpdateVelocityMetrosPorSegundo = m_rigid.linearVelocity;
 			}
 		}
 

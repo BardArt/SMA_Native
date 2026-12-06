@@ -37,7 +37,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.FinalIk
 		[Serializable]
 		public class TargetCalculadoEventArgs
 		{
-			[SerializeField]
+			[Serializable]
 			public class Vectores
 			{
 				public Vector3 headPosition;

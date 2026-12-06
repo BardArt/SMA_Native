@@ -49,13 +49,13 @@ namespace Assets._ReusableScripts.PhysicsScripts
 				Correct(yMotion, vector2.y, ref position2.y);
 				Correct(zMotion, vector2.z, ref position2.z);
 				connectedBody.transform.position = m_joint.transform.TransformPoint(position2);
-				Vector3 direction = ((!m_Rigidbody.isKinematic) ? (connectedBody.velocity - m_Rigidbody.velocity) : connectedBody.velocity);
+				Vector3 direction = ((!m_Rigidbody.isKinematic) ? (connectedBody.linearVelocity - m_Rigidbody.linearVelocity) : connectedBody.linearVelocity);
 				Vector3 direction2 = m_joint.transform.InverseTransformDirection(direction);
 				CorrectVel(xMotion, ref direction2.x);
 				CorrectVel(yMotion, ref direction2.y);
 				CorrectVel(zMotion, ref direction2.z);
 				Vector3 velocity = m_joint.transform.TransformDirection(direction2);
-				connectedBody.velocity = velocity;
+				connectedBody.linearVelocity = velocity;
 			}
 		}
 

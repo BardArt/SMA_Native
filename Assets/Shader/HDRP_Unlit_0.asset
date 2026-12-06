@@ -791,11 +791,11 @@ Shader:
           Hash: 31610d626c0116e7f111db9b014e021c
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1240,16 +1240,16 @@ Shader:
           Hash: 744ef4bc7442425a348f62cd296405ae
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 9
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MatrixPreviousM: 8
-          unity_MotionVectorsParams: 6
-          unity_ObjectToWorld: 7
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 9
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MatrixPreviousM: 8
+        - unity_MotionVectorsParams: 6
+        - unity_ObjectToWorld: 7
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1744,22 +1744,22 @@ Shader:
           Hash: b15e39f7e7a2456a269d8af19eb55c01
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 7
-          _DeExposureMultiplier: 11
-          _EmissiveColor: 14
-          _EmissiveExposureWeight: 15
-          _ExposureTexture: 5
-          _GlobalMipBias: 8
-          _OffScreenRendering: 10
-          _ProbeExposureScale: 9
-          _UnlitColor: 12
-          _UnlitColorMap: 6
-          _UnlitColorMap_ST: 13
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 7
+        - _DeExposureMultiplier: 11
+        - _EmissiveColor: 14
+        - _EmissiveExposureWeight: 15
+        - _ExposureTexture: 5
+        - _GlobalMipBias: 8
+        - _OffScreenRendering: 10
+        - _ProbeExposureScale: 9
+        - _UnlitColor: 12
+        - _UnlitColorMap: 6
+        - _UnlitColorMap_ST: 13
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2127,7 +2127,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 5
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 6
@@ -2274,22 +2274,22 @@ Shader:
           Hash: 193972a5e522b727a5f08f0947ee4340
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 8
-          UnityMetaPass: 2
-          UnityPerDraw: 1
-          UnityPerMaterial: 9
-          _EmissiveColor: 13
-          _EmissiveExposureWeight: 14
-          _ExposureTexture: 7
-          _ProbeExposureScale: 12
-          unity_DynamicLightmapST: 5
-          unity_LightmapST: 4
-          unity_MatrixVP: 3
-          unity_MaxOutputValue: 10
-          unity_MetaFragmentControl: 15
-          unity_MetaVertexControl: 6
-          unity_UseLinearSpace: 11
+        - $Globals: 0
+        - ShaderVariablesGlobal: 8
+        - UnityMetaPass: 2
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 9
+        - _EmissiveColor: 13
+        - _EmissiveExposureWeight: 14
+        - _ExposureTexture: 7
+        - _ProbeExposureScale: 12
+        - unity_DynamicLightmapST: 5
+        - unity_LightmapST: 4
+        - unity_MatrixVP: 3
+        - unity_MaxOutputValue: 10
+        - unity_MetaFragmentControl: 15
+        - unity_MetaVertexControl: 6
+        - unity_UseLinearSpace: 11
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2672,7 +2672,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 7
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -2824,11 +2824,11 @@ Shader:
           Hash: fb5cf03689404923b9316fe25a751ade
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2

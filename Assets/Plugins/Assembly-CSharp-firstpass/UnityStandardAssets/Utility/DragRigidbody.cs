@@ -48,10 +48,10 @@ namespace UnityStandardAssets.Utility
 
 		private IEnumerator DragObject(float distance)
 		{
-			float oldDrag = m_SpringJoint.connectedBody.drag;
-			float oldAngularDrag = m_SpringJoint.connectedBody.angularDrag;
-			m_SpringJoint.connectedBody.drag = 10f;
-			m_SpringJoint.connectedBody.angularDrag = 5f;
+			float oldDrag = m_SpringJoint.connectedBody.linearDamping;
+			float oldAngularDrag = m_SpringJoint.connectedBody.angularDamping;
+			m_SpringJoint.connectedBody.linearDamping = 10f;
+			m_SpringJoint.connectedBody.angularDamping = 5f;
 			Camera mainCamera = FindCamera();
 			while (Input.GetMouseButton(0))
 			{
@@ -61,8 +61,8 @@ namespace UnityStandardAssets.Utility
 			}
 			if ((bool)m_SpringJoint.connectedBody)
 			{
-				m_SpringJoint.connectedBody.drag = oldDrag;
-				m_SpringJoint.connectedBody.angularDrag = oldAngularDrag;
+				m_SpringJoint.connectedBody.linearDamping = oldDrag;
+				m_SpringJoint.connectedBody.angularDamping = oldAngularDrag;
 				m_SpringJoint.connectedBody = null;
 			}
 		}

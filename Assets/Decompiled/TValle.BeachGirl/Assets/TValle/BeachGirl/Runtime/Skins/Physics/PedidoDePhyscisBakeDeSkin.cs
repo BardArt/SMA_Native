@@ -109,7 +109,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Skins.Physics
 
 		[SerializeField]
 		[ReadOnlyUI]
-		private int m_meshID;
+		private EntityId m_meshID;
 
 		[SerializeField]
 		[ReadOnlyUI]
@@ -216,7 +216,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Skins.Physics
 			m_MeshCollider.enabled = false;
 			m_Mesh = UnityEngine.Object.Instantiate(Owner.skinnedMeshRenderer.sharedMesh);
 			m_Mesh.MarkDynamic();
-			m_meshID = m_Mesh.GetInstanceID();
+			m_meshID = m_Mesh.GetEntityId();
 			m_CurrentVertex = new CurrentVertex(Owner, m_Mesh, this);
 			Initialize();
 		}
@@ -270,7 +270,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Skins.Physics
 			m_BakeState = BakeState.None;
 		}
 
-		void IColliderBakerUserListiner.Scheduling(bool firstSchedulingForUser, out int meshID, out bool convex, out bool doColliderBake)
+		void IColliderBakerUserListiner.Scheduling(bool firstSchedulingForUser, out EntityId meshID, out bool convex, out bool doColliderBake)
 		{
 			meshID = m_meshID;
 			convex = false;

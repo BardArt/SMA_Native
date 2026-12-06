@@ -19,12 +19,12 @@ Shader:
           Hash: 6a3f2de5a66c539f325733b0bd9950b2
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _AO_CameraProj: 4
-          _AO_Source: 5
-          _AO_Source_TexelSize: 1
-          _AO_Target_Position: 3
-          _AO_Target_TexelSize: 2
+        - $Globals: 0
+        - _AO_CameraProj: 4
+        - _AO_Source: 5
+        - _AO_Source_TexelSize: 1
+        - _AO_Target_Position: 3
+        - _AO_Target_TexelSize: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

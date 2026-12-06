@@ -9,7 +9,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 		[Serializable]
 		public class Configuracion
 		{
-			public PhysicMaterial material;
+			public PhysicsMaterial material;
 
 			[Obsolete]
 			[HideInInspector]

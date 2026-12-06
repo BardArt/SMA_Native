@@ -15,7 +15,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 		[Serializable]
 		public class Configuracion
 		{
-			public PhysicMaterial material;
+			public PhysicsMaterial material;
 
 			public float initialRadius = 0.0075f;
 

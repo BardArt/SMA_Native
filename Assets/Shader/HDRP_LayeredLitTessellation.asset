@@ -3919,42 +3919,42 @@ Shader:
           Hash: c2766d669389e4fd899e6e3d58098136
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AlbedoAffectEmissive: 13
-          _BaseColor0: 15
-          _BaseColor1: 16
-          _BaseColorMap0_ST: 17
-          _BaseColorMap1_ST: 18
-          _CameraViewProjMatrix: 29
-          _EmissiveColor: 12
-          _EmissiveExposureWeight: 14
-          _EnableDecals: 11
-          _EnableRecursiveRayTracing: 4
-          _FrustumPlanes: 24
-          _GlobalMipBias: 10
-          _GlobalTessellationFactorMultiplier: 25
-          _InvViewMatrix: 27
-          _LayerMaskMap_ST: 19
-          _ProbeExposureScale: 9
-          _ProjMatrix: 28
-          _RayTracing: 7
-          _ScreenSize: 23
-          _TessellationBackFaceCullEpsilon: 34
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 32
-          _TessellationFactorMinDistance: 31
-          _TessellationFactorTriangleSize: 33
-          _UVMappingMask0: 21
-          _UVMappingMask1: 22
-          _UVMappingMaskBlendMask: 20
-          _ViewMatrix: 26
-          _ViewProjMatrix: 35
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
-          unity_WorldTransformParams: 30
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AlbedoAffectEmissive: 13
+        - _BaseColor0: 15
+        - _BaseColor1: 16
+        - _BaseColorMap0_ST: 17
+        - _BaseColorMap1_ST: 18
+        - _CameraViewProjMatrix: 29
+        - _EmissiveColor: 12
+        - _EmissiveExposureWeight: 14
+        - _EnableDecals: 11
+        - _EnableRecursiveRayTracing: 4
+        - _FrustumPlanes: 24
+        - _GlobalMipBias: 10
+        - _GlobalTessellationFactorMultiplier: 25
+        - _InvViewMatrix: 27
+        - _LayerMaskMap_ST: 19
+        - _ProbeExposureScale: 9
+        - _ProjMatrix: 28
+        - _RayTracing: 7
+        - _ScreenSize: 23
+        - _TessellationBackFaceCullEpsilon: 34
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 32
+        - _TessellationFactorMinDistance: 31
+        - _TessellationFactorTriangleSize: 33
+        - _UVMappingMask0: 21
+        - _UVMappingMask1: 22
+        - _UVMappingMaskBlendMask: 20
+        - _ViewMatrix: 26
+        - _ViewProjMatrix: 35
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
+        - unity_WorldTransformParams: 30
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5150,30 +5150,30 @@ Shader:
           Hash: b7b5a64a6ced7f4f8900feb72ad797aa
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 15
-          _FrustumPlanes: 10
-          _GlobalTessellationFactorMultiplier: 11
-          _InvViewMatrix: 13
-          _NonJitteredViewProjMatrix: 22
-          _PrevViewProjMatrix: 23
-          _ProjMatrix: 14
-          _ScreenSize: 9
-          _TessellationBackFaceCullEpsilon: 20
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 18
-          _TessellationFactorMinDistance: 17
-          _TessellationFactorTriangleSize: 19
-          _ViewMatrix: 12
-          _ViewProjMatrix: 21
-          _WorldSpaceCameraPos_Internal: 3
-          unity_MatrixPreviousM: 7
-          unity_MotionVectorsParams: 4
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
-          unity_WorldTransformParams: 16
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 15
+        - _FrustumPlanes: 10
+        - _GlobalTessellationFactorMultiplier: 11
+        - _InvViewMatrix: 13
+        - _NonJitteredViewProjMatrix: 22
+        - _PrevViewProjMatrix: 23
+        - _ProjMatrix: 14
+        - _ScreenSize: 9
+        - _TessellationBackFaceCullEpsilon: 20
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 18
+        - _TessellationFactorMinDistance: 17
+        - _TessellationFactorTriangleSize: 19
+        - _ViewMatrix: 12
+        - _ViewProjMatrix: 21
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_MatrixPreviousM: 7
+        - unity_MotionVectorsParams: 4
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
+        - unity_WorldTransformParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6001,27 +6001,27 @@ Shader:
           Hash: b8025d62ff2224b784eb3cbf21a817ba
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 14
-          _FrustumPlanes: 8
-          _GlobalTessellationFactorMultiplier: 10
-          _InvViewMatrix: 12
-          _ProjMatrix: 13
-          _ScreenSize: 7
-          _ShadowFrustumPlanes: 9
-          _TessellationBackFaceCullEpsilon: 19
-          _TessellationFactor: 6
-          _TessellationFactorMaxDistance: 17
-          _TessellationFactorMinDistance: 16
-          _TessellationFactorTriangleSize: 18
-          _ViewMatrix: 11
-          _ViewProjMatrix: 20
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
-          unity_WorldTransformParams: 15
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 14
+        - _FrustumPlanes: 8
+        - _GlobalTessellationFactorMultiplier: 10
+        - _InvViewMatrix: 12
+        - _ProjMatrix: 13
+        - _ScreenSize: 7
+        - _ShadowFrustumPlanes: 9
+        - _TessellationBackFaceCullEpsilon: 19
+        - _TessellationFactor: 6
+        - _TessellationFactorMaxDistance: 17
+        - _TessellationFactorMinDistance: 16
+        - _TessellationFactorTriangleSize: 18
+        - _ViewMatrix: 11
+        - _ViewProjMatrix: 20
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
+        - unity_WorldTransformParams: 15
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6693,28 +6693,28 @@ Shader:
           Hash: 729f7cfabd23ffb1ac4120918437e770
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 15
-          _EnableRecursiveRayTracing: 4
-          _FrustumPlanes: 10
-          _GlobalTessellationFactorMultiplier: 11
-          _InvViewMatrix: 13
-          _ProjMatrix: 14
-          _RayTracing: 7
-          _ScreenSize: 9
-          _TessellationBackFaceCullEpsilon: 20
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 18
-          _TessellationFactorMinDistance: 17
-          _TessellationFactorTriangleSize: 19
-          _ViewMatrix: 12
-          _ViewProjMatrix: 21
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
-          unity_WorldTransformParams: 16
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 15
+        - _EnableRecursiveRayTracing: 4
+        - _FrustumPlanes: 10
+        - _GlobalTessellationFactorMultiplier: 11
+        - _InvViewMatrix: 13
+        - _ProjMatrix: 14
+        - _RayTracing: 7
+        - _ScreenSize: 9
+        - _TessellationBackFaceCullEpsilon: 20
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 18
+        - _TessellationFactorMinDistance: 17
+        - _TessellationFactorTriangleSize: 19
+        - _ViewMatrix: 12
+        - _ViewProjMatrix: 21
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
+        - unity_WorldTransformParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2

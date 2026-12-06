@@ -10,13 +10,13 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 	{
 		private HashSet<TUser> m_usuarios = new HashSet<TUser>();
 
-		protected HashSet<int> m_collidersIds = new HashSet<int>();
+		protected HashSet<EntityId> m_collidersIds = new HashSet<EntityId>();
 
 		protected Dictionary<int, string> m_colliderToName = new Dictionary<int, string>();
 
-		protected Dictionary<int, int> m_colliderToUserID = new Dictionary<int, int>();
+		protected Dictionary<EntityId, EntityId> m_colliderToUserID = new Dictionary<EntityId, EntityId>();
 
-		protected Dictionary<int, TData> m_dataDeUserID = new Dictionary<int, TData>();
+		protected Dictionary<EntityId, TData> m_dataDeUserID = new Dictionary<EntityId, TData>();
 
 		public void Add(TUser user)
 		{
@@ -24,13 +24,13 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 			{
 				return;
 			}
-			int instanceID = user.GetInstanceID();
+			EntityId instanceID = user.GetEntityId();
 			m_dataDeUserID.Add(instanceID, default(TData));
 			for (int i = 0; i < user.colliders.Count; i++)
 			{
 				Collider collider = user.colliders[i];
 				collider.hasModifiableContacts = true;
-				int instanceID2 = collider.GetInstanceID();
+				EntityId instanceID2 = collider.GetEntityId();
 				if (m_collidersIds.Add(instanceID2))
 				{
 					m_colliderToUserID.Add(instanceID2, instanceID);
@@ -41,10 +41,10 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 		public void Remove(TUser user)
 		{
 			m_usuarios.Remove(user);
-			m_dataDeUserID.Remove(user.GetInstanceID());
+			m_dataDeUserID.Remove(user.GetEntityId());
 			for (int i = 0; i < user.colliders.Count; i++)
 			{
-				int instanceID = user.colliders[i].GetInstanceID();
+				EntityId instanceID = user.colliders[i].GetEntityId();
 				m_collidersIds.Remove(instanceID);
 				m_colliderToUserID.Remove(instanceID);
 			}
@@ -74,7 +74,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 			foreach (TUser usuario in m_usuarios)
 			{
 				usuario.UpdateData();
-				m_dataDeUserID[usuario.GetInstanceID()] = usuario.data;
+				m_dataDeUserID[usuario.GetEntityId()] = usuario.data;
 			}
 		}
 

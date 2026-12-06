@@ -680,9 +680,9 @@ Shader:
           Hash: 641aa6fb80e0335fcca70bf307b6d868
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1140,14 +1140,14 @@ Shader:
           Hash: 658495d32e1779bc36a75bbe3e97bb2b
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 7
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MotionVectorsParams: 6
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 7
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MotionVectorsParams: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1660,9 +1660,9 @@ Shader:
           Hash: 369d541d7659f18b2574751a91f3045a
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2104,12 +2104,12 @@ Shader:
           Hash: 5b1e5ff8b9b87be4355d1aaf1d10b587
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerMaterial: 1
-          _EnableRecursiveRayTracing: 3
-          _RayTracing: 5
-          _ViewProjMatrix: 4
-          _WorldSpaceCameraPos_Internal: 2
+        - ShaderVariablesGlobal: 0
+        - UnityPerMaterial: 1
+        - _EnableRecursiveRayTracing: 3
+        - _RayTracing: 5
+        - _ViewProjMatrix: 4
+        - _WorldSpaceCameraPos_Internal: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2584,14 +2584,14 @@ Shader:
           Hash: b680ac222c9536254b29150f3b6d5dff
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerMaterial: 1
-          _EnableDecals: 7
-          _EnableRecursiveRayTracing: 3
-          _GlobalMipBias: 6
-          _RayTracing: 5
-          _ViewProjMatrix: 4
-          _WorldSpaceCameraPos_Internal: 2
+        - ShaderVariablesGlobal: 0
+        - UnityPerMaterial: 1
+        - _EnableDecals: 7
+        - _EnableRecursiveRayTracing: 3
+        - _GlobalMipBias: 6
+        - _RayTracing: 5
+        - _ViewProjMatrix: 4
+        - _WorldSpaceCameraPos_Internal: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3198,78 +3198,78 @@ Shader:
           Hash: cf62ad41769197fdddeb1d047267d497
         m_Platforms: 04
         m_NameIndices:
-          EnvLightReflectionData: 6
-          ShaderVariablesGlobal: 0
-          ShaderVariablesPhysicallyBasedSky: 7
-          UnityPerMaterial: 1
-          _AerosolDensityFalloff: 65
-          _AerosolScaleHeight: 66
-          _AerosolSeaLevelExtinction: 69
-          _AirDensityFalloff: 63
-          _AirScaleHeight: 64
-          _AirSeaLevelExtinction: 67
-          _AlphaMultiplier: 71
-          _AlphaSaturation: 70
-          _AreaShadowAtlasSize: 22
-          _BlendMode: 60
-          _CachedAreaShadowAtlasSize: 24
-          _CachedShadowAtlasSize: 23
-          _CascadeShadowAtlasSize: 21
-          _CascadeShadowCount: 27
-          _CookieAtlasData: 39
-          _CookieAtlasSize: 38
-          _CubeScaleOffset: 58
-          _DecalAtlasResolution: 50
-          _DirectionalLightCount: 25
-          _DirectionalShadowIndex: 28
-          _EnableBlendModePreserveSpecularLighting: 61
-          _EnableDecalLayers: 49
-          _EnableDecals: 51
-          _EnableLightLayers: 29
-          _EnableRecursiveRayTracing: 3
-          _EnableSkyReflection: 30
-          _EnvLightSkyEnabled: 26
-          _FogColor: 12
-          _FogColorMode: 13
-          _FogEnabled: 10
-          _GlobalMipBias: 14
-          _HeightFogBaseExtinction: 17
-          _HeightFogBaseHeight: 18
-          _HeightFogBaseScattering: 16
-          _HeightFogExponents: 19
-          _IndirectDiffuseLightingLayers: 34
-          _IndirectDiffuseLightingMultiplier: 33
-          _InvViewMatrix: 55
-          _MaxFogDistance: 11
-          _MicroShadowOpacity: 37
-          _MipFogParameters: 15
-          _NumTileClusteredX: 47
-          _NumTileClusteredY: 48
-          _OffScreenDownsampleFactor: 52
-          _OffScreenRendering: 53
-          _PlanarCaptureVP: 59
-          _PlanarScaleOffset: 57
-          _PlanetCenterPosition: 68
-          _PlanetaryRadius: 62
-          _ProbeExposureScale: 31
-          _ProjMatrix: 56
-          _RayTracing: 5
-          _ReflectionAtlasCubeData: 40
-          _ReflectionAtlasPlanarData: 41
-          _ReflectionLightingLayers: 36
-          _ReflectionLightingMultiplier: 35
-          _ReplaceDiffuseForIndirect: 32
-          _ScreenSize: 8
-          _ShadowAtlasSize: 20
-          _TaaFrameInfo: 9
-          _ViewMatrix: 54
-          _ViewProjMatrix: 4
-          _WorldSpaceCameraPos_Internal: 2
-          g_fClustBase: 42
-          g_fFarPlane: 44
-          g_fNearPlane: 43
-          g_iLog2NumClusters: 45
-          g_isLogBaseBufferEnabled: 46
+        - EnvLightReflectionData: 6
+        - ShaderVariablesGlobal: 0
+        - ShaderVariablesPhysicallyBasedSky: 7
+        - UnityPerMaterial: 1
+        - _AerosolDensityFalloff: 65
+        - _AerosolScaleHeight: 66
+        - _AerosolSeaLevelExtinction: 69
+        - _AirDensityFalloff: 63
+        - _AirScaleHeight: 64
+        - _AirSeaLevelExtinction: 67
+        - _AlphaMultiplier: 71
+        - _AlphaSaturation: 70
+        - _AreaShadowAtlasSize: 22
+        - _BlendMode: 60
+        - _CachedAreaShadowAtlasSize: 24
+        - _CachedShadowAtlasSize: 23
+        - _CascadeShadowAtlasSize: 21
+        - _CascadeShadowCount: 27
+        - _CookieAtlasData: 39
+        - _CookieAtlasSize: 38
+        - _CubeScaleOffset: 58
+        - _DecalAtlasResolution: 50
+        - _DirectionalLightCount: 25
+        - _DirectionalShadowIndex: 28
+        - _EnableBlendModePreserveSpecularLighting: 61
+        - _EnableDecalLayers: 49
+        - _EnableDecals: 51
+        - _EnableLightLayers: 29
+        - _EnableRecursiveRayTracing: 3
+        - _EnableSkyReflection: 30
+        - _EnvLightSkyEnabled: 26
+        - _FogColor: 12
+        - _FogColorMode: 13
+        - _FogEnabled: 10
+        - _GlobalMipBias: 14
+        - _HeightFogBaseExtinction: 17
+        - _HeightFogBaseHeight: 18
+        - _HeightFogBaseScattering: 16
+        - _HeightFogExponents: 19
+        - _IndirectDiffuseLightingLayers: 34
+        - _IndirectDiffuseLightingMultiplier: 33
+        - _InvViewMatrix: 55
+        - _MaxFogDistance: 11
+        - _MicroShadowOpacity: 37
+        - _MipFogParameters: 15
+        - _NumTileClusteredX: 47
+        - _NumTileClusteredY: 48
+        - _OffScreenDownsampleFactor: 52
+        - _OffScreenRendering: 53
+        - _PlanarCaptureVP: 59
+        - _PlanarScaleOffset: 57
+        - _PlanetCenterPosition: 68
+        - _PlanetaryRadius: 62
+        - _ProbeExposureScale: 31
+        - _ProjMatrix: 56
+        - _RayTracing: 5
+        - _ReflectionAtlasCubeData: 40
+        - _ReflectionAtlasPlanarData: 41
+        - _ReflectionLightingLayers: 36
+        - _ReflectionLightingMultiplier: 35
+        - _ReplaceDiffuseForIndirect: 32
+        - _ScreenSize: 8
+        - _ShadowAtlasSize: 20
+        - _TaaFrameInfo: 9
+        - _ViewMatrix: 54
+        - _ViewProjMatrix: 4
+        - _WorldSpaceCameraPos_Internal: 2
+        - g_fClustBase: 42
+        - g_fFarPlane: 44
+        - g_fNearPlane: 43
+        - g_iLog2NumClusters: 45
+        - g_isLogBaseBufferEnabled: 46
         m_Type: 0
         m_State:
           serializedVersion: 2

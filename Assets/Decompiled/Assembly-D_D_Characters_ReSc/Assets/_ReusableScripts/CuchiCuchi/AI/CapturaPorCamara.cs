@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace Assets._ReusableScripts.CuchiCuchi.AI
 {
-	[SerializeField]
+	[System.Serializable]
 	public struct CapturaPorCamara
 	{
 		public CamaraFotograficaDeCharacter camara;

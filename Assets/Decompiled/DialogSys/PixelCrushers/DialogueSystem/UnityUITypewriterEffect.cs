@@ -180,24 +180,9 @@ namespace PixelCrushers.DialogueSystem
 		private void RemoveIfDuplicate()
 		{
 			UnityUITypewriterEffect[] components = GetComponents<UnityUITypewriterEffect>();
-			if (components.Length <= 1)
-			{
-				return;
-			}
-			UnityUITypewriterEffect unityUITypewriterEffect = components[0];
 			for (int i = 1; i < components.Length; i++)
 			{
-				if (components[i].GetInstanceID() < unityUITypewriterEffect.GetInstanceID())
-				{
-					unityUITypewriterEffect = components[i];
-				}
-			}
-			for (int j = 0; j < components.Length; j++)
-			{
-				if (components[j] != unityUITypewriterEffect)
-				{
-					UnityEngine.Object.Destroy(components[j]);
-				}
+				UnityEngine.Object.Destroy(components[i]);
 			}
 		}
 

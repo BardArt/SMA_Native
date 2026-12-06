@@ -169,8 +169,8 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			body.solverIterations = base.configuracion.solverIterations;
 			body.solverVelocityIterations = base.configuracion.solverVelocityIterations;
 			body.sleepThreshold = base.configuracion.sleepThreshold;
-			body.drag = base.configuracion.drag;
-			body.angularDrag = base.configuracion.angularDrag;
+			body.linearDamping = base.configuracion.drag;
+			body.angularDamping = base.configuracion.angularDrag;
 			if (base.configuracion.maxAngularVelocity > 0f)
 			{
 				body.maxAngularVelocity = base.configuracion.maxAngularVelocity;
@@ -185,7 +185,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		{
 			bool isKinematic = body.isKinematic;
 			Rigidbody rigidbody = body;
-			rigidbody.velocity = Vector3.zero;
+			rigidbody.linearVelocity = Vector3.zero;
 			rigidbody.angularVelocity = Vector3.zero;
 			rigidbody.ResetInertiaTensor();
 			rigidbody.isKinematic = true;
@@ -200,9 +200,9 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public override void OnUpdateEvent1()
 		{
-			if (base.configuracion.maxVelocity > 0f && body.velocity.sqrMagnitude > base.configuracion.sqrMaxVelocity)
+			if (base.configuracion.maxVelocity > 0f && body.linearVelocity.sqrMagnitude > base.configuracion.sqrMaxVelocity)
 			{
-				body.velocity = body.velocity.normalized * base.configuracion.maxVelocity;
+				body.linearVelocity = body.linearVelocity.normalized * base.configuracion.maxVelocity;
 			}
 		}
 	}

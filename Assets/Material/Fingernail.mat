@@ -226,6 +226,7 @@ Material:
     - _DropletsAnimSpeed: 10
     - _DropletsTiling: 1
     - _DstBlend: 10
+    - _DstBlend2: 10
     - _EmissionPulsateSpeed: 0
     - _EmissiveColorMode: 1
     - _EmissiveExposureWeight: 1
@@ -299,6 +300,7 @@ Material:
     - _PanVSpeed: 0
     - _Parallax: 0.02
     - _Parallax2: 0.04
+    - _PerPixelSorting: 0
     - _Phong: 0
     - _Pierceable: 0
     - _PresetsShown: 0
@@ -478,6 +480,7 @@ Material:
     - bumpMapTexelSize: {r: 0.001953125, g: 0.001953125, b: 512, a: 512}
     - heightMapTexelSize: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &6724439655507636561
 MonoBehaviour:
   m_ObjectHideFlags: 11

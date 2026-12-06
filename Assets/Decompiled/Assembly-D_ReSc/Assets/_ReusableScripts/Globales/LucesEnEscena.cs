@@ -5,7 +5,6 @@ using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets._ReusableScripts.Globales.Updater;
 using TValleCustomClases;
 using UnityEngine;
-using UnityEngine.Rendering.HighDefinition;
 using UnityEngine.SceneManagement;
 
 namespace Assets._ReusableScripts.Globales
@@ -156,13 +155,14 @@ namespace Assets._ReusableScripts.Globales
 
 		private bool LuzIlluminaObjeto(Transform root, LuzEnEscena luz, float objectRadius, Transform objeto, Vector3 punto, Vector3 forward, out float intensidadMod, Func<Collider, bool> colliderEsObjeto)
 		{
+			intensidadMod = 0f;
 			return luz.light.type switch
 			{
-				LightType.Spot => SpotIluminaPunto(root, luz, objectRadius, objeto, punto, forward, out intensidadMod, luz.light.range + luz.light.range * luz.light.bounceIntensity * 0.05f, colliderEsObjeto), 
+				LightType.Spot or LightType.Pyramid or LightType.Box => SpotIluminaPunto(root, luz, objectRadius, objeto, punto, forward, out intensidadMod, luz.light.range + luz.light.range * luz.light.bounceIntensity * 0.05f, colliderEsObjeto),
 				LightType.Directional => DirectionalIluminaPunto(root, luz, objeto, objectRadius, punto, forward, out intensidadMod, colliderEsObjeto), 
 				LightType.Point => PointIluminaPunto(root, luz, objeto, objectRadius, punto, forward, -1f, out intensidadMod, luz.light.range + luz.light.range * luz.light.bounceIntensity * 0.15f, colliderEsObjeto), 
-				LightType.Area => AreaIluminaPunto(root, luz, objectRadius, objeto, punto, forward, out intensidadMod, luz.light.range + luz.light.range * luz.light.bounceIntensity * 0.05f, colliderEsObjeto), 
-				_ => throw new ArgumentOutOfRangeException(luz.light.type.ToString()), 
+				LightType.Rectangle or LightType.Disc or LightType.Tube => AreaIluminaPunto(root, luz, objectRadius, objeto, punto, forward, out intensidadMod, luz.light.range + luz.light.range * luz.light.bounceIntensity * 0.05f, colliderEsObjeto),
+				_ => false,
 			};
 		}
 
@@ -173,20 +173,7 @@ namespace Assets._ReusableScripts.Globales
 
 		private bool AreaIluminaPunto(Transform root, LuzEnEscena luz, float objectRadius, Transform objeto, Vector3 punto, Vector3 forward, out float intensidadMod, float maxRange, Func<Collider, bool> colliderEsObjeto)
 		{
-			Vector3.Angle(punto - luz.transform.position, luz.transform.forward);
-			float maxAngle;
-			switch (luz.lightData.areaLightShape)
-			{
-			case AreaLightShape.Rectangle:
-			case AreaLightShape.Disc:
-				maxAngle = 90f;
-				break;
-			case AreaLightShape.Tube:
-				maxAngle = -1f;
-				break;
-			default:
-				throw new ArgumentOutOfRangeException(luz.lightData.areaLightShape.ToString());
-			}
+			float maxAngle = luz.light.type == LightType.Tube ? -1f : 90f;
 			return PointIluminaPunto(root, luz, objeto, objectRadius, punto, forward, maxAngle, out intensidadMod, maxRange, colliderEsObjeto);
 		}
 

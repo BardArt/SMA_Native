@@ -77,7 +77,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			}
 		}
 
-		protected override PhysicMaterial ObtenerClonePhysicMaterial()
+		protected override PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.senos);
 		}

@@ -28,7 +28,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 			[HideInInspector]
 			public float offset = 1f;
 
-			public PhysicMaterial material;
+			public PhysicsMaterial material;
 
 			public AperuraConfig aperuraConfig;
 

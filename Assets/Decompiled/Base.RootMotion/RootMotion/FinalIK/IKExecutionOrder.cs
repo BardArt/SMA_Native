@@ -20,7 +20,7 @@ namespace RootMotion.FinalIK
 				{
 					return false;
 				}
-				return animator.updateMode == AnimatorUpdateMode.AnimatePhysics;
+				return animator.updateMode == AnimatorUpdateMode.Fixed;
 			}
 		}
 

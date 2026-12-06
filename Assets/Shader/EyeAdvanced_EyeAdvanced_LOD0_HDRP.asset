@@ -944,11 +944,11 @@ Shader:
           Hash: 84f534088314953ddb572fa224007e00
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1405,17 +1405,17 @@ Shader:
           Hash: 845b9ebaf3f54573f4ae6c3462f6b23a
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 10
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MatrixPreviousM: 9
-          unity_MotionVectorsParams: 6
-          unity_ObjectToWorld: 7
-          unity_WorldToObject: 8
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 10
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MatrixPreviousM: 9
+        - unity_MotionVectorsParams: 6
+        - unity_ObjectToWorld: 7
+        - unity_WorldToObject: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1943,15 +1943,15 @@ Shader:
           Hash: 83d40a759ca6fbfdd1d8f7027f3dfb2e
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _EnableRecursiveRayTracing: 4
-          _RayTracing: 8
-          _ViewProjMatrix: 5
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 6
-          unity_WorldToObject: 7
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _EnableRecursiveRayTracing: 4
+        - _RayTracing: 8
+        - _ViewProjMatrix: 5
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 6
+        - unity_WorldToObject: 7
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2449,36 +2449,36 @@ Shader:
           Hash: 793674d0886f43645cbbb75e222014a4
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _EnableRecursiveRayTracing: 4
-          _GlobalMipBias: 9
-          _InvViewMatrix: 12
-          _ProbeExposureScale: 10
-          _ProjMatrix: 13
-          _RayTracing: 8
-          _ViewMatrix: 11
-          _ViewProjMatrix: 5
-          _WorldSpaceCameraPos_Internal: 3
-          _brightShift: 27
-          _illumColor: 17
-          _irisColor: 16
-          _irisShadowAmt: 29
-          _irisSize: 20
-          _limbalColor: 18
-          _limbus: 23
-          _parallax: 21
-          _pupilSize: 19
-          _reflectTerm: 26
-          _scleraColor: 15
-          _scleraShadowAmt: 28
-          _scleraSize: 22
-          _smoothness: 25
-          _specsize: 24
-          unity_ObjectToWorld: 6
-          unity_WorldToObject: 7
-          unity_WorldTransformParams: 14
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _EnableRecursiveRayTracing: 4
+        - _GlobalMipBias: 9
+        - _InvViewMatrix: 12
+        - _ProbeExposureScale: 10
+        - _ProjMatrix: 13
+        - _RayTracing: 8
+        - _ViewMatrix: 11
+        - _ViewProjMatrix: 5
+        - _WorldSpaceCameraPos_Internal: 3
+        - _brightShift: 27
+        - _illumColor: 17
+        - _irisColor: 16
+        - _irisShadowAmt: 29
+        - _irisSize: 20
+        - _limbalColor: 18
+        - _limbus: 23
+        - _parallax: 21
+        - _pupilSize: 19
+        - _reflectTerm: 26
+        - _scleraColor: 15
+        - _scleraShadowAmt: 28
+        - _scleraSize: 22
+        - _smoothness: 25
+        - _specsize: 24
+        - unity_ObjectToWorld: 6
+        - unity_WorldToObject: 7
+        - unity_WorldTransformParams: 14
         m_Type: 0
         m_State:
           serializedVersion: 2

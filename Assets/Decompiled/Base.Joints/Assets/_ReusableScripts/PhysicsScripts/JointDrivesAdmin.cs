@@ -137,7 +137,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		[Range(0.01f, 100f)]
 		public float modificador = 1f;
 
-		private Dictionary<int, Modificador> m_modificadores = new Dictionary<int, Modificador>();
+		private Dictionary<(EntityId Entity, int Id), Modificador> m_modificadores = new Dictionary<(EntityId, int), Modificador>();
 
 		private bool m_isInverted;
 
@@ -170,10 +170,20 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public Modificador AñadirModificador(int id)
 		{
+			return AñadirModificador((EntityId.None, id));
+		}
+
+		public Modificador AñadirModificador(EntityId Id)
+		{
+			return AñadirModificador((Id, 0));
+		}
+
+		private Modificador AñadirModificador((EntityId Entity, int Id) Key)
+		{
 			try
 			{
 				Modificador modificador = new Modificador(this);
-				m_modificadores.Add(id, modificador);
+				m_modificadores.Add(Key, modificador);
 				Fix();
 				return modificador;
 			}
@@ -186,13 +196,13 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public void RemoverModificador(int id)
 		{
-			m_modificadores.Remove(id);
+			m_modificadores.Remove((EntityId.None, id));
 			Fix();
 		}
 
 		public Modificador ObtenerModificador(int id)
 		{
-			return m_modificadores[id];
+			return m_modificadores[(EntityId.None, id)];
 		}
 
 		protected override void OnFix()
@@ -213,9 +223,8 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			float num8 = mass * base.configuracion.yDamper * modificador;
 			float num9 = mass * base.configuracion.zSpring * modificador;
 			float num10 = mass * base.configuracion.zDamper * modificador;
-			foreach (KeyValuePair<int, Modificador> modificadore in m_modificadores)
+			foreach (Modificador value in m_modificadores.Values)
 			{
-				Modificador value = modificadore.Value;
 				num *= value.xAngular;
 				num2 *= value.xAngular;
 				num3 *= value.YZAngular;

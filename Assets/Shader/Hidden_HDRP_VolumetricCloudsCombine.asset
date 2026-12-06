@@ -19,9 +19,9 @@ Shader:
           Hash: 1e1206e12445086c51cd7066724ead26
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesClouds: 1
-          _CubicTransmittance: 2
-          _VolumetricCloudsUpscaleTextureRW: 0
+        - ShaderVariablesClouds: 1
+        - _CubicTransmittance: 2
+        - _VolumetricCloudsUpscaleTextureRW: 0
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -352,7 +352,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -449,11 +449,11 @@ Shader:
           Hash: 90e6cb1f96964673eb4f5fd1f1bea65d
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 3
-          _CameraColorTexture: 1
-          _ExposureTexture: 0
-          _ProbeExposureScale: 4
-          _VolumetricCloudsUpscaleTextureRW: 2
+        - ShaderVariablesGlobal: 3
+        - _CameraColorTexture: 1
+        - _ExposureTexture: 0
+        - _ProbeExposureScale: 4
+        - _VolumetricCloudsUpscaleTextureRW: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -784,17 +784,17 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -891,10 +891,10 @@ Shader:
           Hash: 771c3304081766d44c96001a0e370218
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 2
-          _ExposureTexture: 0
-          _ProbeExposureScale: 3
-          _VolumetricCloudsUpscaleTextureRW: 1
+        - ShaderVariablesGlobal: 2
+        - _ExposureTexture: 0
+        - _ProbeExposureScale: 3
+        - _VolumetricCloudsUpscaleTextureRW: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1225,12 +1225,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -1327,7 +1327,7 @@ Shader:
           Hash: 8d96a33bdf11b9bc1e855190a40f55cf
         m_Platforms: 04
         m_NameIndices:
-          _VolumetricCloudsUpscaleTextureRW: 0
+        - _VolumetricCloudsUpscaleTextureRW: 0
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1658,7 +1658,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -1740,10 +1740,10 @@ Shader:
           Hash: 14b4122e2e6777da74ee5d4d367e1fad
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Mipmap: 2
-          _PixelCoordToViewDirWS: 3
-          _VolumetricCloudsTexture: 0
+        - $Globals: 1
+        - _Mipmap: 2
+        - _PixelCoordToViewDirWS: 3
+        - _VolumetricCloudsTexture: 0
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2074,7 +2074,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -2178,14 +2178,14 @@ Shader:
           Hash: c2f0fdbc76b4ec9961f86d8affc4b441
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 3
-          ShaderVariablesGlobal: 4
-          _CameraColorTexture: 1
-          _ExposureTexture: 0
-          _Mipmap: 5
-          _PixelCoordToViewDirWS: 6
-          _ProbeExposureScale: 7
-          _VolumetricCloudsTexture: 2
+        - $Globals: 3
+        - ShaderVariablesGlobal: 4
+        - _CameraColorTexture: 1
+        - _ExposureTexture: 0
+        - _Mipmap: 5
+        - _PixelCoordToViewDirWS: 6
+        - _ProbeExposureScale: 7
+        - _VolumetricCloudsTexture: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2516,17 +2516,17 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -2645,13 +2645,13 @@ Shader:
           Hash: f98325077d136614a04cd0b91ad63f56
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 2
-          ShaderVariablesGlobal: 3
-          _ExposureTexture: 0
-          _Mipmap: 4
-          _PixelCoordToViewDirWS: 5
-          _ProbeExposureScale: 6
-          _VolumetricCloudsTexture: 1
+        - $Globals: 2
+        - ShaderVariablesGlobal: 3
+        - _ExposureTexture: 0
+        - _Mipmap: 4
+        - _PixelCoordToViewDirWS: 5
+        - _ProbeExposureScale: 6
+        - _VolumetricCloudsTexture: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2982,12 +2982,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []

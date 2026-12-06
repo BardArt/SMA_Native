@@ -439,35 +439,35 @@ Shader:
           Hash: dcc72bfa0d93b80987d1107d2f09bd06
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          UnityPerDraw: 2
-          UnityPerFrame: 3
-          _ClipRect: 14
-          _FaceColor: 4
-          _FaceDilate: 5
-          _GradientScale: 17
-          _MainTex: 28
-          _MaskSoftnessX: 15
-          _MaskSoftnessY: 16
-          _OutlineColor: 7
-          _OutlineSoftness: 6
-          _OutlineWidth: 8
-          _PerspectiveFilter: 20
-          _ScaleRatioA: 11
-          _ScaleX: 18
-          _ScaleY: 19
-          _ScreenParams: 23
-          _Sharpness: 21
-          _VertexOffsetX: 12
-          _VertexOffsetY: 13
-          _WeightBold: 10
-          _WeightNormal: 9
-          _WorldSpaceCameraPos: 22
-          glstate_matrix_projection: 26
-          unity_MatrixVP: 27
-          unity_ObjectToWorld: 24
-          unity_WorldToObject: 25
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - UnityPerDraw: 2
+        - UnityPerFrame: 3
+        - _ClipRect: 14
+        - _FaceColor: 4
+        - _FaceDilate: 5
+        - _GradientScale: 17
+        - _MainTex: 28
+        - _MaskSoftnessX: 15
+        - _MaskSoftnessY: 16
+        - _OutlineColor: 7
+        - _OutlineSoftness: 6
+        - _OutlineWidth: 8
+        - _PerspectiveFilter: 20
+        - _ScaleRatioA: 11
+        - _ScaleX: 18
+        - _ScaleY: 19
+        - _ScreenParams: 23
+        - _Sharpness: 21
+        - _VertexOffsetX: 12
+        - _VertexOffsetY: 13
+        - _WeightBold: 10
+        - _WeightNormal: 9
+        - _WorldSpaceCameraPos: 22
+        - glstate_matrix_projection: 26
+        - unity_MatrixVP: 27
+        - unity_ObjectToWorld: 24
+        - unity_WorldToObject: 25
         m_Type: 0
         m_State:
           serializedVersion: 2

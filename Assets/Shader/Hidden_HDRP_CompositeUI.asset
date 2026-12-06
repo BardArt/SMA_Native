@@ -19,17 +19,17 @@ Shader:
           Hash: 2168786ab0c5e786fae796e6b4f2ce86
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 4
-          ShaderVariablesGlobal: 0
-          _HDRColorspace: 6
-          _HDREncoding: 7
-          _HDROutputParams: 9
-          _InputTexture: 2
-          _NeedsFlip: 10
-          _RTHandleScale: 1
-          _ScreenSize: 8
-          _UITexture: 3
-          cb: 5
+        - $Globals: 4
+        - ShaderVariablesGlobal: 0
+        - _HDRColorspace: 6
+        - _HDREncoding: 7
+        - _HDROutputParams: 9
+        - _InputTexture: 2
+        - _NeedsFlip: 10
+        - _RTHandleScale: 1
+        - _ScreenSize: 8
+        - _UITexture: 3
+        - cb: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -379,12 +379,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

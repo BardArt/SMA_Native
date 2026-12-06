@@ -12,7 +12,7 @@ namespace Assets.SystemaMeshColliderBake.Abstract.Jobs
 		public NativeArray<bool> doBakes;
 
 		[ReadOnly]
-		public NativeArray<int> meshIDs;
+		public NativeArray<EntityId> meshIDs;
 
 		[ReadOnly]
 		public NativeArray<bool> convexs;

@@ -19,9 +19,9 @@ Shader:
           Hash: 3f50f0b79628aa8a9c699fec022f88da
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _SourceSize: 2
-          _SourceTexture: 0
+        - $Globals: 1
+        - _SourceSize: 2
+        - _SourceTexture: 0
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -352,7 +352,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -451,11 +451,11 @@ Shader:
           Hash: 159b1bbeefd807e6df61fe69515ac724
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _SourceMipLevel: 2
-          _SourceSize: 3
-          _SourceTexture: 0
-          _UVLimits: 4
+        - $Globals: 1
+        - _SourceMipLevel: 2
+        - _SourceSize: 3
+        - _SourceTexture: 0
+        - _UVLimits: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -786,7 +786,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -895,11 +895,11 @@ Shader:
           Hash: 2c179380088a405d5dedd22e1f5ab406
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _SourceMipLevel: 2
-          _SourceSize: 3
-          _SourceTexture: 0
-          _UVLimits: 4
+        - $Globals: 1
+        - _SourceMipLevel: 2
+        - _SourceSize: 3
+        - _SourceTexture: 0
+        - _UVLimits: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1230,7 +1230,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -1339,7 +1339,7 @@ Shader:
           Hash: 6d28cac95383c0bc695c03b4a6d165cf
         m_Platforms: 04
         m_NameIndices:
-          _SourceCubeTexture: 0
+        - _SourceCubeTexture: 0
         m_Type: 0
         m_State:
           serializedVersion: 2

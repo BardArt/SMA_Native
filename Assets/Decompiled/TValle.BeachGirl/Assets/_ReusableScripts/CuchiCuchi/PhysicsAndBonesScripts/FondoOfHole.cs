@@ -14,7 +14,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 			[NonSerialized]
 			[Obsolete]
-			public PhysicMaterial material;
+			public PhysicsMaterial material;
 
 			[NonSerialized]
 			[Obsolete]

@@ -8,7 +8,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Cadenas
 	[RequireComponent(typeof(CadenaLinearDeLargoVariable))]
 	public sealed class CollidersParaCadenaLinearDeLargoVariable : CustomUpdatedMonobehaviourBase
 	{
-		public PhysicMaterial material;
+		public PhysicsMaterial material;
 
 		public bool addLast = true;
 

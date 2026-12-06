@@ -176,7 +176,7 @@ namespace RootMotion.Dynamics
 			foreach (Muscle muscle in muscles)
 			{
 				zero += muscle.rigidbody.worldCenterOfMass * muscle.rigidbody.mass;
-				zero += muscle.rigidbody.velocity * muscle.rigidbody.mass;
+				zero += muscle.rigidbody.linearVelocity * muscle.rigidbody.mass;
 				num += muscle.rigidbody.mass;
 			}
 			return zero /= num;
@@ -187,7 +187,7 @@ namespace RootMotion.Dynamics
 			Vector3 zero = Vector3.zero;
 			for (int i = 0; i < behaviour.puppetMaster.muscles.Length; i++)
 			{
-				zero += behaviour.puppetMaster.muscles[i].rigidbody.velocity * behaviour.puppetMaster.muscles[i].rigidbody.mass;
+				zero += behaviour.puppetMaster.muscles[i].rigidbody.linearVelocity * behaviour.puppetMaster.muscles[i].rigidbody.mass;
 			}
 			return zero;
 		}

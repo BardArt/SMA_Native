@@ -22,13 +22,13 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 
 		private TSystema m_systema;
 
-		private Dictionary<int, TIUserDeSystema> m_instanceID_To_User = new Dictionary<int, TIUserDeSystema>(10);
+		private Dictionary<EntityId, TIUserDeSystema> m_instanceID_To_User = new Dictionary<EntityId, TIUserDeSystema>(10);
 
-		private NativeParallelHashMap<int, int> m_userToIndex;
+		private NativeParallelHashMap<EntityId, int> m_userToIndex;
 
-		private NativeParallelHashSet<int> m_usuariosIDHashes;
+		private NativeParallelHashSet<EntityId> m_usuariosIDHashes;
 
-		private FakeJobListInt m_UsuariosIDs;
+		private FakeJobList<EntityId> m_UsuariosIDs;
 
 		private FakeJobListPedidoDeUsuario m_ChangingUsuarios;
 
@@ -49,10 +49,10 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 				throw new ArgumentNullException("systema", "systema null reference.");
 			}
 			m_systema = systema;
-			m_usuariosIDHashes = new NativeParallelHashSet<int>(10, Allocator.Persistent);
+			m_usuariosIDHashes = new NativeParallelHashSet<EntityId>(10, Allocator.Persistent);
 			m_ChangingUsuarios = new FakeJobListPedidoDeUsuario(10);
-			m_UsuariosIDs = new FakeJobListInt(10);
-			m_userToIndex = new NativeParallelHashMap<int, int>(10, Allocator.Persistent);
+			m_UsuariosIDs = new FakeJobList<EntityId>(10);
+			m_userToIndex = new NativeParallelHashMap<EntityId, int>(10, Allocator.Persistent);
 		}
 
 		public void Dispose()
@@ -75,7 +75,7 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			return m_instanceID_To_User.Values.ToArray();
 		}
 
-		public NativeArray<int>.ReadOnly ObtenerUsers()
+		public NativeArray<EntityId>.ReadOnly ObtenerUsers()
 		{
 			return m_UsuariosIDs.GetNativeItems().AsReadOnly();
 		}
@@ -85,12 +85,12 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			return m_UsuariosIDs.Count;
 		}
 
-		public bool TryGetUsuario(int id, out TIUserDeSystema user)
+		public bool TryGetUsuario(EntityId id, out TIUserDeSystema user)
 		{
 			return m_instanceID_To_User.TryGetValue(id, out user);
 		}
 
-		public TIUserDeSystema ObtenerUsuario(int instanceID)
+		public TIUserDeSystema ObtenerUsuario(EntityId instanceID)
 		{
 			return m_instanceID_To_User[instanceID];
 		}
@@ -112,7 +112,7 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 				return false;
 			}
 			m_usersChanged = true;
-			int instanceID = user.instanceID;
+			EntityId instanceID = user.instanceID;
 			m_instanceID_To_User.Add(instanceID, user);
 			if (m_ChangingUsuarios.Count >= m_ChangingUsuarios.capacity)
 			{
@@ -133,7 +133,7 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 				return false;
 			}
 			m_usersChanged = true;
-			int instanceID = user.instanceID;
+			EntityId instanceID = user.instanceID;
 			if (m_ChangingUsuarios.Count >= m_ChangingUsuarios.capacity)
 			{
 				m_ChangingUsuarios.Resize(m_ChangingUsuarios.Count * 2);
@@ -155,10 +155,10 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 
 		private void UsersChanged()
 		{
-			NativeArray<int> lastUsers = new NativeArray<int>(m_UsuariosIDs.GetNativeItems(), Allocator.TempJob);
+			NativeArray<EntityId> lastUsers = new NativeArray<EntityId>(m_UsuariosIDs.GetNativeItems(), Allocator.TempJob);
 			int count = m_UsuariosIDs.Count;
 			NativeList<int2> nativeList = new NativeList<int2>(m_usersHadChanged ? count : 0, Allocator.TempJob);
-			NativeParallelHashSet<int> nativeParallelHashSet = new NativeParallelHashSet<int>(m_ChangingUsuarios.Count, Allocator.TempJob);
+			NativeParallelHashSet<EntityId> nativeParallelHashSet = new NativeParallelHashSet<EntityId>(m_ChangingUsuarios.Count, Allocator.TempJob);
 			NativeList<int> nativeList2 = new NativeList<int>(m_ChangingUsuarios.Count, Allocator.TempJob);
 			JobHandle dependsOn = default(JobHandle);
 			try
@@ -212,7 +212,7 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			m_ChangingUsuarios.Clear();
 			if (m_userToIndex.Count() != m_UsuariosIDs.Count || m_instanceID_To_User.Count != m_UsuariosIDs.Count)
 			{
-				Debug.LogError("UsersChanged: Cantidad de usuarios esta desfasada: en systema " + m_systema.name + " de tipo" + GetType().Name + ", usuario a index count: " + m_userToIndex.Count() + " instances id count: " + m_instanceID_To_User.Count + " usuarios count: " + m_UsuariosIDs.Count + " usuarios: " + string.Join(" ", m_instanceID_To_User.Select((KeyValuePair<int, TIUserDeSystema> p) => (p.Value as UnityEngine.Object)?.name)), m_systema as UnityEngine.Object);
+				Debug.LogError("UsersChanged: Cantidad de usuarios esta desfasada: en systema " + m_systema.name + " de tipo" + GetType().Name + ", usuario a index count: " + m_userToIndex.Count() + " instances id count: " + m_instanceID_To_User.Count + " usuarios count: " + m_UsuariosIDs.Count + " usuarios: " + string.Join(" ", m_instanceID_To_User.Select(p => (p.Value as UnityEngine.Object)?.name)), m_systema as UnityEngine.Object);
 			}
 			if (!m_usersHadChanged && nativeList.Length > 0)
 			{

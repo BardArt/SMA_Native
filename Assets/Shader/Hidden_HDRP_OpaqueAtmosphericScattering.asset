@@ -19,34 +19,34 @@ Shader:
           Hash: f42756716e6d43bff346ffc473312a38
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 4
-          ShaderVariablesGlobal: 5
-          _CameraDepthTexture: 0
-          _EnableVolumetricFog: 9
-          _ExposureTexture: 1
-          _FogColor: 11
-          _FogColorMode: 12
-          _FogEnabled: 8
-          _HeightFogBaseExtinction: 15
-          _HeightFogBaseHeight: 16
-          _HeightFogBaseScattering: 14
-          _HeightFogExponents: 18
-          _InvViewMatrix: 26
-          _InvViewProjMatrix: 27
-          _MaxFogDistance: 10
-          _MipFogParameters: 13
-          _PixelCoordToViewDirWS: 6
-          _ProbeExposureScale: 25
-          _ScreenSize: 7
-          _SkyTexture: 2
-          _VBufferDistanceEncodingParams: 22
-          _VBufferLastSliceDist: 24
-          _VBufferLighting: 3
-          _VBufferLightingViewportLimit: 21
-          _VBufferLightingViewportScale: 20
-          _VBufferRcpSliceCount: 23
-          _VBufferViewportSize: 19
-          _VolumetricFilteringEnabled: 17
+        - $Globals: 4
+        - ShaderVariablesGlobal: 5
+        - _CameraDepthTexture: 0
+        - _EnableVolumetricFog: 9
+        - _ExposureTexture: 1
+        - _FogColor: 11
+        - _FogColorMode: 12
+        - _FogEnabled: 8
+        - _HeightFogBaseExtinction: 15
+        - _HeightFogBaseHeight: 16
+        - _HeightFogBaseScattering: 14
+        - _HeightFogExponents: 18
+        - _InvViewMatrix: 26
+        - _InvViewProjMatrix: 27
+        - _MaxFogDistance: 10
+        - _MipFogParameters: 13
+        - _PixelCoordToViewDirWS: 6
+        - _ProbeExposureScale: 25
+        - _ScreenSize: 7
+        - _SkyTexture: 2
+        - _VBufferDistanceEncodingParams: 22
+        - _VBufferLastSliceDist: 24
+        - _VBufferLighting: 3
+        - _VBufferLightingViewportLimit: 21
+        - _VBufferLightingViewportScale: 20
+        - _VBufferRcpSliceCount: 23
+        - _VBufferViewportSize: 19
+        - _VolumetricFilteringEnabled: 17
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -377,22 +377,22 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             - m_NameIndex: 3
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             m_BufferParams: []
@@ -608,34 +608,34 @@ Shader:
           Hash: da27e9cdbdbe6c1344fd5f35b2f51404
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 4
-          ShaderVariablesGlobal: 5
-          _DepthTextureMS: 3
-          _EnableVolumetricFog: 9
-          _ExposureTexture: 0
-          _FogColor: 11
-          _FogColorMode: 12
-          _FogEnabled: 8
-          _HeightFogBaseExtinction: 15
-          _HeightFogBaseHeight: 16
-          _HeightFogBaseScattering: 14
-          _HeightFogExponents: 18
-          _InvViewMatrix: 26
-          _InvViewProjMatrix: 27
-          _MaxFogDistance: 10
-          _MipFogParameters: 13
-          _PixelCoordToViewDirWS: 6
-          _ProbeExposureScale: 25
-          _ScreenSize: 7
-          _SkyTexture: 1
-          _VBufferDistanceEncodingParams: 22
-          _VBufferLastSliceDist: 24
-          _VBufferLighting: 2
-          _VBufferLightingViewportLimit: 21
-          _VBufferLightingViewportScale: 20
-          _VBufferRcpSliceCount: 23
-          _VBufferViewportSize: 19
-          _VolumetricFilteringEnabled: 17
+        - $Globals: 4
+        - ShaderVariablesGlobal: 5
+        - _DepthTextureMS: 3
+        - _EnableVolumetricFog: 9
+        - _ExposureTexture: 0
+        - _FogColor: 11
+        - _FogColorMode: 12
+        - _FogEnabled: 8
+        - _HeightFogBaseExtinction: 15
+        - _HeightFogBaseHeight: 16
+        - _HeightFogBaseScattering: 14
+        - _HeightFogExponents: 18
+        - _InvViewMatrix: 26
+        - _InvViewProjMatrix: 27
+        - _MaxFogDistance: 10
+        - _MipFogParameters: 13
+        - _PixelCoordToViewDirWS: 6
+        - _ProbeExposureScale: 25
+        - _ScreenSize: 7
+        - _SkyTexture: 1
+        - _VBufferDistanceEncodingParams: 22
+        - _VBufferLastSliceDist: 24
+        - _VBufferLighting: 2
+        - _VBufferLightingViewportLimit: 21
+        - _VBufferLightingViewportScale: 20
+        - _VBufferRcpSliceCount: 23
+        - _VBufferViewportSize: 19
+        - _VolumetricFilteringEnabled: 17
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -966,22 +966,22 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 3
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -1197,35 +1197,35 @@ Shader:
           Hash: c6cc00717e84a71845a02b106e705f5a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          ShaderVariablesGlobal: 6
-          _CameraDepthTexture: 0
-          _ColorTexture: 4
-          _EnableVolumetricFog: 10
-          _ExposureTexture: 1
-          _FogColor: 12
-          _FogColorMode: 13
-          _FogEnabled: 9
-          _HeightFogBaseExtinction: 16
-          _HeightFogBaseHeight: 17
-          _HeightFogBaseScattering: 15
-          _HeightFogExponents: 19
-          _InvViewMatrix: 27
-          _InvViewProjMatrix: 28
-          _MaxFogDistance: 11
-          _MipFogParameters: 14
-          _PixelCoordToViewDirWS: 7
-          _ProbeExposureScale: 26
-          _ScreenSize: 8
-          _SkyTexture: 2
-          _VBufferDistanceEncodingParams: 23
-          _VBufferLastSliceDist: 25
-          _VBufferLighting: 3
-          _VBufferLightingViewportLimit: 22
-          _VBufferLightingViewportScale: 21
-          _VBufferRcpSliceCount: 24
-          _VBufferViewportSize: 20
-          _VolumetricFilteringEnabled: 18
+        - $Globals: 5
+        - ShaderVariablesGlobal: 6
+        - _CameraDepthTexture: 0
+        - _ColorTexture: 4
+        - _EnableVolumetricFog: 10
+        - _ExposureTexture: 1
+        - _FogColor: 12
+        - _FogColorMode: 13
+        - _FogEnabled: 9
+        - _HeightFogBaseExtinction: 16
+        - _HeightFogBaseHeight: 17
+        - _HeightFogBaseScattering: 15
+        - _HeightFogExponents: 19
+        - _InvViewMatrix: 27
+        - _InvViewProjMatrix: 28
+        - _MaxFogDistance: 11
+        - _MipFogParameters: 14
+        - _PixelCoordToViewDirWS: 7
+        - _ProbeExposureScale: 26
+        - _ScreenSize: 8
+        - _SkyTexture: 2
+        - _VBufferDistanceEncodingParams: 23
+        - _VBufferLastSliceDist: 25
+        - _VBufferLighting: 3
+        - _VBufferLightingViewportLimit: 22
+        - _VBufferLightingViewportScale: 21
+        - _VBufferRcpSliceCount: 24
+        - _VBufferViewportSize: 20
+        - _VolumetricFilteringEnabled: 18
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1556,27 +1556,27 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             - m_NameIndex: 3
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 4
               m_Index: 4
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -1792,35 +1792,35 @@ Shader:
           Hash: acb967f9f3124b613f3e2ad69a482485
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          ShaderVariablesGlobal: 6
-          _ColorTextureMS: 3
-          _DepthTextureMS: 4
-          _EnableVolumetricFog: 10
-          _ExposureTexture: 0
-          _FogColor: 12
-          _FogColorMode: 13
-          _FogEnabled: 9
-          _HeightFogBaseExtinction: 16
-          _HeightFogBaseHeight: 17
-          _HeightFogBaseScattering: 15
-          _HeightFogExponents: 19
-          _InvViewMatrix: 27
-          _InvViewProjMatrix: 28
-          _MaxFogDistance: 11
-          _MipFogParameters: 14
-          _PixelCoordToViewDirWS: 7
-          _ProbeExposureScale: 26
-          _ScreenSize: 8
-          _SkyTexture: 1
-          _VBufferDistanceEncodingParams: 23
-          _VBufferLastSliceDist: 25
-          _VBufferLighting: 2
-          _VBufferLightingViewportLimit: 22
-          _VBufferLightingViewportScale: 21
-          _VBufferRcpSliceCount: 24
-          _VBufferViewportSize: 20
-          _VolumetricFilteringEnabled: 18
+        - $Globals: 5
+        - ShaderVariablesGlobal: 6
+        - _ColorTextureMS: 3
+        - _DepthTextureMS: 4
+        - _EnableVolumetricFog: 10
+        - _ExposureTexture: 0
+        - _FogColor: 12
+        - _FogColorMode: 13
+        - _FogEnabled: 9
+        - _HeightFogBaseExtinction: 16
+        - _HeightFogBaseHeight: 17
+        - _HeightFogBaseScattering: 15
+        - _HeightFogExponents: 19
+        - _InvViewMatrix: 27
+        - _InvViewProjMatrix: 28
+        - _MaxFogDistance: 11
+        - _MipFogParameters: 14
+        - _PixelCoordToViewDirWS: 7
+        - _ProbeExposureScale: 26
+        - _ScreenSize: 8
+        - _SkyTexture: 1
+        - _VBufferDistanceEncodingParams: 23
+        - _VBufferLastSliceDist: 25
+        - _VBufferLighting: 2
+        - _VBufferLightingViewportLimit: 22
+        - _VBufferLightingViewportScale: 21
+        - _VBufferRcpSliceCount: 24
+        - _VBufferViewportSize: 20
+        - _VolumetricFilteringEnabled: 18
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2151,27 +2151,27 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 3
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             - m_NameIndex: 4
               m_Index: 4
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []

@@ -653,7 +653,7 @@ namespace Assets._ReusableScripts.CuchiCuchi
 				m_complementoCollider.isTrigger = true;
 			}
 			physicBone.inertiaTensor = new Vector3(0.001f, 0.001f, 0.001f);
-			physicBone.velocity = Vector3.zero;
+			physicBone.linearVelocity = Vector3.zero;
 			physicBone.angularVelocity = Vector3.zero;
 			physicBone.Sleep();
 			m_activado = false;

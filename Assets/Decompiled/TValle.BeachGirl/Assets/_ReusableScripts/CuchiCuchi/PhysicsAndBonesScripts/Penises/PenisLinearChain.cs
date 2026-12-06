@@ -482,7 +482,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Penises
 			}
 			if (flag)
 			{
-				Vector3 angularVelocity = (connectedBody.velocity = Vector3.zero);
+				Vector3 angularVelocity = (connectedBody.linearVelocity = Vector3.zero);
 				connectedBody.angularVelocity = angularVelocity;
 				connectedBody.Sleep();
 			}

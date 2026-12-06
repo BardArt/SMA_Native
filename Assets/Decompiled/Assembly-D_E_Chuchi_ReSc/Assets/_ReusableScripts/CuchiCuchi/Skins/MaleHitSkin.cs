@@ -31,7 +31,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		[SerializeField]
 		private bool m_autofollowTarget = true;
 
-		private PhysicMaterial m_OwnPhysicMaterial;
+		private PhysicsMaterial m_OwnPhysicMaterial;
 
 		public sealed override int updateEvent1Index => 66;
 
@@ -68,7 +68,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		public ModificableDeFloat modificableDeFriccionGeneral => m_modificableDeFriccionGeneral;
 
-		public PhysicMaterial ownPhysicMaterial
+		public PhysicsMaterial ownPhysicMaterial
 		{
 			get
 			{
@@ -127,7 +127,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			return skinCollidersSet.Contains(collider);
 		}
 
-		protected virtual PhysicMaterial ObtenerClonePhysicMaterial()
+		protected virtual PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.skin);
 		}

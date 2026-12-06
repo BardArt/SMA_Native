@@ -43,12 +43,12 @@ Shader:
           Hash: 4e39778148cf7686ddb52d64c382b326
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 3
-          _GlobalMipBias: 5
-          _InputTexture: 2
-          _RTHandleScale: 4
-          _SMAARTMetrics: 1
+        - $Globals: 0
+        - ShaderVariablesGlobal: 3
+        - _GlobalMipBias: 5
+        - _InputTexture: 2
+        - _RTHandleScale: 4
+        - _SMAARTMetrics: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -402,7 +402,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -506,15 +506,15 @@ Shader:
           Hash: ab76b8b695da3d05935470c8a5431229
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 5
-          _AreaTex: 3
-          _GlobalMipBias: 8
-          _InputTexture: 2
-          _RTHandleScale: 7
-          _SMAARTMetrics: 1
-          _ScreenSize: 6
-          _SearchTex: 4
+        - $Globals: 0
+        - ShaderVariablesGlobal: 5
+        - _AreaTex: 3
+        - _GlobalMipBias: 8
+        - _InputTexture: 2
+        - _RTHandleScale: 7
+        - _SMAARTMetrics: 1
+        - _ScreenSize: 6
+        - _SearchTex: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -868,17 +868,17 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 4
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -1002,14 +1002,14 @@ Shader:
           Hash: ebfae7be44d4dd53b9a84b5cbc2e7639
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 4
-          _BlendTex: 3
-          _GlobalMipBias: 7
-          _InputTexture: 2
-          _RTHandleScale: 6
-          _SMAARTMetrics: 1
-          _ScreenSize: 5
+        - $Globals: 0
+        - ShaderVariablesGlobal: 4
+        - _BlendTex: 3
+        - _GlobalMipBias: 7
+        - _InputTexture: 2
+        - _RTHandleScale: 6
+        - _SMAARTMetrics: 1
+        - _ScreenSize: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1363,12 +1363,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

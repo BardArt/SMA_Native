@@ -152,21 +152,21 @@ Shader:
           Hash: 7c43e945e89d74914ff62654f53b7c98
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          UnityPerDraw: 2
-          UnityPerFrame: 3
-          _ClipRect: 5
-          _Color: 4
-          _MainTex: 13
-          _MainTex_ST: 6
-          _ScreenParams: 9
-          _TextureSampleAdd: 14
-          _UIMaskSoftnessX: 7
-          _UIMaskSoftnessY: 8
-          glstate_matrix_projection: 11
-          unity_MatrixVP: 12
-          unity_ObjectToWorld: 10
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - UnityPerDraw: 2
+        - UnityPerFrame: 3
+        - _ClipRect: 5
+        - _Color: 4
+        - _MainTex: 13
+        - _MainTex_ST: 6
+        - _ScreenParams: 9
+        - _TextureSampleAdd: 14
+        - _UIMaskSoftnessX: 7
+        - _UIMaskSoftnessY: 8
+        - glstate_matrix_projection: 11
+        - unity_MatrixVP: 12
+        - unity_ObjectToWorld: 10
         m_Type: 0
         m_State:
           serializedVersion: 2

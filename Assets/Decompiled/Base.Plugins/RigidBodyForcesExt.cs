@@ -53,13 +53,13 @@ public static class RigidBodyForcesExt
 
 	public static float KineticEnergy(this Rigidbody rb)
 	{
-		return 0.5f * rb.mass * rb.velocity.sqrMagnitude;
+		return 0.5f * rb.mass * rb.linearVelocity.sqrMagnitude;
 	}
 
 	public static void ResetForces(this Rigidbody rb)
 	{
 		rb.angularVelocity = Vector3.zero;
-		rb.velocity = Vector3.zero;
+		rb.linearVelocity = Vector3.zero;
 		rb.Sleep();
 	}
 

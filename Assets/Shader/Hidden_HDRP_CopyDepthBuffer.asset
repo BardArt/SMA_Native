@@ -31,12 +31,12 @@ Shader:
           Hash: 6c85ead5d8ace3ef3ffe0087f69f76af
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 4
-          _BlitScaleBias: 1
-          _FlipY: 2
-          _InputDepthTexture: 3
-          _ScreenSize: 5
+        - $Globals: 0
+        - ShaderVariablesGlobal: 4
+        - _BlitScaleBias: 1
+        - _FlipY: 2
+        - _InputDepthTexture: 3
+        - _ScreenSize: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -387,7 +387,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

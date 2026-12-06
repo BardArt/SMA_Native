@@ -43,12 +43,12 @@ Shader:
           Hash: 612996016dba9d38a8c17ff1cd118547
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 1
-          _CameraDepthTexture: 0
-          _InvViewProjMatrix: 3
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 2
+        - ShaderVariablesGlobal: 1
+        - _CameraDepthTexture: 0
+        - _InvViewProjMatrix: 3
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -379,7 +379,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

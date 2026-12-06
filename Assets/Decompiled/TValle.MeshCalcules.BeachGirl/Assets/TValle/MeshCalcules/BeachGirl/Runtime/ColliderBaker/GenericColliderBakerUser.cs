@@ -8,11 +8,11 @@ namespace Assets.TValle.MeshCalcules.BeachGirl.Runtime.ColliderBaker
 	[RequireComponent(typeof(IColliderBakerUserListiner))]
 	public class GenericColliderBakerUser<TSystema, TUserDeSystema, TIUserDeSystema> : CustomMonobehaviour, IMeshColliderBakerUser<TSystema>, IUserDeSystema<TSystema>, IUserDeSystema where TSystema : SystemaMeshColliderBaker<TSystema, TIUserDeSystema> where TUserDeSystema : GenericColliderBakerUser<TSystema, TUserDeSystema, TIUserDeSystema>, TIUserDeSystema where TIUserDeSystema : IMeshColliderBakerUser<TSystema>
 	{
-		private (int, bool, bool) m_lastState;
+		private (EntityId, bool, bool) m_lastState;
 
 		private IColliderBakerUserListiner m_listiner;
 
-		public int instanceID => GetInstanceID();
+		public EntityId instanceID => GetEntityId();
 
 		protected override void AwakeUnityEvent()
 		{
@@ -41,7 +41,7 @@ namespace Assets.TValle.MeshCalcules.BeachGirl.Runtime.ColliderBaker
 		public void Scheduling(TSystema system, bool firstSchedulingForUser)
 		{
 			m_listiner.Scheduling(firstSchedulingForUser, out var meshID, out var convex, out var doBake);
-			(int, bool, bool) lastState = (meshID, convex, doBake);
+			(EntityId, bool, bool) lastState = (meshID, convex, doBake);
 			bool flag = !lastState.Equals(m_lastState);
 			m_lastState = lastState;
 			if (firstSchedulingForUser || flag)

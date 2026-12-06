@@ -81,7 +81,7 @@ namespace Assets._ReusableScripts.CuchiCuchi
 		[SerializeField]
 		private List<PenisPart> m_penisPartsInOrder = new List<PenisPart>();
 
-		private PhysicMaterial m_PhysicMaterial;
+		private PhysicsMaterial m_PhysicMaterial;
 
 		public float currentAngleAgainsGravity;
 
@@ -238,7 +238,7 @@ namespace Assets._ReusableScripts.CuchiCuchi
 
 		public PenisLinearChain penisLinearChain => m_penisLinearChain;
 
-		public PhysicMaterial physicMaterial => m_PhysicMaterial;
+		public PhysicsMaterial physicMaterial => m_PhysicMaterial;
 
 		public ModificableDeFloat anguloContraGravedadAdder => m_anguloContraGravedadAdder;
 
@@ -549,7 +549,7 @@ namespace Assets._ReusableScripts.CuchiCuchi
 			}
 		}
 
-		public void SetPhysicMaterial(PhysicMaterial m)
+		public void SetPhysicMaterial(PhysicsMaterial m)
 		{
 			if (base.isStared)
 			{
@@ -1051,7 +1051,7 @@ namespace Assets._ReusableScripts.CuchiCuchi
 			{
 				item2.ManualStart();
 				CapsuleCollider mainCollider = item2.complementoCollider.mainCollider;
-				PhysicMaterial sharedMaterial = (item2.mainCollider.mainCollider.sharedMaterial = m_PhysicMaterial);
+				PhysicsMaterial sharedMaterial = (item2.mainCollider.mainCollider.sharedMaterial = m_PhysicMaterial);
 				mainCollider.sharedMaterial = sharedMaterial;
 			}
 		}

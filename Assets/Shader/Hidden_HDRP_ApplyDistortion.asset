@@ -43,14 +43,14 @@ Shader:
           Hash: 5df67a5c8fbd450f1350b584f5e2b05f
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _ColorPyramidLodCount: 5
-          _ColorPyramidTexture: 2
-          _DistortionTexture: 3
-          _RTHandleScale: 1
-          _RoughDistortion: 7
-          _Size: 6
-          cb: 4
+        - ShaderVariablesGlobal: 0
+        - _ColorPyramidLodCount: 5
+        - _ColorPyramidTexture: 2
+        - _DistortionTexture: 3
+        - _RTHandleScale: 1
+        - _RoughDistortion: 7
+        - _Size: 6
+        - cb: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -396,12 +396,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

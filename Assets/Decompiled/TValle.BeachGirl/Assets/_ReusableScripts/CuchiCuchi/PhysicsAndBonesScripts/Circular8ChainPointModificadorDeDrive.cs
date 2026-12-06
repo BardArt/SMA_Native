@@ -85,7 +85,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 			m_puntoEnum = m_circularChain.ObtenerPuntoEnum(m_point);
 			m_defaultApertura = m_circularChain.ObtenerApertura(m_puntoEnum);
 			m_defaultProfundidad = m_circularChain.ObtenerProfundidad(m_puntoEnum);
-			m_modificador = m_point.jointDrivesAdmin.AñadirModificador(GetInstanceID());
+			m_modificador = m_point.jointDrivesAdmin.AñadirModificador(GetEntityId());
 		}
 
 		public override void OnUpdateEvent2()

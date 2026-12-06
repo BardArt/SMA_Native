@@ -70,6 +70,15 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			return dependsOn;
 		}
 
+		public static JobHandle MoverArrayData(NativeArray<EntityId> From, NativeArray<EntityId> To, NativeArray<int2> FromTo, int FromToCount, JobHandle DependsOn)
+		{
+			if (!UsuariosDeSystemaHandlesSub.MoverArrayDataIsValid(From, To, FromToCount))
+			{
+				return DependsOn;
+			}
+			return UsuariosDeSystemaHandlesSub.GetJobMoveArrayDataFromTo(From, To, FromTo, FromToCount).Schedule(DependsOn);
+		}
+
 		public static JobHandle MoverArrayData(NativeArray<int3> from, NativeArray<int3> to, NativeArray<int2> formTo, int fromToCount, JobHandle dependsOn = default(JobHandle), bool copyOtherData = false)
 		{
 			if (!UsuariosDeSystemaHandlesSub.MoverArrayDataIsValid(from, to, fromToCount))

@@ -14,7 +14,7 @@ Shader "SMA/Eye Advanced"
         _specsize("Cornea smoothness", Range(0, 1)) = 0.9
         _smoothness("Eye smoothness", Range(0, 1)) = 0.926
         _reflectTerm("Reflectance", Range(0, 1)) = 0.0333
-        _brightShift("Brightness", Float) = 1.5
+        _brightShift("Brightness", Float) = 1
         _scleraShadowAmt("Sclera shadow", Range(0, 1)) = 0.3333
         _irisShadowAmt("Iris shadow", Range(0, 1)) = 0.3333
         [NoScaleOffset] _IrisColorTex("Iris color map", 2D) = "white" {}

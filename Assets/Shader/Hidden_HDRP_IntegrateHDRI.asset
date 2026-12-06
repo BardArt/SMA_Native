@@ -31,9 +31,9 @@ Shader:
           Hash: 079f69242446b610d18647e71de3e906
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Cubemap: 0
-          _Cubemap_HDR: 2
+        - $Globals: 1
+        - _Cubemap: 0
+        - _Cubemap_HDR: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -364,7 +364,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []

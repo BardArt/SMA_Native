@@ -19,10 +19,10 @@ Shader:
           Hash: cd026c1ec65d0be55803c5d414156275
         m_Platforms: 04
         m_NameIndices:
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

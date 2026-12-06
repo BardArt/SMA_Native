@@ -59,7 +59,7 @@ namespace Assets._ReusableScripts.Testing
 		public override void OnUpdateEvent1()
 		{
 			base.OnUpdateEvent1();
-			velBeforeCollisions = m_Rigidbody.velocity;
+			velBeforeCollisions = m_Rigidbody.linearVelocity;
 			posBeforeCollisions = m_Rigidbody.transform.position;
 			suavizadorLateral.BeforeFixedUpdate();
 		}

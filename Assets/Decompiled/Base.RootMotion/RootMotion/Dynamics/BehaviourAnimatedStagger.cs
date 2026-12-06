@@ -152,7 +152,7 @@ namespace RootMotion.Dynamics
 			if (!onFallOver.switchBehaviour)
 			{
 				yield return new WaitForSeconds(1f);
-				while (puppetMaster.muscles[0].rigidbody.velocity.magnitude > maxGetUpVelocity || !isGrounded)
+				while (puppetMaster.muscles[0].rigidbody.linearVelocity.magnitude > maxGetUpVelocity || !isGrounded)
 				{
 					yield return null;
 				}

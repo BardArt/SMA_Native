@@ -303,7 +303,7 @@ namespace InputIcons
 
 		public void UpdateDisplayedTextSilent(string newText)
 		{
-			textComponent.SetText(newText, syncTextInputBox: false);
+			textComponent.SetText(newText);
 		}
 
 		public void ClearPromptData()

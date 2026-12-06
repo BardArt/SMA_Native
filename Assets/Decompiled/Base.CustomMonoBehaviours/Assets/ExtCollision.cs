@@ -16,7 +16,7 @@ namespace Assets
 			}
 			float mass = rigidbody.mass;
 			Vector3 vector = velocidadAntesDeCollision + collision.relativeVelocity;
-			Vector3 velocity = rigidbody.velocity;
+			Vector3 velocity = rigidbody.linearVelocity;
 			float num = Energia(vector.sqrMagnitude, mass);
 			float num2 = Energia(velocity.sqrMagnitude, mass);
 			if (num2 >= num)
@@ -33,7 +33,7 @@ namespace Assets
 				throw new InvalidOperationException();
 			}
 			Vector3 vector = velocidadAntesDeCollision + relativeVelocity;
-			Vector3 velocity = otherRigid.velocity;
+			Vector3 velocity = otherRigid.linearVelocity;
 			float num = Energia(vector.sqrMagnitude, overridedMass);
 			float num2 = Energia(velocity.sqrMagnitude, overridedMass);
 			if (num2 >= num)

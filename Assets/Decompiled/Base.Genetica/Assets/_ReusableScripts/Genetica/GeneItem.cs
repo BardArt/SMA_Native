@@ -1,8 +1,9 @@
+using System;
 using UnityEngine;
 
 namespace Assets._ReusableScripts.Genetica
 {
-	[SerializeField]
+	[Serializable]
 	public struct GeneItem
 	{
 		public object identificador;

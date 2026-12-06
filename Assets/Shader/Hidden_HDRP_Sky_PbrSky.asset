@@ -19,52 +19,52 @@ Shader:
           Hash: c0a03c488c85941eeef793af5bdf8cdb
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 8
-          ShaderVariablesGlobal: 9
-          ShaderVariablesPhysicallyBasedSky: 10
-          _AerosolAnisotropy: 27
-          _AerosolDensityFalloff: 31
-          _AerosolPhasePartConstant: 28
-          _AerosolScaleHeight: 32
-          _AerosolSeaLevelExtinction: 38
-          _AerosolSingleScatteringTexture: 3
-          _AirDensityFalloff: 29
-          _AirScaleHeight: 30
-          _AirSeaLevelExtinction: 33
-          _AirSingleScatteringTexture: 2
-          _AlphaMultiplier: 42
-          _AlphaSaturation: 41
-          _AtmosphericRadius: 26
-          _ColorSaturation: 40
-          _CookieAtlas: 0
-          _CookieAtlasData: 23
-          _DirectionalLightCount: 22
-          _DirectionalLightDatas: 45
-          _GlobalMipBias: 21
-          _GroundAlbedo: 34
-          _GroundAlbedoTexture: 5
-          _GroundEmissionMultiplier: 15
-          _GroundEmissionTexture: 6
-          _GroundIrradianceTexture: 1
-          _HasGroundAlbedoTexture: 11
-          _HasGroundEmissionTexture: 12
-          _HasSpaceEmissionTexture: 13
-          _HorizonTint: 36
-          _HorizonZenithShiftPower: 43
-          _HorizonZenithShiftScale: 44
-          _IntensityMultiplier: 39
-          _MultipleScatteringTexture: 4
-          _PixelCoordToViewDirWS: 18
-          _PlanetCenterPosition: 35
-          _PlanetRotation: 19
-          _PlanetaryRadius: 24
-          _RcpAtmosphericDepth: 25
-          _RenderSunDisk: 14
-          _SpaceEmissionMultiplier: 16
-          _SpaceEmissionTexture: 7
-          _SpaceRotation: 20
-          _WorldSpaceCameraPos1: 17
-          _ZenithTint: 37
+        - $Globals: 8
+        - ShaderVariablesGlobal: 9
+        - ShaderVariablesPhysicallyBasedSky: 10
+        - _AerosolAnisotropy: 27
+        - _AerosolDensityFalloff: 31
+        - _AerosolPhasePartConstant: 28
+        - _AerosolScaleHeight: 32
+        - _AerosolSeaLevelExtinction: 38
+        - _AerosolSingleScatteringTexture: 3
+        - _AirDensityFalloff: 29
+        - _AirScaleHeight: 30
+        - _AirSeaLevelExtinction: 33
+        - _AirSingleScatteringTexture: 2
+        - _AlphaMultiplier: 42
+        - _AlphaSaturation: 41
+        - _AtmosphericRadius: 26
+        - _ColorSaturation: 40
+        - _CookieAtlas: 0
+        - _CookieAtlasData: 23
+        - _DirectionalLightCount: 22
+        - _DirectionalLightDatas: 45
+        - _GlobalMipBias: 21
+        - _GroundAlbedo: 34
+        - _GroundAlbedoTexture: 5
+        - _GroundEmissionMultiplier: 15
+        - _GroundEmissionTexture: 6
+        - _GroundIrradianceTexture: 1
+        - _HasGroundAlbedoTexture: 11
+        - _HasGroundEmissionTexture: 12
+        - _HasSpaceEmissionTexture: 13
+        - _HorizonTint: 36
+        - _HorizonZenithShiftPower: 43
+        - _HorizonZenithShiftScale: 44
+        - _IntensityMultiplier: 39
+        - _MultipleScatteringTexture: 4
+        - _PixelCoordToViewDirWS: 18
+        - _PlanetCenterPosition: 35
+        - _PlanetRotation: 19
+        - _PlanetaryRadius: 24
+        - _RcpAtmosphericDepth: 25
+        - _RenderSunDisk: 14
+        - _SpaceEmissionMultiplier: 16
+        - _SpaceEmissionTexture: 7
+        - _SpaceRotation: 20
+        - _WorldSpaceCameraPos1: 17
+        - _ZenithTint: 37
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -395,42 +395,42 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 3
               m_Index: 4
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 4
               m_Index: 5
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 5
               m_Index: 6
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             - m_NameIndex: 6
               m_Index: 7
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             - m_NameIndex: 7
               m_Index: 8
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams:
@@ -718,7 +718,7 @@ Shader:
         - serializedVersion: 2
           Hash: efb3fad21a37ed1a35b6de48fc6e1428
         m_Platforms: 04
-        m_NameIndices: {}
+        m_NameIndices: []
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1126,54 +1126,54 @@ Shader:
           Hash: 602a4784a346fbe3d4b555f3583c9631
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 9
-          ShaderVariablesGlobal: 10
-          ShaderVariablesPhysicallyBasedSky: 11
-          _AerosolAnisotropy: 29
-          _AerosolDensityFalloff: 33
-          _AerosolPhasePartConstant: 30
-          _AerosolScaleHeight: 34
-          _AerosolSeaLevelExtinction: 40
-          _AerosolSingleScatteringTexture: 4
-          _AirDensityFalloff: 31
-          _AirScaleHeight: 32
-          _AirSeaLevelExtinction: 35
-          _AirSingleScatteringTexture: 3
-          _AlphaMultiplier: 44
-          _AlphaSaturation: 43
-          _AtmosphericRadius: 28
-          _ColorSaturation: 42
-          _CookieAtlas: 1
-          _CookieAtlasData: 25
-          _DirectionalLightCount: 23
-          _DirectionalLightDatas: 47
-          _ExposureTexture: 0
-          _GlobalMipBias: 22
-          _GroundAlbedo: 36
-          _GroundAlbedoTexture: 6
-          _GroundEmissionMultiplier: 16
-          _GroundEmissionTexture: 7
-          _GroundIrradianceTexture: 2
-          _HasGroundAlbedoTexture: 12
-          _HasGroundEmissionTexture: 13
-          _HasSpaceEmissionTexture: 14
-          _HorizonTint: 38
-          _HorizonZenithShiftPower: 45
-          _HorizonZenithShiftScale: 46
-          _IntensityMultiplier: 41
-          _MultipleScatteringTexture: 5
-          _PixelCoordToViewDirWS: 19
-          _PlanetCenterPosition: 37
-          _PlanetRotation: 20
-          _PlanetaryRadius: 26
-          _ProbeExposureScale: 24
-          _RcpAtmosphericDepth: 27
-          _RenderSunDisk: 15
-          _SpaceEmissionMultiplier: 17
-          _SpaceEmissionTexture: 8
-          _SpaceRotation: 21
-          _WorldSpaceCameraPos1: 18
-          _ZenithTint: 39
+        - $Globals: 9
+        - ShaderVariablesGlobal: 10
+        - ShaderVariablesPhysicallyBasedSky: 11
+        - _AerosolAnisotropy: 29
+        - _AerosolDensityFalloff: 33
+        - _AerosolPhasePartConstant: 30
+        - _AerosolScaleHeight: 34
+        - _AerosolSeaLevelExtinction: 40
+        - _AerosolSingleScatteringTexture: 4
+        - _AirDensityFalloff: 31
+        - _AirScaleHeight: 32
+        - _AirSeaLevelExtinction: 35
+        - _AirSingleScatteringTexture: 3
+        - _AlphaMultiplier: 44
+        - _AlphaSaturation: 43
+        - _AtmosphericRadius: 28
+        - _ColorSaturation: 42
+        - _CookieAtlas: 1
+        - _CookieAtlasData: 25
+        - _DirectionalLightCount: 23
+        - _DirectionalLightDatas: 47
+        - _ExposureTexture: 0
+        - _GlobalMipBias: 22
+        - _GroundAlbedo: 36
+        - _GroundAlbedoTexture: 6
+        - _GroundEmissionMultiplier: 16
+        - _GroundEmissionTexture: 7
+        - _GroundIrradianceTexture: 2
+        - _HasGroundAlbedoTexture: 12
+        - _HasGroundEmissionTexture: 13
+        - _HasSpaceEmissionTexture: 14
+        - _HorizonTint: 38
+        - _HorizonZenithShiftPower: 45
+        - _HorizonZenithShiftScale: 46
+        - _IntensityMultiplier: 41
+        - _MultipleScatteringTexture: 5
+        - _PixelCoordToViewDirWS: 19
+        - _PlanetCenterPosition: 37
+        - _PlanetRotation: 20
+        - _PlanetaryRadius: 26
+        - _ProbeExposureScale: 24
+        - _RcpAtmosphericDepth: 27
+        - _RenderSunDisk: 15
+        - _SpaceEmissionMultiplier: 17
+        - _SpaceEmissionTexture: 8
+        - _SpaceRotation: 21
+        - _WorldSpaceCameraPos1: 18
+        - _ZenithTint: 39
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1504,47 +1504,47 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 3
               m_Index: 4
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 4
               m_Index: 5
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 5
               m_Index: 6
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             - m_NameIndex: 6
               m_Index: 7
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             - m_NameIndex: 7
               m_Index: 8
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             - m_NameIndex: 8
               m_Index: 9
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams:
@@ -1837,7 +1837,7 @@ Shader:
         - serializedVersion: 2
           Hash: c91c68a3665fb0bae463bdbc0c25539b
         m_Platforms: 04
-        m_NameIndices: {}
+        m_NameIndices: []
         m_Type: 0
         m_State:
           serializedVersion: 2

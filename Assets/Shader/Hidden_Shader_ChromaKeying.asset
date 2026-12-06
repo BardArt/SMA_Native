@@ -19,12 +19,12 @@ Shader:
           Hash: 1af19d572ce909bdfa2cba51a38b645b
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          ShaderVariablesGlobal: 2
-          _InputTexture: 0
-          _KeyColor: 3
-          _KeyParams: 4
-          _ScreenSize: 5
+        - $Globals: 1
+        - ShaderVariablesGlobal: 2
+        - _InputTexture: 0
+        - _KeyColor: 3
+        - _KeyParams: 4
+        - _ScreenSize: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -355,7 +355,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

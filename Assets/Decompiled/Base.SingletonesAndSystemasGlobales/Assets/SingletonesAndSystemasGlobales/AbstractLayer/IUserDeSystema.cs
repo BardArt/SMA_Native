@@ -1,8 +1,10 @@
+using UnityEngine;
+
 namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer
 {
 	public interface IUserDeSystema
 	{
-		int instanceID { get; }
+		EntityId instanceID { get; }
 
 		bool enabled { get; set; }
 	}

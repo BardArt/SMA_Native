@@ -55,40 +55,40 @@ Shader:
           Hash: a5a35c72fd3f790d6af5dd200f999ba9
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 1
-          _CameraDepthTexture: 5
-          _EnableLightLayers: 19
-          _EnableRayTracedReflections: 28
-          _EnableSkyReflection: 20
-          _EnvLightSkyEnabled: 18
-          _ExposureTexture: 6
-          _FogColor: 11
-          _FogColorMode: 12
-          _FogEnabled: 9
-          _HeightFogBaseExtinction: 15
-          _HeightFogBaseHeight: 16
-          _HeightFogBaseScattering: 14
-          _HeightFogExponents: 17
-          _IndirectDiffuseLightingLayers: 24
-          _IndirectDiffuseLightingMultiplier: 23
-          _IndirectDiffuseMode: 30
-          _InvViewProjMatrix: 32
-          _MaxFogDistance: 10
-          _MipFogParameters: 13
-          _NumTileFtplX: 29
-          _PrevExposureTexture: 7
-          _ProbeExposureScale: 21
-          _ReflectionLightingLayers: 26
-          _ReflectionLightingMultiplier: 25
-          _ReplaceDiffuseForIndirect: 22
-          _ScreenSize: 3
-          _SpecularOcclusionBlend: 27
-          _ViewMatrix: 31
-          g_TileList: 4
-          g_TileListOffset: 2
-          g_vLightListTile: 33
-          unity_OrthoParams: 8
+        - $Globals: 0
+        - ShaderVariablesGlobal: 1
+        - _CameraDepthTexture: 5
+        - _EnableLightLayers: 19
+        - _EnableRayTracedReflections: 28
+        - _EnableSkyReflection: 20
+        - _EnvLightSkyEnabled: 18
+        - _ExposureTexture: 6
+        - _FogColor: 11
+        - _FogColorMode: 12
+        - _FogEnabled: 9
+        - _HeightFogBaseExtinction: 15
+        - _HeightFogBaseHeight: 16
+        - _HeightFogBaseScattering: 14
+        - _HeightFogExponents: 17
+        - _IndirectDiffuseLightingLayers: 24
+        - _IndirectDiffuseLightingMultiplier: 23
+        - _IndirectDiffuseMode: 30
+        - _InvViewProjMatrix: 32
+        - _MaxFogDistance: 10
+        - _MipFogParameters: 13
+        - _NumTileFtplX: 29
+        - _PrevExposureTexture: 7
+        - _ProbeExposureScale: 21
+        - _ReflectionLightingLayers: 26
+        - _ReflectionLightingMultiplier: 25
+        - _ReplaceDiffuseForIndirect: 22
+        - _ScreenSize: 3
+        - _SpecularOcclusionBlend: 27
+        - _ViewMatrix: 31
+        - g_TileList: 4
+        - g_TileListOffset: 2
+        - g_vLightListTile: 33
+        - unity_OrthoParams: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -912,17 +912,17 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 5
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 6
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 7
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams:
@@ -1151,85 +1151,85 @@ Shader:
           Hash: c028ceb8de31b0780c36db59590b12aa
         m_Platforms: 04
         m_NameIndices:
-          EnvLightReflectionData: 9
-          ShaderVariablesGlobal: 8
-          ShaderVariablesPhysicallyBasedSky: 10
-          _AerosolDensityFalloff: 68
-          _AerosolScaleHeight: 69
-          _AerosolSeaLevelExtinction: 72
-          _AirDensityFalloff: 66
-          _AirScaleHeight: 67
-          _AirSeaLevelExtinction: 70
-          _AlphaMultiplier: 74
-          _AlphaSaturation: 73
-          _AmbientOcclusionParam: 39
-          _AreaShadowAtlasSize: 26
-          _CachedAreaShadowAtlasSize: 28
-          _CachedShadowAtlasSize: 27
-          _CameraDepthTexture: 0
-          _CascadeShadowAtlasSize: 25
-          _CascadeShadowCount: 31
-          _ContactShadowOpacity: 37
-          _ContactShadowTexture: 5
-          _CookieAtlas: 3
-          _CookieAtlasData: 46
-          _CookieAtlasSize: 45
-          _CubeScaleOffset: 63
-          _DirectionalLightCount: 29
-          _DirectionalLightDatas: 76
-          _DirectionalShadowIndex: 32
-          _DirectionalTransmissionMultiplier: 35
-          _EnableLightLayers: 33
-          _EnableRayTracedReflections: 58
-          _EnableSkyReflection: 34
-          _EnableSubsurfaceScattering: 54
-          _EnvLightDatas: 78
-          _EnvLightSkyEnabled: 30
-          _ExposureTexture: 1
-          _FogColor: 17
-          _FogColorMode: 18
-          _FogEnabled: 15
-          _HeightFogBaseExtinction: 21
-          _HeightFogBaseHeight: 22
-          _HeightFogBaseScattering: 20
-          _HeightFogExponents: 23
-          _IndirectDiffuseLightingLayers: 41
-          _IndirectDiffuseLightingMultiplier: 40
-          _IndirectDiffuseMode: 57
-          _IndirectDiffuseTexture: 6
-          _InvViewProjMatrix: 61
-          _LightDatas: 77
-          _MaxFogDistance: 16
-          _MicroShadowOpacity: 44
-          _MipFogParameters: 19
-          _NumTileFtplX: 49
-          _NumTileFtplY: 50
-          _PlanarCaptureVP: 64
-          _PlanarScaleOffset: 62
-          _PlanetCenterPosition: 71
-          _PlanetaryRadius: 65
-          _PrevExposureTexture: 2
-          _ProbeExposureScale: 36
-          _ReflectionAtlas: 4
-          _ReflectionAtlasCubeData: 47
-          _ReflectionAtlasPlanarData: 48
-          _ReflectionLightingLayers: 43
-          _ReflectionLightingMultiplier: 42
-          _ReplaceDiffuseForIndirect: 38
-          _ScreenSize: 12
-          _ShadowAtlasSize: 24
-          _ShapeParamsAndMaxScatterDists: 51
-          _SkyTexture: 7
-          _SpecularOcclusionBlend: 59
-          _TaaFrameInfo: 14
-          _TexturingModeFlags: 55
-          _TransmissionFlags: 56
-          _TransmissionTintsAndFresnel0: 52
-          _ViewMatrix: 60
-          _WorldScalesAndFilterRadiiAndThicknessRemaps: 53
-          _WorldSpaceCameraPos_Internal: 11
-          g_vLightListTile: 75
-          unity_OrthoParams: 13
+        - EnvLightReflectionData: 9
+        - ShaderVariablesGlobal: 8
+        - ShaderVariablesPhysicallyBasedSky: 10
+        - _AerosolDensityFalloff: 68
+        - _AerosolScaleHeight: 69
+        - _AerosolSeaLevelExtinction: 72
+        - _AirDensityFalloff: 66
+        - _AirScaleHeight: 67
+        - _AirSeaLevelExtinction: 70
+        - _AlphaMultiplier: 74
+        - _AlphaSaturation: 73
+        - _AmbientOcclusionParam: 39
+        - _AreaShadowAtlasSize: 26
+        - _CachedAreaShadowAtlasSize: 28
+        - _CachedShadowAtlasSize: 27
+        - _CameraDepthTexture: 0
+        - _CascadeShadowAtlasSize: 25
+        - _CascadeShadowCount: 31
+        - _ContactShadowOpacity: 37
+        - _ContactShadowTexture: 5
+        - _CookieAtlas: 3
+        - _CookieAtlasData: 46
+        - _CookieAtlasSize: 45
+        - _CubeScaleOffset: 63
+        - _DirectionalLightCount: 29
+        - _DirectionalLightDatas: 76
+        - _DirectionalShadowIndex: 32
+        - _DirectionalTransmissionMultiplier: 35
+        - _EnableLightLayers: 33
+        - _EnableRayTracedReflections: 58
+        - _EnableSkyReflection: 34
+        - _EnableSubsurfaceScattering: 54
+        - _EnvLightDatas: 78
+        - _EnvLightSkyEnabled: 30
+        - _ExposureTexture: 1
+        - _FogColor: 17
+        - _FogColorMode: 18
+        - _FogEnabled: 15
+        - _HeightFogBaseExtinction: 21
+        - _HeightFogBaseHeight: 22
+        - _HeightFogBaseScattering: 20
+        - _HeightFogExponents: 23
+        - _IndirectDiffuseLightingLayers: 41
+        - _IndirectDiffuseLightingMultiplier: 40
+        - _IndirectDiffuseMode: 57
+        - _IndirectDiffuseTexture: 6
+        - _InvViewProjMatrix: 61
+        - _LightDatas: 77
+        - _MaxFogDistance: 16
+        - _MicroShadowOpacity: 44
+        - _MipFogParameters: 19
+        - _NumTileFtplX: 49
+        - _NumTileFtplY: 50
+        - _PlanarCaptureVP: 64
+        - _PlanarScaleOffset: 62
+        - _PlanetCenterPosition: 71
+        - _PlanetaryRadius: 65
+        - _PrevExposureTexture: 2
+        - _ProbeExposureScale: 36
+        - _ReflectionAtlas: 4
+        - _ReflectionAtlasCubeData: 47
+        - _ReflectionAtlasPlanarData: 48
+        - _ReflectionLightingLayers: 43
+        - _ReflectionLightingMultiplier: 42
+        - _ReplaceDiffuseForIndirect: 38
+        - _ScreenSize: 12
+        - _ShadowAtlasSize: 24
+        - _ShapeParamsAndMaxScatterDists: 51
+        - _SkyTexture: 7
+        - _SpecularOcclusionBlend: 59
+        - _TaaFrameInfo: 14
+        - _TexturingModeFlags: 55
+        - _TransmissionFlags: 56
+        - _TransmissionTintsAndFresnel0: 52
+        - _ViewMatrix: 60
+        - _WorldScalesAndFilterRadiiAndThicknessRemaps: 53
+        - _WorldSpaceCameraPos_Internal: 11
+        - g_vLightListTile: 75
+        - unity_OrthoParams: 13
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1588,42 +1588,42 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 3
               m_Index: 7
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 4
               m_Index: 8
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 5
               m_Index: 9
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 6
               m_Index: 10
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 7
               m_Index: 11
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             m_BufferParams:

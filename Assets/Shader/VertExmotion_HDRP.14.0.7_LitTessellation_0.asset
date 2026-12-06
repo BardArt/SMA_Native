@@ -1994,32 +1994,32 @@ Shader:
           Hash: c08750c7a3abf153a0ce9fbdcfc9985f
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AlbedoAffectEmissive: 14
-          _BaseColor: 16
-          _BaseColorMap_ST: 17
-          _CameraViewProjMatrix: 21
-          _EmissiveColor: 13
-          _EmissiveExposureWeight: 15
-          _EnableDecals: 10
-          _EnableRecursiveRayTracing: 4
-          _FrustumPlanes: 19
-          _GlobalMipBias: 9
-          _GlobalTessellationFactorMultiplier: 20
-          _ProbeExposureScale: 11
-          _RayTracing: 7
-          _ScreenSize: 18
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 23
-          _TessellationFactorMinDistance: 22
-          _TessellationFactorTriangleSize: 24
-          _UVMappingMask: 12
-          _ViewProjMatrix: 25
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AlbedoAffectEmissive: 14
+        - _BaseColor: 16
+        - _BaseColorMap_ST: 17
+        - _CameraViewProjMatrix: 21
+        - _EmissiveColor: 13
+        - _EmissiveExposureWeight: 15
+        - _EnableDecals: 10
+        - _EnableRecursiveRayTracing: 4
+        - _FrustumPlanes: 19
+        - _GlobalMipBias: 9
+        - _GlobalTessellationFactorMultiplier: 20
+        - _ProbeExposureScale: 11
+        - _RayTracing: 7
+        - _ScreenSize: 18
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 23
+        - _TessellationFactorMinDistance: 22
+        - _TessellationFactorTriangleSize: 24
+        - _UVMappingMask: 12
+        - _ViewProjMatrix: 25
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3677,32 +3677,32 @@ Shader:
           Hash: 9ada1129cfc918abcfbb2950bc28ae48
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 10
-          UnityMetaPass: 2
-          UnityPerDraw: 1
-          UnityPerMaterial: 11
-          _AlbedoAffectEmissive: 18
-          _BaseColor: 21
-          _BaseColorMap: 9
-          _BaseColorMap_ST: 22
-          _EmissiveColor: 17
-          _EmissiveExposureWeight: 19
-          _ExposureTexture: 8
-          _GlobalMipBias: 15
-          _ProbeExposureScale: 16
-          _UVDetailsMappingMask: 23
-          _UVMappingMask: 24
-          _UVMappingMaskEmissive: 20
-          unity_DynamicLightmapST: 5
-          unity_LightmapST: 4
-          unity_MatrixVP: 3
-          unity_MaxOutputValue: 13
-          unity_MetaFragmentControl: 25
-          unity_MetaVertexControl: 7
-          unity_ObjectToWorld: 6
-          unity_OneOverOutputBoost: 12
-          unity_UseLinearSpace: 14
+        - $Globals: 0
+        - ShaderVariablesGlobal: 10
+        - UnityMetaPass: 2
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 11
+        - _AlbedoAffectEmissive: 18
+        - _BaseColor: 21
+        - _BaseColorMap: 9
+        - _BaseColorMap_ST: 22
+        - _EmissiveColor: 17
+        - _EmissiveExposureWeight: 19
+        - _ExposureTexture: 8
+        - _GlobalMipBias: 15
+        - _ProbeExposureScale: 16
+        - _UVDetailsMappingMask: 23
+        - _UVMappingMask: 24
+        - _UVMappingMaskEmissive: 20
+        - unity_DynamicLightmapST: 5
+        - unity_LightmapST: 4
+        - unity_MatrixVP: 3
+        - unity_MaxOutputValue: 13
+        - unity_MetaFragmentControl: 25
+        - unity_MetaVertexControl: 7
+        - unity_ObjectToWorld: 6
+        - unity_OneOverOutputBoost: 12
+        - unity_UseLinearSpace: 14
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4130,7 +4130,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 8
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 9
@@ -4321,22 +4321,22 @@ Shader:
           Hash: 973817e90c0d4cf5c3a9fa358dadc457
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 11
-          _FrustumPlanes: 8
-          _GlobalTessellationFactorMultiplier: 10
-          _ScreenSize: 7
-          _ShadowFrustumPlanes: 9
-          _TessellationFactor: 6
-          _TessellationFactorMaxDistance: 13
-          _TessellationFactorMinDistance: 12
-          _TessellationFactorTriangleSize: 14
-          _ViewProjMatrix: 15
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 11
+        - _FrustumPlanes: 8
+        - _GlobalTessellationFactorMultiplier: 10
+        - _ScreenSize: 7
+        - _ShadowFrustumPlanes: 9
+        - _TessellationFactor: 6
+        - _TessellationFactorMaxDistance: 13
+        - _TessellationFactorMinDistance: 12
+        - _TessellationFactorTriangleSize: 14
+        - _ViewProjMatrix: 15
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4967,23 +4967,23 @@ Shader:
           Hash: 703624dbf67ac31b1b6f1114394dc299
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 12
-          _EnableRecursiveRayTracing: 4
-          _FrustumPlanes: 10
-          _GlobalTessellationFactorMultiplier: 11
-          _RayTracing: 7
-          _ScreenSize: 9
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 14
-          _TessellationFactorMinDistance: 13
-          _TessellationFactorTriangleSize: 15
-          _ViewProjMatrix: 16
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 12
+        - _EnableRecursiveRayTracing: 4
+        - _FrustumPlanes: 10
+        - _GlobalTessellationFactorMultiplier: 11
+        - _RayTracing: 7
+        - _ScreenSize: 9
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 14
+        - _TessellationFactorMinDistance: 13
+        - _TessellationFactorTriangleSize: 15
+        - _ViewProjMatrix: 16
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5715,30 +5715,30 @@ Shader:
           Hash: d88377065f5071299740a5b77985fb33
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _CameraViewProjMatrix: 15
-          _FrustumPlanes: 10
-          _GlobalTessellationFactorMultiplier: 11
-          _InvViewMatrix: 13
-          _NonJitteredViewProjMatrix: 22
-          _PrevViewProjMatrix: 23
-          _ProjMatrix: 14
-          _ScreenSize: 9
-          _TessellationBackFaceCullEpsilon: 20
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 18
-          _TessellationFactorMinDistance: 17
-          _TessellationFactorTriangleSize: 19
-          _ViewMatrix: 12
-          _ViewProjMatrix: 21
-          _WorldSpaceCameraPos_Internal: 3
-          unity_MatrixPreviousM: 7
-          unity_MotionVectorsParams: 4
-          unity_ObjectToWorld: 5
-          unity_WorldToObject: 6
-          unity_WorldTransformParams: 16
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _CameraViewProjMatrix: 15
+        - _FrustumPlanes: 10
+        - _GlobalTessellationFactorMultiplier: 11
+        - _InvViewMatrix: 13
+        - _NonJitteredViewProjMatrix: 22
+        - _PrevViewProjMatrix: 23
+        - _ProjMatrix: 14
+        - _ScreenSize: 9
+        - _TessellationBackFaceCullEpsilon: 20
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 18
+        - _TessellationFactorMinDistance: 17
+        - _TessellationFactorTriangleSize: 19
+        - _ViewMatrix: 12
+        - _ViewProjMatrix: 21
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_MatrixPreviousM: 7
+        - unity_MotionVectorsParams: 4
+        - unity_ObjectToWorld: 5
+        - unity_WorldToObject: 6
+        - unity_WorldTransformParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6624,44 +6624,44 @@ Shader:
           Hash: 5d52e8f50cdb11a7cc88c7f52d18ce47
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 24
-          KVM_AxisXScale: 31
-          KVM_AxisYScale: 32
-          KVM_AxisZScale: 33
-          KVM_Link: 34
-          KVM_MotionAxis: 27
-          KVM_MotionDirection: 26
-          KVM_NbSensors: 35
-          KVM_RadiusCentripetalTorque: 28
-          KVM_SensorPosition: 25
-          KVM_Speed: 30
-          KVM_SquashStretch: 29
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AlphaCutoffPrepass: 9
-          _AlphaRemapMax: 14
-          _AlphaRemapMin: 13
-          _BaseColor: 11
-          _BaseColorMap: 7
-          _BaseColorMap_ST: 12
-          _CameraViewProjMatrix: 20
-          _FrustumPlanes: 18
-          _GlobalMipBias: 8
-          _GlobalTessellationFactorMultiplier: 19
-          _ScreenSize: 17
-          _TessellationFactor: 6
-          _TessellationFactorMaxDistance: 22
-          _TessellationFactorMinDistance: 21
-          _TessellationFactorTriangleSize: 23
-          _TessellationShapeFactor: 37
-          _UVDetailsMappingMask: 16
-          _UVMappingMask: 15
-          _UVMappingMaskEmissive: 10
-          _ViewProjMatrix: 36
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - $Globals: 24
+        - KVM_AxisXScale: 31
+        - KVM_AxisYScale: 32
+        - KVM_AxisZScale: 33
+        - KVM_Link: 34
+        - KVM_MotionAxis: 27
+        - KVM_MotionDirection: 26
+        - KVM_NbSensors: 35
+        - KVM_RadiusCentripetalTorque: 28
+        - KVM_SensorPosition: 25
+        - KVM_Speed: 30
+        - KVM_SquashStretch: 29
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AlphaCutoffPrepass: 9
+        - _AlphaRemapMax: 14
+        - _AlphaRemapMin: 13
+        - _BaseColor: 11
+        - _BaseColorMap: 7
+        - _BaseColorMap_ST: 12
+        - _CameraViewProjMatrix: 20
+        - _FrustumPlanes: 18
+        - _GlobalMipBias: 8
+        - _GlobalTessellationFactorMultiplier: 19
+        - _ScreenSize: 17
+        - _TessellationFactor: 6
+        - _TessellationFactorMaxDistance: 22
+        - _TessellationFactorMinDistance: 21
+        - _TessellationFactorTriangleSize: 23
+        - _TessellationShapeFactor: 37
+        - _UVDetailsMappingMask: 16
+        - _UVMappingMask: 15
+        - _UVMappingMaskEmissive: 10
+        - _ViewProjMatrix: 36
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -7384,127 +7384,127 @@ Shader:
           Hash: a89065a944f4d47eff75cc78ac4cf5f2
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 105
-          EnvLightReflectionData: 9
-          KVM_AxisXScale: 112
-          KVM_AxisYScale: 113
-          KVM_AxisZScale: 114
-          KVM_Link: 115
-          KVM_MotionAxis: 108
-          KVM_MotionDirection: 107
-          KVM_NbSensors: 118
-          KVM_NormalCorrection: 116
-          KVM_NormalSmooth: 117
-          KVM_RadiusCentripetalTorque: 109
-          KVM_SensorPosition: 106
-          KVM_Speed: 111
-          KVM_SquashStretch: 110
-          ShaderVariablesGlobal: 0
-          ShaderVariablesPhysicallyBasedSky: 10
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AerosolDensityFalloff: 92
-          _AerosolScaleHeight: 93
-          _AerosolSeaLevelExtinction: 96
-          _AirDensityFalloff: 90
-          _AirScaleHeight: 91
-          _AirSeaLevelExtinction: 94
-          _AlbedoAffectEmissive: 78
-          _AlphaCutoff: 73
-          _AlphaMultiplier: 98
-          _AlphaRemapMax: 84
-          _AlphaRemapMin: 83
-          _AlphaSaturation: 97
-          _AreaShadowAtlasSize: 33
-          _BaseColor: 80
-          _BaseColorMap_ST: 81
-          _BlendMode: 75
-          _CachedAreaShadowAtlasSize: 35
-          _CachedShadowAtlasSize: 34
-          _CameraViewProjMatrix: 101
-          _CascadeShadowAtlasSize: 32
-          _CascadeShadowCount: 38
-          _CookieAtlasData: 50
-          _CookieAtlasSize: 49
-          _CubeScaleOffset: 71
-          _DecalAtlasResolution: 61
-          _DirectionalLightCount: 36
-          _DirectionalShadowIndex: 39
-          _DoubleSidedConstants: 74
-          _EmissiveColor: 77
-          _EmissiveExposureWeight: 79
-          _EnableBlendModePreserveSpecularLighting: 76
-          _EnableDecalLayers: 60
-          _EnableDecals: 62
-          _EnableLightLayers: 40
-          _EnableRecursiveRayTracing: 4
-          _EnableSkyReflection: 41
-          _EnableVolumetricFog: 14
-          _EnergyConservingSpecularColor: 87
-          _EnvLightSkyEnabled: 37
-          _FogColor: 16
-          _FogColorMode: 17
-          _FogEnabled: 13
-          _FrustumPlanes: 99
-          _GlobalMipBias: 18
-          _GlobalTessellationFactorMultiplier: 100
-          _HeightFogBaseExtinction: 21
-          _HeightFogBaseHeight: 22
-          _HeightFogBaseScattering: 20
-          _HeightFogExponents: 24
-          _IndirectDiffuseLightingLayers: 45
-          _IndirectDiffuseLightingMultiplier: 44
-          _InvViewMatrix: 66
-          _MaxFogDistance: 15
-          _MicroShadowOpacity: 48
-          _MipFogParameters: 19
-          _NormalScale: 85
-          _NumTileClusteredX: 58
-          _NumTileClusteredY: 59
-          _OffScreenDownsampleFactor: 63
-          _OffScreenRendering: 64
-          _PlanarCaptureVP: 72
-          _PlanarScaleOffset: 70
-          _PlanetCenterPosition: 95
-          _PlanetaryRadius: 89
-          _ProbeExposureScale: 42
-          _ProjMatrix: 67
-          _RayTracing: 7
-          _ReflectionAtlasCubeData: 51
-          _ReflectionAtlasPlanarData: 52
-          _ReflectionLightingLayers: 47
-          _ReflectionLightingMultiplier: 46
-          _ReplaceDiffuseForIndirect: 43
-          _ScreenSize: 11
-          _ShadowAtlasSize: 31
-          _Smoothness: 82
-          _SpecularColor: 86
-          _TaaFrameInfo: 12
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 103
-          _TessellationFactorMinDistance: 102
-          _TessellationFactorTriangleSize: 104
-          _TessellationShapeFactor: 120
-          _UVMappingMask: 88
-          _VBufferDistanceEncodingParams: 28
-          _VBufferLastSliceDist: 30
-          _VBufferLightingViewportLimit: 27
-          _VBufferLightingViewportScale: 26
-          _VBufferRcpSliceCount: 29
-          _VBufferViewportSize: 25
-          _ViewMatrix: 65
-          _ViewProjMatrix: 119
-          _VolumetricFilteringEnabled: 23
-          _WorldSpaceCameraPos_Internal: 3
-          g_fClustBase: 53
-          g_fFarPlane: 55
-          g_fNearPlane: 54
-          g_iLog2NumClusters: 56
-          g_isLogBaseBufferEnabled: 57
-          unity_ObjectToWorld: 5
-          unity_RenderingLayer: 69
-          unity_WorldToObject: 6
-          unity_WorldTransformParams: 68
+        - $Globals: 105
+        - EnvLightReflectionData: 9
+        - KVM_AxisXScale: 112
+        - KVM_AxisYScale: 113
+        - KVM_AxisZScale: 114
+        - KVM_Link: 115
+        - KVM_MotionAxis: 108
+        - KVM_MotionDirection: 107
+        - KVM_NbSensors: 118
+        - KVM_NormalCorrection: 116
+        - KVM_NormalSmooth: 117
+        - KVM_RadiusCentripetalTorque: 109
+        - KVM_SensorPosition: 106
+        - KVM_Speed: 111
+        - KVM_SquashStretch: 110
+        - ShaderVariablesGlobal: 0
+        - ShaderVariablesPhysicallyBasedSky: 10
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AerosolDensityFalloff: 92
+        - _AerosolScaleHeight: 93
+        - _AerosolSeaLevelExtinction: 96
+        - _AirDensityFalloff: 90
+        - _AirScaleHeight: 91
+        - _AirSeaLevelExtinction: 94
+        - _AlbedoAffectEmissive: 78
+        - _AlphaCutoff: 73
+        - _AlphaMultiplier: 98
+        - _AlphaRemapMax: 84
+        - _AlphaRemapMin: 83
+        - _AlphaSaturation: 97
+        - _AreaShadowAtlasSize: 33
+        - _BaseColor: 80
+        - _BaseColorMap_ST: 81
+        - _BlendMode: 75
+        - _CachedAreaShadowAtlasSize: 35
+        - _CachedShadowAtlasSize: 34
+        - _CameraViewProjMatrix: 101
+        - _CascadeShadowAtlasSize: 32
+        - _CascadeShadowCount: 38
+        - _CookieAtlasData: 50
+        - _CookieAtlasSize: 49
+        - _CubeScaleOffset: 71
+        - _DecalAtlasResolution: 61
+        - _DirectionalLightCount: 36
+        - _DirectionalShadowIndex: 39
+        - _DoubleSidedConstants: 74
+        - _EmissiveColor: 77
+        - _EmissiveExposureWeight: 79
+        - _EnableBlendModePreserveSpecularLighting: 76
+        - _EnableDecalLayers: 60
+        - _EnableDecals: 62
+        - _EnableLightLayers: 40
+        - _EnableRecursiveRayTracing: 4
+        - _EnableSkyReflection: 41
+        - _EnableVolumetricFog: 14
+        - _EnergyConservingSpecularColor: 87
+        - _EnvLightSkyEnabled: 37
+        - _FogColor: 16
+        - _FogColorMode: 17
+        - _FogEnabled: 13
+        - _FrustumPlanes: 99
+        - _GlobalMipBias: 18
+        - _GlobalTessellationFactorMultiplier: 100
+        - _HeightFogBaseExtinction: 21
+        - _HeightFogBaseHeight: 22
+        - _HeightFogBaseScattering: 20
+        - _HeightFogExponents: 24
+        - _IndirectDiffuseLightingLayers: 45
+        - _IndirectDiffuseLightingMultiplier: 44
+        - _InvViewMatrix: 66
+        - _MaxFogDistance: 15
+        - _MicroShadowOpacity: 48
+        - _MipFogParameters: 19
+        - _NormalScale: 85
+        - _NumTileClusteredX: 58
+        - _NumTileClusteredY: 59
+        - _OffScreenDownsampleFactor: 63
+        - _OffScreenRendering: 64
+        - _PlanarCaptureVP: 72
+        - _PlanarScaleOffset: 70
+        - _PlanetCenterPosition: 95
+        - _PlanetaryRadius: 89
+        - _ProbeExposureScale: 42
+        - _ProjMatrix: 67
+        - _RayTracing: 7
+        - _ReflectionAtlasCubeData: 51
+        - _ReflectionAtlasPlanarData: 52
+        - _ReflectionLightingLayers: 47
+        - _ReflectionLightingMultiplier: 46
+        - _ReplaceDiffuseForIndirect: 43
+        - _ScreenSize: 11
+        - _ShadowAtlasSize: 31
+        - _Smoothness: 82
+        - _SpecularColor: 86
+        - _TaaFrameInfo: 12
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 103
+        - _TessellationFactorMinDistance: 102
+        - _TessellationFactorTriangleSize: 104
+        - _TessellationShapeFactor: 120
+        - _UVMappingMask: 88
+        - _VBufferDistanceEncodingParams: 28
+        - _VBufferLastSliceDist: 30
+        - _VBufferLightingViewportLimit: 27
+        - _VBufferLightingViewportScale: 26
+        - _VBufferRcpSliceCount: 29
+        - _VBufferViewportSize: 25
+        - _ViewMatrix: 65
+        - _ViewProjMatrix: 119
+        - _VolumetricFilteringEnabled: 23
+        - _WorldSpaceCameraPos_Internal: 3
+        - g_fClustBase: 53
+        - g_fFarPlane: 55
+        - g_fNearPlane: 54
+        - g_iLog2NumClusters: 56
+        - g_isLogBaseBufferEnabled: 57
+        - unity_ObjectToWorld: 5
+        - unity_RenderingLayer: 69
+        - unity_WorldToObject: 6
+        - unity_WorldTransformParams: 68
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -8998,84 +8998,84 @@ Shader:
           Hash: f7f351204c8de689aab2f2de7340c054
         m_Platforms: 04
         m_NameIndices:
-          EnvLightReflectionData: 9
-          ShaderVariablesGlobal: 0
-          ShaderVariablesPhysicallyBasedSky: 10
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AerosolDensityFalloff: 64
-          _AerosolScaleHeight: 65
-          _AerosolSeaLevelExtinction: 68
-          _AirDensityFalloff: 62
-          _AirScaleHeight: 63
-          _AirSeaLevelExtinction: 66
-          _AlbedoAffectEmissive: 60
-          _AlphaMultiplier: 70
-          _AlphaSaturation: 69
-          _AreaShadowAtlasSize: 33
-          _BaseColor: 58
-          _BaseColorMap_ST: 57
-          _CachedAreaShadowAtlasSize: 35
-          _CachedShadowAtlasSize: 34
-          _CameraViewProjMatrix: 73
-          _CascadeShadowAtlasSize: 32
-          _CascadeShadowCount: 38
-          _CookieAtlasData: 28
-          _CookieAtlasSize: 29
-          _CubeScaleOffset: 53
-          _DirectionalLightCount: 36
-          _DirectionalShadowIndex: 39
-          _EmissiveColor: 59
-          _EmissiveExposureWeight: 56
-          _EnableDecals: 25
-          _EnableLightLayers: 40
-          _EnableRecursiveRayTracing: 4
-          _EnableSkyReflection: 41
-          _EnvLightSkyEnabled: 37
-          _FogColor: 16
-          _FogColorMode: 17
-          _FogEnabled: 13
-          _FrustumPlanes: 71
-          _GlobalMipBias: 18
-          _GlobalTessellationFactorMultiplier: 72
-          _HeightFogBaseExtinction: 21
-          _HeightFogBaseHeight: 22
-          _HeightFogBaseScattering: 20
-          _HeightFogExponents: 24
-          _IndirectDiffuseLightingLayers: 45
-          _IndirectDiffuseLightingMultiplier: 44
-          _InvViewMatrix: 49
-          _MaxFogDistance: 15
-          _MicroShadowOpacity: 30
-          _MipFogParameters: 19
-          _OffScreenDownsampleFactor: 23
-          _OffScreenRendering: 14
-          _PlanarCaptureVP: 54
-          _PlanarScaleOffset: 52
-          _PlanetCenterPosition: 67
-          _PlanetaryRadius: 61
-          _ProbeExposureScale: 42
-          _ProjMatrix: 50
-          _RayTracing: 7
-          _ReflectionAtlasCubeData: 27
-          _ReflectionAtlasPlanarData: 26
-          _ReflectionLightingLayers: 47
-          _ReflectionLightingMultiplier: 46
-          _ReplaceDiffuseForIndirect: 43
-          _ScreenSize: 11
-          _ShadowAtlasSize: 31
-          _TaaFrameInfo: 12
-          _TessellationFactor: 8
-          _TessellationFactorMaxDistance: 75
-          _TessellationFactorMinDistance: 74
-          _TessellationFactorTriangleSize: 76
-          _UVMappingMask: 55
-          _ViewMatrix: 48
-          _ViewProjMatrix: 77
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 5
-          unity_RenderingLayer: 51
-          unity_WorldToObject: 6
+        - EnvLightReflectionData: 9
+        - ShaderVariablesGlobal: 0
+        - ShaderVariablesPhysicallyBasedSky: 10
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AerosolDensityFalloff: 64
+        - _AerosolScaleHeight: 65
+        - _AerosolSeaLevelExtinction: 68
+        - _AirDensityFalloff: 62
+        - _AirScaleHeight: 63
+        - _AirSeaLevelExtinction: 66
+        - _AlbedoAffectEmissive: 60
+        - _AlphaMultiplier: 70
+        - _AlphaSaturation: 69
+        - _AreaShadowAtlasSize: 33
+        - _BaseColor: 58
+        - _BaseColorMap_ST: 57
+        - _CachedAreaShadowAtlasSize: 35
+        - _CachedShadowAtlasSize: 34
+        - _CameraViewProjMatrix: 73
+        - _CascadeShadowAtlasSize: 32
+        - _CascadeShadowCount: 38
+        - _CookieAtlasData: 28
+        - _CookieAtlasSize: 29
+        - _CubeScaleOffset: 53
+        - _DirectionalLightCount: 36
+        - _DirectionalShadowIndex: 39
+        - _EmissiveColor: 59
+        - _EmissiveExposureWeight: 56
+        - _EnableDecals: 25
+        - _EnableLightLayers: 40
+        - _EnableRecursiveRayTracing: 4
+        - _EnableSkyReflection: 41
+        - _EnvLightSkyEnabled: 37
+        - _FogColor: 16
+        - _FogColorMode: 17
+        - _FogEnabled: 13
+        - _FrustumPlanes: 71
+        - _GlobalMipBias: 18
+        - _GlobalTessellationFactorMultiplier: 72
+        - _HeightFogBaseExtinction: 21
+        - _HeightFogBaseHeight: 22
+        - _HeightFogBaseScattering: 20
+        - _HeightFogExponents: 24
+        - _IndirectDiffuseLightingLayers: 45
+        - _IndirectDiffuseLightingMultiplier: 44
+        - _InvViewMatrix: 49
+        - _MaxFogDistance: 15
+        - _MicroShadowOpacity: 30
+        - _MipFogParameters: 19
+        - _OffScreenDownsampleFactor: 23
+        - _OffScreenRendering: 14
+        - _PlanarCaptureVP: 54
+        - _PlanarScaleOffset: 52
+        - _PlanetCenterPosition: 67
+        - _PlanetaryRadius: 61
+        - _ProbeExposureScale: 42
+        - _ProjMatrix: 50
+        - _RayTracing: 7
+        - _ReflectionAtlasCubeData: 27
+        - _ReflectionAtlasPlanarData: 26
+        - _ReflectionLightingLayers: 47
+        - _ReflectionLightingMultiplier: 46
+        - _ReplaceDiffuseForIndirect: 43
+        - _ScreenSize: 11
+        - _ShadowAtlasSize: 31
+        - _TaaFrameInfo: 12
+        - _TessellationFactor: 8
+        - _TessellationFactorMaxDistance: 75
+        - _TessellationFactorMinDistance: 74
+        - _TessellationFactorTriangleSize: 76
+        - _UVMappingMask: 55
+        - _ViewMatrix: 48
+        - _ViewProjMatrix: 77
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 5
+        - unity_RenderingLayer: 51
+        - unity_WorldToObject: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -11544,44 +11544,44 @@ Shader:
           Hash: a3c1c64525c68572cfb69535c8ca63c7
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 24
-          KVM_AxisXScale: 31
-          KVM_AxisYScale: 32
-          KVM_AxisZScale: 33
-          KVM_Link: 34
-          KVM_MotionAxis: 27
-          KVM_MotionDirection: 26
-          KVM_NbSensors: 35
-          KVM_RadiusCentripetalTorque: 28
-          KVM_SensorPosition: 25
-          KVM_Speed: 30
-          KVM_SquashStretch: 29
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AlphaCutoffPostpass: 9
-          _AlphaRemapMax: 14
-          _AlphaRemapMin: 13
-          _BaseColor: 11
-          _BaseColorMap: 7
-          _BaseColorMap_ST: 12
-          _CameraViewProjMatrix: 20
-          _FrustumPlanes: 18
-          _GlobalMipBias: 8
-          _GlobalTessellationFactorMultiplier: 19
-          _ScreenSize: 17
-          _TessellationFactor: 6
-          _TessellationFactorMaxDistance: 22
-          _TessellationFactorMinDistance: 21
-          _TessellationFactorTriangleSize: 23
-          _TessellationShapeFactor: 37
-          _UVDetailsMappingMask: 16
-          _UVMappingMask: 15
-          _UVMappingMaskEmissive: 10
-          _ViewProjMatrix: 36
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - $Globals: 24
+        - KVM_AxisXScale: 31
+        - KVM_AxisYScale: 32
+        - KVM_AxisZScale: 33
+        - KVM_Link: 34
+        - KVM_MotionAxis: 27
+        - KVM_MotionDirection: 26
+        - KVM_NbSensors: 35
+        - KVM_RadiusCentripetalTorque: 28
+        - KVM_SensorPosition: 25
+        - KVM_Speed: 30
+        - KVM_SquashStretch: 29
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AlphaCutoffPostpass: 9
+        - _AlphaRemapMax: 14
+        - _AlphaRemapMin: 13
+        - _BaseColor: 11
+        - _BaseColorMap: 7
+        - _BaseColorMap_ST: 12
+        - _CameraViewProjMatrix: 20
+        - _FrustumPlanes: 18
+        - _GlobalMipBias: 8
+        - _GlobalTessellationFactorMultiplier: 19
+        - _ScreenSize: 17
+        - _TessellationFactor: 6
+        - _TessellationFactorMaxDistance: 22
+        - _TessellationFactorMinDistance: 21
+        - _TessellationFactorTriangleSize: 23
+        - _TessellationShapeFactor: 37
+        - _UVDetailsMappingMask: 16
+        - _UVMappingMask: 15
+        - _UVMappingMaskEmissive: 10
+        - _ViewProjMatrix: 36
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2

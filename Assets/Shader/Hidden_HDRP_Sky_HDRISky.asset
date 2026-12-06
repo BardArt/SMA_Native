@@ -19,11 +19,11 @@ Shader:
           Hash: c3fdbf9ea0df58a368607d70e16693de
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Cubemap: 0
-          _Cubemap_HDR: 2
-          _PixelCoordToViewDirWS: 4
-          _SkyParam: 3
+        - $Globals: 1
+        - _Cubemap: 0
+        - _Cubemap_HDR: 2
+        - _PixelCoordToViewDirWS: 4
+        - _SkyParam: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -505,14 +505,14 @@ Shader:
           Hash: 7b880efb2698365e0ccfd21463e6cfb1
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 2
-          ShaderVariablesGlobal: 3
-          _Cubemap: 1
-          _Cubemap_HDR: 4
-          _ExposureTexture: 0
-          _PixelCoordToViewDirWS: 6
-          _ProbeExposureScale: 7
-          _SkyParam: 5
+        - $Globals: 2
+        - ShaderVariablesGlobal: 3
+        - _Cubemap: 1
+        - _Cubemap_HDR: 4
+        - _ExposureTexture: 0
+        - _PixelCoordToViewDirWS: 6
+        - _ProbeExposureScale: 7
+        - _SkyParam: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -887,7 +887,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
@@ -1014,50 +1014,50 @@ Shader:
           Hash: b22b21dcf91f4dca83f9894b443150ed
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 9
-          ShaderVariablesGlobal: 10
-          UnityPerDraw: 11
-          _AmbientOcclusionParam: 35
-          _AmbientOcclusionTexture: 2
-          _AreaLightCount: 30
-          _AreaShadowAtlasSize: 26
-          _BackplateParameters0: 14
-          _BackplateParameters1: 15
-          _BackplateParameters2: 16
-          _BackplateShadowFilter: 18
-          _BackplateShadowTint: 17
-          _CachedAreaLightShadowmapAtlas: 7
-          _CachedAreaShadowAtlasSize: 28
-          _CachedShadowAtlasSize: 27
-          _CachedShadowmapAtlas: 4
-          _CameraDepthTexture: 0
-          _CascadeShadowAtlasSize: 25
-          _CascadeShadowCount: 31
-          _Cubemap: 8
-          _Cubemap_HDR: 12
-          _DirectionalLightDatas: 40
-          _DirectionalShadowIndex: 32
-          _EnableLightLayers: 33
-          _ExposureTexture: 1
-          _HDDirectionalShadowData: 43
-          _HDShadowDatas: 42
-          _InvViewProjMatrix: 38
-          _LightDatas: 41
-          _PixelCoordToViewDirWS: 19
-          _ProbeExposureScale: 34
-          _PunctualLightCount: 29
-          _ScreenSize: 21
-          _ShadowAtlasSize: 24
-          _ShadowmapAreaAtlas: 6
-          _ShadowmapAtlas: 3
-          _ShadowmapCascadeAtlas: 5
-          _SkyParam: 13
-          _TaaFrameInfo: 23
-          _ViewMatrix: 36
-          _ViewProjMatrix: 37
-          _WorldSpaceCameraPos_Internal: 20
-          unity_OrthoParams: 22
-          unity_RenderingLayer: 39
+        - $Globals: 9
+        - ShaderVariablesGlobal: 10
+        - UnityPerDraw: 11
+        - _AmbientOcclusionParam: 35
+        - _AmbientOcclusionTexture: 2
+        - _AreaLightCount: 30
+        - _AreaShadowAtlasSize: 26
+        - _BackplateParameters0: 14
+        - _BackplateParameters1: 15
+        - _BackplateParameters2: 16
+        - _BackplateShadowFilter: 18
+        - _BackplateShadowTint: 17
+        - _CachedAreaLightShadowmapAtlas: 7
+        - _CachedAreaShadowAtlasSize: 28
+        - _CachedShadowAtlasSize: 27
+        - _CachedShadowmapAtlas: 4
+        - _CameraDepthTexture: 0
+        - _CascadeShadowAtlasSize: 25
+        - _CascadeShadowCount: 31
+        - _Cubemap: 8
+        - _Cubemap_HDR: 12
+        - _DirectionalLightDatas: 40
+        - _DirectionalShadowIndex: 32
+        - _EnableLightLayers: 33
+        - _ExposureTexture: 1
+        - _HDDirectionalShadowData: 43
+        - _HDShadowDatas: 42
+        - _InvViewProjMatrix: 38
+        - _LightDatas: 41
+        - _PixelCoordToViewDirWS: 19
+        - _ProbeExposureScale: 34
+        - _PunctualLightCount: 29
+        - _ScreenSize: 21
+        - _ShadowAtlasSize: 24
+        - _ShadowmapAreaAtlas: 6
+        - _ShadowmapAtlas: 3
+        - _ShadowmapCascadeAtlas: 5
+        - _SkyParam: 13
+        - _TaaFrameInfo: 23
+        - _ViewMatrix: 36
+        - _ViewProjMatrix: 37
+        - _WorldSpaceCameraPos_Internal: 20
+        - unity_OrthoParams: 22
+        - unity_RenderingLayer: 39
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1432,42 +1432,42 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 2
               m_Index: 4
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 5
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 4
               m_Index: 6
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 5
               m_Index: 7
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 6
               m_Index: 8
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 7
               m_Index: 9
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 8
@@ -1740,13 +1740,13 @@ Shader:
           Hash: b7e6f7b4c9aaf0062d4572b70bfe10ff
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 1
-          _BackplateParameters0: 2
-          _BackplateParameters1: 3
-          _PixelCoordToViewDirWS: 4
-          _ViewProjMatrix: 6
-          _WorldSpaceCameraPos_Internal: 5
+        - $Globals: 0
+        - ShaderVariablesGlobal: 1
+        - _BackplateParameters0: 2
+        - _BackplateParameters1: 3
+        - _PixelCoordToViewDirWS: 4
+        - _ViewProjMatrix: 6
+        - _WorldSpaceCameraPos_Internal: 5
         m_Type: 0
         m_State:
           serializedVersion: 2

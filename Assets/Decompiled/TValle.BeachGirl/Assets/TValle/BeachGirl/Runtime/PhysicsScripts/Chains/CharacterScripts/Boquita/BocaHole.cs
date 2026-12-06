@@ -46,7 +46,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 
 		public override bool usarLimitadorDePolaridad => false;
 
-		protected override PhysicMaterial wallMaterial => Singleton<ColecionDePhysicsMaterials>.instance.innerBoca;
+		protected override PhysicsMaterial wallMaterial => Singleton<ColecionDePhysicsMaterials>.instance.innerBoca;
 
 		protected override string boneRootName => MapaSingleton<MapaSingletonDeFemaleBones>.instance.LabiosRoot;
 

@@ -259,11 +259,11 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 
 		[ReadOnlyUI]
 		[SerializeField]
-		private PhysicMaterial m_PhysicMaterialInstance;
+		private PhysicsMaterial m_PhysicMaterialInstance;
 
 		[ReadOnlyUI]
 		[SerializeField]
-		private PhysicMaterial m_PhysicMaterialOriginal;
+		private PhysicsMaterial m_PhysicMaterialOriginal;
 
 		private HashSet<Collider> m_ignoringColliders = new HashSet<Collider>();
 
@@ -564,8 +564,8 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 			{
 				m_PhysicMaterialInstance = UnityEngine.Object.Instantiate(m_collider.sharedMaterial);
 				m_collider.sharedMaterial = m_PhysicMaterialInstance;
-				m_PhysicMaterialInstance.frictionCombine = PhysicMaterialCombine.Average;
-				PhysicMaterial physicMaterialInstance = m_PhysicMaterialInstance;
+				m_PhysicMaterialInstance.frictionCombine = PhysicsMaterialCombine.Average;
+				PhysicsMaterial physicMaterialInstance = m_PhysicMaterialInstance;
 				float dynamicFriction = (m_PhysicMaterialInstance.staticFriction = 0f);
 				physicMaterialInstance.dynamicFriction = dynamicFriction;
 			}
@@ -575,7 +575,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 				timeLeft -= Time.deltaTime;
 				if (m_PhysicMaterialInstance != null)
 				{
-					PhysicMaterial physicMaterialInstance2 = m_PhysicMaterialInstance;
+					PhysicsMaterial physicMaterialInstance2 = m_PhysicMaterialInstance;
 					float dynamicFriction = (m_PhysicMaterialInstance.staticFriction = Mathf.InverseLerp(timeLeftInicial, 0f, timeLeft).OutPow(3f));
 					physicMaterialInstance2.dynamicFriction = dynamicFriction;
 				}

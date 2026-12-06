@@ -19,9 +19,9 @@ Shader:
           Hash: b5ec5568306f13588cf948c12e2bcc55
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 2
-          _BlitScaleBias: 1
+        - $Globals: 0
+        - _BlitMipLevel: 2
+        - _BlitScaleBias: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -485,9 +485,9 @@ Shader:
           Hash: dc063dc08f3eb5eb3962f62da6d622fb
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 2
-          _BlitScaleBias: 1
+        - $Globals: 0
+        - _BlitMipLevel: 2
+        - _BlitScaleBias: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -951,10 +951,10 @@ Shader:
           Hash: ff7637fe57f64320beaa15d636fd295b
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 3
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitMipLevel: 3
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1423,10 +1423,10 @@ Shader:
           Hash: cf3724c230ef07ea19111c423741960a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 3
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitMipLevel: 3
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1895,12 +1895,12 @@ Shader:
           Hash: 1bb6032d98f56ba7ac957c4c00a86314
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2379,12 +2379,12 @@ Shader:
           Hash: f4cc177eca52fc556d3688151a0de5ef
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2863,12 +2863,12 @@ Shader:
           Hash: 6ac17b77888b93d6acf3d7564c9da405
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3347,12 +3347,12 @@ Shader:
           Hash: 314ad960c3568baea060bfa551194648
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3831,12 +3831,12 @@ Shader:
           Hash: 11c72391b89f6de904e014f83b1c604a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4315,12 +4315,12 @@ Shader:
           Hash: dc2c928fed72b5e954e4175d7dba432e
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4799,12 +4799,12 @@ Shader:
           Hash: 654272f28b5b4ec7e9ed586cdaabc6f5
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5283,12 +5283,12 @@ Shader:
           Hash: fe0537b2115a29f41f506c2c56ac513d
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5767,12 +5767,12 @@ Shader:
           Hash: b173bbaeca384b37dd5fd02da6d06619
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6251,12 +6251,12 @@ Shader:
           Hash: fd6cc6b01f2eff07f1c8258400b91bd3
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 5
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitMipLevel: 5
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6735,11 +6735,11 @@ Shader:
           Hash: 8ed4316e511eba243b720831616d4b84
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 3
-          _BlitMipLevel: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitCubeTexture: 3
+        - _BlitMipLevel: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -7114,7 +7114,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -7213,11 +7213,11 @@ Shader:
           Hash: fff8c64ad1942a67efb9249bd7f17cdc
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 3
-          _BlitMipLevel: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitCubeTexture: 3
+        - _BlitMipLevel: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -7592,7 +7592,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -7691,11 +7691,11 @@ Shader:
           Hash: 8eb4e6b11511a2f7031e8581f951828e
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 3
-          _BlitMipLevel: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitCubeTexture: 3
+        - _BlitMipLevel: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -8070,7 +8070,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -8169,11 +8169,11 @@ Shader:
           Hash: c9977d2d2ae35c6c0d8a5bf903939b6b
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 3
-          _BlitMipLevel: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitCubeTexture: 3
+        - _BlitMipLevel: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -8548,7 +8548,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -8647,10 +8647,10 @@ Shader:
           Hash: d139071ec837a1056ddb7e00d11c4105
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 3
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitMipLevel: 3
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -9119,10 +9119,10 @@ Shader:
           Hash: 9448527a63d60b0422890689524807d6
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 3
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitMipLevel: 3
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -9591,10 +9591,10 @@ Shader:
           Hash: 2a0f295ffb11893143981b1d1f721c99
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitMipLevel: 3
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
+        - $Globals: 0
+        - _BlitMipLevel: 3
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -10063,13 +10063,13 @@ Shader:
           Hash: 19b511e24b3dc13f4665aed7a8e12791
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 5
-          _BlitMipLevel: 6
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitCubeTexture: 5
+        - _BlitMipLevel: 6
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -10486,7 +10486,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 5
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []
@@ -10585,13 +10585,13 @@ Shader:
           Hash: 7f833d5fbf3de81a9e8d31f59f6d48af
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _BlitCubeTexture: 5
-          _BlitMipLevel: 6
-          _BlitPaddingSize: 4
-          _BlitScaleBias: 1
-          _BlitScaleBiasRt: 2
-          _BlitTextureSize: 3
+        - $Globals: 0
+        - _BlitCubeTexture: 5
+        - _BlitMipLevel: 6
+        - _BlitPaddingSize: 4
+        - _BlitScaleBias: 1
+        - _BlitScaleBiasRt: 2
+        - _BlitTextureSize: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -11008,7 +11008,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 5
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []

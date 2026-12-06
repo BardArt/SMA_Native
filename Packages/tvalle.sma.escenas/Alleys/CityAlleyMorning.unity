@@ -88,7 +88,7 @@ LightmapSettings:
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
   m_LightingDataAsset: {fileID: 112000000, guid: d1c3974d76a5a184394262751ccffe66, type: 2}
-  m_LightingSettings: {fileID: 850595691, guid: e6ed6af118a09b343ad63c2f66873c4d, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: a5ace86046037d540be85cf4b319f086, type: 2}
 --- !u!196 &2396
 NavMeshSettings:
   serializedVersion: 2
@@ -9714,6 +9714,7 @@ Transform:
   m_Children:
   - {fileID: 505}
   - {fileID: 523}
+  - {fileID: 8410000002}
   m_Father: {fileID: 528}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -57703,15 +57704,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  asset: {fileID: 11400000, guid: 460b03de18b54604c8fecbcab111fcca, type: 2}
-  cellSharedDataAsset: {fileID: 4900000, guid: aede11d0bd3440444b3de5d8209d0298, type: 3}
-  cellSupportDataAsset: {fileID: 0}
-  serializedScenarios:
-  - scenario: Default
-    data:
-      sceneHash: 703554661
-      cellDataAsset: {fileID: 4900000, guid: 8bcf177b806c496429e15b6cbdd8d237, type: 3}
-      cellOptionalDataAsset: {fileID: 4900000, guid: b2e59c3aface93843b1d826be74a5aed, type: 3}
+  serializedBakingSet: {fileID: 11400000, guid: 3013f6b6ef264b2197267f3ef8276231, type: 2}
+  sceneGUID: 6be03a76ab88488409d0bb8eeeb41f34
+  obsoleteAsset: {fileID: 0}
+  obsoleteCellSharedDataAsset: {fileID: 0}
+  obsoleteCellSupportDataAsset: {fileID: 0}
+  obsoleteSerializedScenarios: []
 --- !u!114 &2425
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59769,3 +59767,70 @@ MonoBehaviour:
   m_isAdded: 1
   m_tipo: 3
   m_emisorOriginal: {fileID: 2100000, guid: 6da4209e46d909f48a1e5cbb829df090, type: 2}
+--- !u!1 &8410000001
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 8410000002}
+  - component: {fileID: 8410000003}
+  - component: {fileID: 8410000004}
+  m_Layer: 0
+  m_Name: Scene View Volumes
+  m_TagString: EditorOnly
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8410000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8410000001}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 520}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8410000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8410000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: 286735fd598a30543a9d70a5198ac799, type: 2}
+--- !u!114 &8410000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8410000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_IsGlobal: 1
+  priority: 1
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: 29fa1d4c82305224789a67a05d6cd1dd, type: 2}

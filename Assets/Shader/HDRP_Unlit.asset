@@ -791,9 +791,9 @@ Shader:
           Hash: 31610d626c0116e7f111db9b014e021c
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1239,14 +1239,14 @@ Shader:
           Hash: 744ef4bc7442425a348f62cd296405ae
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 7
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MotionVectorsParams: 6
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 7
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MotionVectorsParams: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1747,19 +1747,19 @@ Shader:
           Hash: b15e39f7e7a2456a269d8af19eb55c01
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerMaterial: 4
-          _DeExposureMultiplier: 8
-          _EmissiveColor: 11
-          _EmissiveExposureWeight: 12
-          _ExposureTexture: 3
-          _GlobalMipBias: 5
-          _OffScreenRendering: 7
-          _ProbeExposureScale: 6
-          _UnlitColor: 9
-          _UnlitColorMap_ST: 10
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - UnityPerMaterial: 4
+        - _DeExposureMultiplier: 8
+        - _EmissiveColor: 11
+        - _EmissiveExposureWeight: 12
+        - _ExposureTexture: 3
+        - _GlobalMipBias: 5
+        - _OffScreenRendering: 7
+        - _ProbeExposureScale: 6
+        - _UnlitColor: 9
+        - _UnlitColorMap_ST: 10
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2144,7 +2144,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -2286,9 +2286,9 @@ Shader:
           Hash: fb5cf03689404923b9316fe25a751ade
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2750,19 +2750,19 @@ Shader:
           Hash: ccef82e325a8e61570aa07d0c4c3a380
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerMaterial: 4
-          _DistortionBlurRemapMax: 11
-          _DistortionBlurRemapMin: 10
-          _DistortionBlurScale: 9
-          _DistortionScale: 6
-          _DistortionVectorBias: 8
-          _DistortionVectorMap: 3
-          _DistortionVectorMap_ST: 12
-          _DistortionVectorScale: 7
-          _GlobalMipBias: 5
-          _ViewProjMatrix: 2
-          _WorldSpaceCameraPos_Internal: 1
+        - ShaderVariablesGlobal: 0
+        - UnityPerMaterial: 4
+        - _DistortionBlurRemapMax: 11
+        - _DistortionBlurRemapMin: 10
+        - _DistortionBlurScale: 9
+        - _DistortionScale: 6
+        - _DistortionVectorBias: 8
+        - _DistortionVectorMap: 3
+        - _DistortionVectorMap_ST: 12
+        - _DistortionVectorScale: 7
+        - _GlobalMipBias: 5
+        - _ViewProjMatrix: 2
+        - _WorldSpaceCameraPos_Internal: 1
         m_Type: 0
         m_State:
           serializedVersion: 2

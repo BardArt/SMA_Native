@@ -10,7 +10,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 		[Serializable]
 		public class Configuracion
 		{
-			public PhysicMaterial material;
+			public PhysicsMaterial material;
 
 			public Vector3 boneForward = Vector3.forward;
 
@@ -56,7 +56,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 			if (configuracion.material != null)
 			{
 				SphereCollider baseCollider = m_baseCollider;
-				PhysicMaterial sharedMaterial = (m_collider.sharedMaterial = configuracion.material);
+				PhysicsMaterial sharedMaterial = (m_collider.sharedMaterial = configuracion.material);
 				baseCollider.sharedMaterial = sharedMaterial;
 			}
 			m_collider.center = configuracion.boneForward.normalized * (configuracion.virtualTipDistance * 0.5f);

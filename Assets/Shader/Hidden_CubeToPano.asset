@@ -43,13 +43,13 @@ Shader:
           Hash: b3a94e9611971d661e72b4c96a42f6d4
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _cubeMipLvl: 6
-          _srcCubeTexture: 4
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - $Globals: 5
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _cubeMipLvl: 6
+        - _srcCubeTexture: 4
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

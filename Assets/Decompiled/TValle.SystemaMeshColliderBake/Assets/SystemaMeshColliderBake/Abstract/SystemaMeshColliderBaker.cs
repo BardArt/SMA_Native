@@ -4,12 +4,13 @@ using Assets.SystemaMeshColliderBake.Abstract.Jobs;
 using Unity.Collections;
 using Unity.Jobs;
 using Unity.Mathematics;
+using UnityEngine;
 
 namespace Assets.SystemaMeshColliderBake.Abstract
 {
 	public abstract class SystemaMeshColliderBaker<TSystema, TIUserDeSystema> : SystemaConUsuarios<TSystema, TIUserDeSystema> where TSystema : SystemaConUsuarios<TSystema, TIUserDeSystema> where TIUserDeSystema : IMeshColliderBakerUser<TSystema>
 	{
-		private NativeArray<int> m_meshIDs;
+		private NativeArray<EntityId> m_meshIDs;
 
 		private NativeArray<bool> m_convexs;
 
@@ -32,7 +33,7 @@ namespace Assets.SystemaMeshColliderBake.Abstract
 			}
 		}
 
-		public void UpdateUserData(int meshID, bool convex, bool doBake, TIUserDeSystema user)
+		public void UpdateUserData(EntityId meshID, bool convex, bool doBake, TIUserDeSystema user)
 		{
 			int index = ObtenerIndexDeUsuario(user);
 			m_meshIDs[index] = meshID;
@@ -46,15 +47,15 @@ namespace Assets.SystemaMeshColliderBake.Abstract
 			JobHandle jobHandle = default(JobHandle);
 			if (m_meshIDs.IsCreated)
 			{
-				NativeArray<int> meshIDs = m_meshIDs;
-				NativeArray<int> nativeArray = new NativeArray<int>(length, Allocator.Persistent);
+				NativeArray<EntityId> meshIDs = m_meshIDs;
+				NativeArray<EntityId> nativeArray = new NativeArray<EntityId>(length, Allocator.Persistent);
 				jobHandle = UsuariosDeSystemaHandles.MoverArrayData(meshIDs, nativeArray, usersWentFromToIndex, wentFromToCount, jobHandle);
 				meshIDs.Dispose(jobHandle);
 				m_meshIDs = nativeArray;
 			}
 			else
 			{
-				m_meshIDs = new NativeArray<int>(length, Allocator.Persistent);
+				m_meshIDs = new NativeArray<EntityId>(length, Allocator.Persistent);
 			}
 			if (m_convexs.IsCreated)
 			{

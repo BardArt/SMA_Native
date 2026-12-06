@@ -566,11 +566,11 @@ Shader:
           Hash: eb3bfd40d0d7cee9d2a41b98e1c7c623
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1019,17 +1019,17 @@ Shader:
           Hash: f05959df98f143d1ee8092347ae4d794
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 10
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MatrixPreviousM: 9
-          unity_MotionVectorsParams: 6
-          unity_ObjectToWorld: 7
-          unity_WorldToObject: 8
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 10
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MatrixPreviousM: 9
+        - unity_MotionVectorsParams: 6
+        - unity_ObjectToWorld: 7
+        - unity_WorldToObject: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1533,12 +1533,12 @@ Shader:
           Hash: 420b0b3233872e9b3bbe547ab8ae8ee4
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1992,15 +1992,15 @@ Shader:
           Hash: 3c951f9794a723f4eb764fc603c3fe0b
         m_Platforms: 04
         m_NameIndices:
-          ObjectColor: 8
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 5
-          _DeExposureMultiplier: 7
-          _OffScreenRendering: 6
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ObjectColor: 8
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 5
+        - _DeExposureMultiplier: 7
+        - _OffScreenRendering: 6
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2

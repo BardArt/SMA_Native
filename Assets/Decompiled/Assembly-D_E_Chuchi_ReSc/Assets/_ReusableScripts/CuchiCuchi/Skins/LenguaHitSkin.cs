@@ -58,7 +58,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			Init(hitPartEnum, boneTransform, VisualSkin);
 		}
 
-		protected override PhysicMaterial ObtenerClonePhysicMaterial()
+		protected override PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.senos);
 		}

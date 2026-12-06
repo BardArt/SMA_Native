@@ -293,7 +293,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		private TouchedByObj m_TouchedByCharacteres;
 
-		private PhysicMaterial m_OwnPhysicMaterial;
+		private PhysicsMaterial m_OwnPhysicMaterial;
 
 		private List<BodyPartEnum> m_temp = new List<BodyPartEnum>();
 
@@ -348,7 +348,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		protected virtual bool? isKinematic => true;
 
-		public PhysicMaterial ownPhysicMaterial
+		public PhysicsMaterial ownPhysicMaterial
 		{
 			get
 			{
@@ -502,7 +502,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			return skinCollidersSet.Contains(collider);
 		}
 
-		protected virtual PhysicMaterial ObtenerClonePhysicMaterial()
+		protected virtual PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.skin);
 		}

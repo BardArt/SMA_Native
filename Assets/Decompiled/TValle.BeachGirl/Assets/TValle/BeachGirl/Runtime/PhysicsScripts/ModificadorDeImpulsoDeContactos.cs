@@ -27,8 +27,10 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 			for (int i = 0; i < arg2.Length; i++)
 			{
 				ModifiableContactPair modifiableContactPair = arg2[i];
-				bool flag = m_collidersIds.Contains(modifiableContactPair.colliderInstanceID);
-				bool flag2 = m_collidersIds.Contains(modifiableContactPair.otherColliderInstanceID);
+				var colliderId = modifiableContactPair.colliderEntityId;
+				var otherColliderId = modifiableContactPair.otherColliderEntityId;
+				bool flag = m_collidersIds.Contains(colliderId);
+				bool flag2 = m_collidersIds.Contains(otherColliderId);
 				if (!flag && !flag2)
 				{
 					continue;
@@ -39,12 +41,12 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 					float separation = modifiableContactPair.GetSeparation(i);
 					if (flag)
 					{
-						float num2 = Procesar(modifiableContactPair.colliderInstanceID, flag2 ? new int?(modifiableContactPair.otherColliderInstanceID) : ((int?)null), separation);
+						float num2 = Procesar(colliderId, flag2 ? otherColliderId : (EntityId?)null, separation);
 						num = ((num2 < num) ? num2 : num);
 					}
 					if (flag2)
 					{
-						float num3 = Procesar(modifiableContactPair.otherColliderInstanceID, flag ? new int?(modifiableContactPair.colliderInstanceID) : ((int?)null), separation);
+						float num3 = Procesar(otherColliderId, flag ? colliderId : (EntityId?)null, separation);
 						num = ((num3 < num) ? num3 : num);
 					}
 					modifiableContactPair.SetMaxImpulse(i, num);
@@ -53,15 +55,15 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts
 			}
 		}
 
-		private float Procesar(int colliderInstanceID, int? otherColliderInstanceID, float separacion)
+		private float Procesar(EntityId colliderInstanceID, EntityId? otherColliderInstanceID, float separacion)
 		{
-			int key = m_colliderToUserID[colliderInstanceID];
+			EntityId key = m_colliderToUserID[colliderInstanceID];
 			Data data = m_dataDeUserID[key];
 			float t = Mathf.InverseLerp(data.separationRange.y, data.separationRange.x, separacion);
 			float num = Mathf.Lerp(data.impulseCap, 0f, t);
 			if (otherColliderInstanceID.HasValue)
 			{
-				int key2 = m_colliderToUserID[otherColliderInstanceID.Value];
+				EntityId key2 = m_colliderToUserID[otherColliderInstanceID.Value];
 				int layer = m_dataDeUserID[key2].layer;
 				float2 @float = data.separationRangePerLayer[layer];
 				float a = data.impulseCapPerLayer[layer];

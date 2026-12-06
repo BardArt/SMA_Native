@@ -222,6 +222,8 @@ namespace Assets.Scripts.MeshCalcules.ImplementacionLayer.WorkingMeshCalcules.Ab
 
 		private JobHandle ShapeKeysBindingHandle;
 
+		private JobHandle CurrentVerticesReaders;
+
 		public int binePosesCount => m_bindPoses.Length;
 
 		public int boneWeightsCount => m_boneWeights.Length;
@@ -519,8 +521,21 @@ namespace Assets.Scripts.MeshCalcules.ImplementacionLayer.WorkingMeshCalcules.Ab
 
 		protected abstract void Initiated();
 
+		public void RegisterCurrentVerticesReader(JobHandle Reader)
+		{
+			CurrentVerticesReaders = CurrentVerticesReaders.Equals(default(JobHandle))
+				? Reader
+				: JobHandle.CombineDependencies(CurrentVerticesReaders, Reader);
+		}
+
+		protected void CompleteCurrentVerticesReaders()
+		{
+			CurrentVerticesReaders.Complete();
+		}
+
 		protected virtual void OnDestroy()
 		{
+			CompleteCurrentVerticesReaders();
 			ShapeKeysBindingHandle.Complete();
 			if (m_workingMeshFueInstanciadoPorEsteObjeto)
 			{

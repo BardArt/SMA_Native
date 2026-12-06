@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
+using UnityEngine.Rendering;
 using UnityEngine.ResourceManagement.AsyncOperations;
 using UnityEngine.SceneManagement;
 
@@ -387,6 +388,17 @@ namespace Assets._ReusableScripts.Scenes
 			}
 		}
 
+		public static AsyncOperation UnloadUnusedAssets()
+		{
+			var probeVolume = ProbeReferenceVolume.instance;
+			if (probeVolume.isInitialized)
+			{
+				// Release queued probe cells before Unity can evict their baking set.
+				probeVolume.PerformPendingOperations();
+			}
+			return Resources.UnloadUnusedAssets();
+		}
+
 		private IEnumerator UpdateSceneLoader()
 		{
 			while (true)
@@ -426,7 +438,7 @@ namespace Assets._ReusableScripts.Scenes
 						m_currentPedido = null;
 						if (!finalizado.doLoadOrDoUnload)
 						{
-							yield return Resources.UnloadUnusedAssets();
+							yield return UnloadUnusedAssets();
 						}
 						finalizado.PedidoFinalizado();
 					}
@@ -455,7 +467,7 @@ namespace Assets._ReusableScripts.Scenes
 								m_hidingLoadingUI = Singleton<LoadingPanel>.instance.hidingModificable.ObtenerModificadorNotNull(this);
 								yield return SceneManager.UnloadSceneAsync(8);
 								yield return null;
-								yield return Resources.UnloadUnusedAssets();
+								yield return UnloadUnusedAssets();
 								m_pedidoScenaOperation = null;
 							}
 							else
@@ -487,7 +499,7 @@ namespace Assets._ReusableScripts.Scenes
 								m_hidingLoadingUI?.TryRemoverDeOwner();
 								yield return SceneManager.UnloadSceneAsync(0);
 								yield return null;
-								yield return Resources.UnloadUnusedAssets();
+								yield return UnloadUnusedAssets();
 								m_pedidoScenaOperation = null;
 							}
 							else

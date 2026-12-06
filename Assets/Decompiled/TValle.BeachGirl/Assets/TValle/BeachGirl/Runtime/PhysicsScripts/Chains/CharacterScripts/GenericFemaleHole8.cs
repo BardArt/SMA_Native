@@ -89,7 +89,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 
 		public ModificableDeFloat modificableDeFriccionGeneral = new ModificableDeFloat(1f);
 
-		private PhysicMaterial m_PhysicMaterialWalls;
+		private PhysicsMaterial m_PhysicMaterialWalls;
 
 		private Dictionary<CircularChainPointStretcherJoint, HoleWallPointCollider> m_CollidersDePntos = new Dictionary<CircularChainPointStretcherJoint, HoleWallPointCollider>();
 
@@ -164,7 +164,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 
 		public float defaultDynamicFriccion => m_defaultDynamicFricc;
 
-		public PhysicMaterial currentPhysicMaterial => m_PhysicMaterialWalls;
+		public PhysicsMaterial currentPhysicMaterial => m_PhysicMaterialWalls;
 
 		protected override bool chainRigidbodyIsKinematic => false;
 
@@ -176,7 +176,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 
 		IFemaleChar IFemaleHole.femaleChar => m_FemaleChar;
 
-		protected abstract PhysicMaterial wallMaterial { get; }
+		protected abstract PhysicsMaterial wallMaterial { get; }
 
 		protected abstract string boneRootName { get; }
 

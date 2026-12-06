@@ -7,7 +7,7 @@ namespace Assets.SystemaMeshColliderBake.Abstract.Jobs
 	public struct JobPhysicsBakeSingle : IJob
 	{
 		[ReadOnly]
-		public int meshID;
+		public EntityId meshID;
 
 		[ReadOnly]
 		public bool convex;

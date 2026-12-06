@@ -2,12 +2,12 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!48 &4800000
 Shader:
-  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Shader Graphs/Water
+  serializedVersion: 4
   m_ParsedForm:
     m_PropInfo:
       m_Props:
@@ -16,48 +16,48 @@ Shader:
         m_Attributes: []
         m_Type: 0
         m_Flags: 1
-        m_DefValue[0]: 1
-        m_DefValue[1]: 1
-        m_DefValue[2]: 1
-        m_DefValue[3]: 1
+        'm_DefValue[0]': 1
+        'm_DefValue[1]': 1
+        'm_DefValue[2]': 1
+        'm_DefValue[3]': 1
         m_DefTexture:
-          m_DefaultName:
+          m_DefaultName: 
           m_TexDim: 1
       - m_Name: unity_Lightmaps
         m_Description: unity_Lightmaps
         m_Attributes: []
         m_Type: 4
         m_Flags: 5
-        m_DefValue[0]: 0
-        m_DefValue[1]: 0
-        m_DefValue[2]: 0
-        m_DefValue[3]: 0
+        'm_DefValue[0]': 0
+        'm_DefValue[1]': 0
+        'm_DefValue[2]': 0
+        'm_DefValue[3]': 0
         m_DefTexture:
-          m_DefaultName:
+          m_DefaultName: 
           m_TexDim: 5
       - m_Name: unity_LightmapsInd
         m_Description: unity_LightmapsInd
         m_Attributes: []
         m_Type: 4
         m_Flags: 5
-        m_DefValue[0]: 0
-        m_DefValue[1]: 0
-        m_DefValue[2]: 0
-        m_DefValue[3]: 0
+        'm_DefValue[0]': 0
+        'm_DefValue[1]': 0
+        'm_DefValue[2]': 0
+        'm_DefValue[3]': 0
         m_DefTexture:
-          m_DefaultName:
+          m_DefaultName: 
           m_TexDim: 5
       - m_Name: unity_ShadowMasks
         m_Description: unity_ShadowMasks
         m_Attributes: []
         m_Type: 4
         m_Flags: 5
-        m_DefValue[0]: 0
-        m_DefValue[1]: 0
-        m_DefValue[2]: 0
-        m_DefValue[3]: 0
+        'm_DefValue[0]': 0
+        'm_DefValue[1]': 0
+        'm_DefValue[2]': 0
+        'm_DefValue[3]': 0
         m_DefTexture:
-          m_DefaultName:
+          m_DefaultName: 
           m_TexDim: 5
     m_SubShaders:
     - m_Passes: []
@@ -72,8 +72,9 @@ Shader:
       m_LOD: 0
       m_PackageRequirements:
         m_Requirements: []
-        m_StatusMessage:
+        m_StatusMessage: 
         m_CombinedStatus: 0
+      m_StripFromBuild: 0
     m_KeywordNames:
     - STEREO_INSTANCING_ON
     - UNITY_SINGLE_PASS_STEREO
@@ -101,22 +102,19 @@ Shader:
     - _DISABLE_SSR
     - _DISABLE_SSR_TRANSPARENT
     - _TESSELLATION_PHONG
-    m_KeywordFlags: 0000000000000000000001010100000000000000000101010101
+    m_KeywordFlags: 0000000000000000000001010100000000000000000101010101y
     m_Name: Shader Graphs/Water
     m_CustomEditorName: UnityEditor.ShaderGraph.GenericShaderGraphMaterialGUI
     m_FallbackName: Hidden/Shader Graph/FallbackError
     m_Dependencies: []
     m_CustomEditorForRenderPipelines: []
     m_DisableNoSubshadersMessage: 0
-  platforms: 04000000
-  offsets:
-  - 00000000
-  compressedLengths:
-  - 05000000
-  decompressedLengths:
-  - 04000000
-  compressedBlob: 4000000000
-  stageCounts: 01000000
+  platforms: 
+  offsets: []
+  compressedLengths: []
+  decompressedLengths: []
+  compressedBlob: 
+  stageCounts: 
   m_Dependencies:
   - {fileID: 4800000, guid: 0a0a247baf5bb9e4a895ef7aac71e893, type: 2}
   m_NonModifiableTextures: {}
@@ -129,3 +127,5 @@ Shader:
     m_HasSurfaceShaders: 0
     m_HasFixedFunctionShaders: 0
   m_CompileSmokeTestAfterImport: 0
+  m_AssetGUID: 00000000000000000000000000000000
+  m_AssetLocalIdentifierInFile: 0

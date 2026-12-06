@@ -19,13 +19,13 @@ Shader:
           Hash: d95d897100a4ce3ee0f0c0b7a0d343fc
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 3
-          _AtlasTexture: 2
-          _GlobalMipBias: 6
-          _RcpGlobalScaleFactor: 5
-          _TextureScaleBias: 1
-          _ValidRange: 4
+        - $Globals: 0
+        - ShaderVariablesGlobal: 3
+        - _AtlasTexture: 2
+        - _GlobalMipBias: 6
+        - _RcpGlobalScaleFactor: 5
+        - _TextureScaleBias: 1
+        - _ValidRange: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -371,7 +371,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -490,12 +490,12 @@ Shader:
           Hash: 2899a2f7a254078b65a6d298046107a4
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 3
-          _AtlasTexture: 2
-          _GlobalMipBias: 5
-          _TextureScaleBias: 1
-          _ValidRange: 4
+        - $Globals: 0
+        - ShaderVariablesGlobal: 3
+        - _AtlasTexture: 2
+        - _GlobalMipBias: 5
+        - _TextureScaleBias: 1
+        - _ValidRange: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -841,7 +841,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []

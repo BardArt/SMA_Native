@@ -1001,7 +1001,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Actividades
 			yield return toUnload.loader.DoUnLoad(next?.loader);
 			toUnload.OnUnLoadedByLoader();
 			bool UnloadUnusedAssetsComplete = false;
-			AsyncOperation a = Resources.UnloadUnusedAssets();
+			AsyncOperation a = SceneLoader.UnloadUnusedAssets();
 			a.completed += delegate
 			{
 				UnloadUnusedAssetsComplete = true;

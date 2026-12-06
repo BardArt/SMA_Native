@@ -19,10 +19,10 @@ Shader:
           Hash: ed557718b9e22333e60f1b090856df0f
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Level: 2
-          _MainTex: 0
-          _PixelCoordToViewDirWS: 3
+        - $Globals: 1
+        - _Level: 2
+        - _MainTex: 0
+        - _PixelCoordToViewDirWS: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -357,7 +357,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 4
             m_BufferParams: []

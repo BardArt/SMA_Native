@@ -39,7 +39,7 @@ namespace com.ootii.Geometry
 			Mesh mesh = ExtractMesh();
 			if (mesh != null)
 			{
-				int instanceID = mesh.GetInstanceID();
+				EntityId instanceID = mesh.GetEntityId();
 				if (mesh.isReadable && !MeshExt.MeshOctrees.ContainsKey(instanceID))
 				{
 					MeshOctree value = new MeshOctree(mesh);

@@ -15,7 +15,7 @@ namespace Assets._ReusableScripts.PhysicsScripts.Testing
 		{
 			if (base.isActiveAndEnabled)
 			{
-				m_rb.velocity = Vector3.zero;
+				m_rb.linearVelocity = Vector3.zero;
 				m_rb.angularVelocity = Vector3.zero;
 			}
 		}
@@ -24,7 +24,7 @@ namespace Assets._ReusableScripts.PhysicsScripts.Testing
 		{
 			if (base.isActiveAndEnabled)
 			{
-				m_rb.velocity = Vector3.zero;
+				m_rb.linearVelocity = Vector3.zero;
 				m_rb.angularVelocity = Vector3.zero;
 			}
 		}
@@ -33,7 +33,7 @@ namespace Assets._ReusableScripts.PhysicsScripts.Testing
 		{
 			if (base.isActiveAndEnabled)
 			{
-				m_rb.velocity = Vector3.zero;
+				m_rb.linearVelocity = Vector3.zero;
 				m_rb.angularVelocity = Vector3.zero;
 			}
 		}

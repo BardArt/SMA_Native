@@ -55,44 +55,44 @@ Shader:
           Hash: 903453146a6c650f6fc97f4c6bedf580
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 9
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 10
-          _BlendMode: 37
-          _DeExposureMultiplier: 33
-          _EnableVolumetricFog: 15
-          _ExposureTexture: 6
-          _FogColor: 16
-          _FogColorMode: 17
-          _FogEnabled: 14
-          _HeightFogBaseExtinction: 20
-          _HeightFogBaseHeight: 21
-          _HeightFogBaseScattering: 19
-          _HeightFogExponents: 23
-          _InvViewMatrix: 35
-          _MaxDistance: 11
-          _MipFogParameters: 18
-          _OffScreenDownsampleFactor: 31
-          _OffScreenRendering: 32
-          _OutlineColor: 12
-          _ProbeExposureScale: 30
-          _ProjMatrix: 36
-          _ScreenSize: 13
-          _SkyTexture: 7
-          _VBufferDistanceEncodingParams: 27
-          _VBufferLastSliceDist: 29
-          _VBufferLighting: 8
-          _VBufferLightingViewportLimit: 26
-          _VBufferLightingViewportScale: 25
-          _VBufferRcpSliceCount: 28
-          _VBufferViewportSize: 24
-          _ViewMatrix: 34
-          _ViewProjMatrix: 3
-          _VolumetricFilteringEnabled: 22
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - $Globals: 9
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 10
+        - _BlendMode: 37
+        - _DeExposureMultiplier: 33
+        - _EnableVolumetricFog: 15
+        - _ExposureTexture: 6
+        - _FogColor: 16
+        - _FogColorMode: 17
+        - _FogEnabled: 14
+        - _HeightFogBaseExtinction: 20
+        - _HeightFogBaseHeight: 21
+        - _HeightFogBaseScattering: 19
+        - _HeightFogExponents: 23
+        - _InvViewMatrix: 35
+        - _MaxDistance: 11
+        - _MipFogParameters: 18
+        - _OffScreenDownsampleFactor: 31
+        - _OffScreenRendering: 32
+        - _OutlineColor: 12
+        - _ProbeExposureScale: 30
+        - _ProjMatrix: 36
+        - _ScreenSize: 13
+        - _SkyTexture: 7
+        - _VBufferDistanceEncodingParams: 27
+        - _VBufferLastSliceDist: 29
+        - _VBufferLighting: 8
+        - _VBufferLightingViewportLimit: 26
+        - _VBufferLightingViewportScale: 25
+        - _VBufferRcpSliceCount: 28
+        - _VBufferViewportSize: 24
+        - _ViewMatrix: 34
+        - _ViewProjMatrix: 3
+        - _VolumetricFilteringEnabled: 22
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -463,17 +463,17 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 6
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 7
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 6
             - m_NameIndex: 8
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 3
             m_BufferParams: []

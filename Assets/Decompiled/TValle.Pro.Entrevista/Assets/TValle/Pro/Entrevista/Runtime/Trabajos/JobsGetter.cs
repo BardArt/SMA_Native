@@ -47,7 +47,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Trabajos
 			{
 				if (!mapa.TryInitID())
 				{
-					Debug.LogError("Map Id was invalid, Asset Instance ID: " + mapa.GetInstanceID(), mapa);
+					Debug.LogError("Map Id was invalid, Asset EntityId: " + mapa.GetEntityId(), mapa);
 					continue;
 				}
 				if (!mapa.IsSMAJobMapValid())

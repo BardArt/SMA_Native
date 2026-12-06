@@ -43,7 +43,7 @@ Shader:
           Hash: 5ac50d66b396f0930c9f59e2827d6405
         m_Platforms: 04
         m_NameIndices:
-          _IrradianceSource: 0
+        - _IrradianceSource: 0
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -374,7 +374,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -456,10 +456,10 @@ Shader:
           Hash: a15481632616f52bdc711ac85360cdcc
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 2
-          _ExposureTexture: 0
-          _IrradianceSource: 1
-          _ProbeExposureScale: 3
+        - ShaderVariablesGlobal: 2
+        - _ExposureTexture: 0
+        - _IrradianceSource: 1
+        - _ProbeExposureScale: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -790,12 +790,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

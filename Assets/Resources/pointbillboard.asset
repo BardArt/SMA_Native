@@ -55,17 +55,17 @@ Shader:
           Hash: e7c64b44ee641129754ef02d742b20fc
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 7
-          ORTHO_CAM_OFFSET: 10
-          UnityPerCamera: 0
-          UnityPerDraw: 1
-          UnityPerFrame: 2
-          _Color: 8
-          _Scale: 9
-          _ScreenParams: 3
-          glstate_matrix_projection: 5
-          unity_MatrixV: 6
-          unity_ObjectToWorld: 4
+        - $Globals: 7
+        - ORTHO_CAM_OFFSET: 10
+        - UnityPerCamera: 0
+        - UnityPerDraw: 1
+        - UnityPerFrame: 2
+        - _Color: 8
+        - _Scale: 9
+        - _ScreenParams: 3
+        - glstate_matrix_projection: 5
+        - unity_MatrixV: 6
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2

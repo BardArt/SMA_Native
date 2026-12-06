@@ -19,9 +19,9 @@ Shader:
           Hash: 2112f7207be9b1dd185b14660bf4fe27
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _CameraDepthTexture: 2
-          _RTHandleScale: 1
+        - ShaderVariablesGlobal: 0
+        - _CameraDepthTexture: 2
+        - _RTHandleScale: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -395,7 +395,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

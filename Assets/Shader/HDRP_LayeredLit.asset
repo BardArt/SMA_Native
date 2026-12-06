@@ -3627,33 +3627,33 @@ Shader:
           Hash: f4efb3f3b466cac6a6fbfc9b35ce7f71
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _AlbedoAffectEmissive: 13
-          _BaseColor0: 15
-          _BaseColor1: 16
-          _BaseColorMap0_ST: 17
-          _BaseColorMap1_ST: 18
-          _EmissiveColor: 12
-          _EmissiveExposureWeight: 14
-          _EnableDecals: 11
-          _EnableRecursiveRayTracing: 4
-          _GlobalMipBias: 10
-          _LayerMaskMap_ST: 23
-          _Metallic0: 19
-          _Metallic1: 20
-          _ProbeExposureScale: 9
-          _RayTracing: 8
-          _Smoothness0: 21
-          _Smoothness1: 22
-          _UVMappingMask0: 25
-          _UVMappingMask1: 26
-          _UVMappingMaskBlendMask: 24
-          _ViewProjMatrix: 5
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 6
-          unity_WorldToObject: 7
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _AlbedoAffectEmissive: 13
+        - _BaseColor0: 15
+        - _BaseColor1: 16
+        - _BaseColorMap0_ST: 17
+        - _BaseColorMap1_ST: 18
+        - _EmissiveColor: 12
+        - _EmissiveExposureWeight: 14
+        - _EnableDecals: 11
+        - _EnableRecursiveRayTracing: 4
+        - _GlobalMipBias: 10
+        - _LayerMaskMap_ST: 23
+        - _Metallic0: 19
+        - _Metallic1: 20
+        - _ProbeExposureScale: 9
+        - _RayTracing: 8
+        - _Smoothness0: 21
+        - _Smoothness1: 22
+        - _UVMappingMask0: 25
+        - _UVMappingMask1: 26
+        - _UVMappingMaskBlendMask: 24
+        - _ViewProjMatrix: 5
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 6
+        - unity_WorldToObject: 7
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4494,16 +4494,16 @@ Shader:
           Hash: c6197b1def6c3c6065acfe615994c3a3
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _NonJitteredViewProjMatrix: 4
-          _PrevViewProjMatrix: 5
-          _ScreenSize: 9
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_MatrixPreviousM: 8
-          unity_MotionVectorsParams: 6
-          unity_ObjectToWorld: 7
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _NonJitteredViewProjMatrix: 4
+        - _PrevViewProjMatrix: 5
+        - _ScreenSize: 9
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_MatrixPreviousM: 8
+        - unity_MotionVectorsParams: 6
+        - unity_ObjectToWorld: 7
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5038,11 +5038,11 @@ Shader:
           Hash: cd0e9cd132f044f2440175893c45cef1
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          _ViewProjMatrix: 3
-          _WorldSpaceCameraPos_Internal: 2
-          unity_ObjectToWorld: 4
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - _ViewProjMatrix: 3
+        - _WorldSpaceCameraPos_Internal: 2
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5503,14 +5503,14 @@ Shader:
           Hash: baaec8c9303631ba41362593456a3abd
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          UnityPerDraw: 1
-          UnityPerMaterial: 2
-          _EnableRecursiveRayTracing: 4
-          _RayTracing: 7
-          _ViewProjMatrix: 5
-          _WorldSpaceCameraPos_Internal: 3
-          unity_ObjectToWorld: 6
+        - ShaderVariablesGlobal: 0
+        - UnityPerDraw: 1
+        - UnityPerMaterial: 2
+        - _EnableRecursiveRayTracing: 4
+        - _RayTracing: 7
+        - _ViewProjMatrix: 5
+        - _WorldSpaceCameraPos_Internal: 3
+        - unity_ObjectToWorld: 6
         m_Type: 0
         m_State:
           serializedVersion: 2

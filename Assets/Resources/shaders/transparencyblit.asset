@@ -43,13 +43,13 @@ Shader:
           Hash: 5cd4a46a13c67f03c484440ae9f5d8e3
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _Angle: 6
-          _MainTex: 4
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - $Globals: 5
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _Angle: 6
+        - _MainTex: 4
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

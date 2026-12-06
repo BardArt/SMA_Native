@@ -103,21 +103,21 @@ Shader:
           Hash: 77d2af484feeabfcde1ca314990072fe
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 4
-          ShaderVariablesGlobal: 5
-          _BehindFactor: 11
-          _CameraDepthTexture: 0
-          _CustomColorTexture: 2
-          _CustomDepthTexture: 1
-          _GlobalMipBias: 14
-          _InnerColor: 8
-          _OuterColor: 9
-          _OutlineWidth: 7
-          _RTHandleScale: 13
-          _SamplePrecision: 6
-          _ScreenSize: 12
-          _Texture: 3
-          _TextureSize: 10
+        - $Globals: 4
+        - ShaderVariablesGlobal: 5
+        - _BehindFactor: 11
+        - _CameraDepthTexture: 0
+        - _CustomColorTexture: 2
+        - _CustomDepthTexture: 1
+        - _GlobalMipBias: 14
+        - _InnerColor: 8
+        - _OuterColor: 9
+        - _OutlineWidth: 7
+        - _RTHandleScale: 13
+        - _SamplePrecision: 6
+        - _ScreenSize: 12
+        - _Texture: 3
+        - _TextureSize: 10
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -447,22 +447,22 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 2
               m_Index: 2
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 3
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []

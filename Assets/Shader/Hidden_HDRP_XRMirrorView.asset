@@ -19,12 +19,12 @@ Shader:
           Hash: f11aab4968bb6501bbe6a23b0c88c4c2
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 4
-          _GlobalMipBias: 5
-          _ScaleBias: 1
-          _ScaleBiasRt: 2
-          _SourceTex: 3
+        - $Globals: 0
+        - ShaderVariablesGlobal: 4
+        - _GlobalMipBias: 5
+        - _ScaleBias: 1
+        - _ScaleBiasRt: 2
+        - _SourceTex: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -375,7 +375,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []
@@ -474,13 +474,13 @@ Shader:
           Hash: e9c51330ceac6a0a1682ec6b758739dc
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          ShaderVariablesGlobal: 4
-          _GlobalMipBias: 6
-          _ScaleBias: 1
-          _ScaleBiasRt: 2
-          _SourceTex: 3
-          _SourceTexArraySlice: 5
+        - $Globals: 0
+        - ShaderVariablesGlobal: 4
+        - _GlobalMipBias: 6
+        - _ScaleBias: 1
+        - _ScaleBiasRt: 2
+        - _SourceTex: 3
+        - _SourceTexArraySlice: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -831,7 +831,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 3
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []

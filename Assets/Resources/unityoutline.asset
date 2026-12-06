@@ -43,16 +43,16 @@ Shader:
           Hash: 885e44f186fc92ad5e261e6cde08d47d
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerDraw: 1
-          UnityPerFrame: 2
-          _Cutoff: 9
-          _DoClip: 8
-          _MainTex: 6
-          _MainTex_ST: 3
-          _ObjectId: 7
-          unity_MatrixVP: 5
-          unity_ObjectToWorld: 4
+        - $Globals: 0
+        - UnityPerDraw: 1
+        - UnityPerFrame: 2
+        - _Cutoff: 9
+        - _DoClip: 8
+        - _MainTex: 6
+        - _MainTex_ST: 3
+        - _ObjectId: 7
+        - unity_MatrixVP: 5
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -535,15 +535,15 @@ Shader:
           Hash: 22773181b61d45e51bef927ca712b809
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerDraw: 1
-          UnityPerFrame: 2
-          _Cutoff: 8
-          _DoClip: 7
-          _MainTex: 6
-          _MainTex_ST: 3
-          unity_MatrixVP: 5
-          unity_ObjectToWorld: 4
+        - $Globals: 0
+        - UnityPerDraw: 1
+        - UnityPerFrame: 2
+        - _Cutoff: 8
+        - _DoClip: 7
+        - _MainTex: 6
+        - _MainTex_ST: 3
+        - unity_MatrixVP: 5
+        - unity_ObjectToWorld: 4
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1021,14 +1021,14 @@ Shader:
           Hash: 8f922a8aa13cf5900ceac6385a91ba6a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _BlurDirection: 6
-          _MainTex: 4
-          _MainTex_TexelSize: 7
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - $Globals: 5
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _BlurDirection: 6
+        - _MainTex: 4
+        - _MainTex_TexelSize: 7
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1491,11 +1491,11 @@ Shader:
           Hash: 27525226771e5b1cecc72be793359c75
         m_Platforms: 04
         m_NameIndices:
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _MainTex: 4
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _MainTex: 4
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1938,14 +1938,14 @@ Shader:
           Hash: 3c4ac1a8c251732092b6e90dca8fa09b
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 5
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _MainTex: 4
-          _MainTex_TexelSize: 6
-          _OutlineColor: 7
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - $Globals: 5
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _MainTex: 4
+        - _MainTex_TexelSize: 6
+        - _OutlineColor: 7
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

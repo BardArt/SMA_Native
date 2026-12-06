@@ -70,7 +70,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 				prevAccess[index] = Prev;
 				puntosAccess[index] = Punto;
 				nextAccess[index] = Next;
-				holeIndex_HolePrevNext[index] = new int4(holeData.IndexOf(internalRoot), internalRoot.GetInstanceID(), (Prev != null) ? Prev.GetInstanceID() : 0, (Next != null) ? Next.GetInstanceID() : 0);
+				holeIndex_HolePrevNext[index] = new int4(holeData.IndexOf(internalRoot), internalRoot != null ? 1 : 0, Prev != null ? 1 : 0, Next != null ? 1 : 0);
 				rootAccessTEST[index] = Root;
 				prevAccessTEST[index] = Prev;
 				puntosAccessTEST[index] = Punto;

@@ -15,7 +15,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Economia.Agencias
 {
 	public static class AgenciasHelper
 	{
-		[SerializeField]
+		[Serializable]
 		public class Respuesta : IRespuesta, IClearable
 		{
 			[SerializeField]

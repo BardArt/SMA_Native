@@ -61,7 +61,7 @@ namespace Assets.Scripts.MeshCalcules.ImplementacionLayer
 
 		public void BakeMeshSync()
 		{
-			Physics.BakeMesh(m_IWorkingMesh.workingMesh.GetInstanceID(), GetComponent<MeshCollider>().convex);
+			Physics.BakeMesh(m_IWorkingMesh.workingMesh.GetEntityId(), GetComponent<MeshCollider>().convex);
 		}
 
 		private JobHandle bakeMesh(Mesh mesh, JobHandle dependsOn = default(JobHandle))
@@ -76,7 +76,7 @@ namespace Assets.Scripts.MeshCalcules.ImplementacionLayer
 			m_lastBake = new JobPhysicsBakeMeshSingle
 			{
 				convex = GetComponent<MeshCollider>().convex,
-				meshID = mesh.GetInstanceID()
+				meshID = mesh.GetEntityId()
 			}.Schedule(dependsOn);
 			return m_lastBake.Value;
 		}

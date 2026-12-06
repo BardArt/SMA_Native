@@ -19,13 +19,13 @@ Shader:
           Hash: 696b04321419e474b27346c6d45fdd19
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _GradientBottom: 1
-          _GradientDiffusion: 4
-          _GradientMiddle: 2
-          _GradientTop: 3
-          _PixelCoordToViewDirWS: 6
-          _SkyIntensity: 5
+        - $Globals: 0
+        - _GradientBottom: 1
+        - _GradientDiffusion: 4
+        - _GradientMiddle: 2
+        - _GradientTop: 3
+        - _PixelCoordToViewDirWS: 6
+        - _SkyIntensity: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -473,16 +473,16 @@ Shader:
           Hash: 673cb82bd9e0a501c7cf0099da8f9dcb
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          ShaderVariablesGlobal: 2
-          _ExposureTexture: 0
-          _GradientBottom: 3
-          _GradientDiffusion: 6
-          _GradientMiddle: 4
-          _GradientTop: 5
-          _PixelCoordToViewDirWS: 8
-          _ProbeExposureScale: 9
-          _SkyIntensity: 7
+        - $Globals: 1
+        - ShaderVariablesGlobal: 2
+        - _ExposureTexture: 0
+        - _GradientBottom: 3
+        - _GradientDiffusion: 6
+        - _GradientMiddle: 4
+        - _GradientTop: 5
+        - _PixelCoordToViewDirWS: 8
+        - _ProbeExposureScale: 9
+        - _SkyIntensity: 7
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -813,7 +813,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             m_BufferParams: []

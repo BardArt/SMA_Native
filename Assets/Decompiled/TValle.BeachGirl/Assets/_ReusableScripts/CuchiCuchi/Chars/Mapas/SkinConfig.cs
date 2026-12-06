@@ -58,7 +58,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Chars.Mapas
 			Singleton<ConfiguradorDeSkins>.instance.AddComponentesExtras(renderer, source, config, charConfig, extraData, ownArmature);
 			if ((charConfig == null && config.usarTessellation) || (config.usarTessellation && charConfig?.arreglaNormalesMagnitud == true))
 			{
-				if (GraphicsSettings.renderPipelineAsset == null)
+				if (GraphicsSettings.defaultRenderPipeline == null)
 				{
 					renderer.GetComponentNotNull<BaseWorkingMeshSemiWritable, SkinnedWorkingMesh>();
 					renderer.GetComponentNotNull<WorkingMeshUpdater>();

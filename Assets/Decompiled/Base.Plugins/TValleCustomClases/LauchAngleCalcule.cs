@@ -156,8 +156,8 @@ namespace TValleCustomClases
 				throw new ArgumentNullException();
 			}
 			Vector3 vector = (futurePosition = targetTransform.position);
-			Vector3 velocity = target.velocity;
-			velocity -= launcher.velocity;
+			Vector3 velocity = target.linearVelocity;
+			velocity -= launcher.linearVelocity;
 			Vector3 targetDirection = vector - sight.position;
 			if (velocity.sqrMagnitude < 1f && targetDirection.sqrMagnitude < 100f)
 			{
@@ -182,8 +182,8 @@ namespace TValleCustomClases
 				throw new ArgumentNullException();
 			}
 			Vector3 vector = (futurePosition = targetTransform.position);
-			Vector3 velocity = target.velocity;
-			velocity -= launcher.velocity;
+			Vector3 velocity = target.linearVelocity;
+			velocity -= launcher.linearVelocity;
 			Vector3 vector2 = vector - sight.position;
 			if (velocity.sqrMagnitude < 1f || vector2.sqrMagnitude < 100f)
 			{
@@ -217,11 +217,11 @@ namespace TValleCustomClases
 			Vector3 targetVelocity = Vector3.zero;
 			if (target != null)
 			{
-				targetVelocity = target.velocity;
+				targetVelocity = target.linearVelocity;
 			}
 			if (launcher != null)
 			{
-				targetVelocity -= launcher.velocity;
+				targetVelocity -= launcher.linearVelocity;
 			}
 			Vector3 targetDirection = position - sight.position;
 			if (targetVelocity.sqrMagnitude < 1f && targetDirection.sqrMagnitude < 100f)

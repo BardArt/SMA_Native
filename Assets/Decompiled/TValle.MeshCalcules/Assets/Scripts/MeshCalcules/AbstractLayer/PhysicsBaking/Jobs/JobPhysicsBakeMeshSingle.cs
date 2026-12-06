@@ -7,7 +7,7 @@ namespace Assets.Scripts.MeshCalcules.AbstractLayer.PhysicsBaking.Jobs
 	public struct JobPhysicsBakeMeshSingle : IJob
 	{
 		[ReadOnly]
-		public int meshID;
+		public EntityId meshID;
 
 		[ReadOnly]
 		public bool convex;

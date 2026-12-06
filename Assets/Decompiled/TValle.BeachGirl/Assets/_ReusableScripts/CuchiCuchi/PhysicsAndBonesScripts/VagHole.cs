@@ -106,7 +106,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 		public ModificableDeFloat modificableDeFriccionGeneral = new ModificableDeFloat(1f);
 
-		private PhysicMaterial m_PhysicMaterialVagWalls;
+		private PhysicsMaterial m_PhysicMaterialVagWalls;
 
 		private Dictionary<CircularChainPointStretcherJoint, VagPointCollider> m_CollidersDePntos = new Dictionary<CircularChainPointStretcherJoint, VagPointCollider>();
 
@@ -205,7 +205,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 		public float defaultDynamicFriccion => m_defaultDynamicFricc;
 
-		public PhysicMaterial currentPhysicMaterial => m_PhysicMaterialVagWalls;
+		public PhysicsMaterial currentPhysicMaterial => m_PhysicMaterialVagWalls;
 
 		protected override bool chainRigidbodyIsKinematic => false;
 

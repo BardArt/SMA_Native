@@ -607,7 +607,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 			InitJointAxisAdmin();
 			InitJoinMotiosAdmin();
 			InitJointAnglesAdmin();
-			m_modificador = m_JointDrivesAdmin.AñadirModificador(GetInstanceID());
+			m_modificador = m_JointDrivesAdmin.AñadirModificador(GetEntityId());
 		}
 
 		protected override void StartUnityEvent()

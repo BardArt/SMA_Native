@@ -313,7 +313,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 				m_puntosStartPointsLocales.Add(emisor.InverseTransformPoint(semenPunto.bodyTransform.position));
 				if (semenPunto.body != null)
 				{
-					m_puntosDefaultDrags.Add(semenPunto.body.drag);
+					m_puntosDefaultDrags.Add(semenPunto.body.linearDamping);
 					if (tieneInternals)
 					{
 						ProyectToInternals(holeInternals, semenPunto.body);
@@ -367,7 +367,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 						else
 						{
 							body.useGravity = true;
-							body.drag = m_puntosDefaultDrags[num];
+							body.linearDamping = m_puntosDefaultDrags[num];
 							Vector3 vector2 = position + vector * semenPunto2.particleWorldRarius;
 							if (Vector3.Dot(vector, (vector2 - body.transform.position).normalized) < 0f)
 							{
@@ -394,7 +394,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 								}
 								semenPunto2.DisableVisual(disable: true);
 								body.useGravity = false;
-								body.drag = m_puntosDefaultDrags[num] + emitionConfig.corregiendTrayectoriaDragAdd;
+								body.linearDamping = m_puntosDefaultDrags[num] + emitionConfig.corregiendTrayectoriaDragAdd;
 								Vector3 vector3 = Math3d.ProjectPointOnLine(vector2, -vector, body.transform.position);
 								body.transform.position = vector3;
 								float num2 = Mathf.InverseLerp(0f, m_puntosMaxTimeToReachEmitor[num], value);
@@ -417,7 +417,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Semens
 									}
 									semenPunto2.DisableVisual(disable: false);
 									body.useGravity = true;
-									body.drag = m_puntosDefaultDrags[num];
+									body.linearDamping = m_puntosDefaultDrags[num];
 									modificadorDeBool.TryRemoverDeOwner();
 									m_puntosCollidersLayers.RemoveAt(num);
 									m_puedeHacerBindAnds.RemoveAt(num);

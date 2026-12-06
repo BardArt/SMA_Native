@@ -106,12 +106,19 @@ namespace Assets.Base.RootMotion.BeachGirl.Runtime.Puppet.Colliders
 			default:
 				throw new ArgumentOutOfRangeException(m_side.ToString());
 			}
-			Vector3 vector3 = vector * m_FemaleHighHeelSystem.currentHeelLocalTotalHeight;
-			m_heelCollider.transform.localRotation = Quaternion.LookRotation(vector3 - m_heelCollider.transform.localPosition, m_LocalForward) * Quaternion.AngleAxis(-90f, Vector3.right);
-			Vector3 forward = vector2 * m_FemaleHighHeelSystem.currentToeLocalTotalHeight;
-			m_toeCollider.transform.localRotation = Quaternion.LookRotation(forward, m_LocalForward) * Quaternion.AngleAxis(-90f, Vector3.right);
+			Vector3 heelEnd = vector * m_FemaleHighHeelSystem.currentHeelLocalTotalHeight;
+			Vector3 heelDirection = heelEnd - m_heelCollider.transform.localPosition;
+			if (heelDirection != Vector3.zero)
+			{
+				m_heelCollider.transform.localRotation = Quaternion.LookRotation(heelDirection, m_LocalForward) * Quaternion.AngleAxis(-90f, Vector3.right);
+			}
+			Vector3 toeDirection = vector2 * m_FemaleHighHeelSystem.currentToeLocalTotalHeight;
+			if (toeDirection != Vector3.zero)
+			{
+				m_toeCollider.transform.localRotation = Quaternion.LookRotation(toeDirection, m_LocalForward) * Quaternion.AngleAxis(-90f, Vector3.right);
+			}
 			Vector3 a = Vector3.up * m_defaultHeelColliderHeight;
-			Vector3 b = m_heelCollider.transform.InverseTransformPoint(base.transform.TransformPoint(vector3)) + Vector3.up * m_defaultHeelColliderOffset;
+			Vector3 b = m_heelCollider.transform.InverseTransformPoint(base.transform.TransformPoint(heelEnd)) + Vector3.up * m_defaultHeelColliderOffset;
 			Vector3 defaultHeelColliderSize = m_defaultHeelColliderSize;
 			defaultHeelColliderSize.y = Vector3.Distance(a, b);
 			Vector3 defaultHeelColliderCenter = m_defaultHeelColliderCenter;

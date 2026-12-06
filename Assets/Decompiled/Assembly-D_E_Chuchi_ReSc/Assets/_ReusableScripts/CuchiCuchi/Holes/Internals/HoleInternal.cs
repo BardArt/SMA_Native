@@ -221,7 +221,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals
 
 			public float nextSmoothTimeMod = 1f;
 
-			private int m_instanceID;
+			private EntityId m_instanceID;
 
 			private static ProfilerMarker SmoothDampMarker = new ProfilerMarker("ElasticInternalPoint.SmoothDamp");
 
@@ -229,7 +229,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals
 
 			private static ProfilerMarker SelfPositionMarker = new ProfilerMarker("ElasticInternalPoint.SelfPosition");
 
-			int IUserDeSystema.instanceID => m_instanceID;
+			EntityId IUserDeSystema.instanceID => m_instanceID;
 
 			float SistemaLocalDePuntosElasticosDeInternal.IUser.worldRadius => penetrationWorldRadius;
 
@@ -261,7 +261,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals
 				defaultPositionFromNext = (next ? next.InverseTransformPointUnscaled(holeInternalRoot, punto.position) : Vector3.zero);
 				usaPrev = previus != null;
 				usaNext = next != null;
-				m_instanceID = punto.GetInstanceID();
+				m_instanceID = punto.GetEntityId();
 			}
 
 			public void SolveElasticToPrevius(HoleInternalPointsSolver.ConfigElastic config, int loopsTotalCount)

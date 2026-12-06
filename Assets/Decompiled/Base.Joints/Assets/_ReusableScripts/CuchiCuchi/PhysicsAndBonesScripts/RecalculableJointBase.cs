@@ -176,7 +176,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 			public RecalculableJointBase owner { get; private set; }
 
-			[SerializeField]
 			public void Init(RecalculableJointBase owner)
 			{
 				if (owner == null)

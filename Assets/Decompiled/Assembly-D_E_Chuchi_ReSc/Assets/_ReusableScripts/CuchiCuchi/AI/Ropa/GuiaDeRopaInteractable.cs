@@ -31,9 +31,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Ropa
 		[SerializeReference]
 		private ShapeKey m_currentInteraccionShape;
 
-		[ReadOnlyUI]
-		[SerializeField]
-		[SerializeReference]
 		private List<(ShapeKey, AnimationCurve)> m_currentInteraccionShapeFix;
 
 		[ReadOnlyUI]

@@ -19,13 +19,13 @@ Shader:
           Hash: c75e2f75678fdb5d5fb09be57dba415e
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Source: 0
-          _SourceMip: 2
-          _SourceScaleBias: 4
-          _SourceSize: 6
-          _ViewPortSize: 3
-          _ViewportScaleBias: 5
+        - $Globals: 1
+        - _Source: 0
+        - _SourceMip: 2
+        - _SourceScaleBias: 4
+        - _SourceSize: 6
+        - _ViewPortSize: 3
+        - _ViewportScaleBias: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -356,7 +356,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -473,13 +473,13 @@ Shader:
           Hash: d35337b34912dcef521fb7fd6e4354fc
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _Source: 0
-          _SourceMip: 2
-          _SourceScaleBias: 4
-          _SourceSize: 6
-          _ViewPortSize: 3
-          _ViewportScaleBias: 5
+        - $Globals: 1
+        - _Source: 0
+        - _SourceMip: 2
+        - _SourceScaleBias: 4
+        - _SourceSize: 6
+        - _ViewPortSize: 3
+        - _ViewportScaleBias: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -810,7 +810,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -927,14 +927,14 @@ Shader:
           Hash: 7187e746a83bd7f3b311e934c3176416
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          ShaderVariablesGlobal: 2
-          _OverrideRTHandleScale: 3
-          _RTHandleScale: 7
-          _Source: 0
-          _SourceScaleBias: 5
-          _ViewPortSize: 4
-          _ViewportScaleBias: 6
+        - $Globals: 1
+        - ShaderVariablesGlobal: 2
+        - _OverrideRTHandleScale: 3
+        - _RTHandleScale: 7
+        - _Source: 0
+        - _SourceScaleBias: 5
+        - _ViewPortSize: 4
+        - _ViewportScaleBias: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1265,7 +1265,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams: []
@@ -1394,20 +1394,20 @@ Shader:
           Hash: 64e329dbbb9565f30d6f06eb77c075fa
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          ShaderVariablesGlobal: 2
-          _GaussianWeights: 13
-          _OverrideRTHandleScale: 3
-          _RTHandleScale: 12
-          _Radius: 9
-          _SampleCount: 10
-          _ScreenSize: 11
-          _Source: 0
-          _SourceScaleBias: 5
-          _SourceScaleFactor: 8
-          _SourceSize: 7
-          _ViewPortSize: 4
-          _ViewportScaleBias: 6
+        - $Globals: 1
+        - ShaderVariablesGlobal: 2
+        - _GaussianWeights: 13
+        - _OverrideRTHandleScale: 3
+        - _RTHandleScale: 12
+        - _Radius: 9
+        - _SampleCount: 10
+        - _ScreenSize: 11
+        - _Source: 0
+        - _SourceScaleBias: 5
+        - _SourceScaleFactor: 8
+        - _SourceSize: 7
+        - _ViewPortSize: 4
+        - _ViewportScaleBias: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1738,7 +1738,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams:
@@ -1895,20 +1895,20 @@ Shader:
           Hash: 0e191309861f809370ded69e7462aa37
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          ShaderVariablesGlobal: 2
-          _GaussianWeights: 13
-          _OverrideRTHandleScale: 3
-          _RTHandleScale: 12
-          _Radius: 9
-          _SampleCount: 10
-          _ScreenSize: 11
-          _Source: 0
-          _SourceScaleBias: 5
-          _SourceScaleFactor: 8
-          _SourceSize: 7
-          _ViewPortSize: 4
-          _ViewportScaleBias: 6
+        - $Globals: 1
+        - ShaderVariablesGlobal: 2
+        - _GaussianWeights: 13
+        - _OverrideRTHandleScale: 3
+        - _RTHandleScale: 12
+        - _Radius: 9
+        - _SampleCount: 10
+        - _ScreenSize: 11
+        - _Source: 0
+        - _SourceScaleBias: 5
+        - _SourceScaleFactor: 8
+        - _SourceSize: 7
+        - _ViewPortSize: 4
+        - _ViewportScaleBias: 6
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2239,7 +2239,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             m_BufferParams:

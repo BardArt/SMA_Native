@@ -60,7 +60,7 @@ namespace TValleCustomClases
 			{
 				return 0.0;
 			}
-			return KineticEnergyDoublePrecision(col.rigidbody.mass, col.rigidbody.velocity.sqrMagnitude);
+			return KineticEnergyDoublePrecision(col.rigidbody.mass, col.rigidbody.linearVelocity.sqrMagnitude);
 		}
 
 		public static bool AreContatctsBug(this Collision col)
@@ -84,7 +84,7 @@ namespace TValleCustomClases
 		{
 			double num = KineticEnergyDoublePrecision(myRigidbody.mass, myVelocityOnCollision.sqrMagnitude);
 			double otherEnergyOnCollision = getOtherEnergyOnCollision(col, myVelocityOnCollision);
-			double num2 = KineticEnergyDoublePrecision(myRigidbody.mass, myRigidbody.velocity.sqrMagnitude);
+			double num2 = KineticEnergyDoublePrecision(myRigidbody.mass, myRigidbody.linearVelocity.sqrMagnitude);
 			double otherEnergyAfterCollision = getOtherEnergyAfterCollision(col);
 			TotalEnergyOnCollision = num + otherEnergyOnCollision;
 			double num3 = num2 + otherEnergyAfterCollision;
@@ -103,7 +103,7 @@ namespace TValleCustomClases
 		public static float EnergyChangeAfterCollision(this Collision col, Rigidbody myRigidbody, Vector3 myVelocityOnCollision)
 		{
 			float num = KineticEnergy(myRigidbody.mass, myVelocityOnCollision.sqrMagnitude);
-			float num2 = KineticEnergy(myRigidbody.mass, myRigidbody.velocity.sqrMagnitude);
+			float num2 = KineticEnergy(myRigidbody.mass, myRigidbody.linearVelocity.sqrMagnitude);
 			float num3 = num - num2;
 			if (num3 < 0f)
 			{
@@ -143,8 +143,8 @@ namespace TValleCustomClases
 				return 0f;
 			}
 			ContactPoint contact = col.GetContact(0);
-			PhysicMaterial sharedMaterial = contact.thisCollider.sharedMaterial;
-			PhysicMaterial sharedMaterial2 = contact.otherCollider.sharedMaterial;
+			PhysicsMaterial sharedMaterial = contact.thisCollider.sharedMaterial;
+			PhysicsMaterial sharedMaterial2 = contact.otherCollider.sharedMaterial;
 			if (sharedMaterial == null)
 			{
 				return 0f;
@@ -154,16 +154,16 @@ namespace TValleCustomClases
 			float num2 = 0f;
 			switch (sharedMaterial.bounceCombine)
 			{
-			case PhysicMaterialCombine.Average:
+			case PhysicsMaterialCombine.Average:
 				num2 += (bounciness + num) / 2f;
 				break;
-			case PhysicMaterialCombine.Maximum:
+			case PhysicsMaterialCombine.Maximum:
 				num2 += Mathf.Max(bounciness, num);
 				break;
-			case PhysicMaterialCombine.Minimum:
+			case PhysicsMaterialCombine.Minimum:
 				num2 += Mathf.Min(bounciness, num);
 				break;
-			case PhysicMaterialCombine.Multiply:
+			case PhysicsMaterialCombine.Multiply:
 				num2 += bounciness * num;
 				break;
 			}
@@ -180,22 +180,22 @@ namespace TValleCustomClases
 			for (int i = 0; i < col.contactCount; i++)
 			{
 				ContactPoint contact = col.GetContact(i);
-				PhysicMaterial sharedMaterial = contact.thisCollider.sharedMaterial;
-				PhysicMaterial sharedMaterial2 = contact.otherCollider.sharedMaterial;
+				PhysicsMaterial sharedMaterial = contact.thisCollider.sharedMaterial;
+				PhysicsMaterial sharedMaterial2 = contact.otherCollider.sharedMaterial;
 				if (!(sharedMaterial == null) && !(sharedMaterial2 == null))
 				{
 					switch (sharedMaterial.bounceCombine)
 					{
-					case PhysicMaterialCombine.Average:
+					case PhysicsMaterialCombine.Average:
 						num += (sharedMaterial.bounciness + sharedMaterial2.bounciness) / 2f;
 						break;
-					case PhysicMaterialCombine.Maximum:
+					case PhysicsMaterialCombine.Maximum:
 						num += Mathf.Max(sharedMaterial.bounciness, sharedMaterial2.bounciness);
 						break;
-					case PhysicMaterialCombine.Minimum:
+					case PhysicsMaterialCombine.Minimum:
 						num += Mathf.Min(sharedMaterial.bounciness, sharedMaterial2.bounciness);
 						break;
-					case PhysicMaterialCombine.Multiply:
+					case PhysicsMaterialCombine.Multiply:
 						num += sharedMaterial.bounciness * sharedMaterial2.bounciness;
 						break;
 					}

@@ -133512,15 +133512,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  asset: {fileID: 11400000, guid: 9aa060b48a069154e85d41c93ec6c977, type: 2}
-  cellSharedDataAsset: {fileID: 4900000, guid: e9f96a5a7d586244186103307cf0ae3a, type: 3}
-  cellSupportDataAsset: {fileID: 0}
-  serializedScenarios:
-  - scenario: Default
-    data:
-      sceneHash: -1139279174
-      cellDataAsset: {fileID: 4900000, guid: 2535e0f8937981b46beb0bcca9d1100f, type: 3}
-      cellOptionalDataAsset: {fileID: 4900000, guid: bd8c85accaf46bd4b98e9f6a0c23c140, type: 3}
+  serializedBakingSet: {fileID: 11400000, guid: 15fd801e21894c339b824180e8b5469c, type: 2}
+  sceneGUID: 936ca629047ec894fb57aafe40dd9353
+  obsoleteAsset: {fileID: 0}
+  obsoleteCellSharedDataAsset: {fileID: 0}
+  obsoleteCellSupportDataAsset: {fileID: 0}
+  obsoleteSerializedScenarios: []
 --- !u!114 &6352
 MonoBehaviour:
   m_ObjectHideFlags: 0

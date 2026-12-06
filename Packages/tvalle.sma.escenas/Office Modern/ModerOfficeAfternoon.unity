@@ -19696,15 +19696,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  asset: {fileID: 11400000, guid: 99ca75b0394f74f4bbedde5352387be0, type: 2}
-  cellSharedDataAsset: {fileID: 4900000, guid: 2c5d967324921174cb4ef864e9ee364b, type: 3}
-  cellSupportDataAsset: {fileID: 0}
-  serializedScenarios:
-  - scenario: Default
-    data:
-      sceneHash: 160676886
-      cellDataAsset: {fileID: 4900000, guid: b0a9eac70339269489bc147fbff3f662, type: 3}
-      cellOptionalDataAsset: {fileID: 4900000, guid: 590dfd08bc4dd8c4b9e213e681677231, type: 3}
+  serializedBakingSet: {fileID: 11400000, guid: 80154c79742344938ca66405b56f8aad, type: 2}
+  sceneGUID: 12805063f78febd4391630aac2519bd6
+  obsoleteAsset: {fileID: 0}
+  obsoleteCellSharedDataAsset: {fileID: 0}
+  obsoleteCellSupportDataAsset: {fileID: 0}
+  obsoleteSerializedScenarios: []
 --- !u!114 &943
 MonoBehaviour:
   m_ObjectHideFlags: 0

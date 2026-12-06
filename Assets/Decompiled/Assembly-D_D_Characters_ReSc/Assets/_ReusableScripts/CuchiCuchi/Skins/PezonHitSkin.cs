@@ -281,7 +281,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			flagUpdatePezonCollider = true;
 		}
 
-		protected override PhysicMaterial ObtenerClonePhysicMaterial()
+		protected override PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.pezones);
 		}

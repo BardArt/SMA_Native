@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Assets.FinalIk
 {
-	[SerializeField]
+	[Serializable]
 	public class LookAtTargetWieghtParCollection
 	{
 		public delegate bool EvaluadorDeRango(Vector3 origenPosition, Vector3 bodyForward, Vector3 targetPosition);

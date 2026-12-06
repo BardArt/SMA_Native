@@ -120,7 +120,7 @@ namespace RootMotion.Dynamics
 			float value = Mathf.MoveTowards(puppetMaster.targetAnimator.GetFloat(blendParameter), blendTarget, Time.deltaTime * blendSpeed);
 			puppetMaster.targetAnimator.SetFloat(blendParameter, value);
 			timer += Time.deltaTime;
-			if (!endTriggered && canEnd && timer >= minTime && !puppetMaster.isBlending && puppetMaster.muscles[0].rigidbody.velocity.magnitude < maxEndVelocity)
+			if (!endTriggered && canEnd && timer >= minTime && !puppetMaster.isBlending && puppetMaster.muscles[0].rigidbody.linearVelocity.magnitude < maxEndVelocity)
 			{
 				endTriggered = true;
 				onEnd.Trigger(puppetMaster);
@@ -148,7 +148,7 @@ namespace RootMotion.Dynamics
 			{
 				return 1f;
 			}
-			Vector3 lhs = V3Tools.ExtractVertical(puppetMaster.muscles[0].rigidbody.velocity, puppetMaster.targetRoot.up, 1f);
+			Vector3 lhs = V3Tools.ExtractVertical(puppetMaster.muscles[0].rigidbody.linearVelocity, puppetMaster.targetRoot.up, 1f);
 			float num = lhs.magnitude;
 			if (Vector3.Dot(lhs, puppetMaster.targetRoot.up) < 0f)
 			{

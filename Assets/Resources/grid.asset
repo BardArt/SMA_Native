@@ -127,17 +127,17 @@ Shader:
           Hash: 7d1addd478220f47b5443be09c831f8f
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 4
-          UnityPerCamera: 5
-          UnityPerDraw: 0
-          UnityPerFrame: 1
-          _CameraSize: 7
-          _FadeDistance: 6
-          _GridColor: 8
-          _WorldSpaceCameraPos: 9
-          glstate_matrix_projection: 10
-          unity_MatrixVP: 3
-          unity_ObjectToWorld: 2
+        - $Globals: 4
+        - UnityPerCamera: 5
+        - UnityPerDraw: 0
+        - UnityPerFrame: 1
+        - _CameraSize: 7
+        - _FadeDistance: 6
+        - _GridColor: 8
+        - _WorldSpaceCameraPos: 9
+        - glstate_matrix_projection: 10
+        - unity_MatrixVP: 3
+        - unity_ObjectToWorld: 2
         m_Type: 0
         m_State:
           serializedVersion: 2

@@ -11,7 +11,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		private float m_defaultDynamicFricc;
 
-		private PhysicMaterial m_OwnPhysicMaterial;
+		private PhysicsMaterial m_OwnPhysicMaterial;
 
 		[SerializeField]
 		[ReadOnlyUI]
@@ -37,7 +37,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		public override EstimuledBy touchedBy => null;
 
-		public PhysicMaterial ownPhysicMaterial => m_OwnPhysicMaterial;
+		public PhysicsMaterial ownPhysicMaterial => m_OwnPhysicMaterial;
 
 		public override Rigidbody rigid => m_rigid;
 
@@ -85,7 +85,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			m_rigid.isKinematic = isKinematic;
 		}
 
-		public virtual void Init(PhysicMaterial physicMaterial, Transform boneTarget, Skin VisualSkin)
+		public virtual void Init(PhysicsMaterial physicMaterial, Transform boneTarget, Skin VisualSkin)
 		{
 			m_OwnPhysicMaterial = UnityEngine.Object.Instantiate(physicMaterial);
 			m_defaultStaticFricc = m_OwnPhysicMaterial.staticFriction;

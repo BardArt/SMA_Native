@@ -25,7 +25,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		protected Mesh m_dynamicMesh;
 
-		protected int m_dynamicMeshID;
+		protected EntityId m_dynamicMeshID;
 
 		public bool reportarColliderCookingAlProfiler;
 
@@ -94,7 +94,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			m_dynamicMesh = UnityEngine.Object.Instantiate(base.skinnedMeshRenderer.sharedMesh);
 			m_dynamicMesh.name = base.skinnedMeshRenderer.sharedMesh.name + "_Dynamic";
 			m_dynamicMesh.MarkDynamic();
-			m_dynamicMeshID = m_dynamicMesh.GetInstanceID();
+			m_dynamicMeshID = m_dynamicMesh.GetEntityId();
 			base.Init(hitParte, boneTarget, VisualSkin);
 			switch (bakerType)
 			{
@@ -126,7 +126,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		{
 		}
 
-		void IColliderBakerUserListiner.Scheduling(bool firstSchedulingForUser, out int meshID, out bool convex, out bool doBake)
+		void IColliderBakerUserListiner.Scheduling(bool firstSchedulingForUser, out EntityId meshID, out bool convex, out bool doBake)
 		{
 			Scheduling();
 			bool flag = base.isHitSkinInit && !m_failed && m_dynamicCollider.enabled && (firstSchedulingForUser || m_flagCanBake);

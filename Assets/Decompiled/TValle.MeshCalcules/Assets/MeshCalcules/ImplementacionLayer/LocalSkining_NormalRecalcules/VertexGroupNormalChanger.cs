@@ -84,7 +84,7 @@ namespace Assets.MeshCalcules.ImplementacionLayer.LocalSkining_NormalRecalcules
 
 		public bool initiated => m_init;
 
-		public int instanceID => GetInstanceID();
+		public EntityId instanceID => GetEntityId();
 
 		private void Awake()
 		{

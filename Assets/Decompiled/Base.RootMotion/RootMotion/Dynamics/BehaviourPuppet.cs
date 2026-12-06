@@ -71,10 +71,10 @@ namespace RootMotion.Dynamics
 			public float knockOutDistance;
 
 			[Tooltip("The PhysicsMaterial applied to the muscles while the character is in Puppet or GetUp state. Using a lower friction material reduces the risk of muscles getting stuck and pulled out of their joints.")]
-			public PhysicMaterial puppetMaterial;
+			public PhysicsMaterial puppetMaterial;
 
 			[Tooltip("The PhysicsMaterial applied to the muscles while the character is in Unpinned state.")]
-			public PhysicMaterial unpinnedMaterial;
+			public PhysicsMaterial unpinnedMaterial;
 		}
 
 		[Serializable]
@@ -441,7 +441,7 @@ namespace RootMotion.Dynamics
 			if (state == State.Unpinned)
 			{
 				unpinnedTimer += Time.deltaTime;
-				if (unpinnedTimer >= getUpDelay && canGetUp && !getupDisabled && puppetMaster.muscles[0].rigidbody.velocity.magnitude < maxGetUpVelocity)
+				if (unpinnedTimer >= getUpDelay && canGetUp && !getupDisabled && puppetMaster.muscles[0].rigidbody.linearVelocity.magnitude < maxGetUpVelocity)
 				{
 					SetState(State.GetUp);
 					return;
@@ -1016,7 +1016,7 @@ namespace RootMotion.Dynamics
 					}
 					if (maxRigidbodyVelocity != float.PositiveInfinity)
 					{
-						muscle2.rigidbody.velocity = Vector3.ClampMagnitude(muscle2.rigidbody.velocity, maxRigidbodyVelocity);
+						muscle2.rigidbody.linearVelocity = Vector3.ClampMagnitude(muscle2.rigidbody.linearVelocity, maxRigidbodyVelocity);
 					}
 					SetColliders(muscle2, unpinned: true);
 				}

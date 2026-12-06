@@ -6,6 +6,7 @@ using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets._ReusableScripts.Scenes;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
+using UnityEngine.Rendering;
 using UnityEngine.ResourceManagement.AsyncOperations;
 using UnityEngine.ResourceManagement.ResourceLocations;
 using UnityEngine.ResourceManagement.ResourceProviders;
@@ -163,13 +164,10 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Actividades
 			}
 			yield return null;
 			yield return null;
-			if (m_lightingAndGeometricsScene.isLoaded)
+			Scene activeScene = m_lightingAndGeometricsScene.isLoaded ? m_lightingAndGeometricsScene : m_mainScene;
+			if (SceneManager.GetActiveScene() == activeScene || SceneManager.SetActiveScene(activeScene))
 			{
-				SceneManager.SetActiveScene(m_lightingAndGeometricsScene);
-			}
-			else
-			{
-				SceneManager.SetActiveScene(m_mainScene);
+				ProbeReferenceVolume.instance.SetActiveScene(activeScene);
 			}
 			yield return null;
 		}
@@ -402,7 +400,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Actividades
 			Scene loadedScene = SceneManager.GetSceneByPath(loc.Result[0].InternalId);
 			if (loadedScene.isLoaded)
 			{
-				if (m_loadedScenes.FirstOrDefault((SceneInstance si) => si.Scene == loadedScene).Scene.handle == 0)
+				if (!m_loadedScenes.Exists(scene => scene.Scene == loadedScene))
 				{
 					m_loadedScenesTraditional.Add(loadedScene);
 				}

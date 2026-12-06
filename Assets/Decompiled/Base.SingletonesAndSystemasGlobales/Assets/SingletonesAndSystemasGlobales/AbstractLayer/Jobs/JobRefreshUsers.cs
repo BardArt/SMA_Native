@@ -1,6 +1,7 @@
 using Unity.Burst;
 using Unity.Collections;
 using Unity.Jobs;
+using UnityEngine;
 
 namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 {
@@ -8,19 +9,19 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 	public struct JobRefreshUsers : IJob
 	{
 		[ReadOnly]
-		public NativeParallelHashSet<int> usersSet;
+		public NativeParallelHashSet<EntityId> usersSet;
 
 		[ReadOnly]
-		public NativeParallelHashSet<int> newUsersSet;
+		public NativeParallelHashSet<EntityId> newUsersSet;
 
 		[WriteOnly]
 		public NativeReference<int> usersCount;
 
 		[WriteOnly]
-		public NativeArray<int> users;
+		public NativeArray<EntityId> users;
 
 		[WriteOnly]
-		public NativeParallelHashMap<int, int> userToIndex;
+		public NativeParallelHashMap<EntityId, int> userToIndex;
 
 		[WriteOnly]
 		public NativeList<int> newUserIndexes;
@@ -28,16 +29,16 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 		public void Execute()
 		{
 			userToIndex.Clear();
-			NativeArray<int> nativeArray = usersSet.ToNativeArray(Allocator.Temp);
+			NativeArray<EntityId> nativeArray = usersSet.ToNativeArray(Allocator.Temp);
 			for (int i = 0; i < nativeArray.Length; i++)
 			{
-				int num = nativeArray[i];
-				if (newUsersSet.Contains(num))
+				EntityId entityId = nativeArray[i];
+				if (newUsersSet.Contains(entityId))
 				{
 					newUserIndexes.Add(in i);
 				}
-				users[i] = num;
-				userToIndex.Add(num, i);
+				users[i] = entityId;
+				userToIndex.Add(entityId, i);
 			}
 			usersCount.Value = nativeArray.Length;
 		}

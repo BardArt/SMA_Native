@@ -42,7 +42,7 @@ namespace Assets.SystemasConstraints._Abstract
 		[NonSerialized]
 		private bool m_initiated;
 
-		public int instanceID => GetInstanceID();
+		public EntityId instanceID => GetEntityId();
 
 		public bool initiated => m_initiated;
 

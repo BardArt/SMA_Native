@@ -89,10 +89,10 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			Rigidbody rigidbody = base.joint.connectedBody;
 			if ((object)rigidbody != null)
 			{
-				Vector3 velocity = rigidbody.velocity;
+				Vector3 velocity = rigidbody.linearVelocity;
 				if (velocity.sqrMagnitude > base.configuracion.sqrMaxVelocity)
 				{
-					rigidbody.velocity = velocity.normalized * base.configuracion.maxVelocity;
+					rigidbody.linearVelocity = velocity.normalized * base.configuracion.maxVelocity;
 				}
 			}
 		}

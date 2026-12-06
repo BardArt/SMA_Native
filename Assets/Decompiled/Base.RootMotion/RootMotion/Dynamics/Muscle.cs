@@ -614,7 +614,7 @@ namespace RootMotion.Dynamics
 
 		private void _Update(float pinWeightMaster, float muscleWeightMaster, float muscleSpring, float muscleDamper, float pinPow, float pinDistanceFalloff, bool rotationTargetChanged)
 		{
-			state.velocity = rigidbody.velocity;
+			state.velocity = rigidbody.linearVelocity;
 			state.angularVelocity = rigidbody.angularVelocity;
 			props.Clamp();
 			state.Clamp();
@@ -687,13 +687,13 @@ namespace RootMotion.Dynamics
 			{
 				num = Mathf.Pow(num, pinPow);
 				Vector3 vector = positionOffset / Time.fixedDeltaTime;
-				Vector3 vector2 = -rigidbody.velocity + targetVelocity + vector;
+				Vector3 vector2 = -rigidbody.linearVelocity + targetVelocity + vector;
 				vector2 *= num;
 				if (pinDistanceFalloff > 0f)
 				{
 					vector2 /= 1f + positionOffset.sqrMagnitude * pinDistanceFalloff;
 				}
-				rigidbody.velocity += vector2;
+				rigidbody.linearVelocity += vector2;
 			}
 		}
 

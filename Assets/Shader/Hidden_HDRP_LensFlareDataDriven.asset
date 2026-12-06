@@ -19,11 +19,11 @@ Shader:
           Hash: a2fed52103c1cd4918d499111e6a9063
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _FlareColorValue: 4
-          _FlareData0: 1
-          _FlareData1: 2
-          _FlareData2: 3
+        - $Globals: 0
+        - _FlareColorValue: 4
+        - _FlareData0: 1
+        - _FlareData1: 2
+        - _FlareData2: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -577,11 +577,11 @@ Shader:
           Hash: b7995c41c37fc27cafd13a881281f9ea
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _FlareColorValue: 4
-          _FlareData0: 1
-          _FlareData1: 2
-          _FlareData2: 3
+        - $Globals: 0
+        - _FlareColorValue: 4
+        - _FlareData0: 1
+        - _FlareData1: 2
+        - _FlareData2: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1135,11 +1135,11 @@ Shader:
           Hash: ee2d235d6e04416c2d28901e56e4d57c
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _FlareColorValue: 4
-          _FlareData0: 1
-          _FlareData1: 2
-          _FlareData2: 3
+        - $Globals: 0
+        - _FlareColorValue: 4
+        - _FlareData0: 1
+        - _FlareData1: 2
+        - _FlareData2: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1693,11 +1693,11 @@ Shader:
           Hash: 28005c7dc3699eadedd151dd85501b60
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _FlareColorValue: 4
-          _FlareData0: 1
-          _FlareData1: 2
-          _FlareData2: 3
+        - $Globals: 0
+        - _FlareColorValue: 4
+        - _FlareData0: 1
+        - _FlareData1: 2
+        - _FlareData2: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2251,15 +2251,15 @@ Shader:
           Hash: 15326bbc1eba27503e598c3b700152e1
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 2
-          ShaderVariablesGlobal: 3
-          _CameraDepthTexture: 0
-          _FlareData1: 4
-          _FlareData2: 5
-          _FlareData3: 6
-          _FlareOcclusionRemapTex: 1
-          _ScreenSize: 7
-          _ZBufferParams: 8
+        - $Globals: 2
+        - ShaderVariablesGlobal: 3
+        - _CameraDepthTexture: 0
+        - _FlareData1: 4
+        - _FlareData2: 5
+        - _FlareData3: 6
+        - _FlareOcclusionRemapTex: 1
+        - _ScreenSize: 7
+        - _ZBufferParams: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2577,7 +2577,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 5
             - m_NameIndex: 1

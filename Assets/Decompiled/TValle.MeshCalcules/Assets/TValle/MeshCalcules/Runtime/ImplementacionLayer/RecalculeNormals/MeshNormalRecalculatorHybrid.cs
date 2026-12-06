@@ -1337,6 +1337,7 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 		private void OnDisable()
 		{
 			RenderPipelineManager.beginFrameRendering -= OnPreVertExmotionPass;
+			Complete();
 		}
 
 		private void OnBecameInvisible()
@@ -1352,12 +1353,14 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 
 		private void OnDestroy()
 		{
+			Complete();
 			m_Calculator?.Dispose();
 			m_gpuDispacher?.Dispose();
 		}
 
 		private void OnPreVertExmotionPass(ScriptableRenderContext ctx, Camera[] cams)
 		{
+			Complete();
 			if (m_updateToGpuFrame)
 			{
 				m_gpuDispacher.VBufferUpdate(m_Calculator.currentNormalsSkinnedSpace);
@@ -1367,9 +1370,11 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 
 		public JobHandle Schedule(JobHandle dependOn)
 		{
+			Complete();
 			dependOn = m_workingMesh.UpdateCurrentVertices(dependOn);
 			dependOn = ((!useSimpleCalcule) ? m_Calculator.RecalculateComplex(m_workingMesh.currentVertices, m_workingMesh.currentNormals, m_workingMesh.currentTangents, dependOn) : m_Calculator.RecalculateSimple(m_workingMesh.currentVertices, m_workingMesh.currentNormals, m_workingMesh.currentTangents, dependOn));
 			m_lastJob = dependOn;
+			m_workingMesh.RegisterCurrentVerticesReader(dependOn);
 			return dependOn;
 		}
 

@@ -7,7 +7,7 @@ namespace Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.Triangles.Ski
 {
 	public class SkinAndShapeTransformToTriangleSurfaceUser : MonoBehaviour, IUserDeSystemaLocal<LocalSystemSkinAndShapeTransformToTriangleSurface>, IUserDeSystema<LocalSystemSkinAndShapeTransformToTriangleSurface>, IUserDeSystema, IUserDeSystemaLocal
 	{
-		private int m_instanceID;
+		private EntityId m_instanceID;
 
 		private bool m_isInit;
 
@@ -30,7 +30,7 @@ namespace Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.Triangles.Ski
 
 		public Action<SkinAndShapeTransformToTriangleSurfaceUser> onFirstUpdated;
 
-		public int instanceID => m_instanceID;
+		public EntityId instanceID => m_instanceID;
 
 		public bool initiated => m_isInit;
 
@@ -53,7 +53,7 @@ namespace Assets.TValle.MeshCalcules.ShapingSkinningPoints.Runtime.Triangles.Ski
 
 		private void Awake()
 		{
-			m_instanceID = GetInstanceID();
+			m_instanceID = GetEntityId();
 		}
 
 		private IEnumerator Start()

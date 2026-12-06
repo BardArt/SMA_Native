@@ -206,23 +206,23 @@ Shader:
           Hash: 819045a0cb7838f0989bcfd78d12c49a
         m_Platforms: 04
         m_NameIndices:
-          UnityPerCamera: 0
-          UnityPerDraw: 1
-          UnityPerFrame: 2
-          UnityPerMaterial: 11
-          _AlphaRemap: 15
-          _CameraDepthTexture: 9
-          _Color: 14
-          _MainTex: 10
-          _MainTex_ST: 13
-          _MulAlphaToRGB: 16
-          _ProjectionParams: 3
-          _ZBufferParams: 12
-          unity_MatrixInvV: 7
-          unity_MatrixV: 6
-          unity_MatrixVP: 8
-          unity_ObjectToWorld: 4
-          unity_WorldToObject: 5
+        - UnityPerCamera: 0
+        - UnityPerDraw: 1
+        - UnityPerFrame: 2
+        - UnityPerMaterial: 11
+        - _AlphaRemap: 15
+        - _CameraDepthTexture: 9
+        - _Color: 14
+        - _MainTex: 10
+        - _MainTex_ST: 13
+        - _MulAlphaToRGB: 16
+        - _ProjectionParams: 3
+        - _ZBufferParams: 12
+        - unity_MatrixInvV: 7
+        - unity_MatrixV: 6
+        - unity_MatrixVP: 8
+        - unity_ObjectToWorld: 4
+        - unity_WorldToObject: 5
         m_Type: 0
         m_State:
           serializedVersion: 2

@@ -199,25 +199,25 @@ Shader:
           Hash: e3a6c40026e19d07d441a09649968567
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          UnityPerDraw: 2
-          UnityPerFrame: 3
-          _ClipRect: 8
-          _FaceColor: 5
-          _FaceTex: 18
-          _FaceTex_ST: 4
-          _MainTex: 17
-          _MaskSoftnessX: 9
-          _MaskSoftnessY: 10
-          _ScreenParams: 13
-          _UIMaskSoftnessX: 11
-          _UIMaskSoftnessY: 12
-          _VertexOffsetX: 6
-          _VertexOffsetY: 7
-          glstate_matrix_projection: 15
-          unity_MatrixVP: 16
-          unity_ObjectToWorld: 14
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - UnityPerDraw: 2
+        - UnityPerFrame: 3
+        - _ClipRect: 8
+        - _FaceColor: 5
+        - _FaceTex: 18
+        - _FaceTex_ST: 4
+        - _MainTex: 17
+        - _MaskSoftnessX: 9
+        - _MaskSoftnessY: 10
+        - _ScreenParams: 13
+        - _UIMaskSoftnessX: 11
+        - _UIMaskSoftnessY: 12
+        - _VertexOffsetX: 6
+        - _VertexOffsetY: 7
+        - glstate_matrix_projection: 15
+        - unity_MatrixVP: 16
+        - unity_ObjectToWorld: 14
         m_Type: 0
         m_State:
           serializedVersion: 2

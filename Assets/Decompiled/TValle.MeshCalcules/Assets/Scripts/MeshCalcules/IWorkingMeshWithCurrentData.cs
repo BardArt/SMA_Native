@@ -13,5 +13,6 @@ namespace Assets.Scripts.MeshCalcules
 		NativeArray<Unity.Mathematics.float4>.ReadOnly currentTangents { get; }
 
 		JobHandle UpdateCurrentVertices(JobHandle dependOn);
+		void RegisterCurrentVerticesReader(JobHandle Reader);
 	}
 }

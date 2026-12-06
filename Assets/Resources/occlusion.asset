@@ -19,12 +19,12 @@ Shader:
           Hash: 50407b874912fd2522ee5ffee18aa640
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_CameraProj: 2
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 5
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_CameraProj: 2
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -481,15 +481,15 @@ Shader:
           Hash: 1d385879b4dc1ecf0b26dcdbe1ffb31b
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_Buffer_TexelSize: 6
-          _AO_CameraProj: 2
-          _AO_UVToView: 7
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 8
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_Buffer_TexelSize: 6
+        - _AO_CameraProj: 2
+        - _AO_UVToView: 7
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -971,12 +971,12 @@ Shader:
           Hash: 1d835b8c5d301d06af450e15d96c9ec1
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _CameraDepthNormalsTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _CameraDepthNormalsTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1433,13 +1433,13 @@ Shader:
           Hash: b2528da28eeda8903a403cc1170801c5
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _AO_CameraView: 6
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 6
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1901,13 +1901,13 @@ Shader:
           Hash: 19a1f688d4e34eeb9ba1468289bc1258
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _AO_CameraView: 6
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 6
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2369,16 +2369,16 @@ Shader:
           Hash: 449ddfa2f92afb7d0feb77cced15a825
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_QuarterBuffer_TexelSize: 8
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 9
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_QuarterBuffer_TexelSize: 8
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 9
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -2865,17 +2865,17 @@ Shader:
           Hash: e95ce362d472ad4ba52631f82ea3b530
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_QuarterBuffer_TexelSize: 8
-          _AO_UVToView: 9
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 10
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_QuarterBuffer_TexelSize: 8
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 10
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3367,15 +3367,15 @@ Shader:
           Hash: b41adddcf07bf31ce693d677eab19df3
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_QuarterBuffer_TexelSize: 8
-          _CameraDepthNormalsTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_QuarterBuffer_TexelSize: 8
+        - _CameraDepthNormalsTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -3847,16 +3847,16 @@ Shader:
           Hash: ea7240bee6876fc2fbf7c1694289df27
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_CameraView: 9
-          _AO_LayerOffset0: 5
-          _AO_QuarterBuffer_TexelSize: 8
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 9
+        - _AO_LayerOffset0: 5
+        - _AO_QuarterBuffer_TexelSize: 8
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4333,16 +4333,16 @@ Shader:
           Hash: 2130227bde0c40b1013ec44920f25019
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_CameraView: 9
-          _AO_LayerOffset0: 5
-          _AO_QuarterBuffer_TexelSize: 8
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 9
+        - _AO_LayerOffset0: 5
+        - _AO_QuarterBuffer_TexelSize: 8
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -4819,19 +4819,19 @@ Shader:
           Hash: cbfab0ee8b2553e40d171deb740d77f5
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 9
-          _AO_Buffer_TexelSize: 10
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_LayerOffset1: 6
-          _AO_LayerOffset2: 7
-          _AO_LayerOffset3: 8
-          _AO_QuarterBuffer_TexelSize: 11
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 12
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 9
+        - _AO_Buffer_TexelSize: 10
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_LayerOffset1: 6
+        - _AO_LayerOffset2: 7
+        - _AO_LayerOffset3: 8
+        - _AO_QuarterBuffer_TexelSize: 11
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 12
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5333,20 +5333,20 @@ Shader:
           Hash: 7bdff9cf7832f6ca8bfbc3a4d678c359
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 9
-          _AO_Buffer_TexelSize: 10
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_LayerOffset1: 6
-          _AO_LayerOffset2: 7
-          _AO_LayerOffset3: 8
-          _AO_QuarterBuffer_TexelSize: 11
-          _AO_UVToView: 12
-          _CameraDepthTexture: 4
-          _ProjectionParams: 3
-          _ZBufferParams: 13
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 9
+        - _AO_Buffer_TexelSize: 10
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_LayerOffset1: 6
+        - _AO_LayerOffset2: 7
+        - _AO_LayerOffset3: 8
+        - _AO_QuarterBuffer_TexelSize: 11
+        - _AO_UVToView: 12
+        - _CameraDepthTexture: 4
+        - _ProjectionParams: 3
+        - _ZBufferParams: 13
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -5853,18 +5853,18 @@ Shader:
           Hash: e54de2cba0c92393e7363e690321964c
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 9
-          _AO_Buffer_TexelSize: 10
-          _AO_CameraProj: 2
-          _AO_LayerOffset0: 5
-          _AO_LayerOffset1: 6
-          _AO_LayerOffset2: 7
-          _AO_LayerOffset3: 8
-          _AO_QuarterBuffer_TexelSize: 11
-          _CameraDepthNormalsTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 9
+        - _AO_Buffer_TexelSize: 10
+        - _AO_CameraProj: 2
+        - _AO_LayerOffset0: 5
+        - _AO_LayerOffset1: 6
+        - _AO_LayerOffset2: 7
+        - _AO_LayerOffset3: 8
+        - _AO_QuarterBuffer_TexelSize: 11
+        - _CameraDepthNormalsTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6351,19 +6351,19 @@ Shader:
           Hash: f7fc446ba5c494e214b67ae962c90ce9
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 9
-          _AO_Buffer_TexelSize: 10
-          _AO_CameraProj: 2
-          _AO_CameraView: 12
-          _AO_LayerOffset0: 5
-          _AO_LayerOffset1: 6
-          _AO_LayerOffset2: 7
-          _AO_LayerOffset3: 8
-          _AO_QuarterBuffer_TexelSize: 11
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 9
+        - _AO_Buffer_TexelSize: 10
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 12
+        - _AO_LayerOffset0: 5
+        - _AO_LayerOffset1: 6
+        - _AO_LayerOffset2: 7
+        - _AO_LayerOffset3: 8
+        - _AO_QuarterBuffer_TexelSize: 11
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -6855,19 +6855,19 @@ Shader:
           Hash: f205a6adc5092774a572b94f4e4ea15d
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 9
-          _AO_Buffer_TexelSize: 10
-          _AO_CameraProj: 2
-          _AO_CameraView: 12
-          _AO_LayerOffset0: 5
-          _AO_LayerOffset1: 6
-          _AO_LayerOffset2: 7
-          _AO_LayerOffset3: 8
-          _AO_QuarterBuffer_TexelSize: 11
-          _CameraGBufferTexture2: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 9
+        - _AO_Buffer_TexelSize: 10
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 12
+        - _AO_LayerOffset0: 5
+        - _AO_LayerOffset1: 6
+        - _AO_LayerOffset2: 7
+        - _AO_LayerOffset3: 8
+        - _AO_QuarterBuffer_TexelSize: 11
+        - _CameraGBufferTexture2: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -7359,22 +7359,22 @@ Shader:
           Hash: f05099f135ac7eaf9d8464585b82af4d
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 14
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_DepthTexture: 4
-          _AO_LayerOffset: 6
-          _AO_LayerRandom: 7
-          _AO_Multiplier: 15
-          _AO_NegRcpR2: 11
-          _AO_NormalTexture: 5
-          _AO_PowExponent: 13
-          _AO_QuarterBuffer_TexelSize: 9
-          _AO_RadiusToScreen: 12
-          _AO_UVToView: 10
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 14
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_DepthTexture: 4
+        - _AO_LayerOffset: 6
+        - _AO_LayerRandom: 7
+        - _AO_Multiplier: 15
+        - _AO_NegRcpR2: 11
+        - _AO_NormalTexture: 5
+        - _AO_PowExponent: 13
+        - _AO_QuarterBuffer_TexelSize: 9
+        - _AO_RadiusToScreen: 12
+        - _AO_UVToView: 10
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -7881,22 +7881,22 @@ Shader:
           Hash: 565577bd5cda7fbcb683f4f8d3a46132
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 14
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_DepthTexture: 4
-          _AO_LayerOffset: 6
-          _AO_LayerRandom: 7
-          _AO_Multiplier: 15
-          _AO_NegRcpR2: 11
-          _AO_NormalTexture: 5
-          _AO_PowExponent: 13
-          _AO_QuarterBuffer_TexelSize: 9
-          _AO_RadiusToScreen: 12
-          _AO_UVToView: 10
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 14
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_DepthTexture: 4
+        - _AO_LayerOffset: 6
+        - _AO_LayerRandom: 7
+        - _AO_Multiplier: 15
+        - _AO_NegRcpR2: 11
+        - _AO_NormalTexture: 5
+        - _AO_PowExponent: 13
+        - _AO_QuarterBuffer_TexelSize: 9
+        - _AO_RadiusToScreen: 12
+        - _AO_UVToView: 10
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -8403,22 +8403,22 @@ Shader:
           Hash: ed996b26f09fb5e3dc9b57a3701e2fbd
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 14
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_DepthTexture: 4
-          _AO_LayerOffset: 6
-          _AO_LayerRandom: 7
-          _AO_Multiplier: 15
-          _AO_NegRcpR2: 11
-          _AO_NormalTexture: 5
-          _AO_PowExponent: 13
-          _AO_QuarterBuffer_TexelSize: 9
-          _AO_RadiusToScreen: 12
-          _AO_UVToView: 10
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 14
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_DepthTexture: 4
+        - _AO_LayerOffset: 6
+        - _AO_LayerRandom: 7
+        - _AO_Multiplier: 15
+        - _AO_NegRcpR2: 11
+        - _AO_NormalTexture: 5
+        - _AO_PowExponent: 13
+        - _AO_QuarterBuffer_TexelSize: 9
+        - _AO_RadiusToScreen: 12
+        - _AO_UVToView: 10
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -8925,22 +8925,22 @@ Shader:
           Hash: 5fb96cb75e93e5b9949596c6b889fe18
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 14
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_DepthTexture: 4
-          _AO_LayerOffset: 6
-          _AO_LayerRandom: 7
-          _AO_Multiplier: 15
-          _AO_NegRcpR2: 11
-          _AO_NormalTexture: 5
-          _AO_PowExponent: 13
-          _AO_QuarterBuffer_TexelSize: 9
-          _AO_RadiusToScreen: 12
-          _AO_UVToView: 10
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 14
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_DepthTexture: 4
+        - _AO_LayerOffset: 6
+        - _AO_LayerRandom: 7
+        - _AO_Multiplier: 15
+        - _AO_NegRcpR2: 11
+        - _AO_NormalTexture: 5
+        - _AO_PowExponent: 13
+        - _AO_QuarterBuffer_TexelSize: 9
+        - _AO_RadiusToScreen: 12
+        - _AO_UVToView: 10
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -9447,12 +9447,12 @@ Shader:
           Hash: 755157f7cb0e1be69a8db3ccb18754e0
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_TexelSize: 5
-          _AO_CameraProj: 2
-          _AO_OcclusionAtlas: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_TexelSize: 5
+        - _AO_CameraProj: 2
+        - _AO_OcclusionAtlas: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -9909,21 +9909,21 @@ Shader:
           Hash: c7f00179a18791b76a9f0a1baacce0be
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 12
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_Multiplier: 13
-          _AO_NegRcpR2: 9
-          _AO_PowExponent: 11
-          _AO_RadiusToScreen: 10
-          _AO_RandomTexture: 4
-          _AO_UVToView: 8
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 14
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 12
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 13
+        - _AO_NegRcpR2: 9
+        - _AO_PowExponent: 11
+        - _AO_RadiusToScreen: 10
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 8
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 14
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -10435,22 +10435,22 @@ Shader:
           Hash: 25a71728956f576599cb9d4c90042125
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthNormalsTexture: 6
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 15
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthNormalsTexture: 6
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 15
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -10967,23 +10967,23 @@ Shader:
           Hash: ecb7ed5c0df1088160befd2557e47238
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -11505,23 +11505,23 @@ Shader:
           Hash: 203fd534f4d32fb0872e94d284051b9d
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -12043,21 +12043,21 @@ Shader:
           Hash: 10b0a949e908e2589b990594c0cb9c82
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 12
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_Multiplier: 13
-          _AO_NegRcpR2: 9
-          _AO_PowExponent: 11
-          _AO_RadiusToScreen: 10
-          _AO_RandomTexture: 4
-          _AO_UVToView: 8
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 14
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 12
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 13
+        - _AO_NegRcpR2: 9
+        - _AO_PowExponent: 11
+        - _AO_RadiusToScreen: 10
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 8
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 14
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -12569,22 +12569,22 @@ Shader:
           Hash: e7cbbd3dc9821dc2b223bd5bbe2c50a0
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthNormalsTexture: 6
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 15
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthNormalsTexture: 6
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 15
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -13101,23 +13101,23 @@ Shader:
           Hash: 2b10fe26ee3dfc76e3099187ec8f4f79
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -13639,23 +13639,23 @@ Shader:
           Hash: 3c9b9c691c29b501bf4efd731df53c11
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -14177,21 +14177,21 @@ Shader:
           Hash: 4006a592f5ff45c9eada6a505d67a2f1
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 12
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_Multiplier: 13
-          _AO_NegRcpR2: 9
-          _AO_PowExponent: 11
-          _AO_RadiusToScreen: 10
-          _AO_RandomTexture: 4
-          _AO_UVToView: 8
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 14
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 12
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 13
+        - _AO_NegRcpR2: 9
+        - _AO_PowExponent: 11
+        - _AO_RadiusToScreen: 10
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 8
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 14
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -14703,22 +14703,22 @@ Shader:
           Hash: 151dd6cb093cbe785d9ec1a41e1965c7
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthNormalsTexture: 6
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 15
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthNormalsTexture: 6
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 15
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -15235,23 +15235,23 @@ Shader:
           Hash: 0a12ebfed6b6fb0f5fe6796ab5f696a9
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -15773,23 +15773,23 @@ Shader:
           Hash: 77ec42ec7fc3742161ee05b3f308018a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -16311,21 +16311,21 @@ Shader:
           Hash: 764f6a7295b7c85a3db5937190951d04
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 12
-          _AO_Buffer_PadScale: 6
-          _AO_Buffer_TexelSize: 7
-          _AO_CameraProj: 2
-          _AO_Multiplier: 13
-          _AO_NegRcpR2: 9
-          _AO_PowExponent: 11
-          _AO_RadiusToScreen: 10
-          _AO_RandomTexture: 4
-          _AO_UVToView: 8
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 14
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 12
+        - _AO_Buffer_PadScale: 6
+        - _AO_Buffer_TexelSize: 7
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 13
+        - _AO_NegRcpR2: 9
+        - _AO_PowExponent: 11
+        - _AO_RadiusToScreen: 10
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 8
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 14
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -16837,22 +16837,22 @@ Shader:
           Hash: e727d1cb55fae15c5634a7ce7cc11fc9
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthNormalsTexture: 6
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 15
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthNormalsTexture: 6
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 15
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -17369,23 +17369,23 @@ Shader:
           Hash: eae2acd1e008eb537a8e14e80166a4b5
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -17907,23 +17907,23 @@ Shader:
           Hash: fca5100a2914b7924e780982267b6671
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Bias: 13
-          _AO_Buffer_PadScale: 7
-          _AO_Buffer_TexelSize: 8
-          _AO_CameraProj: 2
-          _AO_CameraView: 15
-          _AO_Multiplier: 14
-          _AO_NegRcpR2: 10
-          _AO_PowExponent: 12
-          _AO_RadiusToScreen: 11
-          _AO_RandomTexture: 4
-          _AO_UVToView: 9
-          _CameraDepthTexture: 5
-          _CameraGBufferTexture2: 6
-          _ProjectionParams: 3
-          _ZBufferParams: 16
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Bias: 13
+        - _AO_Buffer_PadScale: 7
+        - _AO_Buffer_TexelSize: 8
+        - _AO_CameraProj: 2
+        - _AO_CameraView: 15
+        - _AO_Multiplier: 14
+        - _AO_NegRcpR2: 10
+        - _AO_PowExponent: 12
+        - _AO_RadiusToScreen: 11
+        - _AO_RandomTexture: 4
+        - _AO_UVToView: 9
+        - _CameraDepthTexture: 5
+        - _CameraGBufferTexture2: 6
+        - _ProjectionParams: 3
+        - _ZBufferParams: 16
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -18445,13 +18445,13 @@ Shader:
           Hash: 38ff677b073b4dcf061a62ed5259f431
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _AO_Levels: 6
-          _AO_OcclusionTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _AO_Levels: 6
+        - _AO_OcclusionTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -18913,13 +18913,13 @@ Shader:
           Hash: 43a0e4e512e542893277f40174f425b7
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _AO_Levels: 6
-          _AO_OcclusionTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _AO_Levels: 6
+        - _AO_OcclusionTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -19381,15 +19381,15 @@ Shader:
           Hash: 2d24e2a9e8692c0bcd889593e8155fdf
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 7
-          _AO_CameraProj: 2
-          _AO_GBufferAlbedo: 5
-          _AO_GBufferEmission: 6
-          _AO_Levels: 8
-          _AO_OcclusionTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 7
+        - _AO_CameraProj: 2
+        - _AO_GBufferAlbedo: 5
+        - _AO_GBufferEmission: 6
+        - _AO_Levels: 8
+        - _AO_OcclusionTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -19861,13 +19861,13 @@ Shader:
           Hash: ad68a902e5943b059278c2670cf186b9
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 5
-          _AO_CameraProj: 2
-          _AO_Levels: 6
-          _AO_OcclusionTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 5
+        - _AO_CameraProj: 2
+        - _AO_Levels: 6
+        - _AO_OcclusionTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -20329,14 +20329,14 @@ Shader:
           Hash: 0377570926fdad55a4284e2bd0c63498
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_Buffer_PadScale: 6
-          _AO_CameraProj: 2
-          _AO_GBufferEmission: 5
-          _AO_Levels: 7
-          _AO_OcclusionTexture: 4
-          _ProjectionParams: 3
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_Buffer_PadScale: 6
+        - _AO_CameraProj: 2
+        - _AO_GBufferEmission: 5
+        - _AO_Levels: 7
+        - _AO_OcclusionTexture: 4
+        - _ProjectionParams: 3
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -20803,13 +20803,13 @@ Shader:
           Hash: a2d5c49e448fc37092f3e99e12784dae
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          UnityPerCamera: 1
-          _AO_CameraProj: 2
-          _AO_Source: 4
-          _CameraDepthTexture: 5
-          _ProjectionParams: 3
-          _ZBufferParams: 6
+        - $Globals: 0
+        - UnityPerCamera: 1
+        - _AO_CameraProj: 2
+        - _AO_Source: 4
+        - _CameraDepthTexture: 5
+        - _ProjectionParams: 3
+        - _ZBufferParams: 6
         m_Type: 0
         m_State:
           serializedVersion: 2

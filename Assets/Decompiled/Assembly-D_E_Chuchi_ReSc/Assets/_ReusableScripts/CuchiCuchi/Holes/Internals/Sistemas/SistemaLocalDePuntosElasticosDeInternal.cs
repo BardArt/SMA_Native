@@ -429,7 +429,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 			int loops = configElastic.loops;
 			for (int i = 0; i < loops; i++)
 			{
-				NativeArray<int>.ReadOnly readOnly = ObtenerUsers();
+				NativeArray<EntityId>.ReadOnly readOnly = ObtenerUsers();
 				for (int j = 0; j < readOnly.Length; j++)
 				{
 					IUser user = ObtenerUsuario(readOnly[j]);

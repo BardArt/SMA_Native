@@ -19,12 +19,12 @@ Shader:
           Hash: 6ccba627bd0043f94bd72ff6ebc236da
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 1
-          _CloudTexture: 0
-          _FlowmapParam: 2
-          _Params1: 3
-          _Params2: 4
-          _PixelCoordToViewDirWS: 5
+        - $Globals: 1
+        - _CloudTexture: 0
+        - _FlowmapParam: 2
+        - _Params1: 3
+        - _Params2: 4
+        - _PixelCoordToViewDirWS: 5
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -651,15 +651,15 @@ Shader:
           Hash: c5f28f5bb2da7e808dbfce2bd9b25f1c
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 2
-          ShaderVariablesGlobal: 3
-          _CloudTexture: 1
-          _ExposureTexture: 0
-          _FlowmapParam: 4
-          _Params1: 5
-          _Params2: 6
-          _PixelCoordToViewDirWS: 7
-          _ProbeExposureScale: 8
+        - $Globals: 2
+        - ShaderVariablesGlobal: 3
+        - _CloudTexture: 1
+        - _ExposureTexture: 0
+        - _FlowmapParam: 4
+        - _Params1: 5
+        - _Params2: 6
+        - _PixelCoordToViewDirWS: 7
+        - _ProbeExposureScale: 8
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1366,7 +1366,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 0
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 0
               m_Dim: 2
             - m_NameIndex: 1

@@ -6,9 +6,13 @@ namespace Assets
 {
 	public abstract class MultipleModificable<T_Mod, T_Val> : IModificable<T_Mod, T_Val>, IModificable, ISerializationCallbackReceiver where T_Mod : class, IValuable<T_Val> where T_Val : struct, IValorModificable<T_Val>
 	{
-		private int m_lastCount;
+		private int NextObjectModifierId = int.MinValue;
 
 		private readonly Dictionary<int, T_Mod> m_modificadores = new Dictionary<int, T_Mod>();
+
+		private readonly Dictionary<EntityId, int> ObjectModifierIds = new Dictionary<EntityId, int>();
+
+		private readonly Dictionary<int, EntityId> ModifierEntities = new Dictionary<int, EntityId>();
 
 		[SerializeField]
 		private List<T_Mod> m_mods = new List<T_Mod>();
@@ -89,16 +93,7 @@ namespace Assets
 
 		public bool TryRemoverModificador(T_Mod mod)
 		{
-			if (mod == null)
-			{
-				return false;
-			}
-			if (!m_modificadores.Remove(mod.id))
-			{
-				return false;
-			}
-			m_mods.Remove(mod);
-			return true;
+			return mod != null && RemoverModificador(mod.id);
 		}
 
 		public bool TryRemoverModificadorAndSetNull(ref T_Mod mod)
@@ -263,12 +258,20 @@ namespace Assets
 
 		public T_Mod ObtenerModificadorNotNull(UnityEngine.Object ObjID)
 		{
-			int instanceID = ObjID.GetInstanceID();
-			if (m_modificadores.TryGetValue(instanceID, out var value))
+			var entityId = ObjID.GetEntityId();
+			if (ObjectModifierIds.TryGetValue(entityId, out var id))
 			{
-				return value;
+				return m_modificadores[id];
 			}
-			return AddModificador(instanceID);
+			do
+			{
+				id = NextObjectModifierId++;
+			}
+			while (m_modificadores.ContainsKey(id));
+
+			var modifier = AddModificador(id);
+			TrackObjectModifier(entityId, id);
+			return modifier;
 		}
 
 		public void LoadModificador(ref T_Mod mod, UnityEngine.Object ObjID)
@@ -276,8 +279,9 @@ namespace Assets
 			if (mod == null)
 			{
 				mod = ObtenerModificadorNotNull(ObjID);
+				return;
 			}
-			else if (!m_modificadores.ContainsKey(mod.id))
+			if (!m_modificadores.TryGetValue(mod.id, out var existing))
 			{
 				if (mod is ISingleOwnerValuable<T_Val> singleOwnerValuable && singleOwnerValuable.owner != this)
 				{
@@ -286,6 +290,22 @@ namespace Assets
 				}
 				m_modificadores.Add(mod.id, mod);
 				m_mods.Add(mod);
+			}
+			else if (!ReferenceEquals(existing, mod))
+			{
+				return;
+			}
+			if (ObjID != null)
+			{
+				TrackObjectModifier(ObjID.GetEntityId(), mod.id);
+			}
+		}
+
+		private void TrackObjectModifier(EntityId Entity, int Id)
+		{
+			if (!ModifierEntities.ContainsKey(Id) && ObjectModifierIds.TryAdd(Entity, Id))
+			{
+				ModifierEntities.Add(Id, Entity);
 			}
 		}
 
@@ -301,31 +321,29 @@ namespace Assets
 
 		public bool RemoverModificador(int id)
 		{
-			if (m_modificadores.TryGetValue(id, out var value))
+			if (!m_modificadores.Remove(id, out var value))
 			{
-				bool num = m_modificadores.Remove(id);
-				bool flag = m_mods.Remove(value);
-				return num || flag;
+				return false;
 			}
-			return false;
+			if (ModifierEntities.Remove(id, out var entityId))
+			{
+				ObjectModifierIds.Remove(entityId);
+			}
+			m_mods.Remove(value);
+			return true;
 		}
 
 		public void RemoverModificador(UnityEngine.Object ObjID)
 		{
-			int instanceID = ObjID.GetInstanceID();
-			if (m_modificadores.TryGetValue(instanceID, out var value))
+			if (ObjectModifierIds.TryGetValue(ObjID.GetEntityId(), out var id))
 			{
-				m_modificadores.Remove(instanceID);
-				m_mods.Remove(value);
+				RemoverModificador(id);
 			}
 		}
 
 		public void RemoverModificador(T_Mod mod)
 		{
-			if (m_modificadores.Remove(mod.id))
-			{
-				m_mods.Remove(mod);
-			}
+			RemoverModificador(mod.id);
 		}
 
 		protected abstract T_Mod InstanciarModificador(int id);

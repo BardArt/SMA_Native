@@ -2,6 +2,7 @@ using Unity.Burst;
 using Unity.Collections;
 using Unity.Jobs;
 using Unity.Mathematics;
+using UnityEngine;
 
 namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 {
@@ -12,16 +13,16 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 		public int lastUsersCount;
 
 		[ReadOnly]
-		public NativeArray<int> lastUsers;
+		public NativeArray<EntityId> lastUsers;
 
 		[ReadOnly]
 		public NativeReference<int> currentUsersCountNative;
 
 		[ReadOnly]
-		public NativeArray<int> currentUsers;
+		public NativeArray<EntityId> currentUsers;
 
 		[ReadOnly]
-		public NativeParallelHashSet<int> currentUsersChecker;
+		public NativeParallelHashSet<EntityId> currentUsersChecker;
 
 		[WriteOnly]
 		public NativeList<int2> fromTo;
@@ -31,15 +32,14 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 			int value = currentUsersCountNative.Value;
 			for (int i = 0; i < lastUsersCount; i++)
 			{
-				int num = lastUsers[i];
-				if (!currentUsersChecker.Contains(num))
+				EntityId entityId = lastUsers[i];
+				if (!currentUsersChecker.Contains(entityId))
 				{
 					continue;
 				}
 				for (int j = 0; j < value; j++)
 				{
-					int num2 = currentUsers[j];
-					if (num == num2)
+					if (entityId == currentUsers[j])
 					{
 						int2 value2 = new int2
 						{

@@ -153,12 +153,12 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			return m_usuarios.ObtenerIndexDeUsuario(user);
 		}
 
-		protected TIUserDeSystema ObtenerUsuario(int instanceID)
+		protected TIUserDeSystema ObtenerUsuario(EntityId instanceID)
 		{
 			return m_usuarios.ObtenerUsuario(instanceID);
 		}
 
-		protected NativeArray<int>.ReadOnly ObtenerUsers()
+		protected NativeArray<EntityId>.ReadOnly ObtenerUsers()
 		{
 			return m_usuarios.ObtenerUsers();
 		}
@@ -178,11 +178,11 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			int num = ObtenerUsersCount();
 			try
 			{
-				NativeArray<int>.ReadOnly readOnly = ObtenerUsers();
+				NativeArray<EntityId>.ReadOnly readOnly = ObtenerUsers();
 				NativeList<int> nativeList = new NativeList<int>(Allocator.TempJob);
 				for (int i = 0; i < num; i++)
 				{
-					int id = readOnly[i];
+					EntityId id = readOnly[i];
 					if (m_usuarios.TryGetUsuario(id, out var user))
 					{
 						bool flag = m_scheduledUsers.Add(user);
@@ -224,10 +224,10 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales
 			try
 			{
 				int num = ObtenerUsersCount();
-				NativeArray<int>.ReadOnly readOnly = ObtenerUsers();
+				NativeArray<EntityId>.ReadOnly readOnly = ObtenerUsers();
 				for (int i = 0; i < num; i++)
 				{
-					int id = readOnly[i];
+					EntityId id = readOnly[i];
 					if (m_usuarios.TryGetUsuario(id, out var user))
 					{
 						TSystema system = (TSystema)this;

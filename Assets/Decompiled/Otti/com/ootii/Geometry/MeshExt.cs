@@ -6,9 +6,9 @@ namespace com.ootii.Geometry
 {
 	public class MeshExt
 	{
-		public static Dictionary<int, MeshOctree> MeshOctrees = new Dictionary<int, MeshOctree>();
+		public static Dictionary<EntityId, MeshOctree> MeshOctrees = new Dictionary<EntityId, MeshOctree>();
 
-		public static Dictionary<int, float> MeshParseTime = new Dictionary<int, float>();
+		public static Dictionary<EntityId, float> MeshParseTime = new Dictionary<EntityId, float>();
 
 		public static Transform DebugTransform = null;
 
@@ -33,7 +33,7 @@ namespace com.ootii.Geometry
 		public static Vector3 ClosestPoint(Vector3 rPoint, float rRadius, Transform rTransform, Mesh rMesh)
 		{
 			MeshOctree meshOctree = null;
-			int instanceID = rMesh.GetInstanceID();
+			EntityId instanceID = rMesh.GetEntityId();
 			if (MeshOctrees.ContainsKey(instanceID))
 			{
 				meshOctree = MeshOctrees[instanceID];

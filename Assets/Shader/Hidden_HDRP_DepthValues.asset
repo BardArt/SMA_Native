@@ -19,10 +19,10 @@ Shader:
           Hash: 9711a3d5a43bf5edd149c7900dc08770
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _DepthTextureMS: 2
-          _NormalTextureMS: 3
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _DepthTextureMS: 2
+        - _NormalTextureMS: 3
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -372,12 +372,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -459,10 +459,10 @@ Shader:
           Hash: a158e659682e02eb04854fbd34bf2f53
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _DepthTextureMS: 2
-          _NormalTextureMS: 3
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _DepthTextureMS: 2
+        - _NormalTextureMS: 3
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -812,12 +812,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -899,10 +899,10 @@ Shader:
           Hash: 283d76aafef793da130a706df5e8f17a
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _DepthTextureMS: 2
-          _NormalTextureMS: 3
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _DepthTextureMS: 2
+        - _NormalTextureMS: 3
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1252,12 +1252,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -1339,10 +1339,10 @@ Shader:
           Hash: 18d493d763efca2186f2a9e653101fa5
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _DepthTextureMS: 2
-          _NormalTextureMS: 3
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _DepthTextureMS: 2
+        - _NormalTextureMS: 3
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1692,12 +1692,12 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             - m_NameIndex: 3
               m_Index: 1
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []

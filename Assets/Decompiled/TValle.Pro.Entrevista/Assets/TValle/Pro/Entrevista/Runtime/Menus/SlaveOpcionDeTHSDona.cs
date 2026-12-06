@@ -83,7 +83,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Menus
 			{
 				new THSDonaController.RadialItemData
 				{
-					key = GetInstanceID().ToString(),
+					key = GetEntityId().ToString(),
 					text = m_DescriptionOverridedEventArgs.description,
 					onClicked = OnClicked,
 					onSelectedStateChanged = OnEventoDeBotonSelectionHandler,

@@ -19,9 +19,9 @@ Shader:
           Hash: f0cc4b42d749d51b3eb55aa4a82a8d7f
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _MotionVectorTextureMS: 2
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _MotionVectorTextureMS: 2
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -367,7 +367,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -449,9 +449,9 @@ Shader:
           Hash: 0f7d14359cca6f1517b8add467fbc26c
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _MotionVectorTextureMS: 2
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _MotionVectorTextureMS: 2
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -797,7 +797,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -879,9 +879,9 @@ Shader:
           Hash: 6c5b0f16a49acdbe5e8d5e35d0ffb13b
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _MotionVectorTextureMS: 2
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _MotionVectorTextureMS: 2
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1227,7 +1227,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []
@@ -1309,9 +1309,9 @@ Shader:
           Hash: b83968e897aa903d72d3b08fde1df2e3
         m_Platforms: 04
         m_NameIndices:
-          ShaderVariablesGlobal: 0
-          _MotionVectorTextureMS: 2
-          _ScreenSize: 1
+        - ShaderVariablesGlobal: 0
+        - _MotionVectorTextureMS: 2
+        - _ScreenSize: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1657,7 +1657,7 @@ Shader:
             m_TextureParams:
             - m_NameIndex: 2
               m_Index: 0
-              m_SamplerIndex: -1
+              m_SamplerIndex: 4294967295
               m_MultiSampled: 1
               m_Dim: 5
             m_BufferParams: []

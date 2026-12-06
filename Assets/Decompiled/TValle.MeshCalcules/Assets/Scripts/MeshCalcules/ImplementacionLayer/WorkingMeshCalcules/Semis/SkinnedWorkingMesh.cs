@@ -45,6 +45,8 @@ namespace Assets.Scripts.MeshCalcules.ImplementacionLayer.WorkingMeshCalcules.Se
 				return dependOn;
 			}
 			m_SkinnedMeshRenderer.BakeMesh(m_bakingMesh, useScale: true);
+			CompleteCurrentVerticesReaders();
+			dependOn.Complete();
 			using (Mesh.MeshDataArray meshDataArray = Mesh.AcquireReadOnlyMeshData(m_bakingMesh))
 			{
 				Mesh.MeshData meshData = meshDataArray[0];

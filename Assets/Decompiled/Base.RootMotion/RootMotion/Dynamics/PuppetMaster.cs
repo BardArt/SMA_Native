@@ -283,7 +283,7 @@ namespace RootMotion.Dynamics
 		{
 			get
 			{
-				if (targetUpdateMode != AnimatorUpdateMode.AnimatePhysics)
+				if (targetUpdateMode != AnimatorUpdateMode.Fixed)
 				{
 					return UpdateMode.Normal;
 				}
@@ -333,7 +333,7 @@ namespace RootMotion.Dynamics
 					{
 						return AnimatorUpdateMode.Normal;
 					}
-					return AnimatorUpdateMode.AnimatePhysics;
+					return AnimatorUpdateMode.Fixed;
 				}
 				return AnimatorUpdateMode.Normal;
 			}
@@ -1030,7 +1030,7 @@ namespace RootMotion.Dynamics
 			muscle.Initiate(muscles);
 			if (connectTo != null)
 			{
-				muscle.rigidbody.velocity = connectTo.velocity;
+				muscle.rigidbody.linearVelocity = connectTo.linearVelocity;
 				muscle.rigidbody.angularVelocity = connectTo.angularVelocity;
 			}
 			if (!internalCollisions)
@@ -1422,7 +1422,7 @@ namespace RootMotion.Dynamics
 				muscle2.rigidbody.gameObject.SetActive(value: true);
 				muscle2.rigidbody.isKinematic = false;
 				muscle2.rigidbody.WakeUp();
-				muscle2.rigidbody.velocity = muscle2.mappedVelocity;
+				muscle2.rigidbody.linearVelocity = muscle2.mappedVelocity;
 				muscle2.rigidbody.angularVelocity = muscle2.mappedAngularVelocity;
 			}
 			internalCollisionsEnabled = true;
@@ -1461,7 +1461,7 @@ namespace RootMotion.Dynamics
 			{
 				muscle.rigidbody.isKinematic = false;
 				muscle.rigidbody.WakeUp();
-				muscle.rigidbody.velocity = muscle.mappedVelocity;
+				muscle.rigidbody.linearVelocity = muscle.mappedVelocity;
 				muscle.rigidbody.angularVelocity = muscle.mappedAngularVelocity;
 			}
 			Read();
@@ -2218,7 +2218,7 @@ namespace RootMotion.Dynamics
 			{
 				muscle.state.pinWeightMlp = 0f;
 				muscle.state.muscleDamperAdd = stateSettings.deadMuscleDamper;
-				muscle.rigidbody.velocity = muscle.mappedVelocity;
+				muscle.rigidbody.linearVelocity = muscle.mappedVelocity;
 				muscle.rigidbody.angularVelocity = muscle.mappedAngularVelocity;
 			}
 			float range = muscles[0].state.muscleWeightMlp - stateSettings.deadMuscleWeight;
@@ -2434,7 +2434,7 @@ namespace RootMotion.Dynamics
 			{
 				obj.joint.gameObject.SetActive(value: true);
 				obj.rigidbody.isKinematic = kinematic;
-				obj.rigidbody.velocity = Vector3.zero;
+				obj.rigidbody.linearVelocity = Vector3.zero;
 				obj.rigidbody.angularVelocity = Vector3.zero;
 			}
 			internalCollisionsEnabled = true;
@@ -2452,7 +2452,7 @@ namespace RootMotion.Dynamics
 			Muscle[] array = muscles;
 			for (int i = 0; i < array.Length; i++)
 			{
-				if (array[i].rigidbody.velocity.sqrMagnitude > stateSettings.maxFreezeSqrVelocity)
+				if (array[i].rigidbody.linearVelocity.sqrMagnitude > stateSettings.maxFreezeSqrVelocity)
 				{
 					return false;
 				}

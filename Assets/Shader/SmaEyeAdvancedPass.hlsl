@@ -105,7 +105,7 @@ void GetSurfaceAndBuiltinData(FragInputs input, float3 viewWS, inout PositionInp
     float3 irisAttenuation = max(1 - limbalBlend * (1 + 10 * _limbus * limbalTint), 0);
 
     surfaceData.materialFeatures = MATERIALFEATUREFLAGS_LIT_STANDARD | MATERIALFEATUREFLAGS_LIT_SPECULAR_COLOR;
-    surfaceData.baseColor = clamp(lerp(scleraColor, iris * irisAttenuation, irisCoverage) * _brightShift, 0, 4);
+    surfaceData.baseColor = saturate(lerp(scleraColor, iris * irisAttenuation, irisCoverage) * _brightShift);
     surfaceData.normalWS = TransformTangentToWorld(lerp(scleraNormal, corneaNormal, irisMask.g), input.tangentToWorld, true);
     surfaceData.tangentWS = SafeNormalize(input.tangentToWorld[0]);
     surfaceData.perceptualSmoothness = saturate(lerp(_smoothness * (0.9333 + 0.1867 * irisMask.a), _specsize, irisMask.a));
@@ -114,7 +114,8 @@ void GetSurfaceAndBuiltinData(FragInputs input, float3 viewWS, inout PositionInp
     surfaceData.ambientOcclusion = 1;
 
     InitBuiltinData(position, 1, surfaceData.normalWS, -surfaceData.geomNormalWS, input.texCoord1, input.texCoord2, builtinData);
-    builtinData.emissiveColor = lerp(scleraColor, iris, irisCoverage) * irisCoverage * _illumColor.rgb;
+    float shadowFill = max(0, 0.03 * GetInverseCurrentExposureMultiplier() - Luminance(builtinData.bakeDiffuseLighting));
+    builtinData.emissiveColor = lerp(scleraColor, iris, irisCoverage) * irisCoverage * _illumColor.rgb + surfaceData.baseColor * shadowFill;
     PostInitBuiltinData(viewWS, position, surfaceData, builtinData);
 #else
     ZERO_BUILTIN_INITIALIZE(builtinData);

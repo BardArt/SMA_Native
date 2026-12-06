@@ -41,7 +41,7 @@ namespace Battlehub.RTCommon
 				{
 					try
 					{
-						return Convert.ToInt32(m_msaaProperty.GetValue(GraphicsSettings.renderPipelineAsset));
+						return Convert.ToInt32(m_msaaProperty.GetValue(GraphicsSettings.defaultRenderPipeline));
 					}
 					catch (Exception message)
 					{
@@ -80,7 +80,7 @@ namespace Battlehub.RTCommon
 		static RenderPipelineInfo()
 		{
 			ForceUseRenderTextures = true;
-			if (GraphicsSettings.renderPipelineAsset == null)
+			if (GraphicsSettings.defaultRenderPipeline == null)
 			{
 				Type = RPType.Standard;
 				ForceUseRenderTextures = false;
@@ -89,7 +89,7 @@ namespace Battlehub.RTCommon
 				MainTexturePropertyID = Shader.PropertyToID("_MainTex");
 				return;
 			}
-			Type type = GraphicsSettings.renderPipelineAsset.GetType();
+			Type type = GraphicsSettings.defaultRenderPipeline.GetType();
 			if (type.Name == "UniversalRenderPipelineAsset")
 			{
 				Type = RPType.URP;
@@ -112,7 +112,7 @@ namespace Battlehub.RTCommon
 			}
 			else
 			{
-				Debug.Log(GraphicsSettings.renderPipelineAsset.GetType());
+				Debug.Log(GraphicsSettings.defaultRenderPipeline.GetType());
 				Type = RPType.Unknown;
 				ColorPropertyID = Shader.PropertyToID("_Color");
 				MainTexturePropertyID = Shader.PropertyToID("_MainTex");
@@ -122,7 +122,7 @@ namespace Battlehub.RTCommon
 		public static bool IsXRDeviceResent()
 		{
 			List<XRDisplaySubsystem> list = new List<XRDisplaySubsystem>();
-			SubsystemManager.GetInstances(list);
+			SubsystemManager.GetSubsystems(list);
 			foreach (XRDisplaySubsystem item in list)
 			{
 				if (item.running)

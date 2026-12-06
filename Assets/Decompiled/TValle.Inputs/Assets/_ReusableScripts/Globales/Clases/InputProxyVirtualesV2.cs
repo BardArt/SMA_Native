@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace Assets._ReusableScripts.Globales.Clases
 {
@@ -64,8 +65,12 @@ namespace Assets._ReusableScripts.Globales.Clases
 				{
 					return emulatedWheelAxis;
 				}
-				float num = m_actions.Player.AnalogueSlider.ReadValue<float>() * 0.00083333335f;
-				return emulatedWheelAxis + num;
+				InputAction wheelAction = m_actions.Player.AnalogueSlider;
+				InputControl control = wheelAction.activeControl;
+				bool normalizedScroll = control?.device is Mouse mouse
+					&& control.parent == mouse.scroll
+					&& InputSystem.settings.scrollDeltaBehavior == InputSettings.ScrollDeltaBehavior.UniformAcrossAllPlatforms;
+				return emulatedWheelAxis + wheelAction.ReadValue<float>() * (normalizedScroll ? 0.1f : 0.1f / 120f);
 			}
 		}
 

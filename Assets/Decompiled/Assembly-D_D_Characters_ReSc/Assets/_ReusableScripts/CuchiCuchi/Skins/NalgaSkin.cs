@@ -99,7 +99,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			Init(hitPartEnum, transform, VisualSkin, side, BakerType.AltaPresicion);
 		}
 
-		protected override PhysicMaterial ObtenerClonePhysicMaterial()
+		protected override PhysicsMaterial ObtenerClonePhysicMaterial()
 		{
 			return UnityEngine.Object.Instantiate(Singleton<ColecionDePhysicsMaterials>.instance.cola);
 		}

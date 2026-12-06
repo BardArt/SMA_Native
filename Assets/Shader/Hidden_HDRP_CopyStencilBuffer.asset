@@ -43,8 +43,8 @@ Shader:
           Hash: 4c0e02032729ac168d03e36d34190129
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _StencilRef: 1
+        - $Globals: 0
+        - _StencilRef: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -466,7 +466,7 @@ Shader:
         - serializedVersion: 2
           Hash: d68855acc4594532c7417d274089acf0
         m_Platforms: 04
-        m_NameIndices: {}
+        m_NameIndices: []
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -874,8 +874,8 @@ Shader:
           Hash: 1e1a64895735c58c22e6f60d24b013f6
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _StencilRef: 1
+        - $Globals: 0
+        - _StencilRef: 1
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1297,7 +1297,7 @@ Shader:
         - serializedVersion: 2
           Hash: 95db2d6c5e03164143ad95d7e624cfaf
         m_Platforms: 04
-        m_NameIndices: {}
+        m_NameIndices: []
         m_Type: 0
         m_State:
           serializedVersion: 2
@@ -1705,8 +1705,8 @@ Shader:
           Hash: ea432693eb639a22f1366e5b01d9170a
         m_Platforms: 04
         m_NameIndices:
-          $Globals: 0
-          _StencilRef: 1
+        - $Globals: 0
+        - _StencilRef: 1
         m_Type: 0
         m_State:
           serializedVersion: 2

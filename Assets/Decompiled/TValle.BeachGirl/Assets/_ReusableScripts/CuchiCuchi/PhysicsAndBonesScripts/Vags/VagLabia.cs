@@ -57,7 +57,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 
 		public ModificableDeFloat modificableDeFriccionGeneral = new ModificableDeFloat(1f);
 
-		private PhysicMaterial m_currentMaterial;
+		private PhysicsMaterial m_currentMaterial;
 
 		private Transform m_vagRoot;
 
@@ -89,7 +89,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 
 		public float defaultDynamicFriccion => m_defaultDynamicFricc;
 
-		public PhysicMaterial currentPhysicMaterial => m_currentMaterial;
+		public PhysicsMaterial currentPhysicMaterial => m_currentMaterial;
 
 		public Transform vagRoot => m_vagRoot;
 

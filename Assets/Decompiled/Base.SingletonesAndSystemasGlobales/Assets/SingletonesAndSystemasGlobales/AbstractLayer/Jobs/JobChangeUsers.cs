@@ -1,6 +1,7 @@
 using Unity.Burst;
 using Unity.Collections;
 using Unity.Jobs;
+using UnityEngine;
 
 namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 {
@@ -14,10 +15,10 @@ namespace Assets.SingletonesAndSystemasGlobales.AbstractLayer.Jobs
 		public NativeArray<PedidoDeUsuario> changingUsers;
 
 		[WriteOnly]
-		public NativeParallelHashSet<int> usersSet;
+		public NativeParallelHashSet<EntityId> usersSet;
 
 		[WriteOnly]
-		public NativeParallelHashSet<int> newUserSet;
+		public NativeParallelHashSet<EntityId> newUserSet;
 
 		public void Execute()
 		{

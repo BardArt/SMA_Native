@@ -50,7 +50,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		public override void OnUpdateEvent4()
 		{
-			m_velocityBeforeCollisions = rigid.velocity;
+			m_velocityBeforeCollisions = rigid.linearVelocity;
 		}
 	}
 }

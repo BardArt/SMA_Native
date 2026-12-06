@@ -28,7 +28,7 @@ namespace RootMotion.Dynamics
 			{
 				if (rigidbodies[i].gameObject.activeInHierarchy)
 				{
-					zero += rigidbodies[i].velocity * rigidbodies[i].mass;
+					zero += rigidbodies[i].linearVelocity * rigidbodies[i].mass;
 					num += rigidbodies[i].mass;
 				}
 			}
@@ -102,7 +102,7 @@ namespace RootMotion.Dynamics
 		public static void AddFromToForce(Rigidbody r, Vector3 fromV, Vector3 toV, ForceMode forceMode)
 		{
 			Vector3 linearAcceleration = GetLinearAcceleration(fromV, toV);
-			linearAcceleration -= r.velocity;
+			linearAcceleration -= r.linearVelocity;
 			switch (forceMode)
 			{
 			case ForceMode.Acceleration:

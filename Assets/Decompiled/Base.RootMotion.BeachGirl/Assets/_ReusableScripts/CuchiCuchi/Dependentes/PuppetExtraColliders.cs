@@ -89,7 +89,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes
 				}
 			}
 
-			public void SetMaterial(PhysicMaterial material)
+			public void SetMaterial(PhysicsMaterial material)
 			{
 				for (int i = 0; i < colliders.Count; i++)
 				{

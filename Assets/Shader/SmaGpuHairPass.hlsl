@@ -17,7 +17,17 @@
 #endif
 
 #include "Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/ShaderPass/LitSharePass.hlsl"
+#define GetSurfaceAndBuiltinData GetLitSurfaceAndBuiltinData
 #include "Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/LitData.hlsl"
+#undef GetSurfaceAndBuiltinData
+
+void GetSurfaceAndBuiltinData(FragInputs input, float3 viewWS, inout PositionInputs position,
+    out SurfaceData surfaceData, out BuiltinData builtinData)
+{
+    GetLitSurfaceAndBuiltinData(input, viewWS, position, surfaceData, builtinData);
+    surfaceData.baseColor *= input.color.rgb;
+    builtinData.bakeDiffuseLighting *= input.color.rgb;
+}
 
 #if SHADERPASS == SHADERPASS_FORWARD
     #include "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipeline/ShaderPass/ShaderPassForward.hlsl"
@@ -58,6 +68,7 @@ struct HairStrandPoint
     float3 TangentWS : TANGENT;
     float3 OffsetWS : TEXCOORD0;
     float2 UV : TEXCOORD1;
+    float3 Color : COLOR;
 #if SHADERPASS == SHADERPASS_MOTION_VECTORS
     float3 VelocityWS : TEXCOORD2;
 #endif
@@ -117,6 +128,7 @@ HairStrandPoint HairDomain(HairPatch patch, const OutputPatch<HairGuide, 3> guid
     HairParticle c = _Particles[guides[2].Index * segments + segment];
     float3 center = a.Position * weights.x + b.Position * weights.y + c.Position * weights.z;
     float3 tangent = a.TangentNoWave * weights.x + b.TangentNoWave * weights.y + c.TangentNoWave * weights.z;
+    float3 color = a.Color * weights.x + b.Color * weights.y + c.Color * weights.z;
     float interpolation = saturate(a.Interpolation);
     center = lerp(center, a.Position, interpolation);
     tangent = SafeNormalize(lerp(tangent, a.TangentNoWave, interpolation));
@@ -142,6 +154,7 @@ HairStrandPoint HairDomain(HairPatch patch, const OutputPatch<HairGuide, 3> guid
     strandPoint.TangentWS = tangent;
     strandPoint.OffsetWS = side * width;
     strandPoint.UV = float2(uv.y, 1 - uv.x);
+    strandPoint.Color = lerp(color, a.Color, interpolation);
 #if SHADERPASS == SHADERPASS_MOTION_VECTORS
     float3 velocity = a.Velocity * weights.x + b.Velocity * weights.y + c.Velocity * weights.z;
     strandPoint.VelocityWS = lerp(velocity, a.Velocity, interpolation);
@@ -165,6 +178,7 @@ void HairGeometry(line HairStrandPoint points[2], inout TriangleStream<PackedVar
         output.vmesh.normalWS = strandPoint.NormalWS;
         output.vmesh.tangentWS = float4(strandPoint.TangentWS, 1);
         output.vmesh.texCoord0 = strandPoint.UV + side * textureOffset;
+        output.vmesh.color = float4(strandPoint.Color, 1);
     #if SHADERPASS == SHADERPASS_MOTION_VECTORS
         output.vpass.positionCS = mul(UNITY_MATRIX_UNJITTERED_VP, float4(output.vmesh.positionRWS, 1));
         output.vpass.previousPositionCS = mul(UNITY_MATRIX_PREV_VP, float4(output.vmesh.positionRWS - strandPoint.VelocityWS, 1));

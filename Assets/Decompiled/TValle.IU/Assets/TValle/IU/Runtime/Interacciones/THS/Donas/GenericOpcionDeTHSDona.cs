@@ -86,7 +86,7 @@ namespace Assets.TValle.IU.Runtime.Interacciones.THS.Donas
 			{
 				new THSDonaController.RadialItemData
 				{
-					key = GetInstanceID().ToString(),
+					key = GetEntityId().ToString(),
 					text = m_DescriptionOverridedEventArgs.description,
 					onClicked = OnClicked,
 					onSelectedStateChanged = OnEventoDeBotonSelectionHandler,

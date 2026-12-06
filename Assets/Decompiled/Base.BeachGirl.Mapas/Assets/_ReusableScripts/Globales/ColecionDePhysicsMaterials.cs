@@ -6,47 +6,47 @@ namespace Assets._ReusableScripts.Globales
 {
 	public sealed class ColecionDePhysicsMaterials : Singleton<ColecionDePhysicsMaterials>
 	{
-		public PhysicMaterial zeroFriccionZeroBounce;
+		public PhysicsMaterial zeroFriccionZeroBounce;
 
-		public PhysicMaterial zeroFriccion;
+		public PhysicsMaterial zeroFriccion;
 
-		public PhysicMaterial bouncy;
+		public PhysicsMaterial bouncy;
 
-		public PhysicMaterial skin;
+		public PhysicsMaterial skin;
 
-		public PhysicMaterial skinNoBounce;
+		public PhysicsMaterial skinNoBounce;
 
-		public PhysicMaterial skinClothes;
+		public PhysicsMaterial skinClothes;
 
-		public PhysicMaterial senos;
+		public PhysicsMaterial senos;
 
-		public PhysicMaterial pezones;
+		public PhysicsMaterial pezones;
 
-		public PhysicMaterial cola;
+		public PhysicsMaterial cola;
 
-		public PhysicMaterial pene;
+		public PhysicsMaterial pene;
 
-		public PhysicMaterial dedo;
+		public PhysicsMaterial dedo;
 
-		public PhysicMaterial innerVag;
+		public PhysicsMaterial innerVag;
 
-		public PhysicMaterial innerAnus;
+		public PhysicsMaterial innerAnus;
 
-		public PhysicMaterial innerBoca;
+		public PhysicsMaterial innerBoca;
 
-		public PhysicMaterial vagLabia;
+		public PhysicsMaterial vagLabia;
 
-		public PhysicMaterial labios;
+		public PhysicsMaterial labios;
 
-		public PhysicMaterial touchingHand;
+		public PhysicsMaterial touchingHand;
 
-		public PhysicMaterial grabingHand;
+		public PhysicsMaterial grabingHand;
 
-		public PhysicMaterial semen;
+		public PhysicsMaterial semen;
 
-		public PhysicMaterial water;
+		public PhysicsMaterial water;
 
-		public PhysicMaterial lube;
+		public PhysicsMaterial lube;
 
 		protected override void InitData(bool esEditorTime)
 		{

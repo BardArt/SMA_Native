@@ -84,7 +84,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 		public ModificableDeFloat modificableDeFriccionGeneral = new ModificableDeFloat(1f);
 
-		private PhysicMaterial m_PhysicMaterialWalls;
+		private PhysicsMaterial m_PhysicMaterialWalls;
 
 		public HoleWallPointCollider.Configuracion colliderConfig = new HoleWallPointCollider.Configuracion();
 
@@ -186,7 +186,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 		public float defaultDynamicFriccion => m_defaultDynamicFricc;
 
-		public PhysicMaterial currentPhysicMaterial => m_PhysicMaterialWalls;
+		public PhysicsMaterial currentPhysicMaterial => m_PhysicMaterialWalls;
 
 		public IFemaleChar femaleChar => m_FemaleChar;
 
