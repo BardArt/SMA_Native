@@ -62,7 +62,7 @@ Shader "SMA/Eye Advanced"
             }
 
             HLSLPROGRAM
-            #pragma multi_compile_fragment _ LIGHT_LAYERS
+            #pragma multi_compile_fragment _ RENDERING_LAYERS
             #pragma multi_compile_fragment _ SHADOWS_SHADOWMASK
             #pragma multi_compile_fragment PROBE_VOLUMES_OFF PROBE_VOLUMES_L1 PROBE_VOLUMES_L2
             #define SHADERPASS SHADERPASS_GBUFFER
