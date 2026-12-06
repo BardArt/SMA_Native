@@ -68,8 +68,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 
 		protected FloatValue mInputY = new FloatValue(0f, 5);
 
-		protected SmoothFloats mInputMagnitude_V2 = new SmoothFloats(5, 0.11f);
-
 		private float m_CurrentRotationSpeed;
 
 		private TvalleUnityInputSource m_UnityInputSource;
@@ -305,7 +303,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 				_SmoothingSamples = value;
 				mInputX.SampleCount = _SmoothingSamples;
 				mInputY.SampleCount = _SmoothingSamples;
-				mInputMagnitude_V2.ChangeCapacity(_SmoothingSamples / 2);
 			}
 		}
 
@@ -428,7 +425,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			{
 				return false;
 			}
-			if (mInputMagnitude_V2.suavizado == 0f && mMotionController.State.InputX == 0f)
+			if (mInputX.Average == 0f && mInputY.Average == 0f && mMotionController.State.InputX == 0f && mMotionController.State.InputY == 0f)
 			{
 				return false;
 			}
@@ -459,7 +456,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			mLinkRotation = false;
 			mInputX.Clear();
 			mInputY.Clear();
-			mInputMagnitude_V2.Clear();
 			m_CurrentRotationSpeed = 0f;
 			mMotionController.MaxSpeed = 5.668f;
 			mMotionController.SetAnimatorMotionPhase(mMotionLayer.AnimatorLayerIndex, 17301, rAutoClear: true);
@@ -514,23 +510,14 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			mMovement = Vector3.zero;
 			mRotation = Quaternion.identity;
 			mForceRotationToCamera = true;
-			float num = (IsRunActive ? 0.75f : 0.15f);
 			MotionState state = mMotionController.State;
-			float num2 = 0f;
-			if (mForceRotationToCamera && num2 == 0f)
-			{
-				num2 = state.InputX;
-			}
-			float value = Mathf.Sqrt(num2 * num2 + state.InputY * state.InputY);
-			num2 = Mathf.Clamp(num2, 0f - num, num);
-			float rValue = Mathf.Clamp(state.InputY, 0f - num, num);
-			value = Mathf.Clamp(value, 0f, num);
-			mInputX.Add(num2);
-			mInputY.Add(rValue);
-			mInputMagnitude_V2.Add(value);
-			mMotionController.State.InputX = mInputX.Average;
-			mMotionController.State.InputY = mInputY.Average;
-			mMotionController.State.InputMagnitudeTrend.Replace(mInputMagnitude_V2.suavizado);
+			Vector2 input = Vector2.ClampMagnitude(new Vector2(state.InputX, state.InputY), IsRunActive ? 0.75f : 0.2f);
+			mInputX.Add(input.x);
+			mInputY.Add(input.y);
+			Vector2 smoothedInput = new Vector2(mInputX.Average, mInputY.Average);
+			mMotionController.State.InputX = smoothedInput.x;
+			mMotionController.State.InputY = smoothedInput.y;
+			mMotionController.State.InputMagnitudeTrend.Replace(smoothedInput.magnitude);
 			if (_RotateWithCamera && !(mMotionController.CameraRig is BaseCameraRig))
 			{
 				OnCameraUpdated(rDeltaTime, rUpdateIndex, null);

@@ -188,6 +188,8 @@ namespace RootMotion.Dynamics
 
 		private bool hasBeenDisabled;
 
+		private bool RefreshAnchorScalesOnActivation;
+
 		private bool hierarchyIsFlat;
 
 		private Mode activeMode;
@@ -394,6 +396,7 @@ namespace RootMotion.Dynamics
 		{
 			if (!base.gameObject.activeInHierarchy && initiated && Application.isPlaying)
 			{
+				RefreshAnchorScalesOnActivation = true;
 				Muscle[] array = muscles;
 				for (int i = 0; i < array.Length; i++)
 				{
@@ -1384,6 +1387,7 @@ namespace RootMotion.Dynamics
 
 		private void DisabledToKinematic()
 		{
+			CaptureReactivatedJointScales();
 			Muscle[] array = muscles;
 			for (int i = 0; i < array.Length; i++)
 			{
@@ -1408,6 +1412,7 @@ namespace RootMotion.Dynamics
 
 		private IEnumerator DisabledToActive()
 		{
+			CaptureReactivatedJointScales();
 			Muscle[] array = muscles;
 			foreach (Muscle muscle in array)
 			{
@@ -2422,8 +2427,18 @@ namespace RootMotion.Dynamics
 			}
 		}
 
+		private void CaptureReactivatedJointScales()
+		{
+			foreach (Muscle muscle in muscles)
+			{
+				muscle.CaptureConnectedAnchorScale(RefreshAnchorScalesOnActivation);
+			}
+			RefreshAnchorScalesOnActivation = false;
+		}
+
 		private void ActivateRagdoll(bool kinematic = false)
 		{
+			CaptureReactivatedJointScales();
 			Muscle[] array = muscles;
 			for (int i = 0; i < array.Length; i++)
 			{

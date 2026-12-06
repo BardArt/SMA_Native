@@ -124,25 +124,13 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 				{
 					efector.rotationWeight = weight;
 				}
-				SetTargetRotation();
+				UpdateEffector();
 			}
 
 			public void UpdateEffector()
 			{
-				SetTargetRotation();
-			}
-
-			private void SetTargetRotation()
-			{
-				if (angle != 0f)
-				{
-					smoothAngleAngle = Mathf.SmoothDamp(smoothAngleAngle, angle, ref velangle, turnOnSmoothTime);
-					efector.rotation = currentRotation * Quaternion.AngleAxis(smoothAngleAngle, yAxis);
-				}
-				else
-				{
-					efector.rotation = currentRotation;
-				}
+				smoothAngleAngle = Mathf.SmoothDamp(smoothAngleAngle, angle, ref velangle, turnOnSmoothTime);
+				efector.rotation = currentRotation * Quaternion.AngleAxis(smoothAngleAngle, yAxis);
 			}
 
 			public void SmoothTurnOn()
@@ -243,6 +231,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 		private LocalEffectorOffset m_effector;
 
 		private FullBodyBipedIK m_ik;
+
+		private IIKUpdater IkUpdater;
 
 		[Range(0f, 1f)]
 		public float weight = 1f;
@@ -355,7 +345,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			{
 				throw new ArgumentNullException("m_CharacterController", "m_CharacterController null reference.");
 			}
-			IIKUpdater obj = this.GetComponentEnRoot<IIKUpdater>() ?? throw new ArgumentNullException("m_IIKUpdater", "m_IIKUpdater null reference.");
+			IkUpdater = this.GetComponentEnRoot<IIKUpdater>() ?? throw new ArgumentNullException("m_IIKUpdater", "m_IIKUpdater null reference.");
 			m_Character = this.GetComponentEnRoot<AnimatorCharacter>();
 			MonoBehaviour monoBehaviour = m_Character;
 			if (monoBehaviour == null)
@@ -375,11 +365,11 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			Transform boneTransform = m_Animator.GetBoneTransform(HumanBodyBones.Hips);
 			m_effector = boneTransform.CreateChild(base.name + "_Efector").GetComponentNotNull<LocalEffectorOffset>();
 			m_effector.transform.rotation = m_Animator.transform.rotation;
-			int iKID = obj.IDDeIK(m_ik);
-			int layer = obj.LayerDeIK(m_ik);
+			int iKID = IkUpdater.IDDeIK(m_ik);
+			int layer = IkUpdater.LayerDeIK(m_ik);
 			bool ultimoDeLayer;
-			int index = obj.IndexEnLayerDeIK(m_ik, out ultimoDeLayer);
-			if (obj.CantidadDePasadasDeIK(iKID) < 2)
+			int index = IkUpdater.IndexEnLayerDeIK(m_ik, out ultimoDeLayer);
+			if (IkUpdater.CantidadDePasadasDeIK(iKID) < 2)
 			{
 				throw new NotSupportedException();
 			}
@@ -395,8 +385,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			base.StartUnityEvent();
 			m_FootRBend.Init(m_Animator, HumanBodyBones.RightFoot, HumanBodyBones.RightLowerLeg, m_ik.solver.rightFootEffector);
 			m_FootLBend.Init(m_Animator, HumanBodyBones.LeftFoot, HumanBodyBones.LeftLowerLeg, m_ik.solver.leftFootEffector);
-			IKSolverFullBodyBiped solver = m_ik.solver;
-			solver.OnPreSolve = (IKSolver.UpdateDelegate)Delegate.Combine(solver.OnPreSolve, new IKSolver.UpdateDelegate(OnIkRead));
+			IkUpdater.onSingleIKUpdating += OnIkRead;
 			Init();
 		}
 
@@ -418,8 +407,21 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			result.position += m_Animator.transform.forward;
 		}
 
-		private void OnIkRead()
+		protected override void OnDestroyUnityEvent(bool quitting)
 		{
+			if (IkUpdater != null)
+			{
+				IkUpdater.onSingleIKUpdating -= OnIkRead;
+			}
+			base.OnDestroyUnityEvent(quitting);
+		}
+
+		private void OnIkRead(IIKUpdater updater, Component ik, ref IKEventData data)
+		{
+			if (ik != m_ik)
+			{
+				return;
+			}
 			m_FootRBend.OnIkRead();
 			m_FootLBend.OnIkRead();
 		}
@@ -487,7 +489,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			if (m_currentLocalTarget.y < 0f)
 			{
 				bt.SmoothTurnOn();
-				bt.UpdateEffector();
 			}
 			else
 			{
