@@ -105,6 +105,10 @@ namespace Kalagaan
 
 		private static Vector4 ShaderAxisScaleZ = new Vector4(0f, 0f, 1f, 1f);
 
+		private static Vector4[] EmptySensorVectors;
+
+		private static float[] EmptySensorLinks;
+
 		[HideInInspector]
 		public string className = "VertExmotion";
 
@@ -121,6 +125,8 @@ namespace Kalagaan
 
 		[HideInInspector]
 		public MaterialPropertyBlock m_matPropBlk;
+
+		private bool ShaderPropertiesCleared;
 
 		[NonSerialized]
 		public Mesh m_mesh;
@@ -257,9 +263,6 @@ namespace Kalagaan
 		{
 			m_smr = GetComponent<SkinnedMeshRenderer>();
 			m_mf = GetComponent<MeshFilter>();
-			m_matPropBlk = new MaterialPropertyBlock();
-			renderer.GetPropertyBlock(m_matPropBlk);
-			CleanShaderProperties();
 			InitShaderParam();
 			DisableMotion();
 			Collider component = GetComponent<Collider>();
@@ -327,11 +330,8 @@ namespace Kalagaan
 				m_shaderAxisScaleZ[i] = new Vector4(0f, 0f, 1f, 1f);
 				m_shaderLink[i] = 0f;
 			}
-			if (m_matPropBlk == null)
-			{
-				m_matPropBlk = new MaterialPropertyBlock();
-				renderer.GetPropertyBlock(m_matPropBlk);
-			}
+			m_matPropBlk ??= new MaterialPropertyBlock();
+			renderer.GetPropertyBlock(m_matPropBlk);
 			m_matPropBlk.SetFloat(m_shaderPropertyId[0], m_VertExmotionSensors.Count);
 			m_matPropBlk.SetVectorArray(m_shaderPropertyId[1], m_shaderSensorPos);
 			m_matPropBlk.SetVectorArray(m_shaderPropertyId[2], m_shaderMotionDirection);
@@ -344,6 +344,7 @@ namespace Kalagaan
 			m_matPropBlk.SetVectorArray(m_shaderPropertyId[9], m_shaderAxisScaleZ);
 			m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], m_shaderLink);
 			renderer.SetPropertyBlock(m_matPropBlk);
+			ShaderPropertiesCleared = false;
 		}
 
 		public Mesh GetMesh()
@@ -522,11 +523,6 @@ namespace Kalagaan
 			{
 				return;
 			}
-			if (m_matPropBlk == null)
-			{
-				m_matPropBlk = new MaterialPropertyBlock();
-			}
-			renderer.GetPropertyBlock(m_matPropBlk);
 			for (int i = 0; i < MAX_SENSOR; i++)
 			{
 				if (i < m_VertExmotionSensors.Count)
@@ -588,10 +584,8 @@ namespace Kalagaan
 			}
 			if (!m_useVertexBufferMode)
 			{
-				if (m_matPropBlk == null)
-				{
-					CleanShaderProperties();
-				}
+				m_matPropBlk ??= new MaterialPropertyBlock();
+				renderer.GetPropertyBlock(m_matPropBlk);
 				m_matPropBlk.SetFloat(m_shaderPropertyId[0], m_VertExmotionSensors.Count);
 				m_matPropBlk.SetVectorArray(m_shaderPropertyId[1], m_shaderSensorPos);
 				m_matPropBlk.SetVectorArray(m_shaderPropertyId[2], m_shaderMotionDirection);
@@ -606,11 +600,11 @@ namespace Kalagaan
 				m_matPropBlk.SetFloat(m_shaderPropertyId[11], m_normalCorrection);
 				m_matPropBlk.SetFloat(m_shaderPropertyId[12], m_normalSmooth);
 				renderer.SetPropertyBlock(m_matPropBlk);
+				ShaderPropertiesCleared = false;
 			}
-			else if (m_matPropBlk != null)
+			else if (!ShaderPropertiesCleared)
 			{
 				CleanShaderProperties();
-				m_matPropBlk = null;
 			}
 		}
 
@@ -625,20 +619,21 @@ namespace Kalagaan
 			{
 				InitShaderParam();
 			}
-			m_matPropBlk = new MaterialPropertyBlock();
+			if (EmptySensorVectors == null || EmptySensorVectors.Length != MAX_SENSOR)
+			{
+				EmptySensorVectors = new Vector4[MAX_SENSOR];
+				EmptySensorLinks = new float[MAX_SENSOR];
+			}
+			m_matPropBlk ??= new MaterialPropertyBlock();
 			renderer.GetPropertyBlock(m_matPropBlk);
 			m_matPropBlk.SetFloat(m_shaderPropertyId[0], 0f);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[1], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[2], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[3], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[4], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[5], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[6], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[7], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[8], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetVectorArray(m_shaderPropertyId[9], new Vector4[MAX_SENSOR]);
-			m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], new float[MAX_SENSOR]);
+			for (int i = (int)eShaderProperty.KVM_SensorPosition; i < (int)eShaderProperty.KVM_Link; i++)
+			{
+				m_matPropBlk.SetVectorArray(m_shaderPropertyId[i], EmptySensorVectors);
+			}
+			m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], EmptySensorLinks);
 			renderer.SetPropertyBlock(m_matPropBlk);
+			ShaderPropertiesCleared = true;
 		}
 
 		public void SetTimeScale(float timeScale)
