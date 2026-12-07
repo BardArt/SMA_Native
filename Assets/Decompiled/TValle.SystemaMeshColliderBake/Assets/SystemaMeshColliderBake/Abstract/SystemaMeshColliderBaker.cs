@@ -96,12 +96,19 @@ namespace Assets.SystemaMeshColliderBake.Abstract
 
 		protected override JobHandle OnSchedule(int arrayLength, int innerloopBatchCount, JobHandle dependsOn)
 		{
-			return IJobParallelForExtensions.Schedule(new JobPhysicsBake
+			for (int i = 0; i < arrayLength; i++)
 			{
-				convexs = m_convexs,
-				meshIDs = m_meshIDs,
-				doBakes = m_doBakes
-			}, arrayLength, innerloopBatchCount, dependsOn);
+				if (m_doBakes[i])
+				{
+					return IJobParallelForExtensions.Schedule(new JobPhysicsBake
+					{
+						convexs = m_convexs,
+						meshIDs = m_meshIDs,
+						doBakes = m_doBakes
+					}, arrayLength, innerloopBatchCount, dependsOn);
+				}
+			}
+			return dependsOn;
 		}
 
 		protected override void OnScheduled(JobHandle dependsOn)

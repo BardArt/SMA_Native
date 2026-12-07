@@ -8,27 +8,81 @@ Shader "SMA/GPU Hair"
         _NormalScale("Normal scale", Range(0, 2)) = 0.3333
         _MaskMap("Mask map", 2D) = "white" {}
         _SmoothnessRemapMin("Minimum smoothness", Range(0, 1)) = 0
-        _SmoothnessRemapMax("Maximum smoothness", Range(0, 1)) = 0.359
-        _MetallicRemapMin("Minimum metallic", Range(0, 1)) = 0.377
-        _MetallicRemapMax("Maximum metallic", Range(0, 1)) = 1
+        _SmoothnessRemapMax("Maximum smoothness", Range(0, 1)) = 0.82
+        _Metallic("Metallic", Range(0, 1)) = 0
+        _MetallicRemapMin("Minimum metallic", Range(0, 1)) = 0
+        _MetallicRemapMax("Maximum metallic", Range(0, 1)) = 0
         _AORemapMin("Minimum ambient occlusion", Range(0, 1)) = 0
         _AORemapMax("Maximum ambient occlusion", Range(0, 1)) = 1
-        _Anisotropy("Anisotropy", Range(-1, 1)) = -0.94
-        _CoatMask("Coat mask", Range(0, 1)) = 0.015
+        _Anisotropy("Anisotropy", Range(-1, 1)) = -0.88
+        _CoatMask("Coat mask", Range(0, 1)) = 0.04
+        _SpecularAAScreenSpaceVariance("Specular AA variance", Range(0, 1)) = 0.1
+        _SpecularAAThreshold("Specular AA threshold", Range(0, 1)) = 0.2
+
+        // CMA 0.73 Strand Density, Width & Screen-Space Coverage
+        _DetailMul("Strand count multiplier", Range(0.5, 16)) = 9.2
+        _DensityMul("Segment count multiplier", Range(0.5, 12)) = 1.6
+        _WidthScale("Strand width scale", Range(0.1, 2)) = 0.28
+        _SoftStrands("Screen-space min pixel width", Range(0, 1)) = 1.0
+        _SoftStrandPx("Minimum strand width (px)", Range(0.5, 2)) = 1.0
+        _ShadowWidthScale("Shadow strand width scale", Range(0.1, 2)) = 0.65
+        _ShadowDitherStrength("Shadow dither strength", Range(0, 1)) = 0.55
+        _LodFullPx("Distance LOD full px (0 = off)", Float) = 0
+        _LodMinFrac("Distance LOD min fraction", Range(0.1, 1)) = 0.35
+        _SegLodMin("Distance LOD min segments", Float) = 0
+
+        // CMA 0.73 3D Volume, Clumping, Fuzz & Organic Motion
+        _Volume("Surface volume lofting", Float) = 0.0018
+        _EdgeFuzz("3D edge fuzz", Float) = 0.012
+        _OrganicBend("Organic 3D bend", Float) = 0.0022
+        _StrandWave("Strand frizz wave amplitude", Float) = 0
+        _StrandFrizzFreq("Strand frizz frequency", Float) = 2.5
+        _StrandFrizzRoot("Strand frizz root ramp", Range(0.01, 1)) = 0.18
+        _SplitMaxSpread("Max part split spread", Float) = 0.02
+        _EvenRoots("Even root distribution", Range(0, 1)) = 1.0
+        _NaturalTips("Natural tips & clump tips", Range(0, 1)) = 1.0
+        _ClumpAmount("Clump amount", Range(0, 1)) = 0.45
+        _ClumpCount("Clumps per guide triangle", Range(1, 8)) = 5
+        _LengthJitter("Strand length variation", Range(0, 1)) = 0.12
+        _StrayAmount("Stray strand fraction", Range(0, 1)) = 0.05
+        _StrayPush("Stray strand displacement", Float) = 0.012
+        _RimNormalsUp("Rim upward normal lift", Range(0, 1)) = 1.0
+        _InnerNormalWrap("Inner normal camera wrap", Range(0, 1)) = 0.0
+        _HairUseClumpLut("Use precomputed clump LUT", Range(0, 1)) = 1.0
+
+        // CMA 0.73 Color, Ombre, Multi-Tone Strands & Dual-Scatter Shading
+        _RootColor("Ombre root color", Color) = (0.3585, 0.1802, 0.0795, 1)
+        _OmbreLength("Ombre root length", Range(0, 1)) = 0.313
+        _StrandMixColor("Strand highlight mix color", Color) = (0.85, 0.62, 0.38, 1)
+        _StrandColorVariation("Strand highlight fraction", Range(0, 1)) = 0.35
+        _StrandMixOpacity("Strand highlight opacity", Range(0, 1)) = 0.70
+        _FibreContrast("Fibre texture contrast", Range(0.2, 3)) = 1.18
+        _RootDarkening("Root darkening", Range(0, 1)) = 0.28
+        _TipLift("Tip brightness", Range(0, 1)) = 0.14
+        _AOStrength("Hair AO strength", Range(0, 1)) = 0.55
+        _ColorStability("Bright color stability", Range(0, 1)) = 0.55
+        _AlbedoGain("Albedo gain", Float) = 1.08
+        _HairSheenFix("Specular AA & sheen fix", Range(0, 1)) = 1.0
+        _DualScatterWrap("Dual-scatter sheen & rim wrap", Range(0, 1)) = 1.0
+        _HairColorRealism("Per-strand color realism", Range(0, 1)) = 1.0
+
+        // Thickness & Normal Profile
         _TavoInitialThickCurveStart("Root thickness ramp", Range(0, 1)) = 0.33
-        _TavoInitialThickMinCurveValue("Minimum root thickness", Range(0, 1)) = 0
+        _TavoInitialThickMinCurveValue("Minimum root thickness", Range(0, 1)) = 0.48
         _TavoInitialCurvePower("Root thickness power", Float) = 4
         _TavoEndCurvePower("Tip thickness power", Float) = 6
-        _TavoDefaultStandWidth("Default strand width", Float) = 0.004
+        _TavoDefaultStandWidth("Default strand width", Float) = 0.0008
         _TavoNormalBlendEnd("Root normal blend length", Range(0, 1)) = 0.1
-        _TavoWeightStaticNormal("Radial normal weight", Range(0, 1)) = 0.333
+        _TavoWeightStaticNormal("Radial normal weight", Range(0, 1)) = 0.99
         _TavoWeightToFaceCamera("Camera-facing normal weight", Range(0, 1)) = 0.2
+
         [HideInInspector] _LightCenter("Hair center", Vector) = (0, 0, 0, 0)
         [HideInInspector] _TessFactor("Tessellation factors", Vector) = (0, 0, 0, 0)
         [HideInInspector] _StandWidth("Strand width", Float) = 0
         [HideInInspector] _WavinessAxis("Waviness axis", Vector) = (0, 0, 0, 0)
         [HideInInspector] _Length("Guide lengths", Vector) = (1, 1, 0.98, 0)
         [HideInInspector] _Size("Guide count and size", Vector) = (0, 0, 0, 0)
+        [HideInInspector] _HairLodFrac("Runtime LOD fraction", Float) = 1
         [HideInInspector] _DoubleSidedConstants("Double sided normals", Vector) = (1, 1, -1, 0)
         [HideInInspector] _UVMappingMask("Base UV channel", Vector) = (1, 0, 0, 0)
         [HideInInspector] _AlphaRemapMin("Minimum alpha", Float) = 0
@@ -49,9 +103,6 @@ Shader "SMA/GPU Hair"
     #pragma target 5.0
     #pragma only_renderers d3d11 vulkan
     #pragma vertex HairVertex
-    #pragma hull HairHull
-    #pragma domain HairDomain
-    #pragma geometry HairGeometry
     #pragma fragment Frag
 
     #define _DOUBLESIDED_ON
@@ -60,6 +111,7 @@ Shader "SMA/GPU Hair"
     #define _MASKMAP
     #define _MATERIAL_FEATURE_ANISOTROPY
     #define _MATERIAL_FEATURE_CLEAR_COAT
+    #define _ENABLE_GEOMETRIC_SPECULAR_AA
     #define _DEFERRED_CAPABLE_MATERIAL
     #define _DISABLE_DECALS
 

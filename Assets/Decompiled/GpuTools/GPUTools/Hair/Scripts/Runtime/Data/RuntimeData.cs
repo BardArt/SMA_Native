@@ -25,6 +25,8 @@ namespace GPUTools.Hair.Scripts.Runtime.Data
 
 		public GpuBuffer<Vector3> Barycentrics { get; set; }
 
+		public GpuBuffer<uint> HairClumpIds { get; set; }
+
 		public GpuBuffer<RenderParticle> RenderParticles { get; set; }
 
 		public GpuBuffer<TessRenderParticle> TessRenderParticles { get; set; }

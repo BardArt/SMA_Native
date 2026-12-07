@@ -42,6 +42,39 @@ namespace GPUTools.Hair.Scripts.Runtime.Physics
 		[GpuData("dt")]
 		public GpuValue<float> DT { get; set; }
 
+		[GpuData("dtRatio")]
+		public GpuValue<float> DtRatio { get; } = new GpuValue<float>(1f);
+
+		[GpuData("velCarryScale")]
+		public GpuValue<float> VelCarryScale { get; } = new GpuValue<float>(1f);
+
+		[GpuData("pinRoots")]
+		public GpuValue<int> PinRoots { get; } = new GpuValue<int>();
+
+		[GpuData("pinRootsSegments")]
+		public GpuValue<int> PinRootsSegments { get; } = new GpuValue<int>();
+
+		[GpuData("maxStep")]
+		public GpuValue<float> MaxStep { get; } = new GpuValue<float>();
+
+		[GpuData("ambientSway")]
+		public GpuValue<float> AmbientSway { get; } = new GpuValue<float>();
+
+		[GpuData("simTime")]
+		public GpuValue<float> SimTime { get; } = new GpuValue<float>();
+
+		[GpuData("skinFriction")]
+		public GpuValue<float> SkinFriction { get; } = new GpuValue<float>();
+
+		[GpuData("bounceCancel")]
+		public GpuValue<float> BounceCancel { get; } = new GpuValue<float>();
+
+		[GpuData("bendStiffness")]
+		public GpuValue<float> BendStiffness { get; } = new GpuValue<float>();
+
+		[GpuData("weightScale")]
+		public GpuValue<float> WeightScale { get; } = new GpuValue<float>(1f);
+
 		[GpuData("invDrag")]
 		public GpuValue<float> InvDrag { get; set; }
 
@@ -132,7 +165,7 @@ namespace GPUTools.Hair.Scripts.Runtime.Physics
 			InvDrag.Value = data.InvDrag;
 			Wind.Value = data.Wind;
 			Segments.Value = (int)data.Size.y;
-			TessSegments.Value = (int)data.TessFactor.y;
+			TessSegments.Value = Mathf.Clamp((int)data.TessFactor.y, 1, 64);
 			WavinessAxis.Value = data.WavinessAxis;
 			IsFixed.Value = ((!isPhysics) ? 1 : 0);
 			LightCenter.Value = data.LightCenter;
@@ -185,14 +218,7 @@ namespace GPUTools.Hair.Scripts.Runtime.Physics
 
 		public void FixedDispatch()
 		{
-			InitData();
-			if (isPhysics)
-			{
-				T.Value = 1f;
-				integrateKernel.IsEnabled = false;
-				integrateKernel.Dispatch();
-				integrateKernel.IsEnabled = true;
-			}
+			// Hair is simulated once in the render update.
 		}
 
 		public override void Dispatch()

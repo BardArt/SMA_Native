@@ -9,8 +9,14 @@ namespace GPUTools.Physics.Scripts.Kernels
 {
 	public class ParticleSphereCollisionKernel : KernelBase
 	{
-		[GpuData("step")]
-		public GpuValue<float> Step { get; set; }
+		[GpuData("segments")]
+		public GpuValue<int> Segments { get; set; }
+
+		[GpuData("skinFriction")]
+		public GpuValue<float> SkinFriction { get; set; }
+
+		[GpuData("bounceCancel")]
+		public GpuValue<float> BounceCancel { get; set; }
 
 		[GpuData("t")]
 		public GpuValue<float> T { get; set; }

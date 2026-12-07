@@ -1,0 +1,559 @@
+#pragma kernel BakeHairSpines
+
+// Keep in sync with GPUTools.Hair.Scripts.Runtime.Render.TessRenderParticle (76 bytes).
+struct HairParticle
+{
+    float3 Position;
+    float3 Velocity;
+    float3 Tangent;
+    float3 Color;
+    float  Interpolation;
+    float3 PositionNoWave;
+    float3 TangentNoWave;
+};
+
+// Keep in sync with HairRender.cs and SmaGpuHairPass.hlsl (32 bytes each).
+struct HairSpineCore
+{
+    float3 PositionWS;
+    float  HalfWidth;
+    float3 TangentWS;
+    float  Along;
+};
+
+struct HairSpineShade
+{
+    float3 NormalWS;
+    float  StrandSeed;
+    float  StrandUv;
+    float  StrandLodWeight;
+    float  Interp;
+    float  IsStray;
+};
+
+StructuredBuffer<HairParticle> _Particles;
+StructuredBuffer<float3>       _Barycentrics;
+StructuredBuffer<uint>         _HairClumpIds;
+StructuredBuffer<uint>         _HairGuideIndices;
+
+RWStructuredBuffer<HairSpineCore>  _HairSpineCore;
+RWStructuredBuffer<HairSpineShade> _HairSpineShade;
+RWStructuredBuffer<float3>         _HairSpineVel;
+
+float3 _LightCenter;
+float4 _TessFactor;
+float4 _Length;
+float  _StandWidth;
+float  _WidthScale;
+float  _Volume;
+float  _StrandWave;
+float  _StrandFrizzFreq;
+float  _StrandFrizzRoot;
+float  _SplitMaxSpread;
+float  _EvenRoots;
+float  _ClumpAmount;
+float  _ClumpCount;
+float  _StrayAmount;
+float  _StrayPush;
+float  _LengthJitter;
+float  _EdgeFuzz;
+float  _NaturalTips;
+float  _OrganicBend;
+float  _RimNormalsUp;
+float  _InnerNormalWrap;
+float  _TavoInitialThickCurveStart;
+float  _TavoInitialThickMinCurveValue;
+float  _TavoInitialCurvePower;
+float  _TavoEndCurvePower;
+float  _TavoDefaultStandWidth;
+float  _TavoNormalBlendEnd;
+float  _TavoWeightStaticNormal;
+float  _TavoWeightToFaceCamera;
+float  _HairUseClumpLut;
+float  _BakeFullRibbons;
+uint   _BakeRibbons;
+uint   _BakeSegments;
+uint   _BakePatchCount;
+uint   _BaryCount;
+uint   _GuideCount;
+
+uint Hash32(uint x)
+{
+    x ^= x >> 16;
+    x *= 0x7feb352du;
+    x ^= x >> 15;
+    x *= 0x846ca68bu;
+    x ^= x >> 16;
+    return x;
+}
+
+float Hash01(uint x)
+{
+    return (float)(Hash32(x) & 0x00ffffffu) * (1.0 / 16777216.0);
+}
+
+float3 HashSigned3(uint seed, uint k0, uint k1, uint k2)
+{
+    return float3(
+        Hash01(seed ^ k0) * 2.0 - 1.0,
+        Hash01(seed ^ k1) * 2.0 - 1.0,
+        Hash01(seed ^ k2) * 2.0 - 1.0);
+}
+
+float3 SafeNorm(float3 v, float3 fallback)
+{
+    float lenSq = dot(v, v);
+    if (lenSq > 1e-12 && !any(isnan(v)) && !any(isinf(v)))
+    {
+        return v * rsqrt(lenSq);
+    }
+    return fallback;
+}
+
+float3 EvalGuidePoint(
+    uint g0, uint g1, uint g2,
+    uint tessSegs, uint seg,
+    float3 wOrig, float3 w,
+    float splitMaxSpreadSq, bool useSplitClamp,
+    out float outInterp,
+    out float3 outPos0, out float3 outPos1, out float3 outPos2,
+    out float3 outTanNW, out float3 outVel)
+{
+    HairParticle p0 = _Particles[g0 * tessSegs + seg];
+    HairParticle p1 = _Particles[g1 * tessSegs + seg];
+    HairParticle p2 = _Particles[g2 * tessSegs + seg];
+
+    outPos0 = p0.Position;
+    outPos1 = p1.Position;
+    outPos2 = p2.Position;
+
+    outInterp = saturate(p0.Interpolation * w.x + p1.Interpolation * w.y + p2.Interpolation * w.z);
+
+    float3 pos = p0.Position * w.x + p1.Position * w.y + p2.Position * w.z;
+    if (useSplitClamp)
+    {
+        float3 d01 = p0.Position - p1.Position;
+        float3 d12 = p1.Position - p2.Position;
+        float3 d02 = p0.Position - p2.Position;
+        float maxEdgeSq = max(dot(d01, d01), max(dot(d12, d12), dot(d02, d02)));
+        if (maxEdgeSq > splitMaxSpreadSq)
+        {
+            float scale = _SplitMaxSpread * rsqrt(max(maxEdgeSq, 1e-12));
+            float3 domPos = (wOrig.x >= wOrig.y && wOrig.x >= wOrig.z)
+                ? p0.Position
+                : (wOrig.y >= wOrig.z ? p1.Position : p2.Position);
+            pos = lerp(domPos, pos, scale);
+        }
+    }
+    pos = lerp(pos, p0.Position, outInterp);
+
+    float3 t0 = SafeNorm(p0.TangentNoWave, float3(0.0, -1.0, 0.0));
+    float3 t1 = SafeNorm(p1.TangentNoWave, t0);
+    float3 t2 = SafeNorm(p2.TangentNoWave, t0);
+    outTanNW = SafeNorm(lerp(t0 * w.x + t1 * w.y + t2 * w.z, t0, outInterp), t0);
+
+    float3 v = p0.Velocity * w.x + p1.Velocity * w.y + p2.Velocity * w.z;
+    outVel = lerp(v, p0.Velocity, outInterp);
+    return pos;
+}
+
+float3 EvalGuidePosOnly(
+    uint g0, uint g1, uint g2,
+    uint tessSegs, uint seg,
+    float3 wOrig, float3 w,
+    float splitMaxSpreadSq, bool useSplitClamp,
+    float interp)
+{
+    float3 p0 = _Particles[g0 * tessSegs + seg].Position;
+    float3 p1 = _Particles[g1 * tessSegs + seg].Position;
+    float3 p2 = _Particles[g2 * tessSegs + seg].Position;
+
+    float3 pos = p0 * w.x + p1 * w.y + p2 * w.z;
+    if (useSplitClamp)
+    {
+        float3 d01 = p0 - p1;
+        float3 d12 = p1 - p2;
+        float3 d02 = p0 - p2;
+        float maxEdgeSq = max(dot(d01, d01), max(dot(d12, d12), dot(d02, d02)));
+        if (maxEdgeSq > splitMaxSpreadSq)
+        {
+            float scale = _SplitMaxSpread * rsqrt(max(maxEdgeSq, 1e-12));
+            float3 domPos = (wOrig.x >= wOrig.y && wOrig.x >= wOrig.z)
+                ? p0
+                : (wOrig.y >= wOrig.z ? p1 : p2);
+            pos = lerp(domPos, pos, scale);
+        }
+    }
+    return lerp(pos, p0, interp);
+}
+
+[numthreads(32, 8, 1)]
+void BakeHairSpines(uint3 id : SV_DispatchThreadID)
+{
+    uint ribbonIdx = id.x;
+    uint segIdx = id.y;
+    uint patchIdx = id.z;
+    if (ribbonIdx >= _BakeRibbons || segIdx > _BakeSegments || patchIdx >= _BakePatchCount)
+    {
+        return;
+    }
+
+    uint g0 = _HairGuideIndices[patchIdx * 3u + 0u];
+    uint g1 = _HairGuideIndices[patchIdx * 3u + 1u];
+    uint g2 = _HairGuideIndices[patchIdx * 3u + 2u];
+    if (_GuideCount > 0u)
+    {
+        g0 %= _GuideCount;
+        g1 %= _GuideCount;
+        g2 %= _GuideCount;
+    }
+
+    float along = saturate((float)segIdx / max((float)_BakeSegments, 1.0));
+    uint tessSegs = (uint)clamp(_TessFactor.y, 1.0, 64.0);
+    uint halfBary = max(_BaryCount >> 1u, 1u);
+
+    float strandUv = (float)ribbonIdx / max((float)_BakeRibbons, 1.0);
+    uint baryIdx;
+    float lodStrandWeight = 1.0;
+    if (_EvenRoots > 0.5)
+    {
+        uint rClamped = min(ribbonIdx, halfBary - 1u);
+        baryIdx = min(halfBary + rClamped, _BaryCount - 1u);
+        lodStrandWeight = saturate(_BakeFullRibbons - (float)ribbonIdx);
+    }
+    else
+    {
+        baryIdx = min((uint)(strandUv * (float)halfBary), halfBary - 1u);
+    }
+
+    float3 wOrig = _Barycentrics[baryIdx];
+
+    // Deterministic per-strand seed matching CMA 0.73 ds-073-0.asm.
+    uint triSeed = (g0 * 0x0466f45du) ^ (g1 * 0x0127409fu) ^ (g2 * 0x04f9ffb7u);
+    uint strandHash = triSeed ^ (baryIdx * 0x9e3779b1u);
+    float strandSeed = Hash01(strandHash ^ 0x9e3779b9u);
+    float strayRand = Hash01(strandHash ^ 0xc2b2ae35u);
+    float lenRand = Hash01(strandHash ^ 0x85ebca6bu);
+    float widthRand = Hash01(strandHash ^ 0x517cc1b7u);
+
+    bool isStray = strayRand < _StrayAmount;
+    bool doClump = (!isStray) && (_ClumpAmount > 0.0);
+    uint clumpSeed = 0u;
+    float3 w = wOrig;
+
+    if (doClump)
+    {
+        uint cCount = (uint)clamp(_ClumpCount, 1.0, 8.0);
+        uint availEven = max(_BaryCount - halfBary, 1u);
+        cCount = min(cCount, availEven);
+
+        uint clumpIdx = 0u;
+        float3 clumpCenter = wOrig;
+        if (_HairUseClumpLut > 0.5)
+        {
+            uint packed = _HairClumpIds[baryIdx];
+            uint shift = (cCount - 1u) * 3u;
+            clumpIdx = min((packed >> shift) & 7u, availEven - 1u);
+            clumpCenter = _Barycentrics[halfBary + clumpIdx];
+        }
+        else
+        {
+            float2 p2 = float2(wOrig.y + 0.5 * wOrig.z, wOrig.z * 0.8660254);
+            float bestD2 = 1e9;
+            for (uint ci = 0u; ci < cCount; ++ci)
+            {
+                float3 cw = _Barycentrics[halfBary + ci];
+                float2 c2 = float2(cw.y + 0.5 * cw.z, cw.z * 0.8660254);
+                float2 diff = c2 - p2;
+                float d2 = dot(diff, diff);
+                if (d2 < bestD2)
+                {
+                    bestD2 = d2;
+                    clumpIdx = ci;
+                    clumpCenter = cw;
+                }
+            }
+        }
+
+        clumpSeed = (triSeed ^ ((clumpIdx + 1u) * 0x9e37u)) * 0x9e3779b1u;
+        float clumpVar = (float)(clumpSeed >> 8) * (1.0 / 16777216.0);
+        float rootT = saturate((along - 0.06) / 0.94);
+        float rootSmooth = rootT * rootT * (3.0 - 2.0 * rootT);
+        float pull = saturate(_ClumpAmount) * (0.55 + 0.30 * clumpVar) * rootSmooth;
+        w = lerp(wOrig, clumpCenter, pull);
+    }
+
+    float naturalTips = saturate(_NaturalTips);
+    float effLenRand = lenRand;
+    if (doClump && naturalTips > 0.0)
+    {
+        float clumpLen = Hash01(clumpSeed ^ 0x4cf5ad43u);
+        effLenRand = lerp(lenRand, 0.4 * lenRand + 0.6 * clumpLen, naturalTips);
+    }
+
+    float baseLen = dot(_Length.xyz, _Length.xyz) < 1e-6 ? 1.0 : saturate(dot(_Length.xyz, wOrig));
+    float strandLen = baseLen * (1.0 - saturate(_LengthJitter) * effLenRand);
+
+    // Catmull-Rom cubic spline evaluation along the tessellated guide particles.
+    uint maxSeg = max(tessSegs - 1u, 1u);
+    float guideCoord = clamp(along * strandLen * (float)maxSeg, 0.0, (float)maxSeg);
+    uint s1 = min((uint)floor(guideCoord), maxSeg - 1u);
+    uint s2 = min(s1 + 1u, maxSeg);
+    uint s0 = s1 > 0u ? (s1 - 1u) : 0u;
+    uint s3 = min(s2 + 1u, maxSeg);
+    float t = saturate(guideCoord - (float)s1);
+
+    bool useSplitClamp = _SplitMaxSpread > 1e-5;
+    float splitMaxSpreadSq = _SplitMaxSpread * _SplitMaxSpread;
+
+    float interp1, interp2;
+    float3 a1, b1, c1, a2, b2, c2;
+    float3 tanNW1, tanNW2, vel1, vel2;
+
+    float3 P1 = EvalGuidePoint(g0, g1, g2, tessSegs, s1, wOrig, w, splitMaxSpreadSq, useSplitClamp, interp1, a1, b1, c1, tanNW1, vel1);
+    float3 P2 = EvalGuidePoint(g0, g1, g2, tessSegs, s2, wOrig, w, splitMaxSpreadSq, useSplitClamp, interp2, a2, b2, c2, tanNW2, vel2);
+    float interp = lerp(interp1, interp2, t);
+
+    float3 P0 = (s1 > 0u)
+        ? EvalGuidePosOnly(g0, g1, g2, tessSegs, s0, wOrig, w, splitMaxSpreadSq, useSplitClamp, interp1)
+        : P1;
+    float3 P3 = (s2 < maxSeg)
+        ? EvalGuidePosOnly(g0, g1, g2, tessSegs, s3, wOrig, w, splitMaxSpreadSq, useSplitClamp, interp2)
+        : P2;
+
+    float3 M1 = (s1 > 0u) ? 0.5 * (P2 - P0) : (P2 - P1);
+    float3 M2 = (s2 < maxSeg) ? 0.5 * (P3 - P1) : (P2 - P1);
+
+    float t2 = t * t;
+    float t3 = t2 * t;
+    float3 pos = (2.0 * t3 - 3.0 * t2 + 1.0) * P1
+        + (t3 - 2.0 * t2 + t) * M1
+        + (-2.0 * t3 + 3.0 * t2) * P2
+        + (t3 - t2) * M2;
+
+    float3 tanVec = (6.0 * t2 - 6.0 * t) * P1
+        + (3.0 * t2 - 4.0 * t + 1.0) * M1
+        + (-6.0 * t2 + 6.0 * t) * P2
+        + (3.0 * t2 - 2.0 * t) * M2;
+    tanVec = SafeNorm(tanVec, SafeNorm(P2 - P1, float3(0.0, -1.0, 0.0)));
+    float3 velWS = lerp(vel1, vel2, t);
+    float3 tanNoWave = SafeNorm(lerp(tanNW1, tanNW2, t), tanVec);
+
+    // Surface-normal volume lofting (pushes interior triangle strands outward smoothly, 0 on edges).
+    float vol = _Volume > 1e-5 ? _Volume : 0.0018;
+    if (vol > 1e-5)
+    {
+        float3 ga = lerp(a1, a2, t);
+        float3 gb = lerp(b1, b2, t);
+        float3 gc = lerp(c1, c2, t);
+        float3 triN = cross(gb - ga, gc - ga);
+        float triLenSq = dot(triN, triN);
+        if (triLenSq > 1e-12)
+        {
+            triN *= rsqrt(triLenSq);
+            if (dot(triN, pos - _LightCenter) < 0.0)
+            {
+                triN = -triN;
+            }
+            float centerWeight = saturate(27.0 * w.x * w.y * w.z);
+            float loftT = saturate(along * 4.545455); // smoothstep(0, 0.22, along)
+            float loftSmooth = loftT * loftT * (3.0 - 2.0 * loftT);
+            pos += triN * (vol * centerWeight * loftSmooth * (1.0 - interp));
+        }
+    }
+
+    float segScale = max(strandLen * (float)maxSeg, 0.25);
+
+    // 3D Edge Fuzz / volumetric spread perpendicular to tangent.
+    if (_EdgeFuzz > 0.0)
+    {
+        float3 tDir = SafeNorm(tanVec, float3(0.0, -1.0, 0.0));
+        float3 fuzzDir = HashSigned3(strandHash, 0x27d4eb2du, 0x165667b1u, 0xd3a2646cu);
+        float fuzzMag = Hash01(strandHash ^ 0xfd7046c5u);
+        fuzzDir -= tDir * dot(fuzzDir, tDir);
+        float fLenSq = dot(fuzzDir, fuzzDir);
+        if (fLenSq > 1e-12)
+        {
+            fuzzDir *= rsqrt(fLenSq);
+            float3 fuzzOffset = fuzzDir * (fuzzMag * _EdgeFuzz);
+            float env = along * (2.0 - along);
+            float dEnv = 2.0 * (1.0 - along);
+
+            if (naturalTips > 0.0)
+            {
+                float nt = saturate((along - 0.08) * 1.298701); // smoothstep(0.08, 0.85, along)
+                float ntSmooth = nt * nt * (3.0 - 2.0 * nt);
+                float ntDeriv = 6.0 * nt * (1.0 - nt) * 1.298701;
+                env = lerp(env, ntSmooth, naturalTips);
+                dEnv = lerp(dEnv, ntDeriv, naturalTips);
+
+                if (doClump)
+                {
+                    float3 cFuzzDir = HashSigned3(clumpSeed, 0x27d4eb2du, 0x165667b1u, 0xd3a2646cu);
+                    float cFuzzMag = Hash01(clumpSeed ^ 0x91e10da5u);
+                    cFuzzDir -= tDir * dot(cFuzzDir, tDir);
+                    float cfLenSq = dot(cFuzzDir, cFuzzDir);
+                    if (cfLenSq > 1e-12)
+                    {
+                        cFuzzDir *= rsqrt(cfLenSq);
+                        float3 cFuzzOffset = cFuzzDir * (cFuzzMag * _EdgeFuzz);
+                        fuzzOffset = lerp(fuzzOffset, 0.55 * fuzzOffset + 0.45 * cFuzzOffset, naturalTips);
+                    }
+                }
+            }
+
+            pos += fuzzOffset * env;
+            tanVec += fuzzOffset * (dEnv / segScale);
+        }
+    }
+
+    // Stray / flyaway strands pushed outward + random 3D perpendicular to tangent.
+    if (isStray && _StrayPush > 0.0)
+    {
+        float3 tDir = SafeNorm(tanVec, float3(0.0, -1.0, 0.0));
+        float3 radOut = SafeNorm(pos - _LightCenter, float3(0.0, 1.0, 0.0));
+        float3 sRand = HashSigned3(strandHash, 0xb55a4f09u, 0x61c88647u, 0x3c6ef372u);
+        float3 strayDir = radOut * 0.8 + sRand;
+        strayDir -= tDir * dot(strayDir, tDir);
+        float sLenSq = dot(strayDir, strayDir);
+        if (sLenSq > 1e-12)
+        {
+            strayDir *= rsqrt(sLenSq);
+            float strayAmt = (0.4 + 0.6 * saturate(strayRand / max(_StrayAmount, 1e-4))) * _StrayPush;
+            pos += strayDir * (strayAmt * along * along);
+            tanVec += strayDir * ((2.0 * strayAmt * along) / segScale);
+        }
+    }
+
+    // Organic Bend (low-frequency 3D sinusoidal wave per strand/clump).
+    if (_OrganicBend > 0.0)
+    {
+        float3 tDir = SafeNorm(tanVec, float3(0.0, -1.0, 0.0));
+        float3 bDir = HashSigned3(strandHash, 0x6eed0e9du, 0xa5a3564eu, 0x1b873593u);
+        float phaseRand = Hash01(strandHash ^ 0x297a2d39u);
+        if (doClump)
+        {
+            float3 cbDir = HashSigned3(clumpSeed, 0x6eed0e9du, 0xa5a3564eu, 0x1b873593u);
+            float cPhase = Hash01(clumpSeed ^ 0x2c1b3c6du);
+            bDir = lerp(bDir, cbDir, 0.5);
+            phaseRand = lerp(phaseRand, cPhase, 0.5);
+        }
+        bDir -= tDir * dot(bDir, tDir);
+        float bLenSq = dot(bDir, bDir);
+        if (bLenSq > 1e-12)
+        {
+            bDir *= rsqrt(bLenSq);
+            float bt = saturate((along - 0.06) * 3.448276); // smoothstep(0.06, 0.35, along)
+            float bEnv = bt * bt * (3.0 - 2.0 * bt);
+            float bDEnv = 6.0 * bt * (1.0 - bt) * 3.448276;
+            float phase = along * 7.225663 + phaseRand * 6.2831853;
+            float sVal, cVal;
+            sincos(phase, sVal, cVal);
+            float amp = (0.65 + 0.35 * Hash01(strandHash ^ 0x7f4a7c15u)) * _OrganicBend;
+            pos += bDir * (bEnv * sVal * amp);
+            tanVec += bDir * (((bDEnv * sVal + bEnv * cVal * 7.225663) * amp) / segScale);
+        }
+    }
+
+    // Optional Strand Wave / Frizz.
+    if (_StrandWave > 0.0001)
+    {
+        float3 tDir = SafeNorm(tanVec, float3(0.0, -1.0, 0.0));
+        float fPhase = Hash01(strandHash ^ 0x369dea0fu);
+        float3 fDir = HashSigned3(strandHash, 0x71374491u, 0xb5c0fbcfu, 0xe9b5dba5u);
+        fDir -= tDir * dot(fDir, tDir);
+        fDir = SafeNorm(fDir, SafeNorm(cross(tDir, float3(0.577, 0.577, 0.577)), float3(1.0, 0.0, 0.0)));
+        float frizzRoot = max(_StrandFrizzRoot, 0.001);
+        float ft = saturate(along / frizzRoot);
+        float fEnv = ft * ft * (3.0 - 2.0 * ft);
+        float fDEnv = 6.0 * ft * (1.0 - ft) / frizzRoot;
+        float gain = 0.28 + 0.72 * along;
+        float waveEnv = gain * fEnv;
+        float dWaveEnv = fDEnv * gain + fEnv * 0.72;
+        float freqRad = _StrandFrizzFreq * 6.2831853;
+        float sVal, cVal;
+        sincos(along * freqRad + fPhase * 6.2831853, sVal, cVal);
+        float waveDisp = sVal * _StrandWave;
+        float dWaveDisp = cVal * _StrandWave * freqRad;
+        pos += fDir * (waveEnv * waveDisp);
+        tanVec += fDir * (waveDisp * dWaveEnv + waveEnv * dWaveDisp);
+    }
+
+    // Final world-space tangent and radial-blended normal (ds-073-0.asm:816-995).
+    float3 tangentWS = SafeNorm(tanVec, float3(0.0, -1.0, 0.0));
+    float3 radialWS = SafeNorm(pos - _LightCenter, float3(0.0, 1.0, 0.0));
+
+    // Radial tangent-orthogonal normal (pointing outward from head center).
+    float3 radProj = radialWS - tangentWS * dot(radialWS, tangentWS);
+    float3 normalWS = SafeNorm(radProj, radialWS);
+
+    // Optional upward hemisphere rim normal lift (_RimNormalsUp) to prevent dark undersides.
+    float rimUp = saturate(_RimNormalsUp);
+    float innerWrap = saturate(_InnerNormalWrap);
+    if (rimUp > 0.0 && normalWS.y < 0.0)
+    {
+        float lift = rimUp * (1.0 - innerWrap);
+        normalWS.y = lerp(normalWS.y, abs(normalWS.y), lift * 0.5);
+        normalWS = SafeNorm(normalWS, radialWS);
+    }
+
+    // Smooth cubic normal blend from scalp radial normal at root (ds-073-0.asm:980-995).
+    float blendEnd = max(_TavoNormalBlendEnd, 0.0001);
+    if (along < blendEnd && _TavoNormalBlendEnd > 0.0)
+    {
+        float nb = saturate(along / blendEnd);
+        float nb3 = nb * nb * nb;
+        normalWS = SafeNorm(lerp(radialWS, normalWS, nb3), radialWS);
+    }
+
+    // Thickness taper curve matching CMA 0.73 (ds-073-0.asm:1006-1039).
+    float baseWidth = max(_StandWidth > 1e-6 ? _StandWidth : max(_TavoDefaultStandWidth, 0.0008), 0.00002);
+    float widthScale = max(_WidthScale, 0.28);
+    float curveStart = max(_TavoInitialThickCurveStart, 0.05);
+    float minRoot = max(_TavoInitialThickMinCurveValue, 0.48);
+    float initPow = max(_TavoInitialCurvePower, 1.0);
+    float endPow = max(_TavoEndCurvePower, 4.0);
+
+    float taper;
+    if (along < curveStart)
+    {
+        float r = saturate(along / curveStart);
+        taper = lerp(minRoot, 1.0, 1.0 - pow(max(1.0 - r, 1e-5), initPow));
+    }
+    else
+    {
+        float tp = saturate((along - curveStart) / max(1.0 - curveStart, 0.0001));
+        float effEndPow = lerp(endPow, 2.8, naturalTips);
+        taper = 1.0 - 0.88 * pow(max(tp, 1e-5), effEndPow);
+    }
+
+    float perStrandWidth = 1.0;
+    if (naturalTips > 0.0)
+    {
+        float randScale = (0.82 + 0.36 * widthRand) * (isStray ? 0.82 : 1.0);
+        perStrandWidth = lerp(1.0, randScale, naturalTips);
+    }
+
+    float halfWidth = baseWidth * widthScale * taper * perStrandWidth * lodStrandWeight;
+
+    uint ptsPerRibbon = _BakeSegments + 1u;
+    uint outIdx = ((patchIdx * _BakeRibbons + ribbonIdx) * ptsPerRibbon) + segIdx;
+
+    HairSpineCore core;
+    core.PositionWS = pos;
+    core.HalfWidth = halfWidth;
+    core.TangentWS = tangentWS;
+    core.Along = along;
+    _HairSpineCore[outIdx] = core;
+
+    HairSpineShade shade;
+    shade.NormalWS = normalWS;
+    shade.StrandSeed = strandSeed;
+    shade.StrandUv = strandUv;
+    shade.StrandLodWeight = lodStrandWeight;
+    shade.Interp = interp;
+    shade.IsStray = isStray ? 1.0 : 0.0;
+    _HairSpineShade[outIdx] = shade;
+
+    _HairSpineVel[outIdx] = velWS;
+}

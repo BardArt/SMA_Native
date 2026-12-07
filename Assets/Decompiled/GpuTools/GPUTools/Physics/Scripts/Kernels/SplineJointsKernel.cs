@@ -24,6 +24,9 @@ namespace GPUTools.Physics.Scripts.Kernels
 		[GpuData("transforms")]
 		public GpuBuffer<Matrix4x4> Transforms { get; set; }
 
+		[GpuData("bendStiffness")]
+		public GpuValue<float> BendStiffness { get; set; }
+
 		public SplineJointsKernel()
 			: base("Compute/SplineJoints", "CSSplineJoints")
 		{

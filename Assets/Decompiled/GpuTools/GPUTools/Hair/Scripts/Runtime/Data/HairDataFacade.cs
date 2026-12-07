@@ -75,6 +75,10 @@ namespace GPUTools.Hair.Scripts.Runtime.Data
 
 		public float StandWidth => settings.LODSettings.GetWidth(LightCenter);
 
+		public Vector2Int MaxTessFactor => new Vector2Int(
+			Mathf.Clamp((int)Mathf.Max(settings.LODSettings.Detail.Min, settings.LODSettings.Detail.Max), 1, 64),
+			Mathf.Clamp((int)Mathf.Max(settings.LODSettings.Density.Min, settings.LODSettings.Density.Max), 1, 64));
+
 		public Vector3 TessFactor
 		{
 			get
@@ -110,6 +114,8 @@ namespace GPUTools.Hair.Scripts.Runtime.Data
 		public GpuBuffer<RenderParticle> ParticlesData => settings.RuntimeData.RenderParticles;
 
 		public GpuBuffer<Vector3> Barycentrics => settings.RuntimeData.Barycentrics;
+
+		public GpuBuffer<uint> HairClumpIds => settings.RuntimeData.HairClumpIds;
 
 		public int[] Indices => settings.StandsSettings.Provider.GetIndices();
 

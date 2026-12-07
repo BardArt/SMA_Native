@@ -117,6 +117,14 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 			}.ScheduleReadOnly(nextAccess, nextAccess.length.BatchCountLIGHT(), dependsOn);
 		}
 
+		public void ReadPositionsNow()
+		{
+			var job = new GetCurrentWorldPosition { currentWorldPosition = currentPuntoWorldPosition };
+			job.RunReadOnly(puntosAccess);
+			job.currentWorldPosition = currentNextWorldPosition;
+			job.RunReadOnly(nextAccess);
+		}
+
 		public JobHandle SetPointsCurrentPositions(JobHandle dependsOn)
 		{
 			return new SetCurrentWorldPosition

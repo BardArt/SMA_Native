@@ -18,6 +18,12 @@ namespace GPUTools.Physics.Scripts.Kernels
 		[GpuData("distanceJoints")]
 		public GpuBuffer<GPDistanceJoint> DistanceJoints { get; set; }
 
+		[GpuData("pointJoints")]
+		public GpuBuffer<GPPointJoint> PointJoints { get; set; }
+
+		[GpuData("pinRootsSegments")]
+		public GpuValue<int> PinRootsSegments { get; set; }
+
 		public GroupedData<GPDistanceJoint> GroupedData { get; set; }
 
 		public DistanceJointsKernel(GroupedData<GPDistanceJoint> groupedData)

@@ -29,6 +29,32 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Hair
 
 		public static int EndCurvePowerField = Shader.PropertyToID("_TavoEndCurvePower");
 
+		public static int RootColorField = Shader.PropertyToID("_RootColor");
+
+		public static int OmbreLengthField = Shader.PropertyToID("_OmbreLength");
+
+		public static int StrandMixColorField = Shader.PropertyToID("_StrandMixColor");
+
+		public static int StrandColorVariationField = Shader.PropertyToID("_StrandColorVariation");
+
+		public static int StrandMixOpacityField = Shader.PropertyToID("_StrandMixOpacity");
+
+		public static int MetallicField = Shader.PropertyToID("_Metallic");
+
+		public static int MetallicRemapMinField = Shader.PropertyToID("_MetallicRemapMin");
+
+		public static int MetallicRemapMaxField = Shader.PropertyToID("_MetallicRemapMax");
+
+		private const float DefaultOmbreFromDyeValueMul = 0.55f;
+
+		private const float DefaultOmbreLength = 0.313f;
+
+		private const float DefaultStrandMixFromDyeLift = 0.14f;
+
+		private const float DefaultStrandColorVariation = 0.35f;
+
+		private const float DefaultStrandMixOpacity = 0.7f;
+
 		public EstiloDeCabelloGpu estiloPrefab;
 
 		private ArmatureSkinsClasificada m_ArmatureSkins;
@@ -439,6 +465,59 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Hair
 			if (material != null)
 			{
 				ValoresFlotantesMateriales.Set(material, m_fileds.textureColor, colorCalculado, this);
+				ApplyDerivedHairColorFeatures(material, colorCalculado);
+			}
+		}
+
+		private static Color DeriveOmbreRootFromDye(Color dye, float valueMul)
+		{
+			Color.RGBToHSV(dye, out float h, out float s, out float v);
+			s = Mathf.Clamp01(s * 1.1f);
+			v = Mathf.Clamp01(v * Mathf.Clamp(valueMul, 0.2f, 1f));
+			return Color.HSVToRGB(h, s, v, hdr: true);
+		}
+
+		private static Color DeriveStrandMixFromDye(Color dye, float lift)
+		{
+			return Color.Lerp(dye, Color.white, Mathf.Clamp(lift, 0f, 0.25f));
+		}
+
+		private static void ApplyDerivedHairColorFeatures(Material material, Color dye)
+		{
+			Color rootColor = DeriveOmbreRootFromDye(dye, DefaultOmbreFromDyeValueMul);
+			Color strandMixColor = DeriveStrandMixFromDye(dye, DefaultStrandMixFromDyeLift);
+
+			if (material.HasProperty(RootColorField))
+			{
+				material.SetColor(RootColorField, rootColor);
+			}
+			if (material.HasProperty(OmbreLengthField))
+			{
+				material.SetFloat(OmbreLengthField, DefaultOmbreLength);
+			}
+			if (material.HasProperty(StrandMixColorField))
+			{
+				material.SetColor(StrandMixColorField, strandMixColor);
+			}
+			if (material.HasProperty(StrandColorVariationField))
+			{
+				material.SetFloat(StrandColorVariationField, DefaultStrandColorVariation);
+			}
+			if (material.HasProperty(StrandMixOpacityField))
+			{
+				material.SetFloat(StrandMixOpacityField, DefaultStrandMixOpacity);
+			}
+			if (material.HasProperty(MetallicField))
+			{
+				material.SetFloat(MetallicField, 0f);
+			}
+			if (material.HasProperty(MetallicRemapMinField))
+			{
+				material.SetFloat(MetallicRemapMinField, 0f);
+			}
+			if (material.HasProperty(MetallicRemapMaxField))
+			{
+				material.SetFloat(MetallicRemapMaxField, 0f);
 			}
 		}
 

@@ -13,6 +13,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 {
 	public class SistemaLocalDePuntosElasticosDeInternal : SystemaLocalConUsuarios<SistemaLocalDePuntosElasticosDeInternal, SistemaLocalDePuntosElasticosDeInternal.IUser>
 	{
+		private const int InlineReadLimit = 32;
+
 		[Serializable]
 		public class ConfigElastic
 		{
@@ -427,6 +429,11 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 		protected override JobHandle OnSchedule(int arrayLength, int innerloopBatchCount, JobHandle dependsOn)
 		{
 			int loops = configElastic.loops;
+			bool readInline = arrayLength <= InlineReadLimit;
+			if (readInline && loops > 0)
+			{
+				dependsOn.Complete();
+			}
 			for (int i = 0; i < loops; i++)
 			{
 				NativeArray<EntityId>.ReadOnly readOnly = ObtenerUsers();
@@ -435,11 +442,24 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 					IUser user = ObtenerUsuario(readOnly[j]);
 					m_userData.UpdateUserData(j, user.worldRadius);
 				}
-				JobHandle pointsCurrentPositions = m_TransformsData.GetPointsCurrentPositions(dependsOn);
-				JobHandle job = m_ElasticFromPrevData.UpdateData(dependsOn, m_InternalData, m_TransformsData);
-				JobHandle job2 = m_ElasticFromNextData.UpdateData(dependsOn, m_InternalData, m_TransformsData);
-				JobHandle job3 = m_ElasticFromRootData.UpdateData(dependsOn, m_InternalData, m_TransformsData);
-				JobHandle jobHandle = JobHandle.CombineDependencies(pointsCurrentPositions, JobHandle.CombineDependencies(job, job2, job3));
+				if (readInline)
+				{
+					m_TransformsData.ReadPositionsNow();
+					m_ElasticFromPrevData.UpdateDataNow(m_InternalData, m_TransformsData);
+					m_ElasticFromNextData.UpdateDataNow(m_InternalData, m_TransformsData);
+					m_ElasticFromRootData.UpdateDataNow(m_InternalData, m_TransformsData);
+				}
+				else
+				{
+					var positions = JobHandle.CombineDependencies(
+						m_TransformsData.GetPointsCurrentPositions(dependsOn),
+						m_TransformsData.GetNextCurrentPositions(dependsOn));
+					var matrices = JobHandle.CombineDependencies(
+						m_ElasticFromPrevData.UpdateData(dependsOn, m_InternalData, m_TransformsData),
+						m_ElasticFromNextData.UpdateData(dependsOn, m_InternalData, m_TransformsData),
+						m_ElasticFromRootData.UpdateData(dependsOn, m_InternalData, m_TransformsData));
+					JobHandle.CombineDependencies(positions, matrices).Complete();
+				}
 				ElasticPointsJob jobData = new ElasticPointsJob
 				{
 					fixedDeltaTime = m_SystemData.fixedDeltaTime.AsReadOnly(),
@@ -457,12 +477,10 @@ namespace Assets._ReusableScripts.CuchiCuchi.Holes.Internals.Sistemas
 					defaultPositionFromRoot = m_ElasticFromRootData.defaultPositionFromOther.AsReadOnly(),
 					currentPositionFromRoot = m_ElasticFromRootData.currentPositionFromOther,
 					currentVelocityFromRoot = m_ElasticFromRootData.currentVelocityFromOther,
-					currentMatrixFromRoot = m_ElasticFromRootData.currentMatrixFromOther.AsReadOnly()
+					currentMatrixFromRoot = m_ElasticFromRootData.currentMatrixFromOther.AsReadOnly(),
+					currentPointWorldPosition = m_TransformsData.currentPuntoWorldPosition
 				};
-				jobHandle.Complete();
-				jobData.currentPointWorldPosition = m_TransformsData.currentPuntoWorldPosition;
 				IJobParallelForExtensions.Run(jobData, m_TransformsData.puntosAccess.length);
-				m_TransformsData.GetNextCurrentPositions(dependsOn).Complete();
 				new CollidePointsJob
 				{
 					fixedDeltaTime = m_SystemData.fixedDeltaTime.AsReadOnly(),

@@ -136,9 +136,11 @@ Material:
     m_Floats:
       _AORemapMax: 1
       _AORemapMin: 0
+      _AOStrength: 0.55
       _ATDistance: 1
       _AddPrecomputedVelocity: 1
       _AlbedoAffectEmissive: 0
+      _AlbedoGain: 1.08
       _AlphaClip: 0
       _AlphaCutoff: 0.5
       _AlphaCutoffEnable: 0
@@ -151,17 +153,22 @@ Material:
       _AlphaSrcBlend: 1
       _AlphaToMask: 0
       _AlphaToMaskInspectorValue: 0
-      _Anisotropy: -0.94
+      _Anisotropy: -0.88
       _Blend: 0
       _BlendMode: 0
       _BumpScale: 1
-      _CoatMask: 0.015
+      _ClumpAmount: 0.45
+      _ClumpCount: 5
+      _CoatMask: 0.04
+      _ColorStability: 0.55
       _Cull: 2
       _CullMode: 0
       _CullModeForward: 0
       _Cutoff: 0.5
+      _DensityMul: 1.6
       _DepthOffsetEnable: 0
       _DetailAlbedoScale: 1
+      _DetailMul: 9.2
       _DetailNormalMapScale: 1
       _DetailNormalScale: 1
       _DetailSmoothnessScale: 1
@@ -188,6 +195,8 @@ Material:
       _DoubleSidedGIMode: 0
       _DoubleSidedNormalMode: 1
       _DstBlend: 0
+      _DualScatterWrap: 1
+      _EdgeFuzz: 0.012
       _EmissiveColorMode: 1
       _EmissiveExposureWeight: 1
       _EmissiveIntensity: 1
@@ -197,9 +206,14 @@ Material:
       _EnableGeometricSpecularAA: 0
       _EnergyConservingSpecularColor: 1
       _EnvironmentReflections: 1
+      _EvenRoots: 1
+      _FibreContrast: 1.18
       _GlossMapScale: 0
       _Glossiness: 0.5
       _GlossyReflections: 0
+      _HairColorRealism: 1
+      _HairSheenFix: 1
+      _HairUseClumpLut: 1
       _HalfWidth: 0.004
       _HdrpVersion: 2
       _HeightAmplitude: 0.02
@@ -213,22 +227,29 @@ Material:
       _HeightTessCenter: 0.5
       _InitialThickCurveStart: 0.33
       _InitialThickMinCurveValue: 0.2
+      _InnerNormalWrap: 0
       _InvTilingScale: 1
       _Ior: 1.5
       _IridescenceMask: 1
       _IridescenceThickness: 1
+      _LengthJitter: 0.12
       _LinkDetailsWithBase: 1
+      _LodFullPx: 0
+      _LodMinFrac: 0.35
       _MaterialID: 2
-      _Metallic: 0.5
-      _MetallicRemapMax: 1
-      _MetallicRemapMin: 0.37704104
+      _Metallic: 0
+      _MetallicRemapMax: 0
+      _MetallicRemapMin: 0
       _Mode: 0
+      _NaturalTips: 1
       _NormalMapSpace: 0
       _NormalScale: 0.3333
       _ObjectSpaceUVMapping: 0
       _ObjectSpaceUVMappingEmissive: 0
       _OcclusionStrength: 1
+      _OmbreLength: 0.313
       _OpaqueCullMode: 2
+      _OrganicBend: 0.0022
       _PPDLodThreshold: 5
       _PPDMaxSamples: 15
       _PPDMinSamples: 5
@@ -241,15 +262,23 @@ Material:
       _ReceivesSSR: 1
       _ReceivesSSRTransparent: 0
       _RefractionModel: 0
+      _RimNormalsUp: 1
+      _RootDarkening: 0.28
       _SSRefractionProjectionModel: 0
+      _SegLodMin: 0
+      _ShadowDitherStrength: 0.55
+      _ShadowWidthScale: 0.65
       _Smoothness: 0.5
-      _SmoothnessRemapMax: 0.3590241
+      _SmoothnessRemapMax: 0.82
       _SmoothnessRemapMin: 0
       _SmoothnessTextureChannel: 0
+      _SoftStrandPx: 1
+      _SoftStrands: 1
       _SpecularAAScreenSpaceVariance: 0.1
       _SpecularAAThreshold: 0.2
       _SpecularHighlights: 1
       _SpecularOcclusionMode: 1
+      _SplitMaxSpread: 0.02
       _SrcBlend: 1
       _StandWidth: 0
       _StencilRef: 0
@@ -262,23 +291,31 @@ Material:
       _StencilWriteMaskDistortionVec: 4
       _StencilWriteMaskGBuffer: 15
       _StencilWriteMaskMV: 41
+      _StrandColorVariation: 0.35
+      _StrandFrizzFreq: 2.5
+      _StrandFrizzRoot: 0.18
+      _StrandMixOpacity: 0.7
+      _StrandWave: 0
+      _StrayAmount: 0.05
+      _StrayPush: 0.012
       _SubsurfaceMask: 1
       _SupportDecals: 1
       _Surface: 0
       _SurfaceType: 0
       _T_InitialThickCurveStart: 0.5
       _T_InitialThickMinCurveValue: 0
-      _TavoDefaultStandWidth: 0.004
+      _TavoDefaultStandWidth: 0.0008
       _TavoEndCurvePower: 6
       _TavoInitialCurvePower: 4
       _TavoInitialThickCurveStart: 0.33
-      _TavoInitialThickMinCurveValue: 0
+      _TavoInitialThickMinCurveValue: 0.48
       _TavoNormalBlendEnd: 0.1
-      _TavoWeightStaticNormal: 0.333
+      _TavoWeightStaticNormal: 0.99
       _TavoWeightToFaceCamera: 0.2
       _TexWorldScale: 1
       _TexWorldScaleEmissive: 1
       _Thickness: 1
+      _TipLift: 0.14
       _TransmissionEnable: 1
       _TransmissionMask: 1
       _TransparentBackfaceEnable: 0
@@ -294,7 +331,9 @@ Material:
       _UVSec: 0
       _UseEmissiveIntensity: 0
       _UseShadowThreshold: 1
+      _Volume: 0.0018
       _Width: 0.001
+      _WidthScale: 0.28
       _WorkflowMode: 1
       _ZTestDepthEqualForOpaque: 3
       _ZTestGBuffer: 4
@@ -302,10 +341,10 @@ Material:
       _ZTestTransparent: 4
       _ZWrite: 1
     m_Colors:
-      _BaseColor: {r: 0.8, g: 0, b: 0, a: 1}
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
       _BaseColorMap_MipInfo: {r: 0, g: 0, b: 0, a: 0}
       _BaseColorTAVO: {r: 1, g: 1, b: 1, a: 1}
-      _Color: {r: 0.8, g: 0, b: 0, a: 1}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
       _DiffusionProfileAsset: {r: -52005740, g: -1.1218884E-26, b: 1.7932382E-28, a: 1.6504184E+26}
       _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
       _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
@@ -315,10 +354,11 @@ Material:
       _IridescenceThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
       _Length: {r: 0, g: 0, b: 0, a: 0}
       _LightCenter: {r: 0, g: 0, b: 0, a: 0}
-      _RootColor: {r: 0.5588235, g: 0.18890235, b: 0, a: 1}
+      _RootColor: {r: 0.3584906, g: 0.1802317, b: 0.07947668, a: 1}
       _Size: {r: 0, g: 0, b: 0, a: 0}
       _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
       _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+      _StrandMixColor: {r: 0.85, g: 0.62, b: 0.38, a: 1}
       _TessFactor: {r: 0, g: 0, b: 0, a: 0}
       _ThicknessRemap: {r: 0, g: 1, b: 0, a: 0}
       _TipColor: {r: 0.27205884, g: 0.07756163, b: 0.006001304, a: 1}

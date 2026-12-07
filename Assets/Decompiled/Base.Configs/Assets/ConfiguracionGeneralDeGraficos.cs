@@ -60,19 +60,19 @@ namespace Assets
 
 			public static UserData @default => new UserData
 			{
-				FullScreenMode = FullScreenMode.Windowed,
-				Resoulucion = new Vector3Int(800, 600, 60),
+				FullScreenMode = FullScreenMode.ExclusiveFullScreen,
+				Resoulucion = new Vector3Int(defaultScreenWidth, defaultScreenHeight, 60),
 				RessScale = 100,
-				HairQuality = HairQuality.Medium,
-				Quality = Quality.High,
+				HairQuality = HairQuality.Low,
+				Quality = Quality.Low,
 				fullBodyNormalRecalculation = true,
 				vSyncCount = 1,
 				volumetricFog = true,
-				antiAliasing = true,
+				antiAliasing = false,
 				ambientOcclusion = true,
-				bloom = true,
-				depthOfField = true,
-				motionBlur = true,
+				bloom = false,
+				depthOfField = false,
+				motionBlur = false,
 				clorCorrection = true,
 				filmGrain = true
 			};
@@ -152,9 +152,9 @@ namespace Assets
 			hdrp
 		}
 
-		public const int defaultScreenWidth = 800;
+		public const int defaultScreenWidth = 1920;
 
-		public const int defaultScreenHeight = 600;
+		public const int defaultScreenHeight = 1080;
 
 		public bool UseDiskData = true;
 

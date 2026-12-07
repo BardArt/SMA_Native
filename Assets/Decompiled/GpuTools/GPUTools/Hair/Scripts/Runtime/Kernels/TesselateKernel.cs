@@ -34,9 +34,6 @@ namespace GPUTools.Hair.Scripts.Runtime.Kernels
 		[GpuData("wavinessAxis")]
 		public GpuValue<Vector3> WavinessAxis { get; set; }
 
-		[GpuData("lightCenter")]
-		public GpuValue<Vector3> LightCenter { get; set; }
-
 		public TesselateKernel()
 			: base("Compute/Tesselate", "CSTesselate")
 		{
@@ -44,7 +41,8 @@ namespace GPUTools.Hair.Scripts.Runtime.Kernels
 
 		public override int GetGroupsNumX()
 		{
-			return Mathf.CeilToInt((float)TessRenderParticles.Count / 1024f);
+			int sampleCount = Particles.Count / Segments.Value * TessSegments.Value;
+			return (sampleCount + 1023) / 1024;
 		}
 	}
 }

@@ -9,8 +9,8 @@ namespace GPUTools.Physics.Scripts.Kernels
 {
 	public class PointJointsKernel : KernelBase
 	{
-		[GpuData("step")]
-		public GpuValue<float> Step { get; set; }
+		[GpuData("weightScale")]
+		public GpuValue<float> WeightScale { get; set; }
 
 		[GpuData("t")]
 		public GpuValue<float> T { get; set; }
