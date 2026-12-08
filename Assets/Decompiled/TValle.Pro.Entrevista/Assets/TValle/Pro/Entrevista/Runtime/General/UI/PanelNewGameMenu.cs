@@ -185,19 +185,25 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.General.UI
 			return LoaderDeNpcMasculinos.GetOldValue(MathfExtension.InverseLerpConMedio(-1f, 1f, 3f, youngness));
 		}
 
+		// Maps UI skin tone [0..100] to effective normalized range [0..0.9] (max 90)
+		private static float GetMappedSkinColorNormalized(float skinColor)
+		{
+			return Mathf.Lerp(0f, 90f, Mathf.InverseLerp(0f, 100f, skinColor)) / 100f;
+		}
+
 		private static float GetSaturationValue(float skinColor)
 		{
-			return LoaderDeNpcMasculinos.GetSaturationValue(skinColor / 100f);
+			return LoaderDeNpcMasculinos.GetSaturationValue(GetMappedSkinColorNormalized(skinColor));
 		}
 
 		private static float GetValueValue(float skinColor)
 		{
-			return LoaderDeNpcMasculinos.GetValueValue(skinColor / 100f);
+			return LoaderDeNpcMasculinos.GetValueValue(GetMappedSkinColorNormalized(skinColor));
 		}
 
 		private static float GetHueValue(float skinColor)
 		{
-			return LoaderDeNpcMasculinos.GetHueValue(skinColor / 100f);
+			return LoaderDeNpcMasculinos.GetHueValue(GetMappedSkinColorNormalized(skinColor));
 		}
 
 		private static float GetHeightValue(float altura)
@@ -218,6 +224,19 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.General.UI
 		private static float GetDickGirthValue(float dickSize)
 		{
 			return LoaderDeNpcMasculinos.GetDickGirthValue(MathfExtension.InverseLerpConMedio(-1f, 1f, 3f, dickSize));
+		}
+
+		private static int GetStartingOfficeLvl(int money, bool officeByFunds)
+		{
+			if (money < -1 || money > 3)
+			{
+				throw new ArgumentOutOfRangeException(nameof(money), money.ToString());
+			}
+			if (officeByFunds)
+			{
+				return money + 1;
+			}
+			return (money <= 0) ? 0 : 1;
 		}
 
 		private static float GetMoneyValue(float money)
@@ -327,20 +346,7 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.General.UI
 				float dickGirthValue = GetDickGirthValue(m_model.dickSize);
 				float moneyValue = GetMoneyValue(m_model.money);
 				IConjuntoDeRopa conjunto = GetConjunto(m_model.money + 1);
-				switch (m_model.money)
-				{
-				case -1:
-				case 0:
-					MemoriaDeSMAGamePlay.SetCurrentOfficeLvl(0);
-					break;
-				case 1:
-				case 2:
-				case 3:
-					MemoriaDeSMAGamePlay.SetCurrentOfficeLvl(1);
-					break;
-				default:
-					throw new ArgumentOutOfRangeException(m_model.money.ToString());
-				}
+				MemoriaDeSMAGamePlay.SetCurrentOfficeLvl(GetStartingOfficeLvl(m_model.money, m_model.officeByFunds));
 				MapaDeMaleBlendShapes instance = MapaSingleton<MapaDeMaleBlendShapes>.instance;
 				node.AddData(instance.fat, fatValue);
 				node.AddData(instance.thin, thinValue);

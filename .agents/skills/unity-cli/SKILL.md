@@ -26,7 +26,7 @@ Fetch a doc page directly (for example `WebFetch`) rather than searching (`WebSe
 2. Find the command ([search, don't grep help](#find-a-command-search-dont-grep-help)) and read its reference page.
 3. If you will drive an Editor, run `unity command console status` first and keep its cursor.
 4. Run the command, or drive the Editor with `unity command`.
-5. Check the project has zero console errors with `unity command console status`, and read any with `console get -- --since <saved cursor> --level error`. Stop there unless the user asked for proof or you suspect a specific fault. To chase a fault in a change to runtime behaviour, enter Play mode once and read state with `unity command script eval` instead of adding logging, and take no screenshots.
+5. **Verify proportionally — do not run tests or Play Mode on every small change.** Check that the project compiles cleanly with zero console errors (`unity command console status`, and read any errors with `console get -- --since <saved cursor> --level error`). Stop there for routine, straightforward, or statically verifiable edits. Only run `unity test` (preferring targeted `--filter`), write tests, or enter Play Mode when genuinely needed: the user explicitly asks for testing/proof, you are debugging a specific runtime fault, or you changed complex/high-risk runtime behavior (physics, shaders, scene flow, serialization) that cannot be verified by reading code and compiling. When chasing a runtime fault, enter Play mode once and read state with `unity command script eval` instead of adding logging, and take no screenshots unless asked.
 6. If the fix doesn't work, go back and reread the reference page for that command group before trying again.
 
 ## Find a command: search, don't grep help
@@ -59,7 +59,7 @@ unity command editor.playmode start --help   # its parameters, read from the Edi
 unity command script eval 'new UnityEngine.GameObject("Joe");'
 ```
 
-> **Verifying a running game, not just editing a scene?** Entering Play mode is setup, not proof:
+> **Need to verify a running game (only when genuinely required)?** Skip Play mode for routine edits where clean compilation suffices. When runtime verification *is* needed (user requested it, risky runtime changes, or diagnosing a specific fault), entering Play mode alone is setup, not proof:
 > an unfocused Editor or a locked desktop can freeze at frame 1 while `unity status` still reports it
 > as playing, and a screenshot can render a frozen frame that looks alive, or a flat color. The
 > ordered recipe for playing, confirming the game is actually advancing, capturing the view, reading

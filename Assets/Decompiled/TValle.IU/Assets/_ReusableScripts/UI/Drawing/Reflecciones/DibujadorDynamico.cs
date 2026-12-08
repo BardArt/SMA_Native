@@ -3596,14 +3596,63 @@ namespace Assets._ReusableScripts.UI.Drawing.Reflecciones
 
 		private IUIElemento dibujaToggle(IUIPanel panel, MemberInfo fieldInfo, object modelOwner, int index, IEnumerable<Attribute> attibutos, ExtraData extradata)
 		{
-			if (!(attibutos.FirstOrDefault((Attribute a) => a is ToggleAttribute) is ToggleAttribute))
+			if (!(attibutos.FirstOrDefault((Attribute a) => a is ToggleAttribute) is ToggleAttribute toggleAttribute))
 			{
 				return null;
 			}
 			UIElemento uIElemento = UnityEngine.Object.Instantiate(MapaSingleton<MapaSingletonDeUIPrefabs>.instance.toggle);
 			PostDibujarElemento1(panel, uIElemento, fieldInfo, attibutos, modelOwner, index, useElementDespAsDefault: false, extradata);
+			if (toggleAttribute.useTooltip && uIElemento is ToggleElement toggleElement)
+			{
+				ConfigureToggleTooltip(toggleElement);
+			}
 			PostDibujarElemento2(panel, uIElemento, fieldInfo, attibutos, modelOwner, extradata);
 			return uIElemento;
+		}
+
+		// Converts ToggleElement's inline description into a hover SimpleTooltip and aligns columns with tooltip sliders
+		private static void ConfigureToggleTooltip(ToggleElement toggleElement)
+		{
+			string tooltipText = (toggleElement.descripcion != null) ? toggleElement.descripcion.text : string.Empty;
+			if (toggleElement.descripcion != null)
+			{
+				toggleElement.descripcion.text = string.Empty;
+				toggleElement.descripcion.gameObject.SetActive(value: false);
+				LayoutElement descPanelLayout = toggleElement.descripcion.transform.parent?.GetComponent<LayoutElement>();
+				if (descPanelLayout != null)
+				{
+					descPanelLayout.minWidth = -1f;
+				}
+			}
+			LayoutElement labelPanelLayout = toggleElement.label?.transform.parent?.GetComponent<LayoutElement>();
+			if (labelPanelLayout != null)
+			{
+				labelPanelLayout.minWidth = 120f;
+			}
+			LayoutElement elementPanelLayout = toggleElement.toggle?.transform.parent?.GetComponent<LayoutElement>();
+			if (elementPanelLayout != null)
+			{
+				elementPanelLayout.minWidth = 115f;
+				elementPanelLayout.preferredWidth = -1f;
+			}
+			if (!string.IsNullOrWhiteSpace(tooltipText))
+			{
+				SimpleTooltip tooltip = toggleElement.GetComponent<SimpleTooltip>();
+				if (tooltip == null)
+				{
+					tooltip = toggleElement.gameObject.AddComponent<SimpleTooltip>();
+				}
+				SimpleTooltip templateTooltip = MapaSingleton<MapaSingletonDeUIPrefabs>.instance.deslizableConToolTip?.tooltip;
+				if (templateTooltip != null)
+				{
+					if (templateTooltip.simpleTooltipStyle != null)
+					{
+						tooltip.simpleTooltipStyle = templateTooltip.simpleTooltipStyle;
+					}
+					tooltip.widthMod = templateTooltip.widthMod;
+				}
+				tooltip.infoLeft = tooltipText;
+			}
 		}
 
 		private IUIElemento dibujaTitleLabel(IUIPanel panel, MemberInfo fieldInfo, object modelOwner, int index, IEnumerable<Attribute> attibutos, ExtraData extradata)

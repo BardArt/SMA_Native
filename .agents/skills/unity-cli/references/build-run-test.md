@@ -165,13 +165,13 @@ unity test /path/to/MyProject --shard 2/5 --shard-inventory ./ci/full-run.xml
 
 It deliberately does **not** pass `-quit`: `-runTests` quits the editor itself once results are written, so forcing `-quit` would terminate it before the report exists. Anything after `--` is forwarded to the editor verbatim, except reserved flags (`-projectPath`, `-batchmode`, `-runTests`, `-testPlatform`, `-testResults`, `-testFilter`, `-quit`, `-useHub`, `-hubIPC`, `-enableCodeCoverage`, `-coverageResultsPath`, `-coverageOptions`), which are rejected — those are managed by the command (use `--coverage` for the coverage trio); `-useHub`/`-hubIPC` are deliberately never passed (the CLI runs no Hub IPC server).
 
-#### Run the cheapest test that proves the change
+#### Run tests only when genuinely needed (and keep them targeted)
 
-`unity test` is not only a CI step. A whole-suite run after every edit is slow, and a suite only grows, so pick the cheapest run that can still fail for the change you made:
+Do **not** run `unity test` (or write new tests) for every small or straightforward edit — a clean compile and zero console errors are enough for routine changes. Run tests only when truly warranted (the user explicitly asks for tests, you are fixing a regression/bug that needs automated proof, or you made complex/high-risk logic changes where static review is insufficient). When you *do* run tests, pick the cheapest run that can fail for the change you made:
 
 1. **EditMode before PlayMode.** An EditMode run needs no Play Mode session. Start there, and use `--mode PlayMode` only for behavior that needs frames, physics or a running scene.
-2. **Narrow the run while you iterate.** `--filter` runs the tests you name, `--affected --since <ref>` runs the test assemblies the change can reach, and `--rerun-failed` runs only the failures a report holds. `--affected` needs the NUnit report of an earlier full run as its inventory, so seed it with one full run before its first use. It runs the whole suite when the change edits a test file, so name those tests with `--filter` instead.
-3. **Run the full suite on the final code before you hand the work back,** once for each mode the project has tests in. Selection is an approximation, so the full run is the proof. A green `--rerun-failed` run is not.
+2. **Keep runs narrow.** Prefer `--filter` for the specific fixture/test relevant to your change (or `--affected --since <ref>` / `--rerun-failed` when iterating on existing failures). `--affected` needs the NUnit report of an earlier full run as its inventory, and falls back to the whole suite when a test file is edited, so name those tests with `--filter` instead.
+3. **Do not automatically run the full suite on every handoff.** Only run the full suite when the user asks for it, before a CI/release gate, or after broad cross-cutting refactors that affect many systems.
 4. **Never re-run a suite on code that has not changed.** The last run's report already holds the answer, so read it. Exit `8` means the tests ran and failed: fix the cause, then use `--rerun-failed`. Repeat a run only when it never produced a verdict and the cause is gone: exit `6` once the cause is fixed, or exit `14` (`TEST_TIMED_OUT`) once you have raised `--timeout` or fixed the hang. A run that produced a verdict (exit `0` or `8`) is never repeated on the same code.
 
 Keep each report where the next run expects it:

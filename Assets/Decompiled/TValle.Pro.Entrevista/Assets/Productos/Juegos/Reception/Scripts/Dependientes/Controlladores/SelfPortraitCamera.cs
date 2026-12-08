@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using Assets.Base.Behaviours.Runtime.Cameras;
 using Assets._ReusableScripts.Globales.Updater;
 using Assets._ReusableScripts.Miscellaneous;
@@ -44,6 +45,7 @@ namespace Assets.Productos.Juegos.Reception.Scripts.Dependientes.Controlladores
 			m_TurnOffFlashDelegate = TurnOffFlash;
 			base.AwakeUnityEvent();
 			m_CameraRendingTextureTakeAPhoto = GetComponent<CameraRendingTextureTakeAPhoto>();
+			m_CameraRendingTextureTakeAPhoto.scaleFlashWithSceneEmission = false;
 			m_Camera = GetComponent<Camera>();
 			m_defaultSize = m_Camera.orthographicSize;
 			m_defaultFar = m_Camera.farClipPlane;
@@ -105,10 +107,50 @@ namespace Assets.Productos.Juegos.Reception.Scripts.Dependientes.Controlladores
 			m_Camera.farClipPlane = m_defaultFar * num;
 		}
 
+		private static VolumeProfile GetMainCameraVolumeProfile()
+		{
+			Camera main = Camera.main;
+			if (main == null)
+			{
+				return null;
+			}
+			Volume[] volumes = main.GetComponentsInChildren<Volume>(includeInactive: false);
+			VolumeProfile bestProfile = null;
+			int bestScore = -1;
+			for (int i = 0; i < volumes.Length; i++)
+			{
+				Volume volume = volumes[i];
+				if (volume == null || !volume.enabled)
+				{
+					continue;
+				}
+				VolumeProfile profile = volume.HasInstantiatedProfile() ? volume.profile : volume.sharedProfile;
+				if (profile == null || profile.components == null || profile.components.Count == 0)
+				{
+					continue;
+				}
+				int score = profile.components.Count;
+				if (volume.gameObject.layer == main.gameObject.layer)
+				{
+					score += 1000;
+				}
+				if (!volume.isGlobal)
+				{
+					score += 100;
+				}
+				if (score > bestScore)
+				{
+					bestScore = score;
+					bestProfile = profile;
+				}
+			}
+			return bestProfile;
+		}
+
 		public void UpdateTexture()
 		{
 			GlobalUpdater.instancia.CancelarInvocacionPorDelegado(m_TurnOffFlashDelegate);
-			VolumeProfile volumeProfile = Camera.main?.GetComponentInChildren<Volume>()?.profile;
+			VolumeProfile volumeProfile = GetMainCameraVolumeProfile();
 			if (volumeProfile != null)
 			{
 				m_mainVolume.profile = volumeProfile;
@@ -118,7 +160,39 @@ namespace Assets.Productos.Juegos.Reception.Scripts.Dependientes.Controlladores
 				m_flash.enabled = true;
 			}
 			UpdateCameraSizes();
-			m_Camera.Render();
+			Physics.SyncTransforms();
+			List<Light> disabledLights = null;
+			Light[] allLights = UnityEngine.Object.FindObjectsByType<Light>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+			for (int i = 0; i < allLights.Length; i++)
+			{
+				Light light = allLights[i];
+				if (light != null && light.enabled && light != m_flash && (light.type == LightType.Directional || light.gameObject.scene != base.gameObject.scene))
+				{
+					if (disabledLights == null)
+					{
+						disabledLights = new List<Light>();
+					}
+					disabledLights.Add(light);
+					light.enabled = false;
+				}
+			}
+			try
+			{
+				m_Camera.Render();
+			}
+			finally
+			{
+				if (disabledLights != null)
+				{
+					for (int j = 0; j < disabledLights.Count; j++)
+					{
+						if (disabledLights[j] != null)
+						{
+							disabledLights[j].enabled = true;
+						}
+					}
+				}
+			}
 			if (m_flash != null)
 			{
 				GlobalUpdater.instancia.Invokar(m_TurnOffFlashDelegate, 0.1f);

@@ -50,6 +50,11 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.General.UI.Modelos
 		[Range(-1f, 3f)]
 		public int money;
 
+		[Label("Office by Funds", "US", color = ColorEnum.black)]
+		[Toggle(useTooltip = true)]
+		[DescripcionLocalizado("Start in an office matching your Funds tier (-1: Back Alley, 0: Basic Dark, 1: Basic Bright, 2: Spacious Interior, 3: Executive Office).", "US")]
+		public bool officeByFunds;
+
 		[Label("Member size", "US", color = ColorEnum.black)]
 		[DescripcionLocalizado("Most girls will be unable to take on a member that is too large.", "US")]
 		[DeslizableConToolTip(decimalesDibujar = 0, wholeNumbers = true)]
@@ -172,6 +177,12 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.General.UI.Modelos
 			}
 			CheckValues(ref money, elemento, ref pointsLeft, m_pointsLeftElemento, 2);
 			this.onAttreibutoMoneyChanged?.Invoke();
+		}
+
+		[MemberValueChangedListener(member = "officeByFunds")]
+		protected void OnValorOfficeByFundsChanged(IUIElementoConValor elemento)
+		{
+			officeByFunds = Convert.ToBoolean(elemento.GetValor());
 		}
 
 		[MemberValueChangedListener(member = "dickSize")]

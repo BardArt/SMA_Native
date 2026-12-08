@@ -20,6 +20,8 @@ namespace Assets.Base.Behaviours.Runtime.Cameras
 
 		public bool constantFlash = true;
 
+		public bool scaleFlashWithSceneEmission = true;
+
 		[SerializeField]
 		private Light m_flash;
 
@@ -106,7 +108,9 @@ namespace Assets.Base.Behaviours.Runtime.Cameras
 			{
 				if (m_flashData != null)
 				{
-					m_flashData.intensity = Singleton<Luces>.instance.modificableDeEmisionDeCamaraScreens.ModificarValor(m_defaultIntensity);
+					m_flashData.intensity = scaleFlashWithSceneEmission
+						? Singleton<Luces>.instance.modificableDeEmisionDeCamaraScreens.ModificarValor(m_defaultIntensity)
+						: m_defaultIntensity;
 				}
 				m_flash.enabled = true;
 			}

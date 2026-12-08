@@ -81,7 +81,7 @@ namespace Assets.Productos.Juegos.Reception.Scripts.AutoRatingsProfiles.UI
 			base.OnHided();
 			if (m_model != null)
 			{
-				m_model.onChanged += M_model_onChanged;
+				m_model.onChanged -= M_model_onChanged;
 			}
 			if (m_currentPanel != null)
 			{

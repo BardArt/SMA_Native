@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets._ReusableScripts.Globales.Updater;
 using TValleCustomClases;
@@ -30,6 +31,8 @@ namespace Assets._ReusableScripts.Globales
 		private static Collider[] m_overlapTemp = new Collider[100];
 
 		private static HashSet<Collider> m_validOverlapSelfTemp = new HashSet<Collider>();
+
+		private static readonly ConditionalWeakTable<Dictionary<LuzEnEscena, bool>, Dictionary<Light, bool>> m_untrackedDirectionalsStates = new ConditionalWeakTable<Dictionary<LuzEnEscena, bool>, Dictionary<Light, bool>>();
 
 		public ModificableDeFloat modificableDeEmisionDeCamaraScreens => Singleton<Luces>.instance.modificableDeEmisionDeCamaraScreens;
 
@@ -94,7 +97,22 @@ namespace Assets._ReusableScripts.Globales
 
 		public Dictionary<LuzEnEscena, bool> GetCurrentState()
 		{
-			return m_luces.ToDictionary((LuzEnEscena l) => l, (LuzEnEscena l) => l.light.enabled);
+			Dictionary<LuzEnEscena, bool> state = m_luces.ToDictionary((LuzEnEscena l) => l, (LuzEnEscena l) => l.light.enabled);
+			Dictionary<Light, bool> untrackedDirectionals = new Dictionary<Light, bool>();
+			Light[] allLights = UnityEngine.Object.FindObjectsByType<Light>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+			for (int i = 0; i < allLights.Length; i++)
+			{
+				Light light = allLights[i];
+				if (light != null && light.type == LightType.Directional && light.GetComponent<LuzEnEscena>() == null)
+				{
+					untrackedDirectionals[light] = light.enabled;
+				}
+			}
+			if (untrackedDirectionals.Count > 0)
+			{
+				m_untrackedDirectionalsStates.Add(state, untrackedDirectionals);
+			}
+			return state;
 		}
 
 		public void SetState(Dictionary<LuzEnEscena, bool> state)
@@ -106,6 +124,17 @@ namespace Assets._ReusableScripts.Globales
 					m_luces[i].light.enabled = value;
 				}
 			}
+			if (state != null && m_untrackedDirectionalsStates.TryGetValue(state, out var untrackedDirectionals))
+			{
+				foreach (KeyValuePair<Light, bool> item in untrackedDirectionals)
+				{
+					if (item.Key != null)
+					{
+						item.Key.enabled = item.Value;
+					}
+				}
+				m_untrackedDirectionalsStates.Remove(state);
+			}
 		}
 
 		public void SetDirectionalsState(bool enabled)
@@ -116,6 +145,15 @@ namespace Assets._ReusableScripts.Globales
 				if (luzEnEscena.light.type == LightType.Directional)
 				{
 					luzEnEscena.light.enabled = enabled;
+				}
+			}
+			Light[] allLights = UnityEngine.Object.FindObjectsByType<Light>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
+			for (int j = 0; j < allLights.Length; j++)
+			{
+				Light light = allLights[j];
+				if (light != null && light.type == LightType.Directional && light.GetComponent<LuzEnEscena>() == null)
+				{
+					light.enabled = enabled;
 				}
 			}
 		}

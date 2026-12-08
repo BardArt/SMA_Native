@@ -9,6 +9,11 @@ flags (`--format json`, `--non-interactive`, `--yes`, `--proxy`, ...) apply to e
 this page is the recipe for one specific loop: enter Play mode, confirm the game is actually
 running (not frozen), look at it, read its console, and tune it, all without leaving the CLI.
 
+> **Use only when runtime verification is genuinely needed.** Do not run this Play mode loop after
+> routine or straightforward edits where compilation and static review are enough. Enter Play mode
+> only when the user explicitly asks for runtime verification, when chasing a specific runtime bug,
+> or when changing non-trivial runtime/physics/scene behavior that cannot be verified statically.
+
 ## Contents
 
 - Why this loop, and not `editor.playmode start` + a screenshot
