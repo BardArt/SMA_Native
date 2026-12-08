@@ -9,14 +9,14 @@ Sprite:
   m_Name: 03_Normal
   m_Rect:
     serializedVersion: 2
-    x: 33.056374
-    y: 565.0761
-    width: 433.86752
-    height: 172.92389
-  m_Offset: {x: 0.009878718, y: -36.53806}
+    x: 0
+    y: 492
+    width: 500
+    height: 246
+  m_Offset: {x: 0, y: 0}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: 0.50002277, y: 0.2887044}
+  m_Pivot: {x: 0.5, y: 0.5}
   m_Extrude: 1
   m_IsPolygon: 0
   m_AtlasName:
@@ -33,18 +33,18 @@ Sprite:
     m_SubMeshes:
     - serializedVersion: 2
       firstByte: 0
-      indexCount: 24
+      indexCount: 6
       topology: 0
       baseVertex: 0
       firstVertex: 0
-      vertexCount: 10
+      vertexCount: 4
       localAABB:
         m_Center: {x: 0, y: 0, z: 0}
         m_Extent: {x: 0, y: 0, z: 0}
-    m_IndexBuffer: 090008000600070006000800050006000700030006000500040003000500000003000400010003000000020001000000
+    m_IndexBuffer: 000001000200020001000300
     m_VertexData:
       serializedVersion: 3
-      m_VertexCount: 10
+      m_VertexCount: 4
       m_Channels:
       - stream: 0
         offset: 0
@@ -102,18 +102,18 @@ Sprite:
         offset: 0
         format: 0
         dimension: 0
-      m_DataSize: 208
-      _typelessdata: 6666c63f713d8a3f0000000048e10a403d0a57be0000000048e10a40ec51383e00000000ec51b83f000000bf000000003d0ad73ea4709d3f000000003d0a17bfa4709d3f00000000d7a3b0bf000000bf000000003333b3bf48e17a3f0000000048e10ac08fc2f53d0000000048e10ac00ad7a3bc0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      m_DataSize: 80
+      _typelessdata: 000020c0a4709d3f0000000000002040a4709d3f00000000000020c0a4709dbf0000000000002040a4709dbf000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     textureRect:
       serializedVersion: 2
-      x: 33.056374
-      y: 565.0761
-      width: 433.86752
-      height: 172.92389
+      x: 0
+      y: 492
+      width: 500
+      height: 246
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
-    settingsRaw: 64
+    settingsRaw: 0
     uvTransform: {x: 100, y: 250, z: 100, w: 615}
     downscaleMultiplier: 1
   m_AtlasRD:
