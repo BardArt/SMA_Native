@@ -10,6 +10,7 @@ using Assets._ReusableScripts.CuchiCuchi.Chars.Controladores;
 using Assets._ReusableScripts.CuchiCuchi.Chars.Mapas;
 using Assets._ReusableScripts.Globales.Mapas;
 using UnityEngine;
+using UnityEngine.Rendering.HighDefinition;
 
 namespace Assets._ReusableScripts.CuchiCuchi.Characters
 {
@@ -70,6 +71,21 @@ namespace Assets._ReusableScripts.CuchiCuchi.Characters
 		private int m_indexDeMainTexture = -1;
 
 		private const float defaultIntenralsAlpha = 20f;
+
+		private static readonly int s_SurfaceTypeId = Shader.PropertyToID("_SurfaceType");
+
+		private static readonly int s_AlphaCutoffEnableId = Shader.PropertyToID("_AlphaCutoffEnable");
+
+		private static readonly int s_AlphaCutoffId = Shader.PropertyToID("_AlphaCutoff");
+
+		private static readonly int s_UseShadowThresholdId = Shader.PropertyToID("_UseShadowThreshold");
+
+		private static readonly int s_AlphaCutoffShadowId = Shader.PropertyToID("_AlphaCutoffShadow");
+
+		[NonSerialized]
+		private readonly List<Material> m_materialesSuperficieDinamica = new List<Material>();
+
+		private bool? m_usandoSuperficieTransparente;
 
 		private LoadAssetAsyncQueueByIndex<Texture> m_toLoadTorzoNormal;
 
@@ -166,6 +182,10 @@ namespace Assets._ReusableScripts.CuchiCuchi.Characters
 				if ((bool)material4)
 				{
 					m_materialesTransparent.Add(material4);
+					if (EsMaterialSuperficieDinamica(material4))
+					{
+						m_materialesSuperficieDinamica.Add(material4);
+					}
 				}
 			}
 			MapaDeMaterialFields mapaDeMaterialFields = Singleton<MaterialesFieldsNombres>.instance.Obtener();
@@ -182,6 +202,10 @@ namespace Assets._ReusableScripts.CuchiCuchi.Characters
 
 		protected override void OnDestroyUnityEvent(bool quitting)
 		{
+			if (m_usandoSuperficieTransparente == true)
+			{
+				ActualizarModoSuperficie(transparente: false);
+			}
 			base.OnDestroyUnityEvent(quitting);
 			DestroyAddressables();
 		}
@@ -226,6 +250,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Characters
 		public void ActualizarTransparencia()
 		{
 			Color colorCalculado = colorDePiel.colorCalculado;
+			ActualizarModoSuperficie(colorCalculado.a < 0.999f);
 			for (int i = 0; i < m_materialesTransparent.Count; i++)
 			{
 				ValoresFlotantesMateriales.SetAlpha(m_materialesTransparent[i], m_noLayeredFileds.textureColor, colorCalculado.a, this);
@@ -234,6 +259,54 @@ namespace Assets._ReusableScripts.CuchiCuchi.Characters
 			for (int j = 0; j < m_materialesPielInternal.Count; j++)
 			{
 				ValoresFlotantesMateriales.SetAlpha(m_materialesPielInternal[j], m_noLayeredFileds.textureColor, valor, this);
+			}
+		}
+
+		private static bool EsMaterialSuperficieDinamica(Material material)
+		{
+			if (material == null || !material.HasProperty(s_SurfaceTypeId))
+			{
+				return false;
+			}
+			if (material.HasProperty(s_AlphaCutoffId) && material.GetFloat(s_AlphaCutoffId) > 0.001f)
+			{
+				return false;
+			}
+			return true;
+		}
+
+		private void ActualizarModoSuperficie(bool transparente)
+		{
+			if (m_usandoSuperficieTransparente.HasValue && m_usandoSuperficieTransparente.Value == transparente)
+			{
+				return;
+			}
+			m_usandoSuperficieTransparente = transparente;
+			for (int i = 0; i < m_materialesSuperficieDinamica.Count; i++)
+			{
+				Material material = m_materialesSuperficieDinamica[i];
+				if (material == null)
+				{
+					continue;
+				}
+				if (material.HasProperty(s_AlphaCutoffEnableId))
+				{
+					material.SetFloat(s_AlphaCutoffEnableId, transparente ? 1f : 0f);
+				}
+				if (material.HasProperty(s_UseShadowThresholdId))
+				{
+					material.SetFloat(s_UseShadowThresholdId, transparente ? 1f : 0f);
+				}
+				if (material.HasProperty(s_AlphaCutoffShadowId))
+				{
+					material.SetFloat(s_AlphaCutoffShadowId, 0.95f);
+				}
+				HDMaterial.SetSurfaceType(material, transparente);
+				if (transparente)
+				{
+					HDMaterial.SetRenderingPass(material, HDMaterial.RenderingPass.BeforeRefraction);
+					HDMaterial.ValidateMaterial(material);
+				}
 			}
 		}
 
