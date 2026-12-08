@@ -3,6 +3,7 @@ using Assets.Base.Joints;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets.TValle.BeachGirl.Sexual;
 using Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts;
+using Assets._ReusableScripts.CuchiCuchi.SoftBody;
 using Assets._ReusableScripts.Globales;
 using Assets._ReusableScripts.Globales.Mapas;
 using Assets._ReusableScripts.Globales.Updater;
@@ -113,6 +114,12 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 			transform.rotation *= Quaternion.AngleAxis(180f, Vector3.forward);
 			obj.position = base.entradaTransform.TransformPoint(puntosCreationConfig.upwardsOffset);
 			transform.position = base.entradaTransform.TransformPoint(puntosCreationConfig.downwardsOffset);
+		}
+
+		protected override void StartUnityEvent()
+		{
+			base.StartUnityEvent();
+			HolePBDController.TrySetupBoca(this);
 		}
 
 		protected sealed override bool CercaDeHardPointsExtra()

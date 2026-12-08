@@ -1,0 +1,281 @@
+#pragma kernel CSMain
+#pragma kernel CSMainLegacy
+
+#define MAX_SENSOR 81
+#define DEG2RAD 0.0174532925
+
+RWByteAddressBuffer _VertexBuffer;
+RWStructuredBuffer<float3> _vertexBuf;
+RWStructuredBuffer<float3> _normalBuf;
+RWStructuredBuffer<float4> _tangentBuf;
+RWStructuredBuffer<float4> _colorBuf;
+
+float4 KVM_SensorPosition[MAX_SENSOR];
+float4 KVM_MotionDirection[MAX_SENSOR];
+float4 KVM_MotionAxis[MAX_SENSOR];
+float4 KVM_RadiusCentripetalTorque[MAX_SENSOR];
+float4 KVM_SquashStretch[MAX_SENSOR];
+float4 KVM_Speed[MAX_SENSOR];
+float4 KVM_AxisXScale[MAX_SENSOR];
+float4 KVM_AxisYScale[MAX_SENSOR];
+float4 KVM_AxisZScale[MAX_SENSOR];
+float KVM_NormalCorrection;
+float KVM_NormalSmooth;
+float KVM_NbSensors;
+float4 KVM_LinkVB[MAX_SENSOR];
+
+int _VertexBufferStride;
+uint _VertexCount;
+bool _skinnedMesh;
+float4x4 _ObjectToWorld;
+float4x4 _WorldToObject;
+
+bool AnySensorInRange(float3 worldPos, int nbSensors)
+{
+    [loop]
+    for (int i = 0; i < nbSensors; i++)
+    {
+        float3 d = worldPos - KVM_SensorPosition[i].xyz;
+        float r = KVM_RadiusCentripetalTorque[i].x;
+        if (dot(d, d) <= r * r)
+        {
+            return true;
+        }
+    }
+    return false;
+}
+
+float3 DeformWorldPosition(float3 worldPos, float3 col, float maxCol, int nbSensors, out float weightAccum)
+{
+    float3 curPos = worldPos;
+    float3 motionDir = float3(0.0, 0.0, 0.0);
+    float3 torqueDir = float3(0.0, 0.0, 0.0);
+    weightAccum = 0.0;
+
+    [loop]
+    for (int i = 0; i < nbSensors; i++)
+    {
+        int nextId = min(i + 1, MAX_SENSOR - 1);
+        float linkT = 0.0;
+        if (KVM_LinkVB[i].x == 1.0)
+        {
+            float3 ab = KVM_SensorPosition[i].xyz - KVM_SensorPosition[nextId].xyz;
+            float abLenSq = dot(ab, ab);
+            float abLen = sqrt(abLenSq);
+            float3 abNorm = ab * rsqrt(abLenSq);
+            float3 pb = curPos - KVM_SensorPosition[nextId].xyz;
+            float3 pbNorm = pb * rsqrt(dot(pb, pb));
+            float dpNorm = dot(abNorm, pbNorm);
+            float proj = dot(abNorm, pb);
+            if (dpNorm <= 0.0)
+            {
+                linkT = 1.0;
+            }
+            else if (proj >= abLen)
+            {
+                linkT = 0.0;
+            }
+            else
+            {
+                linkT = 1.0 - proj / abLen;
+            }
+        }
+
+        float3 sensorPos = lerp(KVM_SensorPosition[i].xyz, KVM_SensorPosition[nextId].xyz, linkT);
+        float3 rct = lerp(KVM_RadiusCentripetalTorque[i].xyz, KVM_RadiusCentripetalTorque[nextId].xyz, linkT);
+
+        // Inner core quadratic pre-push
+        float3 toVert = curPos - sensorPos;
+        float dist = length(toVert);
+        float pushRatio = (rct.x > 0.00001) ? saturate(rct.y / rct.x) : 0.0;
+        float halfPush = max(rct.x * pushRatio * 0.5, 0.00001);
+        float3 pushDir = (dist > 0.0) ? (toVert / dist) : float3(0.0, 0.0, 0.0);
+        float tPush = saturate((halfPush - dist) / halfPush);
+        curPos += pushDir * (halfPush * tPush * tPush);
+
+        float3 v = curPos - sensorPos;
+        float distSq = dot(v, v);
+        float dist2 = sqrt(distSq);
+
+        if (dist2 < rct.x && KVM_LinkVB[i].x >= 0.0)
+        {
+            float4 motionDirP = lerp(KVM_MotionDirection[i], KVM_MotionDirection[nextId], linkT);
+            float3 torqueAxis = lerp(KVM_MotionAxis[i].xyz, KVM_MotionAxis[nextId].xyz, linkT);
+            float2 squashStretch = lerp(KVM_SquashStretch[i].xy, KVM_SquashStretch[nextId].xy, linkT);
+            float3 speed = lerp(KVM_Speed[i].xyz, KVM_Speed[nextId].xyz, linkT);
+            float4 axisX = lerp(KVM_AxisXScale[i], KVM_AxisXScale[nextId], linkT);
+            float4 axisY = lerp(KVM_AxisYScale[i], KVM_AxisYScale[nextId], linkT);
+            float4 axisZ = lerp(KVM_AxisZScale[i], KVM_AxisZScale[nextId], linkT);
+
+            float f = 1.0 - dist2 / (rct.x + 1e-7);
+            float falloff = pow(abs(f), motionDirP.w);
+            float avgF = (i > 0) ? (weightAccum + f) * 0.5 : f;
+
+            float axisLenSq = dot(torqueAxis, torqueAxis);
+            if (sqrt(axisLenSq) > 0.0)
+            {
+                float angle = falloff * rct.z * DEG2RAD;
+                float3 u = torqueAxis * rsqrt(axisLenSq);
+                float s, c;
+                sincos(angle, s, c);
+                float ic = 1.0 - c;
+                float3x3 rot = float3x3(
+                    u.x * u.x * ic + c,       u.x * u.y * ic - u.z * s, u.x * u.z * ic + u.y * s,
+                    u.y * u.x * ic + u.z * s, u.y * u.y * ic + c,       u.y * u.z * ic - u.x * s,
+                    u.z * u.x * ic - u.y * s, u.z * u.y * ic + u.x * s, u.z * u.z * ic + c
+                );
+                torqueDir = mul(rot, v) - v;
+            }
+
+            float3 vNorm = (dist2 > 0.0) ? (v * rsqrt(distSq)) : float3(0.0, 0.0, 0.0);
+            float3 disp = (motionDirP.xyz + torqueDir + vNorm * rct.y) * falloff;
+
+            if (dist2 > 0.0)
+            {
+                float3 ax = axisX.xyz * (dot(vNorm, normalize(axisX.xyz)) * dist2);
+                disp += (ax * axisX.w - ax) * falloff;
+                float3 ay = axisY.xyz * (dot(vNorm, normalize(axisY.xyz)) * dist2);
+                disp += (ay * axisY.w - ay) * falloff;
+                float3 az = axisZ.xyz * (dot(vNorm, normalize(axisZ.xyz)) * dist2);
+                disp += (az * axisZ.w - az) * falloff;
+            }
+
+            float speedLenSq = dot(speed, speed);
+            float speedLen = sqrt(speedLenSq);
+            if (speedLen > 0.0)
+            {
+                float dp = dot(speed, vNorm);
+                if (dp >= 0.0)
+                {
+                    disp += speed * (dp * dp * dp * squashStretch.y);
+                }
+
+                float3 sNorm = speed * rsqrt(speedLenSq);
+                float3 c = cross(sNorm, vNorm);
+                float3 p = cross(sNorm, c);
+                float pLenSq = dot(p, p);
+                if (sqrt(pLenSq) > 0.0)
+                {
+                    float3 pNorm = p * rsqrt(pLenSq);
+                    float3 radial = pNorm * (dot(v, p) * speedLen);
+                    disp += radial * (squashStretch.x - squashStretch.y * 0.8);
+                }
+            }
+
+            float layerId = KVM_SensorPosition[i].w;
+            float w = maxCol;
+            if (layerId == 3.0) w = col.b;
+            if (layerId == 1.0) w = col.r;
+            if (layerId == 2.0) w = col.g;
+
+            motionDir += disp * w;
+            weightAccum = avgF * w;
+        }
+    }
+
+    return curPos + motionDir;
+}
+
+void ExecuteVertExmotion(uint idx)
+{
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    float3 col = _colorBuf[idx].xyz;
+    int nbSensors = clamp((int)ceil(KVM_NbSensors), 0, MAX_SENSOR);
+    uint posAddr = idx * (uint)_VertexBufferStride;
+    uint normAddr = posAddr + 12u;
+
+    if (col.g <= 0.0001 || nbSensors <= 0)
+    {
+        if (!_skinnedMesh)
+        {
+            _VertexBuffer.Store3(posAddr, asuint(_vertexBuf[idx]));
+            _VertexBuffer.Store3(normAddr, asuint(_normalBuf[idx]));
+        }
+        return;
+    }
+
+    float3 pos;
+    float3 norm;
+    if (_skinnedMesh)
+    {
+        pos = asfloat(_VertexBuffer.Load3(posAddr));
+        norm = normalize(asfloat(_VertexBuffer.Load3(normAddr)));
+    }
+    else
+    {
+        pos = _vertexBuf[idx];
+        norm = _normalBuf[idx];
+    }
+
+    float4 wrldPos = mul(_ObjectToWorld, float4(pos, 1.0));
+    if (!AnySensorInRange(wrldPos.xyz, nbSensors))
+    {
+        if (!_skinnedMesh)
+        {
+            _VertexBuffer.Store3(posAddr, asuint(pos));
+            _VertexBuffer.Store3(normAddr, asuint(norm));
+        }
+        return;
+    }
+
+    float maxCol = max(col.z, max(col.x, col.y));
+    float weightAccum;
+    wrldPos.xyz = DeformWorldPosition(wrldPos.xyz, col, maxCol, nbSensors, weightAccum);
+    float3 outPos = mul(_WorldToObject, wrldPos).xyz;
+
+    if (KVM_NormalCorrection > 0.0)
+    {
+        float3 tang = _tangentBuf[idx].xyz;
+        if (length(tang) > 0.0)
+        {
+            float3 bitang = cross(norm, tang);
+            float3 orthoTang = cross(bitang, norm);
+
+            float3 p1Obj = pos + normalize(orthoTang) * 0.001;
+            float4 p1Wrld = mul(_ObjectToWorld, float4(p1Obj, 1.0));
+            if (AnySensorInRange(p1Wrld.xyz, nbSensors))
+            {
+                float unusedW1;
+                p1Wrld.xyz = DeformWorldPosition(p1Wrld.xyz, col, maxCol, nbSensors, unusedW1);
+            }
+            float3 outP1 = mul(_WorldToObject, p1Wrld).xyz;
+
+            float3 p2Obj = pos + normalize(bitang) * 0.001;
+            float4 p2Wrld = mul(_ObjectToWorld, float4(p2Obj, 1.0));
+            if (AnySensorInRange(p2Wrld.xyz, nbSensors))
+            {
+                float unusedW2;
+                p2Wrld.xyz = DeformWorldPosition(p2Wrld.xyz, col, maxCol, nbSensors, unusedW2);
+            }
+            float3 outP2 = mul(_WorldToObject, p2Wrld).xyz;
+
+            float3 t1 = normalize(outP1 - outPos);
+            float3 t2 = normalize(outP2 - outPos);
+            float3 newNorm = normalize(cross(t1, t2));
+            if (length(newNorm) > 0.0)
+            {
+                float blend = (weightAccum < KVM_NormalSmooth ? weightAccum / KVM_NormalSmooth : 1.0) * KVM_NormalCorrection;
+                norm = lerp(norm, newNorm, blend);
+            }
+        }
+    }
+
+    _VertexBuffer.Store3(posAddr, asuint(outPos));
+    _VertexBuffer.Store3(normAddr, asuint(norm));
+}
+
+[numthreads(128, 1, 1)]
+void CSMain(uint3 id : SV_DispatchThreadID)
+{
+    ExecuteVertExmotion(id.x);
+}
+
+[numthreads(32, 1, 1)]
+void CSMainLegacy(uint3 id : SV_DispatchThreadID)
+{
+    ExecuteVertExmotion(id.x);
+}

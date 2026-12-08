@@ -1,0 +1,149 @@
+#pragma kernel Capture
+#pragma kernel Apply
+
+RWByteAddressBuffer _VertexBuffer;
+RWStructuredBuffer<float4> _Dist;
+RWStructuredBuffer<float4> _Gain;
+
+float4x4 _WorldToBuffer;
+float4x4 _BufferToWorld;
+uint _VertexCount;
+uint _Stride;
+
+float4 _HitPointRadius;
+float4 _HitNormal;
+int _Slot;
+
+float4 _Wave[4];
+float4 _Center[4];
+
+[numthreads(64, 1, 1)]
+void Capture(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+        return;
+
+    float4 d = _Dist[idx];
+    float4 g = _Gain[idx];
+
+    float distOut = -1.0;
+    float gainOut = 0.0;
+
+    if (_HitPointRadius.w > 0.0)
+    {
+        uint posOffset = idx * _Stride;
+        float3 pos = asfloat(_VertexBuffer.Load3(posOffset));
+        float3 worldPos = mul(_BufferToWorld, float4(pos, 1.0)).xyz;
+        float dist = length(worldPos - _HitPointRadius.xyz);
+
+        uint normOffset = posOffset + 12u;
+        float3 normal = asfloat(_VertexBuffer.Load3(normOffset));
+        float3 worldNormal = mul((float3x3)_BufferToWorld, normal);
+        float wnLen = length(worldNormal);
+
+        float facing = 0.0;
+        if (wnLen > 1e-6)
+        {
+            float ndot = dot(worldNormal / wnLen, _HitNormal.xyz);
+            facing = smoothstep(-0.2, 0.3, ndot);
+        }
+
+        float edge = 1.0 - smoothstep(_HitPointRadius.w * 0.6, _HitPointRadius.w, dist);
+        float core = smoothstep(0.01, 0.04, dist);
+        float gainVal = facing * edge * core;
+
+        if (dist < _HitPointRadius.w && gainVal > 0.001)
+        {
+            distOut = dist;
+            gainOut = gainVal;
+        }
+    }
+
+    float4 mask = float4(_Slot == 0, _Slot == 1, _Slot == 2, _Slot == 3);
+    _Dist[idx] = lerp(d, distOut.xxxx, mask);
+    _Gain[idx] = lerp(g, gainOut.xxxx, mask);
+}
+
+[numthreads(64, 1, 1)]
+void Apply(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+        return;
+
+    float4 d = _Dist[idx];
+    if (max(max(d.x, d.y), max(d.z, d.w)) < 0.0)
+        return;
+
+    float4 g = _Gain[idx];
+
+    uint posOffset = idx * _Stride;
+    float3 pos = asfloat(_VertexBuffer.Load3(posOffset));
+
+    uint normOffset = posOffset + 12u;
+    float3 origNormal = asfloat(_VertexBuffer.Load3(normOffset));
+    float3 worldNormal = mul((float3x3)_BufferToWorld, origNormal);
+    float wnLen = length(worldNormal);
+    if (wnLen < 1e-6)
+        return;
+    worldNormal /= wnLen;
+
+    float3 worldPos = mul(_BufferToWorld, float4(pos, 1.0)).xyz;
+
+    float distArr[4] = { d.x, d.y, d.z, d.w };
+    float gainArr[4] = { g.x, g.y, g.z, g.w };
+
+    float lift = 0.0;
+    float3 tilt = float3(0.0, 0.0, 0.0);
+
+    [unroll]
+    for (int s = 0; s < 4; s++)
+    {
+        float ds = distArr[s];
+        float height = _Wave[s].y;
+        if (ds < 0.0 || height <= 0.0)
+            continue;
+
+        float behind = _Wave[s].x - ds;
+        if (behind <= 0.0)
+            continue;
+
+        float wavelength = max(_Wave[s].z, 0.005);
+        float train = max(_Wave[s].w, 0.005);
+        float k = 6.28318530718 / wavelength;
+
+        float lead = smoothstep(0.0, wavelength * 0.25, behind);
+        float tail = exp(-behind / train);
+        float spread = rsqrt(1.0 + ds / 0.03);
+        float amp = gainArr[s] * height * lead * tail * spread;
+
+        float phase = behind * k;
+        lift += amp * sin(phase);
+
+        float3 radial = worldPos - _Center[s].xyz;
+        radial -= worldNormal * dot(radial, worldNormal);
+        float radLen = length(radial);
+        if (radLen > 0.0001)
+        {
+            float slope = -amp * k * cos(phase) * _Center[s].w;
+            tilt += (radial / radLen) * slope;
+        }
+    }
+
+    lift = clamp(lift, -0.02, 0.02);
+    if (abs(lift) < 1e-7)
+        return;
+
+    float3 deltaLocal = mul((float3x3)_WorldToBuffer, worldNormal * lift);
+    _VertexBuffer.Store3(posOffset, asuint(pos + deltaLocal));
+
+    float3 tiltedWorld = normalize(worldNormal - tilt);
+    float3 tiltedLocal = mul((float3x3)_WorldToBuffer, tiltedWorld);
+    float tlLen = length(tiltedLocal);
+    if (tlLen > 1e-6)
+    {
+        float3 outNormal = (tiltedLocal / tlLen) * length(origNormal);
+        _VertexBuffer.Store3(normOffset, asuint(outNormal));
+    }
+}

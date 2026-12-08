@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using GPUTools.Common.Scripts.PL.Abstract;
 using GPUTools.Common.Scripts.PL.Attributes;
@@ -8,9 +9,21 @@ namespace GPUTools.Skinner.Scripts.Kernels
 {
 	public class GPUBlendShapePlayer : KernelBase
 	{
+		public static Func<Mesh, Mesh> ClaudeResolveOriginalMesh;
+
+		public static bool ClaudeFastBlendShape = true;
+
 		public readonly SkinnedMeshRenderer skin;
 
 		private readonly Mesh mesh;
+
+		private readonly int m_shapesCount;
+
+		private readonly float[] m_lastWeights;
+
+		private bool m_weightsPushed;
+
+		private bool m_identityDispatched;
 
 		[GpuData("vertexCount")]
 		public GpuValue<int> VertexCount { get; set; }
@@ -30,16 +43,47 @@ namespace GPUTools.Skinner.Scripts.Kernels
 		[GpuData("transforms")]
 		public GpuBuffer<Matrix4x4> TransformMatricesBuffer { get; set; }
 
+		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+		private static void InitClaudeFastBlendShape()
+		{
+			ClaudeFastBlendShape = true;
+			try
+			{
+				ApplyCliFlags(Environment.GetCommandLineArgs());
+			}
+			catch
+			{
+			}
+		}
+
+		public new static void ApplyCliFlags(string[] args)
+		{
+			if (args == null)
+			{
+				return;
+			}
+			for (int i = 0; i < args.Length; i++)
+			{
+				string a = args[i];
+				if (string.Equals(a, "-sma-legacy-blendshape", StringComparison.OrdinalIgnoreCase) || string.Equals(a, "-sma-legacy-wave3", StringComparison.OrdinalIgnoreCase))
+				{
+					ClaudeFastBlendShape = false;
+				}
+			}
+		}
+
 		public GPUBlendShapePlayer(SkinnedMeshRenderer skin)
 			: base("Compute/BlendShaper", "CSBlendShaper")
 		{
 			this.skin = skin;
-			mesh = skin.sharedMesh;
+			mesh = ClaudeResolveOriginalMesh?.Invoke(skin.sharedMesh) ?? skin.sharedMesh;
+			m_shapesCount = mesh.blendShapeCount;
+			m_lastWeights = new float[m_shapesCount];
 			VertexCount = new GpuValue<int>(mesh.vertexCount);
-			ShapesCount = new GpuValue<int>(mesh.blendShapeCount);
+			ShapesCount = new GpuValue<int>(m_shapesCount);
 			LocalToWorld = new GpuValue<GpuMatrix4x4>(new GpuMatrix4x4(skin.localToWorldMatrix));
 			ShapesBuffer = new GpuBuffer<Vector3>(GetAllShapes(), 12);
-			WeightsBuffer = new GpuBuffer<float>(mesh.blendShapeCount, 4);
+			WeightsBuffer = new GpuBuffer<float>(m_shapesCount, 4);
 			TransformMatricesBuffer = new GpuBuffer<Matrix4x4>(mesh.vertexCount, 64);
 		}
 
@@ -47,7 +91,7 @@ namespace GPUTools.Skinner.Scripts.Kernels
 		{
 			List<Vector3> list = new List<Vector3>();
 			Vector3[] array = new Vector3[VertexCount.Value];
-			for (int i = 0; i < mesh.blendShapeCount; i++)
+			for (int i = 0; i < m_shapesCount; i++)
 			{
 				mesh.GetBlendShapeFrameVertices(i, 0, array, null, null);
 				list.AddRange(array);
@@ -57,14 +101,49 @@ namespace GPUTools.Skinner.Scripts.Kernels
 
 		public override void Dispatch()
 		{
+			if (!ClaudeFastBlendShape)
+			{
+				LocalToWorld.Value.Data = skin.localToWorldMatrix;
+				PushWeights();
+				base.Dispatch();
+				m_weightsPushed = false;
+				m_identityDispatched = false;
+				return;
+			}
+			bool dirty = !m_weightsPushed;
+			bool anyNonZero = false;
+			float[] data = WeightsBuffer.Data;
+			for (int i = 0; i < m_shapesCount; i++)
+			{
+				float w = skin.GetBlendShapeWeight(i) * 0.01f;
+				if (w != 0f)
+				{
+					anyNonZero = true;
+				}
+				if (m_lastWeights[i] != w)
+				{
+					m_lastWeights[i] = w;
+					data[i] = w;
+					dirty = true;
+				}
+			}
+			if (!anyNonZero && m_identityDispatched)
+			{
+				return;
+			}
+			if (dirty)
+			{
+				WeightsBuffer.PushData();
+				m_weightsPushed = true;
+			}
 			LocalToWorld.Value.Data = skin.localToWorldMatrix;
-			PushWeights();
 			base.Dispatch();
+			m_identityDispatched = !anyNonZero && IsEnabled && !ComputeDisabled && KernelId >= 0;
 		}
 
 		private void PushWeights()
 		{
-			for (int i = 0; i < mesh.blendShapeCount; i++)
+			for (int i = 0; i < m_shapesCount; i++)
 			{
 				float num = skin.GetBlendShapeWeight(i) * 0.01f;
 				WeightsBuffer.Data[i] = num;
@@ -79,6 +158,7 @@ namespace GPUTools.Skinner.Scripts.Kernels
 
 		public override void Dispose()
 		{
+			base.Dispose();
 			ShapesBuffer.Dispose();
 			WeightsBuffer.Dispose();
 			TransformMatricesBuffer.Dispose();

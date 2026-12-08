@@ -27,6 +27,8 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 
 		private Dictionary<SensorConLayers, int> m_indexEnVertexMotionDeSensor = new Dictionary<SensorConLayers, int>();
 
+		private readonly List<SensorConLayers> m_claudeClaimedSensors = new List<SensorConLayers>();
+
 		protected override void AwakeUnityEvent()
 		{
 			base.AwakeUnityEvent();
@@ -50,6 +52,19 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			{
 				Singleton<CurrentMainChar>.instance.changed += Instance_changed;
 			}
+			if (m_indexEnVertexMotionDeSensor.Count > 0 && m_claudeClaimedSensors.Count == 0)
+			{
+				foreach (KeyValuePair<SensorConLayers, int> item in m_indexEnVertexMotionDeSensor)
+				{
+					SensorConLayers key = item.Key;
+					if (key != null)
+					{
+						key.ClaudeAddReader(layer);
+						m_claudeClaimedSensors.Add(key);
+					}
+				}
+			}
+			ClaudeAmbientFleshBootstrap.RequestScan();
 		}
 
 		protected override void StartUnityEvent()
@@ -66,6 +81,31 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 				Singleton<CurrentMainChar>.instance.changed -= Instance_changed;
 			}
 			UnSubscribe();
+			ClaudeReleaseReaderClaims();
+		}
+
+		private void ClaudeReleaseReaderClaims()
+		{
+			for (int i = 0; i < m_claudeClaimedSensors.Count; i++)
+			{
+				SensorConLayers sensorConLayers = m_claudeClaimedSensors[i];
+				if (sensorConLayers != null)
+				{
+					sensorConLayers.ClaudeRemoveReader(layer);
+				}
+			}
+			m_claudeClaimedSensors.Clear();
+		}
+
+		protected override void OnDestroyUnityEvent(bool quitting)
+		{
+			base.OnDestroyUnityEvent(quitting);
+			ClaudeReleaseReaderClaims();
+			if (m_currentSelfCharSensores != null)
+			{
+				m_currentSelfCharSensores.addedChanged -= AddedChanged;
+				m_currentSelfCharSensores.linkedChanged -= LinkedChanged;
+			}
 		}
 
 		private void Subscribe(Character character)
@@ -102,7 +142,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 
 		private void LinkedChanged(SensoresDeCharacter.SensorData dataDeSensor, bool linked, SensoresDeCharacter sender)
 		{
-			if (dataDeSensor.sensor == null || (!loadFromMainCharacter && sender == m_currentMainCharSensores) || (!loadFromSelfCharacter && sender == m_currentSelfCharSensores))
+			if (this == null || dataDeSensor.sensor == null || (!loadFromMainCharacter && sender == m_currentMainCharSensores) || (!loadFromSelfCharacter && sender == m_currentSelfCharSensores))
 			{
 				return;
 			}
@@ -126,7 +166,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 
 		private void AddedChanged(IReadOnlyList<SensoresDeCharacter.SensorData> estado, SensoresDeCharacter sender)
 		{
-			if ((loadFromMainCharacter || !(sender == m_currentMainCharSensores)) && (loadFromSelfCharacter || !(sender == m_currentSelfCharSensores)))
+			if (!(this == null) && (loadFromMainCharacter || !(sender == m_currentMainCharSensores)) && (loadFromSelfCharacter || !(sender == m_currentSelfCharSensores)))
 			{
 				UpdateSensores();
 			}
@@ -134,6 +174,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 
 		public void UpdateSensores()
 		{
+			ClaudeReleaseReaderClaims();
 			for (int i = 0; i < m_VertExmotion.m_sensorsLinks.Count; i++)
 			{
 				m_VertExmotion.m_sensorsLinks[i] = 0f;
@@ -148,6 +189,10 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			{
 				AddToVertexMotion(m_currentSelfCharSensores);
 			}
+			if (TryGetComponent<ClaudeAmbientFleshSensors>(out var component))
+			{
+				component.Reconcile();
+			}
 		}
 
 		private void AddToVertexMotion(SensoresDeCharacter sensoresDeCharacter)
@@ -159,6 +204,11 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 				{
 					m_VertExmotion.AddSensor(sensorData.sensor.ObtenerSensor(layer), linked: false);
 					m_indexEnVertexMotionDeSensor.Add(sensorData.sensor, m_VertExmotion.Sensors.Count - 1);
+					if (base.isActiveAndEnabled)
+					{
+						sensorData.sensor.ClaudeAddReader(layer);
+						m_claudeClaimedSensors.Add(sensorData.sensor);
+					}
 				}
 			}
 			for (int j = 0; j < sensoresDeCharacter.sensores.Count; j++)

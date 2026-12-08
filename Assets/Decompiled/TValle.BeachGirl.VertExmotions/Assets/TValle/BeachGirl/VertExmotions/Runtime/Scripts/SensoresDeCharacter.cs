@@ -103,6 +103,10 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 
 		private static List<SensorConLayers> m_linkedChangedTemp = new List<SensorConLayers>();
 
+		public static bool ClaudeParkIdlePoolSensors = true;
+
+		public static int ClaudeListenerFaults;
+
 		public IReadOnlyList<SensorData> sensores => m_sensores;
 
 		public IReadOnlyList<SensorConLayers> sensoresDisponibles => m_sensoresDisponibles;
@@ -112,6 +116,29 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 		public event SensoresAddedChangedHandler addedChanged;
 
 		public event SensorLinkedChangedHandler linkedChanged;
+
+		public static int ClaudeApplyParkSwitchToLivePools()
+		{
+			SensoresDeCharacter[] array = UnityEngine.Object.FindObjectsByType<SensoresDeCharacter>(FindObjectsInactive.Include);
+			int num = 0;
+			for (int i = 0; i < array.Length; i++)
+			{
+				SensorConLayers[] sensoresDisponibles = array[i].m_sensoresDisponibles;
+				if (sensoresDisponibles == null)
+				{
+					continue;
+				}
+				for (int j = 0; j < sensoresDisponibles.Length; j++)
+				{
+					SensorConLayers sensorConLayers = sensoresDisponibles[j];
+					if (sensorConLayers != null && sensorConLayers.sensorsAreAlwaysDisabled && !sensorConLayers.enabled && sensorConLayers.ClaudeSetParked(ClaudeParkIdlePoolSensors))
+					{
+						num++;
+					}
+				}
+			}
+			return num;
+		}
 
 		protected override void AwakeUnityEvent()
 		{
@@ -125,6 +152,10 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			{
 				SensorConLayers sensorConLayers = m_sesonrsRoot.CreateChild("Sensor: " + (list.Count + 1), heredarLayer: true).gameObject.AddComponent<SensorConLayers>();
 				sensorConLayers.sensorsAreAlwaysDisabled = true;
+				if (ClaudeParkIdlePoolSensors)
+				{
+					sensorConLayers.ClaudeSetParked(parked: true);
+				}
 				list.Add(sensorConLayers);
 				m_sensores.Add(new SensorData
 				{
@@ -172,13 +203,13 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 				}
 				if (flag)
 				{
-					this.addedChanged?.Invoke(m_sensores, this);
+					ClaudeRaiseAddedChanged();
 				}
 				else if (m_linkedChangedTemp.Count > 0)
 				{
 					for (int j = 0; j < m_linkedChangedTemp.Count; j++)
 					{
-						this.linkedChanged?.Invoke(m_sensores[m_indexDeSensor[m_linkedChangedTemp[j]]], linked, this);
+						ClaudeRaiseLinkedChanged(m_sensores[m_indexDeSensor[m_linkedChangedTemp[j]]], linked);
 					}
 				}
 			}
@@ -195,11 +226,78 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			cambiarEstadoDeSensores(sensor, linked, added, out var LinkedChanged, out var AddedChanged);
 			if (AddedChanged)
 			{
-				this.addedChanged?.Invoke(m_sensores, this);
+				ClaudeRaiseAddedChanged();
 			}
 			else if (LinkedChanged)
 			{
-				this.linkedChanged?.Invoke(m_sensores[index], linked, this);
+				ClaudeRaiseLinkedChanged(m_sensores[index], linked);
+			}
+		}
+
+		private static bool ClaudeIsDeadListener(Delegate handler)
+		{
+			return handler.Target is UnityEngine.Object @object && @object == null;
+		}
+
+		private void ClaudeReportListenerFault(Exception ex)
+		{
+			if (ClaudeListenerFaults++ < 3)
+			{
+				Debug.LogException(ex, this);
+			}
+		}
+
+		private void ClaudeRaiseAddedChanged()
+		{
+			SensoresAddedChangedHandler sensoresAddedChangedHandler = this.addedChanged;
+			if (sensoresAddedChangedHandler == null)
+			{
+				return;
+			}
+			Delegate[] invocationList = sensoresAddedChangedHandler.GetInvocationList();
+			for (int i = 0; i < invocationList.Length; i++)
+			{
+				SensoresAddedChangedHandler sensoresAddedChangedHandler2 = (SensoresAddedChangedHandler)invocationList[i];
+				if (ClaudeIsDeadListener(sensoresAddedChangedHandler2))
+				{
+					this.addedChanged -= sensoresAddedChangedHandler2;
+					continue;
+				}
+				try
+				{
+					sensoresAddedChangedHandler2(m_sensores, this);
+				}
+				catch (Exception ex)
+				{
+					ClaudeReportListenerFault(ex);
+				}
+			}
+		}
+
+		private void ClaudeRaiseLinkedChanged(SensorData dataDeSensor, bool linked)
+		{
+			SensorLinkedChangedHandler sensorLinkedChangedHandler = this.linkedChanged;
+			if (sensorLinkedChangedHandler == null)
+			{
+				return;
+			}
+			Delegate[] invocationList = sensorLinkedChangedHandler.GetInvocationList();
+			for (int i = 0; i < invocationList.Length; i++)
+			{
+				SensorLinkedChangedHandler sensorLinkedChangedHandler2 = (SensorLinkedChangedHandler)invocationList[i];
+				if (ClaudeIsDeadListener(sensorLinkedChangedHandler2))
+				{
+					this.linkedChanged -= sensorLinkedChangedHandler2;
+					continue;
+				}
+				try
+				{
+					sensorLinkedChangedHandler2(dataDeSensor, linked, this);
+				}
+				catch (Exception ex)
+				{
+					ClaudeReportListenerFault(ex);
+				}
 			}
 		}
 

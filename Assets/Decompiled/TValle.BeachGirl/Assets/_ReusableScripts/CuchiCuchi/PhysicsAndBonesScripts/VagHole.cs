@@ -4,6 +4,7 @@ using Assets.Base.Joints;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets.TValle.BeachGirl;
 using Assets.TValle.BeachGirl.Sexual;
+using Assets._ReusableScripts.CuchiCuchi.SoftBody;
 using Assets._ReusableScripts.Globales;
 using UnityEngine;
 
@@ -313,6 +314,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 			InitSuavidad();
 			StartJointHole();
 			IgnorarCollisionesConSigoMismo();
+			HolePBDController.TrySetupVag(this);
 		}
 
 		protected override void OnEnableUnityEvent()

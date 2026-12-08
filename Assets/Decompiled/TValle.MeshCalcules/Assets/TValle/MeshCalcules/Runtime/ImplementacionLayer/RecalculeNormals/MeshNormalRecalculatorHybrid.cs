@@ -1,11 +1,13 @@
 using System;
 using System.Collections.Generic;
+using System.Runtime.InteropServices;
 using Assets.Scripts.MeshCalcules;
 using Unity.Burst;
 using Unity.Collections;
 using Unity.Jobs;
 using Unity.Mathematics;
 using UnityEngine;
+using UnityEngine.Profiling;
 using UnityEngine.Rendering;
 
 namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormals
@@ -53,6 +55,10 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 			private NativeArray<int2> m_sparsedFacesIndicesOfAllVerices;
 
 			public NativeArray<float3> currentNormalsSkinnedSpace;
+
+			public NativeArray<int> ClaudePointVertices => m_sparsedVerticesIndicesOfAllPoints;
+
+			public NativeArray<int2> ClaudeVertexFaces => m_sparsedFacesIndicesOfAllVerices;
 
 			public Calculator(List<string> customNormalsVGIgnore, List<IgnorarVgMaskingNames> customNormalsVGIgnoreIntercepting, List<IgnorarVgMaskingNames> calculedNormalsVGIgnore, List<IgnorarVgNames> calculedNormalsVGIgnoreMany, List<string> calculedNormalsVGExagerate, SkinnedMeshRenderer renderer, IWorkingNormalRecalculableMesh wMesk)
 			{
@@ -1277,6 +1283,261 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 			}
 		}
 
+		private sealed class ClaudeGpuNormalsKernel : IDisposable
+		{
+			private const string ShaderPath = "ClaudeGpuSkinNormals";
+
+			private const int Group = 64;
+
+			private readonly SkinnedMeshRenderer m_smr;
+
+			private readonly List<ComputeBuffer> m_buffers = new List<ComputeBuffer>();
+
+			private ComputeShader m_cs;
+
+			private int m_weld;
+
+			private int m_face;
+
+			private int m_vertex;
+
+			private int m_vertexSimple;
+
+			private int m_store;
+
+			private int m_pointCount;
+
+			private int m_faceCount;
+
+			private int m_vertexCount;
+
+			private GraphicsBuffer m_vb;
+
+			public GraphicsBuffer VertexBuffer => m_vb;
+
+			public int MeshVertexCount => m_vertexCount;
+
+			private ClaudeGpuNormalsKernel(SkinnedMeshRenderer smr)
+			{
+				m_smr = smr;
+			}
+
+			public static ClaudeGpuNormalsKernel Create(SkinnedMeshRenderer smr, Calculator calc, out string failure)
+			{
+				failure = Validate(smr, calc);
+				if (failure != null)
+				{
+					return null;
+				}
+				ClaudeGpuNormalsKernel kernel = new ClaudeGpuNormalsKernel(smr);
+				try
+				{
+					kernel.Build(calc);
+					return kernel;
+				}
+				catch
+				{
+					kernel.Dispose();
+					throw;
+				}
+			}
+
+			private static string Validate(SkinnedMeshRenderer smr, Calculator calc)
+			{
+				if (!SystemInfo.supportsComputeShaders)
+				{
+					return "compute shaders unsupported";
+				}
+				if (Resources.Load<ComputeShader>(ShaderPath) == null)
+				{
+					return "Resources/ClaudeGpuSkinNormals.compute not found";
+				}
+				if (smr == null || smr.sharedMesh == null)
+				{
+					return "missing SkinnedMeshRenderer or sharedMesh";
+				}
+				int expectedCount = calc.vertexCount.Value;
+				int meshCount = smr.sharedMesh.vertexCount;
+				if (expectedCount != meshCount)
+				{
+					return $"vertex count mismatch (calc={expectedCount}, mesh={meshCount})";
+				}
+				if (calc.vertices.Length != expectedCount)
+				{
+					return $"vertex table mismatch (delta={expectedCount - calc.vertices.Length})";
+				}
+				if (!calc.puntos.IsCreated || calc.puntos.Length == 0 ||
+					!calc.faces.IsCreated || calc.faces.Length == 0 ||
+					!calc.customAndCalculedNormalsWeights.IsCreated || calc.customAndCalculedNormalsWeights.Length != expectedCount ||
+					!calc.ClaudePointVertices.IsCreated || calc.ClaudePointVertices.Length == 0 ||
+					!calc.ClaudeVertexFaces.IsCreated || calc.ClaudeVertexFaces.Length == 0)
+				{
+					return "empty or uninitialized calculator topology buffers";
+				}
+				return null;
+			}
+
+			private void Build(Calculator calc)
+			{
+				m_smr.vertexBufferTarget |= GraphicsBuffer.Target.Raw;
+				m_cs = UnityEngine.Object.Instantiate(Resources.Load<ComputeShader>(ShaderPath));
+				m_weld = m_cs.FindKernel("WeldPoints");
+				m_face = m_cs.FindKernel("FaceNormals");
+				m_vertex = m_cs.FindKernel("VertexNormals");
+				m_vertexSimple = m_cs.FindKernel("VertexNormalsSimple");
+				m_store = m_cs.FindKernel("SmoothStore");
+
+				m_pointCount = calc.puntos.Length;
+				m_faceCount = calc.faces.Length;
+				m_vertexCount = calc.vertices.Length;
+
+				ComputeBuffer pointsBuf = Upload(calc.puntos);
+				ComputeBuffer pointVertsBuf = Upload(calc.ClaudePointVertices);
+				ComputeBuffer facesBuf = Upload(calc.faces);
+				ComputeBuffer verticesBuf = Upload(calc.vertices);
+				ComputeBuffer vertexFacesBuf = Upload(calc.ClaudeVertexFaces);
+				ComputeBuffer weightsBuf = Upload(calc.customAndCalculedNormalsWeights);
+
+				ComputeBuffer pointPosBuf = Scratch(m_pointCount);
+				ComputeBuffer faceNormalsBuf = Scratch(m_faceCount);
+				ComputeBuffer gatheredNormalsBuf = Scratch(m_vertexCount);
+
+				m_cs.SetInt("_PointCount", m_pointCount);
+				m_cs.SetInt("_FaceCount", m_faceCount);
+				m_cs.SetInt("_VertexCount", m_vertexCount);
+
+				m_cs.SetBuffer(m_weld, "_Points", pointsBuf);
+				m_cs.SetBuffer(m_weld, "_PointVertices", pointVertsBuf);
+				m_cs.SetBuffer(m_weld, "_PointPositions", pointPosBuf);
+
+				m_cs.SetBuffer(m_face, "_Faces", facesBuf);
+				m_cs.SetBuffer(m_face, "_PointPositions", pointPosBuf);
+				m_cs.SetBuffer(m_face, "_FaceNormals", faceNormalsBuf);
+
+				int[] vertexKernels = new int[] { m_vertex, m_vertexSimple };
+				for (int i = 0; i < vertexKernels.Length; i++)
+				{
+					int k = vertexKernels[i];
+					m_cs.SetBuffer(k, "_Vertices", verticesBuf);
+					m_cs.SetBuffer(k, "_VertexFaces", vertexFacesBuf);
+					m_cs.SetBuffer(k, "_Faces", facesBuf);
+					m_cs.SetBuffer(k, "_FaceNormals", faceNormalsBuf);
+					m_cs.SetBuffer(k, "_GatheredNormals", gatheredNormalsBuf);
+				}
+				m_cs.SetBuffer(m_vertex, "_Weights", weightsBuf);
+
+				m_cs.SetBuffer(m_store, "_Points", pointsBuf);
+				m_cs.SetBuffer(m_store, "_PointVertices", pointVertsBuf);
+				m_cs.SetBuffer(m_store, "_GatheredNormals", gatheredNormalsBuf);
+			}
+
+			private ComputeBuffer Upload<T>(NativeArray<T> data) where T : struct
+			{
+				ComputeBuffer buf = new ComputeBuffer(data.Length, Marshal.SizeOf<T>());
+				buf.SetData(data);
+				m_buffers.Add(buf);
+				return buf;
+			}
+
+			private ComputeBuffer Scratch(int count)
+			{
+				ComputeBuffer buf = new ComputeBuffer(count, 12);
+				m_buffers.Add(buf);
+				return buf;
+			}
+
+			public bool Acquire(bool simple, out int stride, out string failure)
+			{
+				stride = 0;
+				failure = null;
+				m_vb?.Dispose();
+				m_vb = (m_smr != null) ? m_smr.GetVertexBuffer() : null;
+				if (m_vb == null)
+				{
+					return false;
+				}
+				stride = m_vb.stride;
+				if (!((simple && stride == 24) || stride == 40))
+				{
+					failure = $"unexpected vertex buffer stride {stride} (simple={simple})";
+					m_vb.Dispose();
+					m_vb = null;
+					return false;
+				}
+				if (m_vb.count < m_vertexCount)
+				{
+					failure = $"vertex buffer count {m_vb.count} < expected {m_vertexCount}";
+					m_vb.Dispose();
+					m_vb = null;
+					return false;
+				}
+				return true;
+			}
+
+			public void Run(bool simple)
+			{
+				int vertexKernel = simple ? m_vertexSimple : m_vertex;
+				m_cs.SetInt("_VertexBufferStride", m_vb.stride);
+				m_cs.SetBuffer(m_weld, "_VertexBuffer", m_vb);
+				if (!simple)
+				{
+					m_cs.SetBuffer(m_vertex, "_VertexBuffer", m_vb);
+				}
+				m_cs.SetBuffer(m_store, "_VertexBuffer", m_vb);
+
+				Profiler.BeginSample("ClaudeGpuSkinNormals");
+				m_cs.Dispatch(m_weld, Groups(m_pointCount), 1, 1);
+				m_cs.Dispatch(m_face, Groups(m_faceCount), 1, 1);
+				m_cs.Dispatch(vertexKernel, Groups(m_vertexCount), 1, 1);
+				m_cs.Dispatch(m_store, Groups(m_pointCount), 1, 1);
+				Profiler.EndSample();
+			}
+
+			private static int Groups(int count)
+			{
+				return (count + Group - 1) / Group;
+			}
+
+			public void Dispose()
+			{
+				for (int i = 0; i < m_buffers.Count; i++)
+				{
+					m_buffers[i]?.Release();
+				}
+				m_buffers.Clear();
+				m_vb?.Dispose();
+				m_vb = null;
+				if (m_cs != null)
+				{
+					if (Application.isPlaying)
+					{
+						UnityEngine.Object.Destroy(m_cs);
+					}
+					else
+					{
+						UnityEngine.Object.DestroyImmediate(m_cs);
+					}
+					m_cs = null;
+				}
+			}
+		}
+
+		public static bool ClaudeGpuNormals = true;
+
+		public static bool ClaudeKill;
+
+		public static int ClaudeNormalThrottle = 1;
+
+		private ClaudeGpuNormalsKernel m_claudeGpu;
+
+		private string m_claudeGpuFailure;
+
+		private bool m_claudeGpuPending;
+
+		private int m_claudeGpuFrames;
+
+		private int m_claudeGpuStride;
+
 		public bool forzarCustomNormalsIfDramaticCustomNormal = true;
 
 		public bool useSimpleCalcule;
@@ -1356,10 +1617,108 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 			Complete();
 			m_Calculator?.Dispose();
 			m_gpuDispacher?.Dispose();
+			ClaudeDisposeGpu();
+		}
+
+		private bool ClaudeGpuReady()
+		{
+			if (m_claudeGpu != null)
+			{
+				return true;
+			}
+			if (m_claudeGpuFailure != null || !m_stared || m_Calculator == null)
+			{
+				return false;
+			}
+			try
+			{
+				m_claudeGpu = ClaudeGpuNormalsKernel.Create(m_SkinnedMeshRenderer, m_Calculator, out var failure);
+				if (m_claudeGpu == null)
+				{
+					ClaudeGpuFail(failure);
+				}
+			}
+			catch (Exception ex)
+			{
+				ClaudeGpuFail(ex.GetType().Name + ": " + ex.Message);
+			}
+			return m_claudeGpu != null;
+		}
+
+		private void ClaudeGpuFail(string reason)
+		{
+			m_claudeGpuFailure = reason ?? "unknown GPU normals failure";
+			ClaudeDisposeGpu();
+			Debug.LogWarning("[ClaudeGpuSkinNormals] Falling back to CPU for '" + ClaudeSkinName() + "': " + m_claudeGpuFailure, this);
+		}
+
+		private void ClaudeDisposeGpu()
+		{
+			m_claudeGpu?.Dispose();
+			m_claudeGpu = null;
+		}
+
+		private string ClaudeSkinName()
+		{
+			if (m_SkinnedMeshRenderer != null)
+			{
+				return m_SkinnedMeshRenderer.name;
+			}
+			return base.name;
+		}
+
+		private bool ClaudeScheduleGpu()
+		{
+			if (!ClaudeGpuNormals)
+			{
+				return false;
+			}
+			if (!ClaudeGpuReady())
+			{
+				return false;
+			}
+			m_claudeGpuPending = true;
+			return true;
+		}
+
+		private void ClaudeRenderHook()
+		{
+			if (!m_claudeGpuPending)
+			{
+				return;
+			}
+			m_claudeGpuPending = false;
+			if (m_claudeGpu == null)
+			{
+				return;
+			}
+			string failure = null;
+			bool ran = false;
+			try
+			{
+				if (m_claudeGpu.Acquire(useSimpleCalcule, out m_claudeGpuStride, out failure))
+				{
+					m_claudeGpu.Run(useSimpleCalcule);
+					ran = true;
+				}
+			}
+			catch (Exception ex)
+			{
+				failure = ex.GetType().Name + ": " + ex.Message;
+			}
+			if (failure != null)
+			{
+				ClaudeGpuFail(failure);
+			}
+			else if (ran)
+			{
+				m_claudeGpuFrames++;
+			}
 		}
 
 		private void OnPreVertExmotionPass(ScriptableRenderContext ctx, Camera[] cams)
 		{
+			ClaudeRenderHook();
 			Complete();
 			if (m_updateToGpuFrame)
 			{
@@ -1370,6 +1729,18 @@ namespace Assets.TValle.MeshCalcules.Runtime.ImplementacionLayer.RecalculeNormal
 
 		public JobHandle Schedule(JobHandle dependOn)
 		{
+			if (ClaudeKill)
+			{
+				return dependOn;
+			}
+			if (ClaudeNormalThrottle > 1 && Time.frameCount % ClaudeNormalThrottle != 0)
+			{
+				return dependOn;
+			}
+			if (ClaudeScheduleGpu())
+			{
+				return dependOn;
+			}
 			Complete();
 			dependOn = m_workingMesh.UpdateCurrentVertices(dependOn);
 			dependOn = ((!useSimpleCalcule) ? m_Calculator.RecalculateComplex(m_workingMesh.currentVertices, m_workingMesh.currentNormals, m_workingMesh.currentTangents, dependOn) : m_Calculator.RecalculateSimple(m_workingMesh.currentVertices, m_workingMesh.currentNormals, m_workingMesh.currentTangents, dependOn));

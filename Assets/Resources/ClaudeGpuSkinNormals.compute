@@ -1,0 +1,195 @@
+#pragma kernel WeldPoints
+#pragma kernel FaceNormals
+#pragma kernel VertexNormals
+#pragma kernel VertexNormalsSimple
+#pragma kernel SmoothStore
+
+struct PointData
+{
+    int sparsedVerticesStart;
+    int sparsedVerticesL;
+    float3 initialPosition;
+    float3 currentPosition;
+};
+
+struct FaceData
+{
+    int3 puntos;
+    float3 initialNormal;
+    float3 currentNormal;
+    float3 angles;
+};
+
+struct VerticeData
+{
+    int sparsedFacesStart;
+    int sparsedFacesL;
+    float3 artisticNormalOffset;
+};
+
+int _PointCount;
+int _FaceCount;
+int _VertexCount;
+int _VertexBufferStride;
+
+StructuredBuffer<PointData> _Points;
+StructuredBuffer<int> _PointVertices;
+StructuredBuffer<FaceData> _Faces;
+StructuredBuffer<VerticeData> _Vertices;
+StructuredBuffer<int2> _VertexFaces;
+StructuredBuffer<float2> _Weights;
+
+RWStructuredBuffer<float3> _PointPositions;
+RWStructuredBuffer<float3> _FaceNormals;
+RWStructuredBuffer<float3> _GatheredNormals;
+RWByteAddressBuffer _VertexBuffer;
+
+[numthreads(64, 1, 1)]
+void WeldPoints(uint3 id : SV_DispatchThreadID)
+{
+    if ((int)id.x >= _PointCount)
+    {
+        return;
+    }
+
+    PointData p = _Points[id.x];
+    int start = p.sparsedVerticesStart;
+    int count = p.sparsedVerticesL;
+    int end = start + count;
+
+    float3 sum = float3(0.0, 0.0, 0.0);
+    for (int i = start; i < end; i++)
+    {
+        int vertIdx = _PointVertices[i];
+        uint byteOffset = (uint)(vertIdx * _VertexBufferStride);
+        sum += asfloat(_VertexBuffer.Load3(byteOffset));
+    }
+
+    _PointPositions[id.x] = sum / (float)count;
+}
+
+[numthreads(64, 1, 1)]
+void FaceNormals(uint3 id : SV_DispatchThreadID)
+{
+    if ((int)id.x >= _FaceCount)
+    {
+        return;
+    }
+
+    FaceData f = _Faces[id.x];
+    float3 p0 = _PointPositions[f.puntos.x];
+    float3 p1 = _PointPositions[f.puntos.y];
+    float3 p2 = _PointPositions[f.puntos.z];
+
+    _FaceNormals[id.x] = normalize(cross(p1 - p0, p2 - p0));
+}
+
+[numthreads(64, 1, 1)]
+void VertexNormals(uint3 id : SV_DispatchThreadID)
+{
+    if ((int)id.x >= _VertexCount)
+    {
+        return;
+    }
+
+    VerticeData v = _Vertices[id.x];
+    uint baseOffset = (uint)((int)id.x * _VertexBufferStride);
+    float3 skinnedNormal = asfloat(_VertexBuffer.Load3(baseOffset + 12u));
+
+    int start = v.sparsedFacesStart;
+    int end = start + v.sparsedFacesL;
+    float3 acc = float3(0.0, 0.0, 0.0);
+    for (int i = start; i < end; i++)
+    {
+        int2 vf = _VertexFaces[i];
+        float3 fn = _FaceNormals[vf.x];
+        float angle = _Faces[vf.x].angles[vf.y];
+        acc += fn * angle;
+    }
+
+    float3 n = normalize(acc);
+    float w = _Weights[id.x].y;
+
+    if (w > 0.0001)
+    {
+        float3 sn = normalize(skinnedNormal);
+        float4 tang = asfloat(_VertexBuffer.Load4(baseOffset + 24u));
+        float3 t = normalize(tang.xyz);
+        float3 up = normalize(cross(sn, t) * tang.w);
+        float3 right = normalize(cross(up, sn));
+        float3 trueUp = cross(sn, right);
+        float3 offset = right * v.artisticNormalOffset.x
+                      + trueUp * v.artisticNormalOffset.y
+                      + sn * v.artisticNormalOffset.z;
+        n = normalize(n + offset);
+    }
+
+    if (w <= 0.9999)
+    {
+        n = normalize(lerp(skinnedNormal, n, w));
+    }
+
+    _GatheredNormals[id.x] = n;
+}
+
+[numthreads(64, 1, 1)]
+void VertexNormalsSimple(uint3 id : SV_DispatchThreadID)
+{
+    if ((int)id.x >= _VertexCount)
+    {
+        return;
+    }
+
+    VerticeData v = _Vertices[id.x];
+    int start = v.sparsedFacesStart;
+    int end = start + v.sparsedFacesL;
+    float3 acc = float3(0.0, 0.0, 0.0);
+    for (int i = start; i < end; i++)
+    {
+        int2 vf = _VertexFaces[i];
+        float3 fn = _FaceNormals[vf.x];
+        float angle = _Faces[vf.x].angles[vf.y];
+        acc += fn * angle;
+    }
+
+    _GatheredNormals[id.x] = normalize(acc);
+}
+
+[numthreads(64, 1, 1)]
+void SmoothStore(uint3 id : SV_DispatchThreadID)
+{
+    if ((int)id.x >= _PointCount)
+    {
+        return;
+    }
+
+    PointData p = _Points[id.x];
+    int start = p.sparsedVerticesStart;
+    int count = p.sparsedVerticesL;
+
+    if (count >= 2)
+    {
+        int end = start + count;
+        float3 sum = float3(0.0, 0.0, 0.0);
+        for (int i = start; i < end; i++)
+        {
+            int vertIdx = _PointVertices[i];
+            sum += _GatheredNormals[vertIdx];
+        }
+
+        float3 smoothed = normalize(sum);
+        uint3 packed = asuint(smoothed);
+        for (int j = start; j < end; j++)
+        {
+            int vertIdx = _PointVertices[j];
+            uint byteOffset = (uint)(vertIdx * _VertexBufferStride + 12);
+            _VertexBuffer.Store3(byteOffset, packed);
+        }
+    }
+    else if (count == 1)
+    {
+        int vertIdx = _PointVertices[start];
+        uint byteOffset = (uint)(vertIdx * _VertexBufferStride + 12);
+        _VertexBuffer.Store3(byteOffset, asuint(_GatheredNormals[vertIdx]));
+    }
+}

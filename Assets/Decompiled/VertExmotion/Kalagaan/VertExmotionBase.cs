@@ -2,7 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Runtime.InteropServices;
+using Unity.Profiling;
 using UnityEngine;
+using UnityEngine.Profiling;
 using UnityEngine.Rendering;
 
 namespace Kalagaan
@@ -108,6 +110,24 @@ namespace Kalagaan
 		private static Vector4[] EmptySensorVectors;
 
 		private static float[] EmptySensorLinks;
+
+		private static readonly ProfilerMarker ShaderUpdateMarker = new ProfilerMarker("VertExmotion.UpdateShaders");
+
+		private static readonly ProfilerMarker ShaderCleanupMarker = new ProfilerMarker("VertExmotion.CleanShaderProperties");
+
+		public static CustomSampler ClaudeGpuScope = CustomSampler.Create("VertExmotion.VBufferUpdate", collectGpuData: true);
+
+		public static bool ClaudeReuseShaderCleanup = true;
+
+		public static bool ClaudeFastVertExmotion = true;
+
+		public static bool ClaudeKill;
+
+		public static bool ClaudeFastShaderPack = true;
+
+		private static readonly List<VertExmotionBase> s_claudeAll = new List<VertExmotionBase>();
+
+		public event Action<GraphicsBuffer, int> ClaudeAfterVertexDeform;
 
 		[HideInInspector]
 		public string className = "VertExmotion";
@@ -244,6 +264,22 @@ namespace Kalagaan
 
 		private int m_bakeKernel;
 
+		private Vector4[] m_zeroShaderVectors;
+
+		private float[] m_zeroShaderLinks;
+
+		private bool m_shaderPropertiesClean;
+
+		private Renderer m_cleanedRenderer;
+
+		private bool m_gbKernelIsFast;
+
+		private bool m_nonSkinnedHadSensors;
+
+		private Color[] m_claudePaintOverride;
+
+		private int m_claudeLastPackedCount;
+
 		[HideInInspector]
 		public List<VertExmotionSensorBase> Sensors => m_VertExmotionSensors;
 
@@ -259,8 +295,88 @@ namespace Kalagaan
 			}
 		}
 
+		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+		private static void InitClaudeFastVertExmotion()
+		{
+			ApplyClaudeCliFlags(Environment.GetCommandLineArgs());
+		}
+
+		public static void ApplyClaudeCliFlags(string[] args)
+		{
+			if (args == null)
+			{
+				return;
+			}
+			for (int i = 0; i < args.Length; i++)
+			{
+				string text = args[i];
+				if (string.IsNullOrEmpty(text))
+				{
+					continue;
+				}
+				if (string.Equals(text, "--legacy-vertexmotion", StringComparison.OrdinalIgnoreCase))
+				{
+					ClaudeFastVertExmotion = false;
+				}
+				else if (string.Equals(text, "--fast-vertexmotion", StringComparison.OrdinalIgnoreCase))
+				{
+					ClaudeFastVertExmotion = true;
+				}
+				else if (string.Equals(text, "--kill-vertexmotion", StringComparison.OrdinalIgnoreCase))
+				{
+					ClaudeKill = true;
+				}
+			}
+		}
+
+		public static void ClaudeLive(List<VertExmotionBase> into)
+		{
+			if (into == null)
+			{
+				return;
+			}
+			into.Clear();
+			for (int num = s_claudeAll.Count - 1; num >= 0; num--)
+			{
+				VertExmotionBase vertExmotionBase = s_claudeAll[num];
+				if (vertExmotionBase == null)
+				{
+					s_claudeAll.RemoveAt(num);
+				}
+				else if (vertExmotionBase.gameObject.activeInHierarchy)
+				{
+					into.Add(vertExmotionBase);
+				}
+			}
+			into.Sort((VertExmotionBase a, VertExmotionBase b) => a.GetEntityId().CompareTo(b.GetEntityId()));
+		}
+
+		public void ClaudeMeshChanged()
+		{
+			ReleaseBuffer(ref m_vertexBuff);
+			ReleaseBuffer(ref m_normalBuff);
+			ReleaseBuffer(ref m_tangentBuff);
+			ReleaseBuffer(ref m_colorBuff);
+			ReleaseBuffer(ref m_gb);
+			m_claudePaintOverride = null;
+			m_GBInitialized = false;
+		}
+
+		public void ClaudeSetPaintOverride(Color[] paint)
+		{
+			m_claudePaintOverride = paint;
+			if (m_colorBuff != null && paint != null && paint.Length == m_colorBuff.count)
+			{
+				m_colorBuff.SetData(paint);
+			}
+		}
+
 		private void Awake()
 		{
+			if (!s_claudeAll.Contains(this))
+			{
+				s_claudeAll.Add(this);
+			}
 			m_smr = GetComponent<SkinnedMeshRenderer>();
 			m_mf = GetComponent<MeshFilter>();
 			InitShaderParam();
@@ -345,6 +461,8 @@ namespace Kalagaan
 			m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], m_shaderLink);
 			renderer.SetPropertyBlock(m_matPropBlk);
 			ShaderPropertiesCleared = false;
+			m_shaderPropertiesClean = false;
+			m_claudeLastPackedCount = MAX_SENSOR;
 		}
 
 		public Mesh GetMesh()
@@ -519,68 +637,137 @@ namespace Kalagaan
 
 		public void UpdateShaders()
 		{
-			if (!Application.isPlaying)
+			using (ShaderUpdateMarker.Auto())
+			{
+				UpdateShadersCore();
+			}
+		}
+
+		private void UpdateShadersCore()
+		{
+			if (ClaudeKill || !Application.isPlaying)
 			{
 				return;
 			}
-			for (int i = 0; i < MAX_SENSOR; i++)
+			if (ClaudeFastShaderPack)
 			{
-				if (i < m_VertExmotionSensors.Count)
+				int num = 0;
+				for (int i = 0; i < m_VertExmotionSensors.Count && num < MAX_SENSOR; i++)
 				{
-					if (m_VertExmotionSensors[i] == null)
+					VertExmotionSensorBase vertExmotionSensorBase = m_VertExmotionSensors[i];
+					if (vertExmotionSensorBase == null)
 					{
 						m_VertExmotionSensors.RemoveAt(i--);
 						continue;
 					}
-					m_shaderSensorPos[i] = m_VertExmotionSensors[i].transform.position;
-					m_shaderSensorPos[i].w = m_VertExmotionSensors[i].m_layerID;
-					m_shaderMotionDirection[i] = m_VertExmotionSensors[i].m_motionDirection;
-					m_shaderMotionDirection[i].w = m_VertExmotionSensors[i].m_params.power;
-					Vector4 zero = Vector4.zero;
-					zero.x = m_VertExmotionSensors[i].m_envelopRadius * GetScaleFactor(m_VertExmotionSensors[i].transform);
-					zero.y = m_VertExmotionSensors[i].m_centripetalForce * GetScaleFactor(m_VertExmotionSensors[i].transform);
-					zero.z = m_VertExmotionSensors[i].m_motionTorqueForce;
-					m_shaderRCT[i] = zero;
-					m_shaderSquashStrech[i].x = m_VertExmotionSensors[i].m_params.fx.squash;
-					m_shaderSquashStrech[i].y = m_VertExmotionSensors[i].m_stretch;
-					m_shaderSpeed[i] = m_VertExmotionSensors[i].m_speedStrech;
-					m_shaderMotionAxis[i] = m_VertExmotionSensors[i].m_torqueAxis;
-					Vector3 right = m_VertExmotionSensors[i].transform.right;
-					m_shaderAxisScaleX[i].x = right.x;
-					m_shaderAxisScaleX[i].y = right.y;
-					m_shaderAxisScaleX[i].z = right.z;
-					m_shaderAxisScaleX[i].w = m_VertExmotionSensors[i].m_params.scale.x;
-					right = m_VertExmotionSensors[i].transform.up;
-					m_shaderAxisScaleY[i].x = right.x;
-					m_shaderAxisScaleY[i].y = right.y;
-					m_shaderAxisScaleY[i].z = right.z;
-					m_shaderAxisScaleY[i].w = m_VertExmotionSensors[i].m_params.scale.y;
-					right = m_VertExmotionSensors[i].transform.forward;
-					m_shaderAxisScaleZ[i].x = right.x;
-					m_shaderAxisScaleZ[i].y = right.y;
-					m_shaderAxisScaleZ[i].z = right.z;
-					m_shaderAxisScaleZ[i].w = m_VertExmotionSensors[i].m_params.scale.z;
-					if (i < m_sensorsLinks.Count)
+					Transform t = vertExmotionSensorBase.transform;
+					float scaleFactor = GetScaleFactor(t);
+					Vector3 position = t.position;
+					m_shaderSensorPos[num] = new Vector4(position.x, position.y, position.z, vertExmotionSensorBase.m_layerID);
+					Vector3 motionDirection = vertExmotionSensorBase.m_motionDirection;
+					m_shaderMotionDirection[num] = new Vector4(motionDirection.x, motionDirection.y, motionDirection.z, vertExmotionSensorBase.m_params.power);
+					m_shaderRCT[num] = new Vector4(vertExmotionSensorBase.m_envelopRadius * scaleFactor, vertExmotionSensorBase.m_centripetalForce * scaleFactor, vertExmotionSensorBase.m_motionTorqueForce, 0f);
+					m_shaderSquashStrech[num].x = vertExmotionSensorBase.m_params.fx.squash;
+					m_shaderSquashStrech[num].y = vertExmotionSensorBase.m_stretch;
+					m_shaderSpeed[num] = vertExmotionSensorBase.m_speedStrech;
+					m_shaderMotionAxis[num] = vertExmotionSensorBase.m_torqueAxis;
+					Vector3 scale = vertExmotionSensorBase.m_params.scale;
+					if (scale.x == 1f && scale.y == 1f && scale.z == 1f)
 					{
-						m_shaderLink[i] = m_sensorsLinks[i];
+						m_shaderAxisScaleX[num] = ShaderAxisScaleX;
+						m_shaderAxisScaleY[num] = ShaderAxisScaleY;
+						m_shaderAxisScaleZ[num] = ShaderAxisScaleZ;
 					}
 					else
 					{
-						m_shaderLink[i] = 0f;
+						Vector3 right = t.right;
+						m_shaderAxisScaleX[num] = new Vector4(right.x, right.y, right.z, scale.x);
+						Vector3 up = t.up;
+						m_shaderAxisScaleY[num] = new Vector4(up.x, up.y, up.z, scale.y);
+						Vector3 forward = t.forward;
+						m_shaderAxisScaleZ[num] = new Vector4(forward.x, forward.y, forward.z, scale.z);
+					}
+					m_shaderLink[num] = ((num < m_sensorsLinks.Count) ? m_sensorsLinks[num] : 0f);
+					num++;
+				}
+				int num2 = Math.Min(m_claudeLastPackedCount, MAX_SENSOR);
+				for (int j = num; j < num2; j++)
+				{
+					m_shaderSensorPos[j] = Vector4.zero;
+					m_shaderMotionDirection[j] = Vector4.zero;
+					m_shaderRCT[j] = Vector4.zero;
+					m_shaderSquashStrech[j] = Vector4.zero;
+					m_shaderSpeed[j] = Vector4.zero;
+					m_shaderMotionAxis[j] = Vector4.zero;
+					m_shaderAxisScaleX[j] = ShaderAxisScaleX;
+					m_shaderAxisScaleY[j] = ShaderAxisScaleY;
+					m_shaderAxisScaleZ[j] = ShaderAxisScaleZ;
+					m_shaderLink[j] = 0f;
+				}
+				m_claudeLastPackedCount = num;
+			}
+			else
+			{
+				for (int k = 0; k < MAX_SENSOR; k++)
+				{
+					if (k < m_VertExmotionSensors.Count)
+					{
+						if (m_VertExmotionSensors[k] == null)
+						{
+							m_VertExmotionSensors.RemoveAt(k--);
+							continue;
+						}
+						m_shaderSensorPos[k] = m_VertExmotionSensors[k].transform.position;
+						m_shaderSensorPos[k].w = m_VertExmotionSensors[k].m_layerID;
+						m_shaderMotionDirection[k] = m_VertExmotionSensors[k].m_motionDirection;
+						m_shaderMotionDirection[k].w = m_VertExmotionSensors[k].m_params.power;
+						Vector4 zero = Vector4.zero;
+						zero.x = m_VertExmotionSensors[k].m_envelopRadius * GetScaleFactor(m_VertExmotionSensors[k].transform);
+						zero.y = m_VertExmotionSensors[k].m_centripetalForce * GetScaleFactor(m_VertExmotionSensors[k].transform);
+						zero.z = m_VertExmotionSensors[k].m_motionTorqueForce;
+						m_shaderRCT[k] = zero;
+						m_shaderSquashStrech[k].x = m_VertExmotionSensors[k].m_params.fx.squash;
+						m_shaderSquashStrech[k].y = m_VertExmotionSensors[k].m_stretch;
+						m_shaderSpeed[k] = m_VertExmotionSensors[k].m_speedStrech;
+						m_shaderMotionAxis[k] = m_VertExmotionSensors[k].m_torqueAxis;
+						Vector3 right2 = m_VertExmotionSensors[k].transform.right;
+						m_shaderAxisScaleX[k].x = right2.x;
+						m_shaderAxisScaleX[k].y = right2.y;
+						m_shaderAxisScaleX[k].z = right2.z;
+						m_shaderAxisScaleX[k].w = m_VertExmotionSensors[k].m_params.scale.x;
+						right2 = m_VertExmotionSensors[k].transform.up;
+						m_shaderAxisScaleY[k].x = right2.x;
+						m_shaderAxisScaleY[k].y = right2.y;
+						m_shaderAxisScaleY[k].z = right2.z;
+						m_shaderAxisScaleY[k].w = m_VertExmotionSensors[k].m_params.scale.y;
+						right2 = m_VertExmotionSensors[k].transform.forward;
+						m_shaderAxisScaleZ[k].x = right2.x;
+						m_shaderAxisScaleZ[k].y = right2.y;
+						m_shaderAxisScaleZ[k].z = right2.z;
+						m_shaderAxisScaleZ[k].w = m_VertExmotionSensors[k].m_params.scale.z;
+						if (k < m_sensorsLinks.Count)
+						{
+							m_shaderLink[k] = m_sensorsLinks[k];
+						}
+						else
+						{
+							m_shaderLink[k] = 0f;
+						}
+					}
+					else
+					{
+						m_shaderSensorPos[k] = Vector4.zero;
+						m_shaderMotionDirection[k] = Vector4.zero;
+						m_shaderRCT[k] = Vector4.zero;
+						m_shaderSquashStrech[k] = Vector4.zero;
+						m_shaderSpeed[k] = Vector4.zero;
+						m_shaderMotionAxis[k] = Vector4.zero;
+						m_shaderAxisScaleX[k] = ShaderAxisScaleX;
+						m_shaderAxisScaleY[k] = ShaderAxisScaleY;
+						m_shaderAxisScaleZ[k] = ShaderAxisScaleZ;
 					}
 				}
-				else
-				{
-					m_shaderSensorPos[i] = Vector4.zero;
-					m_shaderMotionDirection[i] = Vector4.zero;
-					m_shaderRCT[i] = Vector4.zero;
-					m_shaderSquashStrech[i] = Vector4.zero;
-					m_shaderSpeed[i] = Vector4.zero;
-					m_shaderMotionAxis[i] = Vector4.zero;
-					m_shaderAxisScaleX[i] = ShaderAxisScaleX;
-					m_shaderAxisScaleY[i] = ShaderAxisScaleY;
-					m_shaderAxisScaleZ[i] = ShaderAxisScaleZ;
-				}
+				m_claudeLastPackedCount = MAX_SENSOR;
 			}
 			if (!m_useVertexBufferMode)
 			{
@@ -601,6 +788,14 @@ namespace Kalagaan
 				m_matPropBlk.SetFloat(m_shaderPropertyId[12], m_normalSmooth);
 				renderer.SetPropertyBlock(m_matPropBlk);
 				ShaderPropertiesCleared = false;
+				m_shaderPropertiesClean = false;
+			}
+			else if (ClaudeReuseShaderCleanup)
+			{
+				if (!m_shaderPropertiesClean || m_cleanedRenderer != renderer || m_zeroShaderVectors == null || m_zeroShaderVectors.Length != MAX_SENSOR)
+				{
+					CleanShaderProperties();
+				}
 			}
 			else if (!ShaderPropertiesCleared)
 			{
@@ -615,9 +810,38 @@ namespace Kalagaan
 
 		public void CleanShaderProperties()
 		{
+			using (ShaderCleanupMarker.Auto())
+			{
+				CleanShaderPropertiesCore();
+			}
+		}
+
+		private void CleanShaderPropertiesCore()
+		{
 			if (m_shaderPropertyId == null)
 			{
 				InitShaderParam();
+			}
+			if (ClaudeReuseShaderCleanup)
+			{
+				if (m_zeroShaderVectors == null || m_zeroShaderVectors.Length != MAX_SENSOR)
+				{
+					m_zeroShaderVectors = new Vector4[MAX_SENSOR];
+					m_zeroShaderLinks = new float[MAX_SENSOR];
+				}
+				m_matPropBlk ??= new MaterialPropertyBlock();
+				renderer.GetPropertyBlock(m_matPropBlk);
+				m_matPropBlk.SetFloat(m_shaderPropertyId[0], 0f);
+				for (int i = (int)eShaderProperty.KVM_SensorPosition; i < (int)eShaderProperty.KVM_Link; i++)
+				{
+					m_matPropBlk.SetVectorArray(m_shaderPropertyId[i], m_zeroShaderVectors);
+				}
+				m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], m_zeroShaderLinks);
+				renderer.SetPropertyBlock(m_matPropBlk);
+				ShaderPropertiesCleared = true;
+				m_shaderPropertiesClean = true;
+				m_cleanedRenderer = renderer;
+				return;
 			}
 			if (EmptySensorVectors == null || EmptySensorVectors.Length != MAX_SENSOR)
 			{
@@ -627,9 +851,9 @@ namespace Kalagaan
 			m_matPropBlk ??= new MaterialPropertyBlock();
 			renderer.GetPropertyBlock(m_matPropBlk);
 			m_matPropBlk.SetFloat(m_shaderPropertyId[0], 0f);
-			for (int i = (int)eShaderProperty.KVM_SensorPosition; i < (int)eShaderProperty.KVM_Link; i++)
+			for (int j = (int)eShaderProperty.KVM_SensorPosition; j < (int)eShaderProperty.KVM_Link; j++)
 			{
-				m_matPropBlk.SetVectorArray(m_shaderPropertyId[i], EmptySensorVectors);
+				m_matPropBlk.SetVectorArray(m_shaderPropertyId[j], EmptySensorVectors);
 			}
 			m_matPropBlk.SetFloatArray(m_shaderPropertyId[10], EmptySensorLinks);
 			renderer.SetPropertyBlock(m_matPropBlk);
@@ -912,6 +1136,7 @@ namespace Kalagaan
 
 		private void OnDestroy()
 		{
+			s_claudeAll.Remove(this);
 			DisableMotion();
 			if (m_mesh != null)
 			{
@@ -934,6 +1159,30 @@ namespace Kalagaan
 				{
 					UnityEngine.Object.DestroyImmediate(m_runtimeMeshInstance);
 				}
+			}
+			if (m_csGB != null)
+			{
+				if (Application.isPlaying)
+				{
+					UnityEngine.Object.Destroy(m_csGB);
+				}
+				else
+				{
+					UnityEngine.Object.DestroyImmediate(m_csGB);
+				}
+				m_csGB = null;
+			}
+			if (m_csBake != null)
+			{
+				if (Application.isPlaying)
+				{
+					UnityEngine.Object.Destroy(m_csBake);
+				}
+				else
+				{
+					UnityEngine.Object.DestroyImmediate(m_csBake);
+				}
+				m_csBake = null;
 			}
 			ReleaseBuffer(ref m_vertexBuff);
 			ReleaseBuffer(ref m_normalBuff);
@@ -1039,6 +1288,18 @@ namespace Kalagaan
 			}
 		}
 
+		private void SelectGBKernel()
+		{
+			if (m_csGB == null)
+			{
+				return;
+			}
+			string name = ((ClaudeFastVertExmotion || !m_csGB.HasKernel("CSMainLegacy")) ? "CSMain" : "CSMainLegacy");
+			m_GBKernel = new GPUKernel();
+			m_GBKernel.Init(m_csGB, name);
+			m_gbKernelIsFast = ClaudeFastVertExmotion;
+		}
+
 		public void VBufferInit()
 		{
 			Mesh meshRef = GetMeshRef();
@@ -1053,35 +1314,45 @@ namespace Kalagaan
 			}
 			if (m_csGB != null)
 			{
-				m_GBKernel = new GPUKernel();
-				m_GBKernel.Init(m_csGB, "CSMain");
+				SelectGBKernel();
 			}
-			m_vertexBuff = new ComputeBuffer(meshRef.vertexCount, Marshal.SizeOf(typeof(Vector3)));
-			m_normalBuff = new ComputeBuffer(meshRef.vertexCount, Marshal.SizeOf(typeof(Vector3)));
-			m_tangentBuff = new ComputeBuffer(meshRef.vertexCount, Marshal.SizeOf(typeof(Vector4)));
-			m_colorBuff = new ComputeBuffer(meshRef.vertexCount, Marshal.SizeOf(typeof(Color)));
+			ReleaseBuffer(ref m_vertexBuff);
+			ReleaseBuffer(ref m_normalBuff);
+			ReleaseBuffer(ref m_tangentBuff);
+			ReleaseBuffer(ref m_colorBuff);
+			int vertexCount = meshRef.vertexCount;
+			m_vertexBuff = new ComputeBuffer(vertexCount, Marshal.SizeOf(typeof(Vector3)));
+			m_normalBuff = new ComputeBuffer(vertexCount, Marshal.SizeOf(typeof(Vector3)));
+			m_tangentBuff = new ComputeBuffer(vertexCount, Marshal.SizeOf(typeof(Vector4)));
+			m_colorBuff = new ComputeBuffer(vertexCount, Marshal.SizeOf(typeof(Color)));
 			m_vertexBuff.SetData(meshRef.vertices);
 			m_normalBuff.SetData(meshRef.normals);
-			m_tangentBuff.SetData(meshRef.tangents);
-			m_colorBuff.SetData(meshRef.colors);
+			Vector4[] tangents = meshRef.tangents;
+			m_tangentBuff.SetData((tangents != null && tangents.Length == vertexCount) ? tangents : new Vector4[vertexCount]);
+			Color[] colors = ((m_claudePaintOverride != null && m_claudePaintOverride.Length == vertexCount) ? m_claudePaintOverride : meshRef.colors);
+			m_colorBuff.SetData((colors != null && colors.Length == vertexCount) ? colors : new Color[vertexCount]);
 			m_GBKernel.SetBuffer("_vertexBuf", m_vertexBuff);
 			m_GBKernel.SetBuffer("_normalBuf", m_normalBuff);
 			m_GBKernel.SetBuffer("_tangentBuf", m_tangentBuff);
 			m_GBKernel.SetBuffer("_colorBuf", m_colorBuff);
 			m_csGB.SetBool("_skinnedMesh", m_smr != null);
-			m_csGB.SetInt("_VertexCount", meshRef.vertexCount);
+			m_csGB.SetInt("_VertexCount", vertexCount);
 			m_gb = null;
 			m_GBInitialized = true;
 		}
 
 		public void VBufferUpdate()
 		{
-			if (Time.frameCount == lastFrameCount)
+			if (ClaudeKill || Time.frameCount == lastFrameCount)
 			{
 				return;
 			}
 			lastFrameCount = Time.frameCount;
 			if (!Application.isPlaying || !m_useVertexBufferMode)
+			{
+				return;
+			}
+			if (ClaudeFastVertExmotion && m_VertExmotionSensors.Count == 0 && this.ClaudeAfterVertexDeform == null && (m_smr != null || !m_nonSkinnedHadSensors))
 			{
 				return;
 			}
@@ -1093,24 +1364,42 @@ namespace Kalagaan
 			{
 				return;
 			}
+			if (m_gbKernelIsFast != ClaudeFastVertExmotion)
+			{
+				SelectGBKernel();
+				m_GBKernel.SetBuffer("_vertexBuf", m_vertexBuff);
+				m_GBKernel.SetBuffer("_normalBuf", m_normalBuff);
+				m_GBKernel.SetBuffer("_tangentBuf", m_tangentBuff);
+				m_GBKernel.SetBuffer("_colorBuf", m_colorBuff);
+			}
 			int nbVertex = 0;
 			GetVertexBuffer(ref m_gb, out nbVertex);
 			if (m_gb != null)
 			{
-				UpdateComputeShaderArray(ref m_csGB);
-				m_GBKernel.SetBuffer("_VertexBuffer", m_gb);
-				m_csGB.SetInt("_VertexBufferStride", m_gb.stride);
-				if (m_smr == null)
+				m_nonSkinnedHadSensors = m_VertExmotionSensors.Count > 0;
+				ClaudeGpuScope?.Begin();
+				try
 				{
-					m_csGB.SetMatrix("_ObjectToWorld", base.transform.localToWorldMatrix);
-					m_csGB.SetMatrix("_WorldToObject", base.transform.worldToLocalMatrix);
+					UpdateComputeShaderArray(ref m_csGB);
+					m_GBKernel.SetBuffer("_VertexBuffer", m_gb);
+					m_csGB.SetInt("_VertexBufferStride", m_gb.stride);
+					if (m_smr == null)
+					{
+						m_csGB.SetMatrix("_ObjectToWorld", base.transform.localToWorldMatrix);
+						m_csGB.SetMatrix("_WorldToObject", base.transform.worldToLocalMatrix);
+					}
+					else
+					{
+						m_csGB.SetMatrix("_ObjectToWorld", m_smr.rootBone.localToWorldMatrix);
+						m_csGB.SetMatrix("_WorldToObject", m_smr.rootBone.worldToLocalMatrix);
+					}
+					m_GBKernel.Dispatch(nbVertex);
+					this.ClaudeAfterVertexDeform?.Invoke(m_gb, nbVertex);
 				}
-				else
+				finally
 				{
-					m_csGB.SetMatrix("_ObjectToWorld", m_smr.rootBone.localToWorldMatrix);
-					m_csGB.SetMatrix("_WorldToObject", m_smr.rootBone.worldToLocalMatrix);
+					ClaudeGpuScope?.End();
 				}
-				m_GBKernel.Dispatch(nbVertex);
 			}
 		}
 

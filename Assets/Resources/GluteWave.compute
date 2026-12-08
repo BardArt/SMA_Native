@@ -1,0 +1,86 @@
+#pragma kernel CSMain
+
+struct TissueWeights
+{
+    float3 left;
+    float3 right;
+};
+
+RWByteAddressBuffer _VertexBuffer;
+StructuredBuffer<TissueWeights> _Weights;
+
+float4 _Displacement[6];
+float4x4 _WorldToBuffer;
+float4x4 _BufferToWorld;
+float4 _ContactCenterRadius[2];
+float4 _ContactDirectionDepth[2];
+float4 _ContactUpBulge[2];
+float4 _Posterior;
+float _ResponseGain;
+uint _VertexCount;
+uint _Stride;
+
+float3 EvaluateContact(float3 worldPos, float3 w, float4 centerRadius, float4 dirDepth, float4 upBulge, float3 post)
+{
+    float wSum = w.x + w.y + w.z;
+    if (wSum < 0.0001 || centerRadius.w < 0.001 || dot(dirDepth.xyz, dirDepth.xyz) < 0.5)
+    {
+        return float3(0.0, 0.0, 0.0);
+    }
+
+    float3 rel = worldPos - centerRadius.xyz;
+    float3 lateral = normalize(cross(upBulge.xyz, post));
+    float latDist = abs(dot(rel, lateral) / centerRadius.w);
+    float latT = saturate(latDist - 0.5);
+    float latFalloff = 1.0 - (3.0 - 2.0 * latT) * (latT * latT);
+
+    float dent = max(dirDepth.w, 0.0);
+    float dRamp = smoothstep(0.008, 0.016, dent);
+    dent = min(dent * (1.0 + dRamp), 0.03);
+    float dentAmount = w.y * dent * latFalloff;
+
+    float3 bulgeDir = normalize(upBulge.xyz * 0.55 + post);
+    float bRamp = smoothstep(0.012, 0.024, abs(upBulge.w));
+    float bulge = clamp(upBulge.w * (1.0 + 0.5 * bRamp), -0.01, 0.05);
+
+    return bulgeDir * (w.x * bulge) - post * dentAmount;
+}
+
+[numthreads(64, 1, 1)]
+void CSMain(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    TissueWeights tw = _Weights[idx];
+    float3 wL = tw.left;
+    float3 wR = tw.right;
+
+    float3 delta =
+        wL.x * _Displacement[0].xyz +
+        wL.y * _Displacement[1].xyz +
+        wL.z * _Displacement[2].xyz +
+        wR.x * _Displacement[3].xyz +
+        wR.y * _Displacement[4].xyz +
+        wR.z * _Displacement[5].xyz;
+
+    uint byteOffset = idx * _Stride;
+    float3 pos = asfloat(_VertexBuffer.Load3(byteOffset));
+    float3 worldPos = mul(_BufferToWorld, float4(pos, 1.0)).xyz;
+    float3 post = normalize(_Posterior.xyz);
+
+    delta += EvaluateContact(worldPos, wL, _ContactCenterRadius[0], _ContactDirectionDepth[0], _ContactUpBulge[0], post);
+    delta += EvaluateContact(worldPos, wR, _ContactCenterRadius[1], _ContactDirectionDepth[1], _ContactUpBulge[1], post);
+
+    delta *= saturate(_ResponseGain);
+    if (dot(delta, delta) < 1e-12)
+    {
+        return;
+    }
+
+    float3 bufDelta = mul((float3x3)_WorldToBuffer, delta);
+    _VertexBuffer.Store3(byteOffset, asuint(pos + bufDelta));
+}

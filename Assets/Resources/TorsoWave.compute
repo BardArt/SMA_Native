@@ -1,0 +1,50 @@
+#pragma kernel CSMain
+
+struct TissueWeights
+{
+    float3 left;
+    float3 right;
+    float3 belly;
+};
+
+RWByteAddressBuffer _VertexBuffer;
+StructuredBuffer<TissueWeights> _Weights;
+
+float4 _Displacement[9];
+float4x4 _WorldToBuffer;
+float _ResponseGain;
+uint _VertexCount;
+uint _Stride;
+
+[numthreads(64, 1, 1)]
+void CSMain(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    TissueWeights tw = _Weights[idx];
+    float3 delta =
+        tw.left.x * _Displacement[0].xyz +
+        tw.left.y * _Displacement[1].xyz +
+        tw.left.z * _Displacement[2].xyz +
+        tw.right.x * _Displacement[3].xyz +
+        tw.right.y * _Displacement[4].xyz +
+        tw.right.z * _Displacement[5].xyz +
+        tw.belly.x * _Displacement[6].xyz +
+        tw.belly.y * _Displacement[7].xyz +
+        tw.belly.z * _Displacement[8].xyz;
+
+    delta *= saturate(_ResponseGain);
+    if (dot(delta, delta) < 1e-12)
+    {
+        return;
+    }
+
+    uint byteOffset = idx * _Stride;
+    float3 pos = asfloat(_VertexBuffer.Load3(byteOffset));
+    float3 bufDelta = mul((float3x3)_WorldToBuffer, delta);
+    _VertexBuffer.Store3(byteOffset, asuint(pos + bufDelta));
+}

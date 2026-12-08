@@ -108,6 +108,64 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			public float onPenetrationPowerInPower = 1f;
 		}
 
+		public static bool ClaudeContactFxEnabled;
+
+		public static float ClaudeContactSquash = 0.15f;
+
+		public static float ClaudeContactStretch = 0.12f;
+
+		public static float ClaudeContactStretchMinSpeed = 0.05f;
+
+		public static float ClaudeContactStretchMax = 1f;
+
+		public static float ClaudeContactTorqueAmplitude = 0.02f;
+
+		public static float ClaudeContactTorqueMax = 0.5f;
+
+		public static float ClaudeContactTorqueDamping = 30f;
+
+		public static float ClaudeContactTorqueBouncing = 20f;
+
+		public static float ClaudeFingerInflateMul = 1.3f;
+
+		private static void ApplyFingerInflateMul(bool updateProperties, IReadOnlyList<SensorDeCapsuleData> dedoRefs)
+		{
+			if (!updateProperties || ClaudeFingerInflateMul == 1f)
+			{
+				return;
+			}
+			for (int i = 0; i < dedoRefs.Count; i++)
+			{
+				IReadOnlyList<VertExmotionSensorBase> vertExmotionSensores = dedoRefs[i].sensor.vertExmotionSensores;
+				for (int j = 0; j < vertExmotionSensores.Count; j++)
+				{
+					vertExmotionSensores[j].m_params.inflate *= ClaudeFingerInflateMul;
+				}
+			}
+		}
+
+		private static void ApplyContactFx(VertExmotionSensorBase.Parameter p)
+		{
+			if (!ClaudeContactFxEnabled)
+			{
+				p.fx.squash = 0f;
+				p.fx.stretch = 0f;
+				p.torque.amplitude = 0f;
+				p.torque.max = 0f;
+			}
+			else
+			{
+				p.fx.squash = ClaudeContactSquash;
+				p.fx.stretch = ClaudeContactStretch;
+				p.fx.stretchMinSpeed = ClaudeContactStretchMinSpeed;
+				p.fx.stretchMax = ClaudeContactStretchMax;
+				p.torque.amplitude = ClaudeContactTorqueAmplitude;
+				p.torque.max = ClaudeContactTorqueMax;
+				p.torque.damping = ClaudeContactTorqueDamping;
+				p.torque.bouncing = ClaudeContactTorqueBouncing;
+			}
+		}
+
 		public static List<SensorConLayers> PeneALinkedSensorsFull(IPeneConPartes pene, Queue<SensorConLayers> disponibles)
 		{
 			if (pene.countDePartes + 1 >= disponibles.Count)
@@ -296,6 +354,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 					}
 				}
 			}
+			ApplyFingerInflateMul(updateProperties, dedoRefs);
 		}
 
 		public static void DedoDeMassageLinkedSensoresHalfUpdate(Config config, bool updateProperties, IReadOnlyList<SensorDeCapsuleData> dedoRefs, IReadOnlyList<LayerMods> layerMods, float sensorRadiusMod)
@@ -312,6 +371,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 				Vector3 worldForward = sensorDeCapsuleData2.worldpoint0 - worldpoint2;
 				UpdateSensor(updateProperties, sensorDeCapsuleData2.sensor, worldpoint2, sensorDeCapsuleData2.sensorRadius * sensorRadiusMod, sensorDeCapsuleData2.width, 0f, worldForward, config, layerMods);
 			}
+			ApplyFingerInflateMul(updateProperties, dedoRefs);
 		}
 
 		public static void UpdateSensor(bool updateProperties, SensorConLayers sensor, Vector3 worldPosition, float sensorRadius, float objectWidth, float penetrationW, Vector3 worldForward, Config config, IReadOnlyList<LayerMods> layerMods, float maxSensorRadius = float.MaxValue)
@@ -403,6 +463,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			parameter.translation.innerMaxDistance = config.innerMaxDistanceFromRadius * sensorRadius;
 			parameter.damping = config.damping * mods.damping;
 			parameter.bouncing = config.bouncing * mods.bouncing;
+			ApplyContactFx(parameter);
 		}
 
 		public static void UpdateSensorNoMutable(VertExmotionSensorBase sensor, float sensorRadius, float objectWidth, float penetrationW, Config config, LayerMods mods)
@@ -416,6 +477,7 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			parameter.translation.innerMaxDistance = config.innerMaxDistanceFromRadius * sensorRadius;
 			parameter.damping = config.damping * mods.damping;
 			parameter.bouncing = config.bouncing * mods.bouncing;
+			ApplyContactFx(parameter);
 		}
 	}
 }

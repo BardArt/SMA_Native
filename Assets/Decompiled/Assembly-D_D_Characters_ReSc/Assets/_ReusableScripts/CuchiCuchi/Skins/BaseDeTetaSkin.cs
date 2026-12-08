@@ -7,6 +7,7 @@ using Assets._ReusableScripts.CuchiCuchi.Characters.PhysicsAndBonesScripts.Tetas
 using Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Tetas;
 using Assets._ReusableScripts.CuchiCuchi.Ropa;
 using Assets._ReusableScripts.CuchiCuchi.Scriptables;
+using Assets._ReusableScripts.CuchiCuchi.SoftBody;
 using Assets._ReusableScripts.Globales;
 using Assets._ReusableScripts.Globales.Updater;
 using Assets._ReusableScripts.PhysicsScripts;
@@ -68,6 +69,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		private BraState m_BraState;
 
 		private Side m_side;
+
+		private bool m_softBodyDone;
 
 		public bool activarCollisionesManuales = true;
 
@@ -464,6 +467,39 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		private void PezonJointStared(object obj)
 		{
 			StartMods();
+			TrySetupBreastSoftBody();
+		}
+
+		private void TrySetupBreastSoftBody()
+		{
+			if (!SoftBodyJiggleManager.ClaudeSoftBodyEnabled || m_softBodyDone || m_physicTrackBoneRigid == null)
+			{
+				return;
+			}
+			MedioDeTetaSkin medioDeTetaSkin = ObtenerMedio();
+			PezonHitSkin pezonHitSkin = ObtenerPunta();
+			if (medioDeTetaSkin == null || pezonHitSkin == null)
+			{
+				return;
+			}
+			Rigidbody baseRigid = rigid;
+			Rigidbody medioRigid = medioDeTetaSkin.rigid;
+			Rigidbody puntaRigid = pezonHitSkin.rigid;
+			if (baseRigid == null || medioRigid == null || puntaRigid == null)
+			{
+				return;
+			}
+			baseRigid.isKinematic = true;
+			baseRigid.useGravity = false;
+			medioRigid.isKinematic = true;
+			medioRigid.useGravity = false;
+			puntaRigid.isKinematic = true;
+			puntaRigid.useGravity = false;
+			float defaultSmoothTime = SoftBodyJiggleManager.DefaultSmoothTime;
+			SoftBodyJiggleManager.Register(baseRigid.transform, m_physicTrackBoneRigid.transform, defaultSmoothTime);
+			SoftBodyJiggleManager.Register(medioRigid.transform, baseRigid.transform, defaultSmoothTime);
+			SoftBodyJiggleManager.Register(puntaRigid.transform, medioRigid.transform, defaultSmoothTime);
+			m_softBodyDone = true;
 		}
 
 		public void ModCurrentBraState(float springMod, float damperMod, float pezonDistanceMod, UnityEngine.Object user = null)
