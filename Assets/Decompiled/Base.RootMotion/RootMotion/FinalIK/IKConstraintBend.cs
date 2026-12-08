@@ -201,6 +201,47 @@ namespace RootMotion.FinalIK
 			return tangent;
 		}
 
+		public Vector3 GetStabilizedAnimatedBendDirection()
+		{
+			Vector3 limb = bone3.position - bone1.position;
+			Vector3 upper = bone2.position - bone1.position;
+			Vector3 lower = bone3.position - bone2.position;
+			Vector3 geomDir = Vector3.ProjectOnPlane(upper, limb);
+			float geomSqr = geomDir.sqrMagnitude;
+			if (geomSqr > 1E-08f)
+			{
+				geomDir /= Mathf.Sqrt(geomSqr);
+			}
+			if (!initiated || defaultLocalDirection.sqrMagnitude <= 1E-08f)
+			{
+				return (geomSqr > 1E-08f) ? geomDir : upper;
+			}
+			float bendAngle = Vector3.Angle(upper, lower);
+			if (bendAngle >= 15f && geomSqr > 1E-08f)
+			{
+				return geomDir;
+			}
+			Vector3 defaultDir = Vector3.ProjectOnPlane(bone1.rotation * defaultLocalDirection, limb);
+			float defaultSqr = defaultDir.sqrMagnitude;
+			if (defaultSqr <= 1E-08f)
+			{
+				return (geomSqr > 1E-08f) ? geomDir : (bone1.rotation * defaultLocalDirection);
+			}
+			defaultDir /= Mathf.Sqrt(defaultSqr);
+			if (geomSqr <= 1E-08f || bendAngle <= 3f)
+			{
+				return defaultDir;
+			}
+			float t = Mathf.InverseLerp(3f, 15f, bendAngle);
+			t = t * t * (3f - 2f * t);
+			if (Vector3.Dot(defaultDir, geomDir) < -0.999f)
+			{
+				return (t < 0.5f) ? defaultDir : geomDir;
+			}
+			Vector3 blended = Vector3.Slerp(defaultDir, geomDir, t);
+			return (blended.sqrMagnitude > 1E-08f) ? blended.normalized : defaultDir;
+		}
+
 		public Vector3 GetDir(IKSolverFullBody solver)
 		{
 			if (!initiated)
@@ -245,11 +286,32 @@ namespace RootMotion.FinalIK
 				return direction.normalized;
 			}
 			Vector3 vector5 = solver.GetNode(chainIndex3, nodeIndex3).solverPosition - solver.GetNode(chainIndex1, nodeIndex1).solverPosition;
-			Vector3 vector6 = Quaternion.FromToRotation(bone3.position - bone1.position, vector5) * (bone2.position - bone1.position);
-			if (solver.GetNode(chainIndex3, nodeIndex3).effectorRotationWeight > 0f)
+			Vector3 animBendDir = GetStabilizedAnimatedBendDirection();
+			Vector3 vector6 = Vector3.ProjectOnPlane(Quaternion.FromToRotation(bone3.position - bone1.position, vector5) * animBendDir, vector5);
+			if (vector6.sqrMagnitude > 1E-08f)
+			{
+				vector6.Normalize();
+			}
+			else
+			{
+				vector6 = Quaternion.FromToRotation(bone3.position - bone1.position, vector5) * (bone2.position - bone1.position);
+			}
+			float effRotW = solver.GetNode(chainIndex3, nodeIndex3).effectorRotationWeight;
+			if (effRotW > 0f)
 			{
 				Vector3 b2 = -Vector3.Cross(vector5, solver.GetNode(chainIndex3, nodeIndex3).solverRotation * defaultChildDirection);
-				vector6 = Vector3.Lerp(vector6, b2, solver.GetNode(chainIndex3, nodeIndex3).effectorRotationWeight);
+				if (b2.sqrMagnitude > 1E-08f)
+				{
+					b2.Normalize();
+					if (vector6.sqrMagnitude > 1E-08f)
+					{
+						vector6 = Vector3.Slerp(vector6, b2, effRotW);
+					}
+					else
+					{
+						vector6 = b2;
+					}
+				}
 			}
 			if (rotationOffset != Quaternion.identity)
 			{

@@ -135,6 +135,20 @@ namespace RootMotion.FinalIK
 				}
 			}
 
+			public void UpdatePlaneWithUpwards(bool rotation, bool position, Vector3 upwards)
+			{
+				Vector3 forward = planeBone2.position - planeBone1.position;
+				Quaternion rotation2 = ((forward.sqrMagnitude > 1E-08f && upwards.sqrMagnitude > 1E-08f) ? Quaternion.LookRotation(forward, upwards) : lastAnimatedTargetRotation);
+				if (rotation)
+				{
+					defaultLocalTargetRotation = QuaTools.RotationToLocalSpace(transform.rotation, rotation2);
+				}
+				if (position)
+				{
+					planePosition = Quaternion.Inverse(rotation2) * (transform.position - planeBone1.position);
+				}
+			}
+
 			public void SetIKPosition()
 			{
 				ikPosition = transform.position;

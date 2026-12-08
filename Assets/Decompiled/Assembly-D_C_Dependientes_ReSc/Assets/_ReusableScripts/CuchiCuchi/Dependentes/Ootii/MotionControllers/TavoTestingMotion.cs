@@ -68,6 +68,20 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 
 		protected FloatValue mInputY = new FloatValue(0f, 5);
 
+		private Vector2 mSmoothedInput;
+
+		private Vector2 mLastDirection = Vector2.up;
+
+		private const float WALK_MAX_INPUT = 0.2f;
+
+		private const float RUN_MAX_INPUT = 0.75f;
+
+		private const float ACCEL_SMOOTH_TIME = 0.1f;
+
+		private const float DECEL_SMOOTH_TIME = 0.075f;
+
+		private const float STOP_EPSILON = 0.002f;
+
 		private float m_CurrentRotationSpeed;
 
 		private TvalleUnityInputSource m_UnityInputSource;
@@ -400,11 +414,12 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 				Debug.Log(GetType().Name + " necesita un " + typeof(TvalleUnityInputSource).Name, mMotionController);
 				return false;
 			}
-			if (Mathf.Abs(mMotionController.State.InputX) > minInputToWalk)
+			float threshold = Mathf.Min(minInputToWalk, 0.15f);
+			if (Mathf.Abs(mMotionController.State.InputX) > threshold)
 			{
 				return true;
 			}
-			if (Mathf.Abs(mMotionController.State.InputY) > minInputToWalk)
+			if (Mathf.Abs(mMotionController.State.InputY) > threshold)
 			{
 				return true;
 			}
@@ -425,7 +440,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			{
 				return false;
 			}
-			if (mInputX.Average == 0f && mInputY.Average == 0f && mMotionController.State.InputX == 0f && mMotionController.State.InputY == 0f)
+			if (mSmoothedInput.sqrMagnitude == 0f && mMotionController.State.InputX == 0f && mMotionController.State.InputY == 0f)
 			{
 				return false;
 			}
@@ -442,8 +457,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 
 		public override bool TestInterruption(MotionControllerMotion rMotion)
 		{
-			mMotionController.ForcedInput.x = mInputX.Average;
-			mMotionController.ForcedInput.y = mInputY.Average;
+			mMotionController.ForcedInput.x = mSmoothedInput.x;
+			mMotionController.ForcedInput.y = mSmoothedInput.y;
 			return true;
 		}
 
@@ -456,6 +471,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			mLinkRotation = false;
 			mInputX.Clear();
 			mInputY.Clear();
+			mSmoothedInput = Vector2.zero;
+			mLastDirection = Vector2.up;
 			m_CurrentRotationSpeed = 0f;
 			mMotionController.MaxSpeed = 5.668f;
 			mMotionController.SetAnimatorMotionPhase(mMotionLayer.AnimatorLayerIndex, 17301, rAutoClear: true);
@@ -511,13 +528,34 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 			mRotation = Quaternion.identity;
 			mForceRotationToCamera = true;
 			MotionState state = mMotionController.State;
-			Vector2 input = Vector2.ClampMagnitude(new Vector2(state.InputX, state.InputY), IsRunActive ? 0.75f : 0.2f);
-			mInputX.Add(input.x);
-			mInputY.Add(input.y);
-			Vector2 smoothedInput = new Vector2(mInputX.Average, mInputY.Average);
-			mMotionController.State.InputX = smoothedInput.x;
-			mMotionController.State.InputY = smoothedInput.y;
-			mMotionController.State.InputMagnitudeTrend.Replace(smoothedInput.magnitude);
+			Vector2 rawInput = new Vector2(state.InputX, state.InputY);
+			float maxInput = (IsRunActive ? RUN_MAX_INPUT : WALK_MAX_INPUT);
+			Vector2 targetInput = Vector2.ClampMagnitude(rawInput, maxInput);
+			float dt = Mathf.Max(rDeltaTime, 0f);
+			bool isAccelerating = targetInput.sqrMagnitude >= mSmoothedInput.sqrMagnitude;
+			float smoothTime = (isAccelerating ? ACCEL_SMOOTH_TIME : DECEL_SMOOTH_TIME);
+			float blend = ((smoothTime > 0f) ? (1f - Mathf.Exp((0f - dt) / smoothTime)) : 1f);
+			mSmoothedInput = Vector2.Lerp(mSmoothedInput, targetInput, blend);
+			float mag = mSmoothedInput.magnitude;
+			if (targetInput.sqrMagnitude == 0f && mag < STOP_EPSILON)
+			{
+				mSmoothedInput = Vector2.zero;
+				mag = 0f;
+			}
+			if (mag > 1E-05f)
+			{
+				mLastDirection = mSmoothedInput / mag;
+			}
+			else if (targetInput.sqrMagnitude > 1E-05f)
+			{
+				mLastDirection = targetInput.normalized;
+			}
+			Vector2 animInput = ((mag > 0f) ? (mLastDirection * Mathf.Max(mag, WALK_MAX_INPUT)) : Vector2.zero);
+			mInputX.Replace(mSmoothedInput.x);
+			mInputY.Replace(mSmoothedInput.y);
+			mMotionController.State.InputX = animInput.x;
+			mMotionController.State.InputY = animInput.y;
+			mMotionController.State.InputMagnitudeTrend.Replace(mag);
 			if (_RotateWithCamera && !(mMotionController.CameraRig is BaseCameraRig))
 			{
 				OnCameraUpdated(rDeltaTime, rUpdateIndex, null);

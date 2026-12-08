@@ -130,7 +130,30 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			public void UpdateEffector()
 			{
 				smoothAngleAngle = Mathf.SmoothDamp(smoothAngleAngle, angle, ref velangle, turnOnSmoothTime);
+				if (Mathf.Abs(angle) < 0.001f && Mathf.Abs(smoothAngleAngle) < 0.05f)
+				{
+					smoothAngleAngle = 0f;
+					velangle = 0f;
+				}
 				efector.rotation = currentRotation * Quaternion.AngleAxis(smoothAngleAngle, yAxis);
+			}
+
+			public void SmoothToWeight(float targetWeight)
+			{
+				targetWeight = Mathf.Clamp01(targetWeight);
+				if (Mathf.Approximately(weight, targetWeight))
+				{
+					weight = targetWeight;
+					vel = 0f;
+					return;
+				}
+				float smooth = ((targetWeight > weight) ? turnOnSmoothTime : Mathf.Min(turnOffSmoothTime, 0.05f));
+				weight = Mathf.SmoothDamp(weight, targetWeight, ref vel, smooth);
+				if (targetWeight <= 0f && weight < 0.005f)
+				{
+					weight = 0f;
+					vel = 0f;
+				}
 			}
 
 			public void SmoothTurnOn()
@@ -464,16 +487,16 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 			{
 				m_FootRBend.angle = (m_FootLBend.angle = 0f);
 			}
-			if (activeFeetBendCorrection)
-			{
-				UpdateBendTarget(m_FootRBend);
-				UpdateBendTarget(m_FootLBend);
-			}
 			m_isMovingPelvis = !ExtendedMonoBehaviour.AlmostEqual(m_effector.leftThighOffset, m_currentLocalTarget);
 			Vector3 vector = (m_effector.leftThighOffset + m_effector.rightThighOffset) / 2f;
-			if (!(vector == m_currentLocalTarget))
+			if (Vector3.SqrMagnitude(vector - m_currentLocalTarget) > 1E-08f)
 			{
 				Vector3 rightThighOffset = Vector3.SmoothDamp(vector, m_currentLocalTarget, ref yvelocity, smoothTime, maxSpeed);
+				if (Vector3.SqrMagnitude(rightThighOffset - m_currentLocalTarget) <= 1E-08f)
+				{
+					rightThighOffset = m_currentLocalTarget;
+					yvelocity = Vector3.zero;
+				}
 				this.updatingPelvisPositionAfterSmooth?.Invoke(ref rightThighOffset, m_effector.transform, this);
 				m_effector.leftThighOffset = (m_effector.rightThighOffset = rightThighOffset);
 				if (m_LegApertureCalcule.use)
@@ -481,6 +504,27 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Controllers
 					m_effector.leftFootOffset = new Vector3(rightThighOffset.y / 4f, 0f);
 					m_effector.rightFootOffset = new Vector3((0f - rightThighOffset.y) / 4f, 0f);
 				}
+				vector = rightThighOffset;
+			}
+			else if (vector != m_currentLocalTarget || yvelocity != Vector3.zero || (m_LegApertureCalcule.use && m_currentLocalTarget.y == 0f && (m_effector.leftFootOffset != Vector3.zero || m_effector.rightFootOffset != Vector3.zero)))
+			{
+				Vector3 rightThighOffset = m_currentLocalTarget;
+				yvelocity = Vector3.zero;
+				this.updatingPelvisPositionAfterSmooth?.Invoke(ref rightThighOffset, m_effector.transform, this);
+				m_effector.leftThighOffset = (m_effector.rightThighOffset = rightThighOffset);
+				if (m_LegApertureCalcule.use)
+				{
+					m_effector.leftFootOffset = new Vector3(rightThighOffset.y / 4f, 0f);
+					m_effector.rightFootOffset = new Vector3((0f - rightThighOffset.y) / 4f, 0f);
+				}
+				vector = rightThighOffset;
+			}
+			if (activeFeetBendCorrection)
+			{
+				float crouchDepth = Mathf.Max(0f, 0f - Mathf.Min(m_currentLocalTarget.y, vector.y));
+				float targetBendWeight = Mathf.Clamp01((crouchDepth - 0.04f) / 0.16f);
+				m_FootRBend.SmoothToWeight(targetBendWeight);
+				m_FootLBend.SmoothToWeight(targetBendWeight);
 			}
 		}
 

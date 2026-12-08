@@ -37,6 +37,8 @@ namespace RootMotion.FinalIK
 
 		private BoneMap boneMap3 = new BoneMap();
 
+		private IKConstraintBend bendConstraint;
+
 		public override bool IsValid(IKSolver solver, ref string message)
 		{
 			if (!base.IsValid(solver, ref message))
@@ -153,10 +155,31 @@ namespace RootMotion.FinalIK
 			{
 				boneMapParent.SetLocalSwingAxis(boneMap1);
 			}
+			if (boneMap1.chainIndex >= 0 && boneMap1.chainIndex < solver.chain.Length)
+			{
+				bendConstraint = solver.chain[boneMap1.chainIndex].bendConstraint;
+			}
+			else
+			{
+				bendConstraint = null;
+			}
 		}
 
 		public void ReadPose()
 		{
+			if (bendConstraint != null && bendConstraint.initiated && bendConstraint.defaultLocalDirection.sqrMagnitude > 1E-04f)
+			{
+				float bendAngle = Vector3.Angle(bone2.position - bone1.position, bone3.position - bone2.position);
+				if (bendAngle < 15f)
+				{
+					Vector3 negBendDir = -bendConstraint.GetStabilizedAnimatedBendDirection();
+					boneMap1.UpdatePlaneWithUpwards(rotation: true, position: true, upwards: negBendDir);
+					boneMap2.UpdatePlaneWithUpwards(rotation: true, position: false, upwards: negBendDir);
+					weight = Mathf.Clamp(weight, 0f, 1f);
+					boneMap3.MaintainRotation();
+					return;
+				}
+			}
 			boneMap1.UpdatePlane(rotation: true, position: true);
 			boneMap2.UpdatePlane(rotation: true, position: false);
 			weight = Mathf.Clamp(weight, 0f, 1f);

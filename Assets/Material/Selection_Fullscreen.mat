@@ -19,23 +19,24 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties:
+  m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-      _Texture:
+    - _Texture:
         m_Texture: {fileID: 2800000, guid: 20bd715356a33bc469b677657639ec2e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    m_Ints: {}
+    m_Ints: []
     m_Floats:
-      _AlphaCutoff: 0.5
-      _BehindFactor: 0.127
-      _OutlineWidth: 3.14
-      _SamplePrecision: 1.363
+    - _AlphaCutoff: 0.5
+    - _BehindFactor: 0.127
+    - _OutlineWidth: 3.14
+    - _SamplePrecision: 1.363
     m_Colors:
-      _Color: {r: 1, g: 1, b: 1, a: 1}
-      _InnerColor: {r: 1, g: 1, b: 1, a: 0.08627451}
-      _OuterColor: {r: 1, g: 1, b: 1, a: 1}
-      _TextureSize: {r: 16, g: 16, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _InnerColor: {r: 1, g: 1, b: 1, a: 0.08627451}
+    - _OuterColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TextureSize: {r: 16, g: 16, b: 0, a: 0}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
