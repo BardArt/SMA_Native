@@ -97,26 +97,17 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public void OnCollisionEnter(TData obj)
 		{
-			if (DataIsValid(obj))
-			{
-				AddDataToState(obj);
-			}
+			AddDataToState(obj);
 		}
 
 		public void OnCollisionStay(TData obj)
 		{
-			if (DataIsValid(obj))
-			{
-				AddDataToState(obj);
-			}
+			AddDataToState(obj);
 		}
 
 		public void OnCollisionExit(TData obj)
 		{
-			if (DataIsValid(obj))
-			{
-				AddDataToState(obj);
-			}
+			AddDataToState(obj);
 		}
 
 		public void AfterCollision()
@@ -223,6 +214,15 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			{
 				return false;
 			}
+			return AddValidatedDataToState(data);
+		}
+
+		internal bool AddValidatedDataToState(TData data)
+		{
+			if (m_CurrentState.Contains(data))
+			{
+				return false;
+			}
 			TColision item = m_poolDeCollisones.GetItem();
 			if (!m_currentUser.PoblarColision(item, data))
 			{
@@ -237,10 +237,6 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			if (!item.poblado)
 			{
 				throw new NotSupportedException("Collision no se poblo.");
-			}
-			if (m_LastState.Contains(data))
-			{
-				m_LastState.GetFromData(data);
 			}
 			return true;
 		}

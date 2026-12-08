@@ -89,13 +89,35 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 					}
 				}
 
+				public void FlagTouchedToBake()
+				{
+					for (int i = 0; i < pares.Count; i++)
+					{
+						ParManualDynamic p = pares[i];
+						if (p.l != null && p.l.enabled && p.l.gameObject.activeInHierarchy && HasActiveCollisions(p.l))
+						{
+							p.l.flagCanBake = true;
+						}
+						if (p.r != null && p.r.enabled && p.r.gameObject.activeInHierarchy && HasActiveCollisions(p.r))
+						{
+							p.r.flagCanBake = true;
+						}
+					}
+				}
+
+				private static bool HasActiveCollisions(ManualDynamicHitSkin skin)
+				{
+					var hist = skin.historialDeCollisionesContraColliders;
+					return hist != null && (hist.lastStateCount > 0 || hist.currentState.count > 0);
+				}
+
 				private void FlagToBakePar(ParManualDynamic p)
 				{
 					if (p.l.enabled && p.l.gameObject.activeInHierarchy)
 					{
 						p.l.flagCanBake = true;
 					}
-					if (p.r.enabled && p.l.gameObject.activeInHierarchy)
+					if (p.r.enabled && p.r.gameObject.activeInHierarchy)
 					{
 						p.r.flagCanBake = true;
 					}
@@ -1256,7 +1278,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		public sealed override void OnUpdateEvent3()
 		{
-			if (isFirstUpdate || updateAllManualHitSkins)
+			if (isFirstUpdate)
 			{
 				m_HitSkins.manualPartes.FlagToBakeAll();
 				isFirstUpdate = false;
@@ -1264,6 +1286,10 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			else
 			{
 				m_HitSkins.manualPartes.FlagToBakeNext();
+				if (updateAllManualHitSkins)
+				{
+					m_HitSkins.manualPartes.FlagTouchedToBake();
+				}
 			}
 		}
 

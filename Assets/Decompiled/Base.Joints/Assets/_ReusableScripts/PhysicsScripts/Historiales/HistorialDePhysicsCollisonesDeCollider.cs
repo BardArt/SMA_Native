@@ -23,6 +23,12 @@ namespace Assets._ReusableScripts.PhysicsScripts.Historiales
 				return true;
 			}
 
+			internal void PoblarRouted(Collision collision, Vector3 punto, Vector3 normal, HistorialDePhysicsCollisonesDeCollider parent)
+			{
+				PoblarDesdeCollision(collision, normal, punto, parent.m_ownSaver, parent.transform);
+				m_parent = parent;
+			}
+
 			protected override void OnClearPhysica()
 			{
 				m_parent = null;
@@ -38,6 +44,14 @@ namespace Assets._ReusableScripts.PhysicsScripts.Historiales
 		private Collider m_collider;
 
 		private IUnityColisionable m_Colisionable;
+
+		private GenericUnityColisionable m_GenericColisionable;
+
+		private bool m_hasRoutedContacts;
+
+		private Vector3 m_routedPoint;
+
+		private Vector3 m_routedNormal;
 
 		public override int updateEvent1Index => 15;
 
@@ -97,14 +111,22 @@ namespace Assets._ReusableScripts.PhysicsScripts.Historiales
 			{
 				m_Colisionable = m_rigid.gameObject.AddComponent<GenericUnityColisionable>();
 			}
+			m_GenericColisionable = m_Colisionable as GenericUnityColisionable;
 		}
 
 		protected override void OnEnableUnityEvent()
 		{
 			base.OnEnableUnityEvent();
-			m_Colisionable.onCollisionEnter += CollisionEnter;
-			m_Colisionable.onCollisionStay += CollisionStay;
-			m_Colisionable.onCollisionExit += CollisionExit;
+			if (m_GenericColisionable != null)
+			{
+				m_GenericColisionable.RegisterColliderListener(m_collider, this);
+			}
+			else
+			{
+				m_Colisionable.onCollisionEnter += CollisionEnter;
+				m_Colisionable.onCollisionStay += CollisionStay;
+				m_Colisionable.onCollisionExit += CollisionExit;
+			}
 		}
 
 		protected override void StartUnityEvent()
@@ -117,9 +139,35 @@ namespace Assets._ReusableScripts.PhysicsScripts.Historiales
 		protected override void OnDisableUnityEvent(bool quitting)
 		{
 			base.OnDisableUnityEvent(quitting);
-			m_Colisionable.onCollisionEnter -= CollisionEnter;
-			m_Colisionable.onCollisionStay -= CollisionStay;
-			m_Colisionable.onCollisionExit -= CollisionExit;
+			if (m_GenericColisionable != null)
+			{
+				m_GenericColisionable.UnregisterColliderListener(m_collider, this);
+			}
+			else
+			{
+				m_Colisionable.onCollisionEnter -= CollisionEnter;
+				m_Colisionable.onCollisionStay -= CollisionStay;
+				m_Colisionable.onCollisionExit -= CollisionExit;
+			}
+		}
+
+		internal void OnRoutedPhysicsCollision(Collision collision, Vector3 avgPoint, Vector3 avgNormal)
+		{
+			if (m_HistorialColisiones == null)
+			{
+				return;
+			}
+			m_routedPoint = avgPoint;
+			m_routedNormal = avgNormal;
+			m_hasRoutedContacts = true;
+			try
+			{
+				m_HistorialColisiones.AddValidatedDataToState(collision);
+			}
+			finally
+			{
+				m_hasRoutedContacts = false;
+			}
 		}
 
 		private void CollisionEnter(Collision collision)
@@ -144,6 +192,11 @@ namespace Assets._ReusableScripts.PhysicsScripts.Historiales
 
 		public bool PoblarColision(Colision fromPool, Collision data)
 		{
+			if (m_hasRoutedContacts)
+			{
+				fromPool.PoblarRouted(data, m_routedPoint, m_routedNormal, this);
+				return true;
+			}
 			return fromPool.Poblar(data, this);
 		}
 

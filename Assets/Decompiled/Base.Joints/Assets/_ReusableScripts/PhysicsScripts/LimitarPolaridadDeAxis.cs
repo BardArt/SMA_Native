@@ -39,6 +39,16 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		private ConfigurableJoint m_joint;
 
+		private Transform m_ownTransform;
+
+		private Transform m_connectedTransform;
+
+		private AxisPolarizado m_cachedAxisPolarizado;
+
+		private Vector3 m_cachedAxis;
+
+		private bool m_hasCachedAxis;
+
 		public Configuracion configuracion = new Configuracion();
 
 		private Vector3 m_initialRelativePosition;
@@ -77,7 +87,13 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public void ReInit()
 		{
-			m_initialRelativePosition = m_joint.transform.InverseTransformPoint(m_joint.connectedBody.transform.position);
+			m_ownTransform = m_joint.transform;
+			Rigidbody cb = m_joint.connectedBody;
+			m_connectedTransform = ((cb != null) ? cb.transform : null);
+			m_cachedAxisPolarizado = configuracion.axisPolarizado;
+			m_cachedAxis = ObtenerAxis();
+			m_hasCachedAxis = true;
+			m_initialRelativePosition = m_ownTransform.InverseTransformPoint(m_connectedTransform.position);
 			m_initialRelativePositionMag = m_initialRelativePosition.magnitude;
 		}
 
@@ -86,14 +102,30 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			m_limitando = estaLimitando?.Invoke(this) ?? true;
 			if (m_limitando)
 			{
-				Vector3 vector = m_joint.transform.InverseTransformPoint(m_joint.connectedBody.transform.position);
-				Vector3 vector2 = ObtenerAxis();
+				if (m_ownTransform == null || m_connectedTransform == null)
+				{
+					m_ownTransform = m_joint.transform;
+					Rigidbody cb = m_joint.connectedBody;
+					if (cb == null)
+					{
+						return;
+					}
+					m_connectedTransform = cb.transform;
+				}
+				Vector3 vector = m_ownTransform.InverseTransformPoint(m_connectedTransform.position);
+				if (!m_hasCachedAxis || m_cachedAxisPolarizado != configuracion.axisPolarizado)
+				{
+					m_cachedAxisPolarizado = configuracion.axisPolarizado;
+					m_cachedAxis = ObtenerAxis();
+					m_hasCachedAxis = true;
+				}
+				Vector3 vector2 = m_cachedAxis;
 				Vector3 vector3 = ObtenerInitialRelativePosition(vector2);
 				Vector3 vector4 = vector - vector3;
 				if (!(vector4 == Vector3.zero) && !(vector4.sqrMagnitude < 1E-08f) && Vector3.Dot(vector2, vector4) > 0f)
 				{
 					Vector3 position = Math3d.ProjectPointOnPlane(vector2, vector3, vector);
-					m_joint.connectedBody.transform.position = m_joint.transform.TransformPoint(position);
+					m_connectedTransform.position = m_ownTransform.TransformPoint(position);
 				}
 			}
 		}

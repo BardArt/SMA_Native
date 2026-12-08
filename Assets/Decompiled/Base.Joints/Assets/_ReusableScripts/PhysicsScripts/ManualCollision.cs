@@ -185,7 +185,45 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		private Func<float> m_scalaGetter;
 
+		private struct CachedManualBody
+		{
+			public int componentCount;
+
+			public ManualCollisionBody body;
+		}
+
+		private static readonly Dictionary<Rigidbody, CachedManualBody> s_manualBodyCache = new Dictionary<Rigidbody, CachedManualBody>(128);
+
+		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+		private static void ResetManualBodyCache()
+		{
+			s_manualBodyCache.Clear();
+		}
+
+		private static bool TryGetCachedManualCollisionBody(Rigidbody other, out ManualCollisionBody component)
+		{
+			int compCount = other.gameObject.GetComponentCount();
+			if (s_manualBodyCache.TryGetValue(other, out var entry) && entry.componentCount == compCount)
+			{
+				component = entry.body;
+				return component != null;
+			}
+			bool found = other.TryGetComponent<ManualCollisionBody>(out component);
+			if (s_manualBodyCache.Count > 1024)
+			{
+				s_manualBodyCache.Clear();
+			}
+			s_manualBodyCache[other] = new CachedManualBody
+			{
+				componentCount = compCount,
+				body = found ? component : null
+			};
+			return found;
+		}
+
 		private Collider[] m_colliders;
+
+		private Transform[] m_colliderTransforms;
 
 		private Rigidbody m_rigid;
 
@@ -263,6 +301,11 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			{
 				throw new NotSupportedException();
 			}
+			m_colliderTransforms = new Transform[m_colliders.Length];
+			for (int i = 0; i < m_colliders.Length; i++)
+			{
+				m_colliderTransforms[i] = m_colliders[i].transform;
+			}
 			m_scalaGetter = scalaGetter;
 		}
 
@@ -274,7 +317,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			}
 			_ = debugReport;
 			ManualCollisionBody component;
-			bool num = other.TryGetComponent<ManualCollisionBody>(out component);
+			bool num = TryGetCachedManualCollisionBody(other, out component);
 			_ = debugReport;
 			if (!num || !component.isActiveAndEnabled)
 			{
@@ -288,13 +331,20 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			int num2 = 0;
 			Vector3 zero = Vector3.zero;
 			_ = debugReport;
+			Transform otherColTrans = otherCollisder.transform;
+			Vector3 otherColPos = otherColTrans.position;
+			Quaternion otherColRot = otherColTrans.rotation;
 			for (int i = 0; i < m_colliders.Length; i++)
 			{
 				Collider collider = m_colliders[i];
-				if (!(collider == null) && collider.enabled && Physics.ComputePenetration(collider, collider.transform.position, collider.transform.rotation, otherCollisder, otherCollisder.transform.position, otherCollisder.transform.rotation, out var direction, out var distance))
+				if (!(collider == null) && collider.enabled)
 				{
-					num2++;
-					zero += direction * distance;
+					Transform colTrans = m_colliderTransforms[i];
+					if (Physics.ComputePenetration(collider, colTrans.position, colTrans.rotation, otherCollisder, otherColPos, otherColRot, out var direction, out var distance))
+					{
+						num2++;
+						zero += direction * distance;
+					}
 				}
 			}
 			_ = debugReport;
@@ -407,6 +457,10 @@ namespace Assets._ReusableScripts.PhysicsScripts
 				return;
 			}
 			int fixedFramesToCleanScaled = Mathf.Max(1, Mathf.RoundToInt((float)m_config.fixedFramesToClean * (0.008333334f / Mathf.Max(Time.fixedDeltaTime, 0.001f))));
+			if (cantidadDeDepenetracionesRegistradas == 0 && m_fixedFramesSinContanctos >= fixedFramesToCleanScaled && m_SmoothAcc == 0f && !m_SmoothDepenetrationDirections.HasValue && !m_SmoothUltimaPuntoAplicada.HasValue)
+			{
+				return;
+			}
 			try
 			{
 				if (cantidadDeDepenetracionesRegistradas == 0)

@@ -251,8 +251,14 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Characters.Ai
 						flag2 |= m_FemaleSimpleAi.GetIsInteractingWithHerHandsMassage(Side.L);
 					}
 					ProcesarSkin(productor, skin, m_TEMP_estimulosResult);
-					m_TEMP_estimulosResult.Sort(m_comparadorRecibidas);
-					Procesar(user, flag2, result);
+					if (m_TEMP_estimulosResult.Count > 1)
+					{
+						m_TEMP_estimulosResult.Sort(m_comparadorRecibidas);
+					}
+					if (m_TEMP_estimulosResult.Count > 0)
+					{
+						Procesar(user, flag2, result);
+					}
 				}
 			}
 			finally
@@ -369,8 +375,14 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Characters.Ai
 						flag2 |= m_FemaleSimpleAi.GetIsInteractingWithHerHandsMassage(Side.L);
 					}
 					ProcesarParte(productor, parte, m_TEMP_estimulosResult);
-					m_TEMP_estimulosResult.Sort(m_comparadorRecibidas);
-					Procesar(user, flag2, result);
+					if (m_TEMP_estimulosResult.Count > 1)
+					{
+						m_TEMP_estimulosResult.Sort(m_comparadorRecibidas);
+					}
+					if (m_TEMP_estimulosResult.Count > 0)
+					{
+						Procesar(user, flag2, result);
+					}
 				}
 			}
 			finally

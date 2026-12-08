@@ -1,10 +1,36 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Assets._ReusableScripts.PhysicsScripts
 {
 	public abstract class ColisionBasicaV2 : IClearable, IColisionDataInyector
 	{
+		private static readonly Dictionary<Rigidbody, IStepVelocitySaverEmulated> s_velocitySaverCache = new Dictionary<Rigidbody, IStepVelocitySaverEmulated>(256);
+
+		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+		private static void ResetVelocitySaverCache()
+		{
+			s_velocitySaverCache.Clear();
+		}
+
+		private static IStepVelocitySaverEmulated GetOrAddVelocitySaver(Rigidbody rb)
+		{
+			if (s_velocitySaverCache.TryGetValue(rb, out var cached) && (!(cached is UnityEngine.Object unityObj) || unityObj != null))
+			{
+				return cached;
+			}
+			if (!rb.TryGetComponent<IStepVelocitySaverEmulated>(out var saver))
+			{
+				saver = rb.gameObject.AddComponent<EmulatedStepVelocitySaver>();
+			}
+			if (s_velocitySaverCache.Count > 2048)
+			{
+				s_velocitySaverCache.Clear();
+			}
+			s_velocitySaverCache[rb] = saver;
+			return saver;
+		}
 		private IStepVelocitySaverEmulated m_nosotrosSaver;
 
 		private IStepVelocitySaverEmulated m_otherRigidbodySaver;
@@ -114,13 +140,10 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			{
 				throw new ArgumentNullException("nosotrosSaver", "nosotrosSaver null reference.");
 			}
-			if (rigidbodyChocandonos != null)
+			Rigidbody otherRigid = rigidbodyChocandonos;
+			if (otherRigid != null)
 			{
-				m_otherRigidbodySaver = rigidbodyChocandonos.GetComponent<IStepVelocitySaverEmulated>();
-				if (m_otherRigidbodySaver == null)
-				{
-					m_otherRigidbodySaver = rigidbodyChocandonos.gameObject.AddComponent<EmulatedStepVelocitySaver>();
-				}
+				m_otherRigidbodySaver = GetOrAddVelocitySaver(otherRigid);
 				if (m_otherRigidbodySaver == m_nosotrosSaver)
 				{
 					throw new InvalidOperationException();

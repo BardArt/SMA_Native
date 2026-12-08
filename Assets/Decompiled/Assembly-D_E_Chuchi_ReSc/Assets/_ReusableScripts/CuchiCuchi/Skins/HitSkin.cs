@@ -63,6 +63,33 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 				}
 			}
 
+			public void Poblar(HitSkin skin, Collision collision, Vector3 normal, Vector3 point, BodyPartEnum parte)
+			{
+				if (skin == null)
+				{
+					throw new ArgumentNullException("skin", "skin null reference.");
+				}
+				hitSkin = skin;
+				if (partesImpactadas == null)
+				{
+					partesImpactadas = new List<BodyPartEnum>(1);
+				}
+				else if (partesImpactadas.Count > 0)
+				{
+					partesImpactadas.Clear();
+				}
+				partesImpactadas.Add(parte);
+				m_TEMp.Add(parte.ParseAParteHumana());
+				try
+				{
+					Poblar(skin, skin, skin.boneTarget, collision, normal, point, m_TEMp);
+				}
+				finally
+				{
+					m_TEMp.Clear();
+				}
+			}
+
 			protected override void OnClearPhysica()
 			{
 				base.OnClearPhysica();
@@ -297,11 +324,71 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		private List<BodyPartEnum> m_temp = new List<BodyPartEnum>();
 
+		private sealed class CachedSkinListeners
+		{
+			public int componentCount;
+
+			public ISkinOnCollisionEnterListiner[] enterListeners;
+
+			public ISkinOnCollisionStayListiner[] stayListeners;
+
+			public ISkinOnCollisionExitListiner[] exitListeners;
+
+			public IHitSkinCollisionListener hitListener;
+		}
+
 		private static List<ISkinOnCollisionEnterListiner> m_enterListenersTemp = new List<ISkinOnCollisionEnterListiner>();
 
 		private static List<ISkinOnCollisionStayListiner> m_stayListenersTemp = new List<ISkinOnCollisionStayListiner>();
 
 		private static List<ISkinOnCollisionExitListiner> m_exiListenersTemp = new List<ISkinOnCollisionExitListiner>();
+
+		private static readonly ISkinOnCollisionEnterListiner[] s_emptyEnterListeners = Array.Empty<ISkinOnCollisionEnterListiner>();
+
+		private static readonly ISkinOnCollisionStayListiner[] s_emptyStayListeners = Array.Empty<ISkinOnCollisionStayListiner>();
+
+		private static readonly ISkinOnCollisionExitListiner[] s_emptyExitListeners = Array.Empty<ISkinOnCollisionExitListiner>();
+
+		private static readonly Dictionary<GameObject, CachedSkinListeners> s_listenerCache = new Dictionary<GameObject, CachedSkinListeners>(256);
+
+		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+		private static void ResetListenerCache()
+		{
+			s_listenerCache.Clear();
+		}
+
+		private static CachedSkinListeners GetCachedListeners(GameObject go)
+		{
+			int componentCount = go.GetComponentCount();
+			if (s_listenerCache.TryGetValue(go, out var entry) && entry.componentCount == componentCount)
+			{
+				return entry;
+			}
+			if (entry == null)
+			{
+				if (s_listenerCache.Count > 2048)
+				{
+					s_listenerCache.Clear();
+				}
+				entry = new CachedSkinListeners();
+				s_listenerCache[go] = entry;
+			}
+			entry.componentCount = componentCount;
+			m_enterListenersTemp.Clear();
+			go.GetComponents(m_enterListenersTemp);
+			entry.enterListeners = (m_enterListenersTemp.Count > 0) ? m_enterListenersTemp.ToArray() : s_emptyEnterListeners;
+			m_enterListenersTemp.Clear();
+			m_stayListenersTemp.Clear();
+			go.GetComponents(m_stayListenersTemp);
+			entry.stayListeners = (m_stayListenersTemp.Count > 0) ? m_stayListenersTemp.ToArray() : s_emptyStayListeners;
+			m_stayListenersTemp.Clear();
+			m_exiListenersTemp.Clear();
+			go.GetComponents(m_exiListenersTemp);
+			entry.exitListeners = (m_exiListenersTemp.Count > 0) ? m_exiListenersTemp.ToArray() : s_emptyExitListeners;
+			m_exiListenersTemp.Clear();
+			go.TryGetComponent<IHitSkinCollisionListener>(out entry.hitListener);
+			return entry;
+		}
 
 		public IMassModifier massModifier => m_Saver.massModifier;
 
@@ -573,6 +660,25 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 
 		bool IBasicUser<Colision, Collision>.PoblarColision(Colision fromPool, Collision collision)
 		{
+			BodyPartEnum? fixedPart = requiereBodyPartEnumCalculo;
+			if (fixedPart.HasValue && !isDebug && !m_debugDrawColisionCalcules)
+			{
+				if (!collision.TryPromediarContactosRapido(m_promediarContactos, out var punto, out var contactNormal))
+				{
+					return false;
+				}
+				Vector3 surfaceNormal = -contactNormal;
+				if (surfaceNormal.sqrMagnitude > 1E-06f)
+				{
+					if (m_debugLog)
+					{
+						MonoBehaviour.print("**partes Impactadas");
+						MonoBehaviour.print(fixedPart.Value.ToString());
+					}
+					fromPool.Poblar(this, collision, surfaceNormal, punto, fixedPart.Value);
+					return true;
+				}
+			}
 			try
 			{
 				if (!CalcularPuntoYNormal(collision, null, out var hit, null, null, isDebug || m_debugDrawColisionCalcules))
@@ -609,26 +715,24 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			}
 			_ = m_debugDrawRelativeVelocity;
 			_ = m_debugDrawImpulse;
-			if (collision.chocandonosTieneRigidbody)
+			GameObject targetGo = collision.chocandonosTieneRigidbody ? collision.rigidbodyChocandonos.gameObject : collision.colliderChocandonos.gameObject;
+			CachedSkinListeners targetEntry = GetCachedListeners(targetGo);
+			ISkinOnCollisionEnterListiner[] enterListeners = targetEntry.enterListeners;
+			for (int i = 0; i < enterListeners.Length; i++)
 			{
-				collision.rigidbodyChocandonos.GetComponents(m_enterListenersTemp);
-			}
-			else
-			{
-				collision.colliderChocandonos.GetComponents(m_enterListenersTemp);
-			}
-			try
-			{
-				for (int i = 0; i < m_enterListenersTemp.Count; i++)
+				ISkinOnCollisionEnterListiner listener = enterListeners[i];
+				if (listener != null && (!(listener is UnityEngine.Object uo) || uo != null))
 				{
-					m_enterListenersTemp[i]?.OnEnter(collision, this);
+					listener.OnEnter(collision, this);
 				}
 			}
-			finally
+			GameObject colliderGo = collision.colliderChocandonos.gameObject;
+			CachedSkinListeners colliderEntry = ReferenceEquals(colliderGo, targetGo) ? targetEntry : GetCachedListeners(colliderGo);
+			IHitSkinCollisionListener hitListener = colliderEntry.hitListener;
+			if (hitListener != null && (!(hitListener is UnityEngine.Object uo2) || uo2 != null))
 			{
-				m_enterListenersTemp.Clear();
+				hitListener.OnEnter(collision);
 			}
-			collision.colliderChocandonos.GetComponent<IHitSkinCollisionListener>()?.OnEnter(collision);
 		}
 
 		protected virtual void OnStay(Colision collision)
@@ -643,26 +747,24 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			}
 			_ = m_debugDrawRelativeVelocity;
 			_ = m_debugDrawImpulse;
-			if (collision.chocandonosTieneRigidbody)
+			GameObject targetGo = collision.chocandonosTieneRigidbody ? collision.rigidbodyChocandonos.gameObject : collision.colliderChocandonos.gameObject;
+			CachedSkinListeners targetEntry = GetCachedListeners(targetGo);
+			ISkinOnCollisionStayListiner[] stayListeners = targetEntry.stayListeners;
+			for (int i = 0; i < stayListeners.Length; i++)
 			{
-				collision.rigidbodyChocandonos.GetComponents(m_stayListenersTemp);
-			}
-			else
-			{
-				collision.colliderChocandonos.GetComponents(m_stayListenersTemp);
-			}
-			try
-			{
-				for (int i = 0; i < m_stayListenersTemp.Count; i++)
+				ISkinOnCollisionStayListiner listener = stayListeners[i];
+				if (listener != null && (!(listener is UnityEngine.Object uo) || uo != null))
 				{
-					m_stayListenersTemp[i]?.OnStay(collision, this);
+					listener.OnStay(collision, this);
 				}
 			}
-			finally
+			GameObject colliderGo = collision.colliderChocandonos.gameObject;
+			CachedSkinListeners colliderEntry = ReferenceEquals(colliderGo, targetGo) ? targetEntry : GetCachedListeners(colliderGo);
+			IHitSkinCollisionListener hitListener = colliderEntry.hitListener;
+			if (hitListener != null && (!(hitListener is UnityEngine.Object uo2) || uo2 != null))
 			{
-				m_stayListenersTemp.Clear();
+				hitListener.OnStay(collision);
 			}
-			collision.colliderChocandonos.GetComponent<IHitSkinCollisionListener>()?.OnStay(collision);
 		}
 
 		protected virtual void OnExit(Colision lastCollision)
@@ -681,31 +783,41 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			}
 			_ = m_debugDrawRelativeVelocity;
 			_ = m_debugDrawImpulse;
+			GameObject targetGo = null;
 			if (lastCollision.chocandonosTieneRigidbody)
 			{
 				if ((bool)lastCollision.rigidbodyChocandonos)
 				{
-					lastCollision.rigidbodyChocandonos.GetComponents(m_exiListenersTemp);
+					targetGo = lastCollision.rigidbodyChocandonos.gameObject;
 				}
 			}
 			else if ((bool)lastCollision.colliderChocandonos)
 			{
-				lastCollision.colliderChocandonos.GetComponents(m_exiListenersTemp);
+				targetGo = lastCollision.colliderChocandonos.gameObject;
 			}
-			try
+			CachedSkinListeners targetEntry = null;
+			if (targetGo != null)
 			{
-				for (int i = 0; i < m_exiListenersTemp.Count; i++)
+				targetEntry = GetCachedListeners(targetGo);
+				ISkinOnCollisionExitListiner[] exitListeners = targetEntry.exitListeners;
+				for (int i = 0; i < exitListeners.Length; i++)
 				{
-					m_exiListenersTemp[i]?.OnExit(lastCollision, this);
+					ISkinOnCollisionExitListiner listener = exitListeners[i];
+					if (listener != null && (!(listener is UnityEngine.Object uo) || uo != null))
+					{
+						listener.OnExit(lastCollision, this);
+					}
 				}
-			}
-			finally
-			{
-				m_exiListenersTemp.Clear();
 			}
 			if (lastCollision.colliderChocandonos != null)
 			{
-				lastCollision.colliderChocandonos.GetComponent<IHitSkinCollisionListener>()?.OnExit(lastCollision);
+				GameObject colliderGo = lastCollision.colliderChocandonos.gameObject;
+				CachedSkinListeners colliderEntry = (targetEntry != null && ReferenceEquals(colliderGo, targetGo)) ? targetEntry : GetCachedListeners(colliderGo);
+				IHitSkinCollisionListener hitListener = colliderEntry.hitListener;
+				if (hitListener != null && (!(hitListener is UnityEngine.Object uo2) || uo2 != null))
+				{
+					hitListener.OnExit(lastCollision);
+				}
 			}
 		}
 

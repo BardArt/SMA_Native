@@ -10,6 +10,10 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		{
 			public sealed override bool Contains(IColisionEmuladaData data)
 			{
+				if (m_collidersSet.Count == 0)
+				{
+					return false;
+				}
 				Collider otherCollider = data.otherCollider;
 				if (otherCollider == null)
 				{
@@ -34,6 +38,10 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		{
 			public sealed override bool Contains(IColisionEmuladaData data)
 			{
+				if (m_rigidbodySet.Count == 0)
+				{
+					return false;
+				}
 				Rigidbody attachedRigidbody = data.otherCollider.attachedRigidbody;
 				if (attachedRigidbody == null)
 				{

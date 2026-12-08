@@ -1266,6 +1266,8 @@ namespace Assets._ReusableScripts.Globales.Updater
 
 		private Dictionary<int, List<(User, bool)>> m_enColaDeProcesarDeUpdateType = new Dictionary<int, List<(User, bool)>>();
 
+		private int m_queuedSlotChangesCount;
+
 		private Users users;
 
 		private Dictionary<Delegate, BaseInvokacion> m_invokacionDeDelegado = new Dictionary<Delegate, BaseInvokacion>();
@@ -1740,6 +1742,7 @@ namespace Assets._ReusableScripts.Globales.Updater
 					m_enColaDeProcesarDeUpdateType.Add(UpdateTypeIndex, value);
 				}
 				value.Add((user, add));
+				m_queuedSlotChangesCount++;
 				return;
 			}
 			HashSet<User> hashSet = users.usuariosDeEvento[UpdateTypeIndex];
@@ -1839,13 +1842,23 @@ namespace Assets._ReusableScripts.Globales.Updater
 
 		private void ProcesarEnCola(int updateType)
 		{
+			if (m_queuedSlotChangesCount == 0)
+			{
+				return;
+			}
 			if (m_actualizandoTipo.HasValue)
 			{
 				throw new InvalidOperationException("no se puede estar actualizando nada");
 			}
 			if (m_enColaDeProcesarDeUpdateType.TryGetValue(updateType, out var value) && value.Count > 0)
 			{
-				for (int i = 0; i < value.Count; i++)
+				int count = value.Count;
+				m_queuedSlotChangesCount -= count;
+				if (m_queuedSlotChangesCount < 0)
+				{
+					m_queuedSlotChangesCount = 0;
+				}
+				for (int i = 0; i < count; i++)
 				{
 					(User, bool) tuple = value[i];
 					ProcesUserSlot(tuple.Item1, tuple.Item2, updateType);

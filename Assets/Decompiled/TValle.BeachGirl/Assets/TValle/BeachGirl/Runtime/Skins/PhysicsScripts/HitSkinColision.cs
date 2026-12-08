@@ -19,6 +19,11 @@ namespace Assets.TValle.BeachGirl.Runtime.Skins.PhysicsScripts
 
 		public void Poblar(Skin skin, IStepVelocitySaverEmulated nosotrosSaver, Transform boneTarget, Collision collision, RaycastHit hit, IReadOnlyList<ParteDelCuerpoHumano> partesImpactadasCopia)
 		{
+			Poblar(skin, nosotrosSaver, boneTarget, collision, hit.normal, hit.point, partesImpactadasCopia);
+		}
+
+		public void Poblar(Skin skin, IStepVelocitySaverEmulated nosotrosSaver, Transform boneTarget, Collision collision, Vector3 normal, Vector3 point, IReadOnlyList<ParteDelCuerpoHumano> partesImpactadasCopia)
+		{
 			m_skin = skin;
 			if (m_partesHumanasImpactadas == null)
 			{
@@ -32,7 +37,7 @@ namespace Assets.TValle.BeachGirl.Runtime.Skins.PhysicsScripts
 			{
 				m_partesHumanasImpactadas.Add(partesImpactadasCopia[i]);
 			}
-			PoblarDesdeCollision(collision, hit.normal, hit.point, nosotrosSaver, boneTarget);
+			PoblarDesdeCollision(collision, normal, point, nosotrosSaver, boneTarget);
 		}
 
 		protected override void OnClearPhysica()

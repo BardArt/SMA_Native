@@ -267,6 +267,30 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Skins
 
 		private Dictionary<Muscle, MuscleCollisionBroadcaster> m_lazyLoadedBroadcasterDeMuscle = new Dictionary<Muscle, MuscleCollisionBroadcaster>();
 
+		[NonSerialized]
+		private float[] m_layerModsCache;
+
+		[NonSerialized]
+		private int m_layerModsCacheCount = -1;
+
+		private void EnsureLayerModsCache()
+		{
+			if (m_layerModsCache != null && m_layerModsCacheCount == m_modsDeLayer.Count)
+			{
+				return;
+			}
+			if (m_layerModsCache == null)
+			{
+				m_layerModsCache = new float[32];
+			}
+			float def = m_modsDeLayer.TryGetValue(new DiccLayer { layer = 0 }, out var d0) ? d0 : m_defaultLayerMod;
+			for (int i = 0; i < 32; i++)
+			{
+				m_layerModsCache[i] = m_modsDeLayer.TryGetValue(new DiccLayer { layer = i }, out var val) ? val : def;
+			}
+			m_layerModsCacheCount = m_modsDeLayer.Count;
+		}
+
 		public override GlobalUpdater.UpdateType? updateEvent1 => GlobalUpdater.UpdateType.fixedUpdate2;
 
 		public event OnFuerzasPorPenetracionHandler onFuerzasPorPenetracion;
@@ -1599,32 +1623,26 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Skins
 
 		private void ResolveCollisionPorPenetracion(IDictionary<DiccLayer, float> modDeForcePorColliderLayer, float inForceMod, ColisionBasicaV2 collision, BufferDeFuerzas buffer, bool debugDraw, bool debugLog, float emulatedMod = 0.2f, float physcisMod = 0.8f)
 		{
-			if (ResolveCollision(out var point, out var realForce, out var usedForce, modDeForcePorColliderLayer, inForceMod, collision, buffer, debugDraw, debugLog, emulatedMod, physcisMod))
+			EnsureLayerModsCache();
+			if (ResolveCollision(out var point, out var realForce, out var usedForce, m_layerModsCache, inForceMod, collision, buffer, debugDraw, debugLog, emulatedMod, physcisMod))
 			{
 				this.onFuerzasPorPenetracion?.Invoke(point, realForce, usedForce, collision, this);
 			}
 		}
 
-		private static void ResolveCollision(IDictionary<DiccLayer, float> modDeForcePorColliderLayer, float inForceMod, ColisionBasicaV2 collision, BufferDeFuerzas buffer, bool debugDraw, bool debugLog, float emulatedMod = 0.2f, float physcisMod = 0.8f)
+		private void ResolveCollision(IDictionary<DiccLayer, float> modDeForcePorColliderLayer, float inForceMod, ColisionBasicaV2 collision, BufferDeFuerzas buffer, bool debugDraw, bool debugLog, float emulatedMod = 0.2f, float physcisMod = 0.8f)
 		{
-			ResolveCollision(out var _, out var _, out var _, modDeForcePorColliderLayer, inForceMod, collision, buffer, debugDraw, debugLog, emulatedMod, physcisMod);
+			EnsureLayerModsCache();
+			ResolveCollision(out var _, out var _, out var _, m_layerModsCache, inForceMod, collision, buffer, debugDraw, debugLog, emulatedMod, physcisMod);
 		}
 
-		private static bool ResolveCollision(out Vector3 point, out Vector3 realForce, out Vector3 usedForce, IDictionary<DiccLayer, float> modDeForcePorColliderLayer, float inForceMod, ColisionBasicaV2 collision, BufferDeFuerzas buffer, bool debugDraw, bool debugLog, float emulatedMod = 0.2f, float physcisMod = 0.8f)
+		private static bool ResolveCollision(out Vector3 point, out Vector3 realForce, out Vector3 usedForce, float[] layerModsCache, float inForceMod, ColisionBasicaV2 collision, BufferDeFuerzas buffer, bool debugDraw, bool debugLog, float emulatedMod = 0.2f, float physcisMod = 0.8f)
 		{
 			point = Vector3.zero;
 			realForce = Vector3.zero;
 			usedForce = Vector3.zero;
-			if (!modDeForcePorColliderLayer.TryGetValue(new DiccLayer
-			{
-				layer = collision.colliderChocandonos.gameObject.layer
-			}, out var value))
-			{
-				value = modDeForcePorColliderLayer[new DiccLayer
-				{
-					layer = 0
-				}];
-			}
+			int layer = collision.colliderChocandonos.gameObject.layer;
+			float value = ((uint)layer < 32u) ? layerModsCache[layer] : layerModsCache[0];
 			inForceMod *= value;
 			float num = 0f;
 			if (collision.chocandonosTieneRigidbody)

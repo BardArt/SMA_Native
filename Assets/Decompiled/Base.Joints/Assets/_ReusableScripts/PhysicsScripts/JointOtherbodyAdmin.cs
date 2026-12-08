@@ -36,6 +36,8 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public float densityMod = 1f;
 
+		private Rigidbody m_cachedConnectedBody;
+
 		public override GlobalUpdater.UpdateType updateEvent1
 		{
 			get
@@ -56,11 +58,12 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		protected override void StartUnityEvent()
 		{
 			base.StartUnityEvent();
+			m_cachedConnectedBody = base.joint.connectedBody;
 		}
 
 		protected override void OnFix()
 		{
-			Rigidbody rigidbody = base.joint.connectedBody;
+			Rigidbody rigidbody = (m_cachedConnectedBody = base.joint.connectedBody);
 			if (!(rigidbody == null))
 			{
 				rigidbody.centerOfMass = base.configuracion.locaCenterOffMass;
@@ -86,14 +89,24 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public override void OnUpdateEvent1()
 		{
-			Rigidbody rigidbody = base.joint.connectedBody;
-			if ((object)rigidbody != null)
+			float maxVel = base.configuracion.maxVelocity;
+			if (maxVel <= 0f || maxVel >= 1E+10f)
 			{
-				Vector3 velocity = rigidbody.linearVelocity;
-				if (velocity.sqrMagnitude > base.configuracion.sqrMaxVelocity)
+				return;
+			}
+			Rigidbody rigidbody = m_cachedConnectedBody;
+			if (rigidbody == null)
+			{
+				rigidbody = (m_cachedConnectedBody = base.joint.connectedBody);
+				if (rigidbody == null)
 				{
-					rigidbody.linearVelocity = velocity.normalized * base.configuracion.maxVelocity;
+					return;
 				}
+			}
+			Vector3 velocity = rigidbody.linearVelocity;
+			if (velocity.sqrMagnitude > maxVel * maxVel)
+			{
+				rigidbody.linearVelocity = velocity.normalized * maxVel;
 			}
 		}
 	}

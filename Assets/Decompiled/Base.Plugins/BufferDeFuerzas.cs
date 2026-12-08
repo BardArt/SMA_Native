@@ -9,6 +9,9 @@ public class BufferDeFuerzas
 	[SerializeField]
 	private Rigidbody m_target;
 
+	[NonSerialized]
+	private Transform m_targetTransform;
+
 	[SerializeField]
 	private Vector3 m_currentFuerza;
 
@@ -36,6 +39,7 @@ public class BufferDeFuerzas
 	{
 		m_targetObj = targetObj;
 		m_target = Target;
+		m_targetTransform = ((Target != null) ? Target.transform : null);
 		if (Config != null)
 		{
 			config = Config;
@@ -50,17 +54,18 @@ public class BufferDeFuerzas
 			{
 				force *= -1f;
 			}
+			Transform targetTrans = (m_targetTransform != null) ? m_targetTransform : (m_targetTransform = m_target.transform);
 			if (m_currentFuerza.sqrMagnitude <= 0f)
 			{
 				m_currentFuerza = force;
-				m_localPoint = m_target.transform.InverseTransformPoint(point);
+				m_localPoint = targetTrans.InverseTransformPoint(point);
 				return;
 			}
 			float magnitude = m_currentFuerza.magnitude;
 			float magnitude2 = force.magnitude;
 			float num = magnitude + magnitude2;
 			m_currentFuerza += force;
-			Vector3 vector = m_target.transform.InverseTransformPoint(point);
+			Vector3 vector = targetTrans.InverseTransformPoint(point);
 			m_localPoint = m_localPoint * (magnitude / num) + vector * (magnitude2 / num);
 		}
 	}
@@ -77,16 +82,22 @@ public class BufferDeFuerzas
 		{
 			return;
 		}
+		if (m_currentFuerza.sqrMagnitude < 0.01f)
+		{
+			m_currentFuerza = Vector3.zero;
+			m_localPoint = Vector3.zero;
+			if (this.onFixedUpdated != null)
+			{
+				Transform idleTrans = (m_targetTransform != null) ? m_targetTransform : (m_targetTransform = m_target.transform);
+				this.onFixedUpdated.Invoke(Vector3.zero, idleTrans.position, this);
+			}
+			return;
+		}
+		Transform targetTrans = (m_targetTransform != null) ? m_targetTransform : (m_targetTransform = m_target.transform);
 		Vector3 vector = Vector3.zero;
-		Vector3 position = m_target.transform.TransformPoint(m_localPoint);
+		Vector3 position = targetTrans.TransformPoint(m_localPoint);
 		try
 		{
-			if (m_currentFuerza.sqrMagnitude < 0.01f)
-			{
-				m_currentFuerza = Vector3.zero;
-				m_localPoint = Vector3.zero;
-				return;
-			}
 			float num = Mathf.Clamp(config.time / Time.fixedDeltaTime, 1f, float.MaxValue);
 			vector = m_currentFuerza / num;
 			try

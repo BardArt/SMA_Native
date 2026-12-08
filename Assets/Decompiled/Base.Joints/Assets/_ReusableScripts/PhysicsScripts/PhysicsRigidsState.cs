@@ -6,7 +6,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 	{
 		public sealed override bool Contains(Collision collision)
 		{
-			if (collision.gameObject == null)
+			if (m_rigidbodySet.Count == 0)
 			{
 				return false;
 			}

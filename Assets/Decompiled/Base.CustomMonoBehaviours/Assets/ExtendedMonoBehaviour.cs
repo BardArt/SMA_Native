@@ -664,7 +664,12 @@ namespace Assets
 		public static bool TryGetHitFormCollider(Collider collider, Vector3 punto, Vector3 direction, bool castBothDirections, out RaycastHit hit, float distanceAdd = 0f, float distanceMod = 1f, bool debug = false, float addedDistanceOnFail = 1f)
 		{
 			bool queriesHitBackfaces = Physics.queriesHitBackfaces;
-			bool flag = (Physics.queriesHitBackfaces = collider is MeshCollider && !((MeshCollider)collider).convex);
+			bool flag = collider is MeshCollider mc && !mc.convex;
+			bool changedBackfaces = flag != queriesHitBackfaces;
+			if (changedBackfaces)
+			{
+				Physics.queriesHitBackfaces = flag;
+			}
 			castBothDirections = castBothDirections && !flag;
 			try
 			{
@@ -719,7 +724,10 @@ namespace Assets
 			}
 			finally
 			{
-				Physics.queriesHitBackfaces = queriesHitBackfaces;
+				if (changedBackfaces)
+				{
+					Physics.queriesHitBackfaces = queriesHitBackfaces;
+				}
 			}
 		}
 

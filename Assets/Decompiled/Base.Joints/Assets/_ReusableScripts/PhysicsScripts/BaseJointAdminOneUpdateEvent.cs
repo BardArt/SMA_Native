@@ -6,7 +6,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 	{
 		public new abstract GlobalUpdater.UpdateType updateEvent1 { get; set; }
 
-		public sealed override int updateEvent1Index => (int)updateEvent1;
+		public override int updateEvent1Index => (int)updateEvent1;
 
 		public sealed override void OnUpdateEvent2()
 		{

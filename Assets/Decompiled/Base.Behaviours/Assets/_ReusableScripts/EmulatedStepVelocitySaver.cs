@@ -63,11 +63,11 @@ namespace Assets._ReusableScripts
 
 		public Vector3 metrosPorSegundo => velocidadEnDeltaTime / Time.deltaTime;
 
-		public Vector3 physicsMetrosPorSegundo => m_fixedUpdateVelocityMetrosPorSegundo;
+		public Vector3 physicsMetrosPorSegundo => (m_usaRigidBody && m_rigid != null) ? m_rigid.linearVelocity : m_fixedUpdateVelocityMetrosPorSegundo;
 
 		public sealed override int updateEvent1Index => 48;
 
-		public sealed override int updateEvent2Index => 12;
+		public sealed override int updateEvent2Index => -1;
 
 		public Rigidbody rigid => m_rigid;
 

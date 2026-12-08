@@ -300,7 +300,10 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalcu
 			IResultado result = m_result;
 			if (!m_enSession)
 			{
-				m_result.Clear();
+				if (m_result.estado != ResultadoDeSessionBase.Estado.fuera)
+				{
+					m_result.Clear();
+				}
 				if (SessionPuedeComenzar(out var calculo))
 				{
 					m_enSession = true;
@@ -311,7 +314,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalcu
 				}
 				return;
 			}
-			if (SessionFinaliza())
+			if (SessionFinaliza(out var calculo2))
 			{
 				m_enSession = false;
 				m_tiempoDeInicioDeSession = null;
@@ -319,8 +322,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalcu
 				onSesionEnd();
 				return;
 			}
-			TCalculoResult calculo2 = default(TCalculoResult);
-			if (calculador.activado && calculador.cantidadDeCalculoConEstimulosEnFrameMasFuerteAMasDebil > 0 && AlgunCalculoAcumulable(out calculo2))
+			if (calculo2 != null)
 			{
 				result.Acumular(calculo2, this);
 				if (debugPrint)
@@ -369,8 +371,9 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalcu
 			return false;
 		}
 
-		private bool SessionFinaliza()
+		private bool SessionFinaliza(out TCalculoResult calculo)
 		{
+			calculo = default(TCalculoResult);
 			if (!m_enSession)
 			{
 				throw new InvalidOperationException();
@@ -384,7 +387,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.AI.Emociones.Handlers.SesionesCalcu
 				m_tiempoDelUltimoEstimulo = null;
 				return true;
 			}
-			if (!calculador.activado || calculador.cantidadDeCalculoConEstimulosEnFrameMasFuerteAMasDebil == 0 || !AlgunCalculoAcumulable(out var _))
+			if (!calculador.activado || calculador.cantidadDeCalculoConEstimulosEnFrameMasFuerteAMasDebil == 0 || !AlgunCalculoAcumulable(out calculo))
 			{
 				if (!m_tiempoDelUltimoEstimulo.HasValue)
 				{

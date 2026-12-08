@@ -13,15 +13,15 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public int contactCount;
 
-		public GameObject gameObject;
-
 		public Vector3 impulse;
 
 		public Vector3 relativeVelocity;
 
 		public Rigidbody rigidbody;
 
-		public Transform transform;
+		public GameObject gameObject => (rigidbody != null) ? rigidbody.gameObject : ((collider != null) ? collider.gameObject : null);
+
+		public Transform transform => (rigidbody != null) ? rigidbody.transform : ((collider != null) ? collider.transform : null);
 
 		private List<ContactPoint> m_contactos = new List<ContactPoint>(10);
 
@@ -31,26 +31,18 @@ namespace Assets._ReusableScripts.PhysicsScripts
 		{
 			collider = col.collider;
 			contactCount = Mathf.Min(col.contactCount, 10);
-			for (int i = 0; i < contactCount; i++)
-			{
-				m_contactos.Add(col.GetContact(i));
-			}
-			gameObject = col.gameObject;
 			impulse = col.impulse;
 			relativeVelocity = col.relativeVelocity;
 			rigidbody = col.rigidbody;
-			transform = col.transform;
 		}
 
 		public void Clear()
 		{
 			collider = null;
 			contactCount = 0;
-			gameObject = null;
 			impulse = Vector3.zero;
 			relativeVelocity = Vector3.zero;
 			rigidbody = null;
-			transform = null;
 			m_contactos.Clear();
 		}
 	}

@@ -49,11 +49,9 @@ namespace Assets.TValle.MeshCalcules.BeachGirl.Runtime.ColliderBaker
 
 		private void Instance_fixedUpdating(int fixedUpdateIndex, int fixedUpdateCount, int fixedUpdateRestantes)
 		{
-			if (fixedUpdateCount > 1 && fixedUpdateRestantes == 1)
-			{
-				m_altaPresicionV2?.Schedule();
-				m_altaPresicionV2?.Complete();
-			}
+			// OnUpdateEvent1 (onDynamicColliders) already bakes AltaPresicion every rendered frame right before physics.
+			// Re-baking a second time mid-frame resets MeshCollider.sharedMesh & hasModifiableContacts during physics substeps,
+			// invalidating PhysX persistent contact caches and triggering redundant OnCollisionEnter waves.
 		}
 
 		public override void OnUpdateEvent1()

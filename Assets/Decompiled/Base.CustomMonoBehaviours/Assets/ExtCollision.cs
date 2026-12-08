@@ -7,6 +7,54 @@ namespace Assets
 {
 	public static class ExtCollision
 	{
+		private static ContactPoint[] s_contactBuffer = new ContactPoint[64];
+
+		private static int FillContacts(Collision collision)
+		{
+			int contactCount = collision.contactCount;
+			if (contactCount <= 0)
+			{
+				return 0;
+			}
+			if (contactCount > s_contactBuffer.Length)
+			{
+				s_contactBuffer = new ContactPoint[Mathf.NextPowerOfTwo(contactCount)];
+			}
+			return collision.GetContacts(s_contactBuffer);
+		}
+
+		public static bool TryPromediarContactosRapido(this Collision collision, bool promediarContactos, out Vector3 punto, out Vector3 normal)
+		{
+			int count = collision.contactCount;
+			if (count <= 0)
+			{
+				punto = Vector3.zero;
+				normal = Vector3.zero;
+				return false;
+			}
+			if (!promediarContactos || count == 1)
+			{
+				ContactPoint contact = collision.GetContact(0);
+				punto = contact.point;
+				normal = contact.normal;
+				if (!normal.sqrMagnitude.AlmostEqualV2(1f))
+				{
+					normal = normal.normalized;
+				}
+				return true;
+			}
+			int n = FillContacts(collision);
+			punto = Vector3.zero;
+			normal = Vector3.zero;
+			for (int i = 0; i < n; i++)
+			{
+				normal += s_contactBuffer[i].normal;
+				punto += s_contactBuffer[i].point;
+			}
+			normal = normal.normalized;
+			punto /= (float)n;
+			return true;
+		}
 		public static float EnergiaTransferidaEnCollision(this Collision collision, Vector3 velocidadAntesDeCollision)
 		{
 			Rigidbody rigidbody = collision.rigidbody;
@@ -235,32 +283,53 @@ namespace Assets
 
 		public static void PromediarContactos(this Collision collision, out Vector3 punto, out Vector3 normal)
 		{
-			if (collision.AreContatctsBug())
+			int count = collision.contactCount;
+			if (count == 0)
 			{
 				throw new InvalidOperationException();
 			}
-			normal = (punto = Vector3.zero);
-			for (int i = 0; i < collision.contactCount; i++)
+			if (count == 1)
 			{
-				ContactPoint contact = collision.GetContact(i);
-				normal += contact.normal;
-				punto += contact.point;
+				ContactPoint contact = collision.GetContact(0);
+				punto = contact.point;
+				normal = contact.normal.normalized;
+				return;
+			}
+			int n = FillContacts(collision);
+			normal = (punto = Vector3.zero);
+			for (int i = 0; i < n; i++)
+			{
+				normal += s_contactBuffer[i].normal;
+				punto += s_contactBuffer[i].point;
 			}
 			normal = normal.normalized;
-			punto /= (float)collision.contactCount;
+			punto /= (float)n;
 		}
 
 		public static bool TryPromediarContactosSoloPara(this Collision collision, out Vector3 punto, out Vector3 normal, Collider soloPara)
 		{
-			if (collision.AreContatctsBug())
+			int count = collision.contactCount;
+			if (count == 0)
 			{
 				throw new InvalidOperationException();
 			}
 			normal = (punto = Vector3.zero);
 			int num = 0;
-			for (int i = 0; i < collision.contactCount; i++)
+			if (count == 1)
 			{
-				ContactPoint contact = collision.GetContact(i);
+				ContactPoint contact = collision.GetContact(0);
+				if (contact.thisCollider != soloPara)
+				{
+					return false;
+				}
+				normal = contact.normal.normalized;
+				punto = contact.point;
+				return true;
+			}
+			int n = FillContacts(collision);
+			for (int i = 0; i < n; i++)
+			{
+				ContactPoint contact = s_contactBuffer[i];
 				if (!(contact.thisCollider != soloPara))
 				{
 					num++;

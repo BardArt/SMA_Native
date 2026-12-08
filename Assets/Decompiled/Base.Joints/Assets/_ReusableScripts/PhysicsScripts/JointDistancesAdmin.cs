@@ -236,6 +236,8 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			}
 		}
 
+		public override int updateEvent1Index => -1;
+
 		public DistanciasDeJointModificable estirable => m_DistanciasDeJointModificable;
 
 		public float maxLocalLimit
