@@ -76,9 +76,9 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.MotionControllers
 
 		private const float RUN_MAX_INPUT = 0.75f;
 
-		private const float ACCEL_SMOOTH_TIME = 0.1f;
+		private const float ACCEL_SMOOTH_TIME = 0.25f;
 
-		private const float DECEL_SMOOTH_TIME = 0.075f;
+		private const float DECEL_SMOOTH_TIME = 0.05f;
 
 		private const float STOP_EPSILON = 0.002f;
 
