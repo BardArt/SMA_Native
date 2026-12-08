@@ -13,9 +13,9 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 		{
 			public JointDrivesAdminV2.Configuracion jointDrivesAdmin = new JointDrivesAdminV2.Configuracion
 			{
-				xDrive = new JointDriveConfiguration(4000f, 0f),
-				yDrive = new JointDriveConfiguration(4000f, 0f),
-				zDrive = new JointDriveConfiguration(15000f, 0f)
+				xDrive = new JointDriveConfiguration(4000f, 125f),
+				yDrive = new JointDriveConfiguration(4000f, 125f),
+				zDrive = new JointDriveConfiguration(15000f, 240f)
 			};
 		}
 
@@ -111,8 +111,27 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 
 		private void StartJointDrivesAdmin()
 		{
-			m_JointDrivesAdmin.configuracion = configuraciones.jointDrivesAdmin;
+			JointDrivesAdminV2.Configuracion cfg = (JointDrivesAdminV2.Configuracion)configuraciones.jointDrivesAdmin.Clone();
+			EnsureCriticalDamper(cfg.xDrive);
+			EnsureCriticalDamper(cfg.yDrive);
+			EnsureCriticalDamper(cfg.zDrive);
+			m_JointDrivesAdmin.configuracion = cfg;
 			m_JointDrivesAdmin.ManualStart();
+		}
+
+		private static void EnsureCriticalDamper(JointDriveConfiguration drive)
+		{
+			if (drive == null || drive.spring <= 0f)
+			{
+				return;
+			}
+			// Prevents undamped PhysX 5 high-frequency jitter on low-mass labia chains
+			// (serialized prefabs previously stored damper = 0 on all 3 axes)
+			float minDamper = Mathf.Sqrt(drive.spring) * 1.9f;
+			if (drive.damper < minDamper)
+			{
+				drive.damper = minDamper;
+			}
 		}
 	}
 }

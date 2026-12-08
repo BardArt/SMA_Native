@@ -186,7 +186,7 @@ namespace Assets.TValle.BeachGirl.Runtime.PhysicsScripts.Chains.CharacterScripts
 					maxDepenetrationVelocity = 0.03f;
 					maxVelocity = 0.1f;
 					solverIterations = 12;
-					solverVelocityIterations = 1;
+					solverVelocityIterations = 4;
 					angularDrag = 0.1f;
 					drag = 0.1f;
 				}

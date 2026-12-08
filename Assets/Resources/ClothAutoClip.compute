@@ -1,0 +1,561 @@
+#pragma kernel ClearGrid
+#pragma kernel InsertSamples
+#pragma kernel QueryPushOut
+#pragma kernel QueryTuckInner
+#pragma kernel WeldCombine
+#pragma kernel SmoothWeldDelta
+#pragma kernel ApplyDelta
+
+// Must match ClothAutoClipGrid.GridSize (power of 2)
+#define GRID_SIZE 65536u
+#define GRID_MASK 65535u
+#define INVALID_INDEX 0xFFFFFFFFu
+#define MAX_STEPS_PER_CELL 256
+
+struct SurfaceSampleRef
+{
+    uint i0;
+    uint i1;
+    uint i2;
+    uint zoneMask;
+    float w0;
+    float w1;
+};
+
+struct SamplePoint
+{
+    float3 pos;
+    uint zoneMask;
+    float3 norm;
+    uint layerIndex;
+};
+
+struct GridNode
+{
+    uint sampleIndex;
+    uint next;
+};
+
+// Spatial hash grid buffers
+RWStructuredBuffer<uint> _CellHead;
+RWStructuredBuffer<uint> _Counters; // [0] = nodeCount, [1] = sampleCount
+RWStructuredBuffer<SamplePoint> _SamplePool;
+RWStructuredBuffer<GridNode> _Nodes;
+
+// Source / target mesh buffers
+RWByteAddressBuffer _VertexBuffer;
+StructuredBuffer<SurfaceSampleRef> _SampleRefs;
+StructuredBuffer<uint> _VertexZones;
+StructuredBuffer<float> _VertexChordPad;
+
+// Welded topology buffers (UV-seam & hem safe)
+StructuredBuffer<uint> _VertToWeld;
+StructuredBuffer<uint2> _WeldVertRange;      // (start, count)
+StructuredBuffer<uint> _WeldVertIndices;
+StructuredBuffer<uint2> _WeldNeighborRange;  // (start, count)
+StructuredBuffer<uint> _WeldNeighborIndices;
+
+// Scratch displacement buffers
+// xyz = displacement in character space, w = required magnitude along raw direction
+RWStructuredBuffer<float4> _RawDelta;
+RWStructuredBuffer<float4> _WeldRaw;
+RWStructuredBuffer<float4> _WeldDeltaIn;
+RWStructuredBuffer<float4> _WeldDeltaOut;
+
+// Transform matrices between mesh buffer space and canonical character space
+float4x4 _ToCharSpace;
+float4x4 _FromCharSpace;
+
+// Grid & mesh parameters
+uint _MaxNodes;
+uint _MaxSamples;
+uint _SampleRefCount;
+uint _VertexCount;
+uint _WeldCount;
+uint _VertexStride;
+uint _InsertLayer;
+uint _TargetLayer;
+uint _GarmentZoneMask;
+uint _InsertZoneOverride;
+uint _UseVertexZoneFilter;
+
+float _CellSize;
+float3 _ClipAabbMin;
+float3 _ClipAabbMax;
+
+// Push-out / tuck-in parameters
+float _BaseClearance;
+float _SameUpperClearance;
+float _MinNormalDot;
+float _MaxPenetration;
+float _MaxPush;
+float _SearchRadius;
+
+float _TuckMargin;
+float _MaxTuckPenetration;
+float _MaxTuck;
+float _SmoothWeight;
+
+uint HashCell(int3 c)
+{
+    uint hx = (uint)c.x * 73856093u;
+    uint hy = (uint)c.y * 19349663u;
+    uint hz = (uint)c.z * 83492791u;
+    return (hx ^ hy ^ hz) & GRID_MASK;
+}
+
+float3 SafeNormalize(float3 v, float3 fallback)
+{
+    float lenSq = dot(v, v);
+    if (lenSq > 1e-12)
+    {
+        return v * rsqrt(lenSq);
+    }
+    return fallback;
+}
+
+[numthreads(256, 1, 1)]
+void ClearGrid(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx < GRID_SIZE)
+    {
+        _CellHead[idx] = INVALID_INDEX;
+    }
+    if (idx == 0u)
+    {
+        _Counters[0] = 0u;
+        _Counters[1] = 0u;
+    }
+}
+
+// Each uniform ~5mm surface sample inserts into EXACTLY 1 cell (zero multi-cell AABB bloat).
+[numthreads(64, 1, 1)]
+void InsertSamples(uint3 id : SV_DispatchThreadID)
+{
+    uint sIdx = id.x;
+    if (sIdx >= _SampleRefCount)
+    {
+        return;
+    }
+
+    SurfaceSampleRef sr = _SampleRefs[sIdx];
+    float w0 = sr.w0;
+    float w1 = sr.w1;
+    float w2 = 1.0 - w0 - w1;
+
+    uint o0 = sr.i0 * _VertexStride;
+    float3 pLocal = asfloat(_VertexBuffer.Load3(o0)) * w0;
+    float3 nLocal = asfloat(_VertexBuffer.Load3(o0 + 12u)) * w0;
+
+    if (w1 > 1e-5)
+    {
+        uint o1 = sr.i1 * _VertexStride;
+        pLocal += asfloat(_VertexBuffer.Load3(o1)) * w1;
+        nLocal += asfloat(_VertexBuffer.Load3(o1 + 12u)) * w1;
+    }
+    if (w2 > 1e-5)
+    {
+        uint o2 = sr.i2 * _VertexStride;
+        pLocal += asfloat(_VertexBuffer.Load3(o2)) * w2;
+        nLocal += asfloat(_VertexBuffer.Load3(o2 + 12u)) * w2;
+    }
+
+    float3 pos = mul(_ToCharSpace, float4(pLocal, 1.0)).xyz;
+
+    // Fast AABB cull against active garment bounds
+    if (any(pos < _ClipAabbMin) || any(pos > _ClipAabbMax))
+    {
+        return;
+    }
+
+    float3 norm = SafeNormalize(mul((float3x3)_ToCharSpace, nLocal), float3(0.0, 1.0, 0.0));
+
+    uint poolIdx;
+    InterlockedAdd(_Counters[1], 1u, poolIdx);
+    if (poolIdx >= _MaxSamples)
+    {
+        return;
+    }
+
+    SamplePoint sp;
+    sp.pos = pos;
+    sp.zoneMask = (_InsertZoneOverride != 0u) ? _InsertZoneOverride : sr.zoneMask;
+    sp.norm = norm;
+    sp.layerIndex = _InsertLayer;
+    _SamplePool[poolIdx] = sp;
+
+    uint nodeIdx;
+    InterlockedAdd(_Counters[0], 1u, nodeIdx);
+    if (nodeIdx >= _MaxNodes)
+    {
+        return;
+    }
+
+    int3 cell = (int3)floor(pos / _CellSize);
+    uint h = HashCell(cell);
+    uint prevHead;
+    InterlockedExchange(_CellHead[h], nodeIdx, prevHead);
+
+    GridNode gn;
+    gn.sampleIndex = poolIdx;
+    gn.next = prevHead;
+    _Nodes[nodeIdx] = gn;
+}
+
+// Fast 2x2x2 (8-cell) point-plane query with 100% order-independent accumulation.
+// Guaranteed search radius = 0.5 * _CellSize (with CellSize = 0.036m -> 1.8 cm radius).
+[numthreads(64, 1, 1)]
+void QueryPushOut(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    uint byteOffset = idx * _VertexStride;
+    float3 pLocal = asfloat(_VertexBuffer.Load3(byteOffset));
+    float3 nLocal = asfloat(_VertexBuffer.Load3(byteOffset + 12u));
+
+    float3 p = mul(_ToCharSpace, float4(pLocal, 1.0)).xyz;
+    float3 nv = SafeNormalize(mul((float3x3)_ToCharSpace, nLocal), float3(0.0, 1.0, 0.0));
+
+    float chordPad = _VertexChordPad[idx];
+    float searchRadiusSq = _SearchRadius * _SearchRadius;
+
+    float invCell = 1.0 / _CellSize;
+    int3 baseCell = (int3)floor(p * invCell - 0.5);
+
+    float3 accumPushDir = float3(0.0, 0.0, 0.0);
+    float accumWeight = 0.0;
+    float weightedReqSum = 0.0;
+    float maxRequiredPush = 0.0;
+
+    [unroll]
+    for (int dz = 0; dz <= 1; dz++)
+    {
+        [unroll]
+        for (int dy = 0; dy <= 1; dy++)
+        {
+            [unroll]
+            for (int dx = 0; dx <= 1; dx++)
+            {
+                uint h = HashCell(baseCell + int3(dx, dy, dz));
+                uint nodeIdx = _CellHead[h];
+
+                int steps = 0;
+                while (nodeIdx != INVALID_INDEX && steps < MAX_STEPS_PER_CELL)
+                {
+                    GridNode gn = _Nodes[nodeIdx];
+                    nodeIdx = gn.next;
+                    steps++;
+
+                    SamplePoint sp = _SamplePool[gn.sampleIndex];
+                    if (sp.layerIndex >= _TargetLayer)
+                    {
+                        continue;
+                    }
+                    if ((sp.zoneMask & _GarmentZoneMask) == 0u)
+                    {
+                        continue;
+                    }
+
+                    float3 diff = p - sp.pos;
+                    float distSq = dot(diff, diff);
+                    if (distSq >= searchRadiusSq)
+                    {
+                        continue;
+                    }
+
+                    float nDot = dot(nv, sp.norm);
+                    if (nDot < _MinNormalDot)
+                    {
+                        continue;
+                    }
+
+                    float signedDist = dot(diff, sp.norm);
+                    if (signedDist < -_MaxPenetration)
+                    {
+                        continue;
+                    }
+
+                    // Reject off-edge lateral samples
+                    float tangSq = max(0.0, distSq - signedDist * signedDist);
+                    if (tangSq > 0.000064 && tangSq > distSq * 0.65)
+                    {
+                        continue;
+                    }
+
+                    float clearance = (sp.layerIndex == 0u ? _BaseClearance : _SameUpperClearance) + chordPad;
+                    float required = clearance - signedDist;
+                    if (required <= 0.0)
+                    {
+                        continue;
+                    }
+
+                    float angleFade = saturate((nDot - _MinNormalDot) / max(0.25, 1.0 - _MinNormalDot));
+                    // Inverse-square distance weighting makes the closest local surface dominate cleanly
+                    float w = required * (0.25 + 0.75 * angleFade) / (distSq + 0.000016);
+                    float effectiveReq = required * lerp(0.5, 1.0, angleFade);
+
+                    accumPushDir += sp.norm * w;
+                    accumWeight += w;
+                    weightedReqSum += effectiveReq * w;
+
+                    if (effectiveReq > maxRequiredPush && distSq < (searchRadiusSq * 0.55))
+                    {
+                        maxRequiredPush = effectiveReq;
+                    }
+                }
+            }
+        }
+    }
+
+    if (accumWeight <= 1e-8)
+    {
+        _RawDelta[idx] = float4(0.0, 0.0, 0.0, 0.0);
+        return;
+    }
+
+    float3 pushDir = SafeNormalize(accumPushDir, nv);
+    float avgReq = weightedReqSum / accumWeight;
+    float pushMag = min(lerp(avgReq, max(avgReq, maxRequiredPush), 0.35), _MaxPush);
+    _RawDelta[idx] = float4(pushDir * pushMag, pushMag);
+}
+
+[numthreads(64, 1, 1)]
+void QueryTuckInner(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    uint byteOffset = idx * _VertexStride;
+    float3 pLocal = asfloat(_VertexBuffer.Load3(byteOffset));
+    float3 p = mul(_ToCharSpace, float4(pLocal, 1.0)).xyz;
+
+    // Fast AABB early-out (skips head/arms/hands/legs/feet instantly during body micro-tuck!)
+    if (any(p < _ClipAabbMin) || any(p > _ClipAabbMax))
+    {
+        _RawDelta[idx] = float4(0.0, 0.0, 0.0, 0.0);
+        return;
+    }
+
+    float3 nLocal = asfloat(_VertexBuffer.Load3(byteOffset + 12u));
+    float3 nv = SafeNormalize(mul((float3x3)_ToCharSpace, nLocal), float3(0.0, 1.0, 0.0));
+    uint vertZone = (_UseVertexZoneFilter != 0u) ? _VertexZones[idx] : 0xFFFFFFFFu;
+
+    float searchRadiusSq = _SearchRadius * _SearchRadius;
+    float invCell = 1.0 / _CellSize;
+    int3 baseCell = (int3)floor(p * invCell - 0.5);
+
+    float3 accumInward = float3(0.0, 0.0, 0.0);
+    float accumWeight = 0.0;
+    float weightedTuckSum = 0.0;
+    float maxRequiredTuck = 0.0;
+
+    [unroll]
+    for (int dz = 0; dz <= 1; dz++)
+    {
+        [unroll]
+        for (int dy = 0; dy <= 1; dy++)
+        {
+            [unroll]
+            for (int dx = 0; dx <= 1; dx++)
+            {
+                uint h = HashCell(baseCell + int3(dx, dy, dz));
+                uint nodeIdx = _CellHead[h];
+
+                int steps = 0;
+                while (nodeIdx != INVALID_INDEX && steps < MAX_STEPS_PER_CELL)
+                {
+                    GridNode gn = _Nodes[nodeIdx];
+                    nodeIdx = gn.next;
+                    steps++;
+
+                    SamplePoint sp = _SamplePool[gn.sampleIndex];
+                    if ((sp.zoneMask & vertZone) == 0u)
+                    {
+                        continue;
+                    }
+
+                    float3 diff = p - sp.pos;
+                    float distSq = dot(diff, diff);
+                    if (distSq >= searchRadiusSq)
+                    {
+                        continue;
+                    }
+
+                    // Opposite inner skirt wall behind legs has nDot < 0 -> ignored!
+                    float nDot = dot(nv, sp.norm);
+                    if (nDot < _MinNormalDot)
+                    {
+                        continue;
+                    }
+
+                    // signedDist > 0: inner layer poking OUT in front of outer layer
+                    // signedDist < -_TuckMargin: safely inside (e.g. legs/panties under loose skirt) -> untouched!
+                    float signedDist = dot(diff, sp.norm);
+                    if (signedDist <= -_TuckMargin || signedDist > _MaxTuckPenetration)
+                    {
+                        continue;
+                    }
+
+                    // Reject exposed vertices laterally outside open hems/cuffs/necklines
+                    float tangSq = max(0.0, distSq - signedDist * signedDist);
+                    if (tangSq > 0.000036 && tangSq > distSq * 0.50)
+                    {
+                        continue;
+                    }
+
+                    float requiredTuck = signedDist + _TuckMargin;
+                    float angleFade = saturate((nDot - _MinNormalDot) / max(0.25, 1.0 - _MinNormalDot));
+                    float w = requiredTuck * (0.25 + 0.75 * angleFade) / (distSq + 0.000016);
+
+                    accumInward += (-sp.norm) * w;
+                    accumWeight += w;
+                    weightedTuckSum += requiredTuck * w;
+                    if (requiredTuck > maxRequiredTuck && distSq < (searchRadiusSq * 0.55))
+                    {
+                        maxRequiredTuck = requiredTuck;
+                    }
+                }
+            }
+        }
+    }
+
+    if (accumWeight <= 1e-8)
+    {
+        _RawDelta[idx] = float4(0.0, 0.0, 0.0, 0.0);
+        return;
+    }
+
+    float3 tuckDir = SafeNormalize(accumInward, -nv);
+    float avgTuck = weightedTuckSum / accumWeight;
+    float tuckMag = min(lerp(avgTuck, max(avgTuck, maxRequiredTuck), 0.35), _MaxTuck);
+    _RawDelta[idx] = float4(tuckDir * tuckMag, tuckMag);
+}
+
+[numthreads(64, 1, 1)]
+void WeldCombine(uint3 id : SV_DispatchThreadID)
+{
+    uint wIdx = id.x;
+    if (wIdx >= _WeldCount)
+    {
+        return;
+    }
+
+    uint2 range = _WeldVertRange[wIdx];
+    uint start = range.x;
+    uint count = range.y;
+
+    float3 sumDir = float3(0.0, 0.0, 0.0);
+    float maxMag = 0.0;
+    float3 maxVec = float3(0.0, 0.0, 0.0);
+
+    for (uint i = 0u; i < count; i++)
+    {
+        uint vIdx = _WeldVertIndices[start + i];
+        float4 d = _RawDelta[vIdx];
+        if (d.w > 0.0)
+        {
+            sumDir += d.xyz;
+            if (d.w > maxMag)
+            {
+                maxMag = d.w;
+                maxVec = d.xyz;
+            }
+        }
+    }
+
+    float4 result;
+    if (maxMag > 0.0)
+    {
+        float3 dir = SafeNormalize(sumDir, SafeNormalize(maxVec, float3(0.0, 1.0, 0.0)));
+        result = float4(dir * maxMag, maxMag);
+    }
+    else
+    {
+        result = float4(0.0, 0.0, 0.0, 0.0);
+    }
+
+    _WeldRaw[wIdx] = result;
+    _WeldDeltaOut[wIdx] = result;
+}
+
+[numthreads(64, 1, 1)]
+void SmoothWeldDelta(uint3 id : SV_DispatchThreadID)
+{
+    uint wIdx = id.x;
+    if (wIdx >= _WeldCount)
+    {
+        return;
+    }
+
+    float4 cur = _WeldDeltaIn[wIdx];
+    float4 raw = _WeldRaw[wIdx];
+
+    uint2 nRange = _WeldNeighborRange[wIdx];
+    uint start = nRange.x;
+    uint count = nRange.y;
+
+    if (count == 0u)
+    {
+        _WeldDeltaOut[wIdx] = cur;
+        return;
+    }
+
+    float3 avg = float3(0.0, 0.0, 0.0);
+    for (uint i = 0u; i < count; i++)
+    {
+        uint nb = _WeldNeighborIndices[start + i];
+        avg += _WeldDeltaIn[nb].xyz;
+    }
+    avg /= (float)count;
+
+    float3 blended = lerp(cur.xyz, avg, _SmoothWeight);
+
+    if (raw.w > 1e-6)
+    {
+        float3 rawDir = raw.xyz / raw.w;
+        float proj = dot(blended, rawDir);
+        if (proj < raw.w)
+        {
+            blended += rawDir * (raw.w - proj);
+        }
+    }
+
+    float mag = length(blended);
+    if (mag > _MaxPush)
+    {
+        blended *= (_MaxPush / mag);
+        mag = _MaxPush;
+    }
+
+    _WeldDeltaOut[wIdx] = float4(blended, mag);
+}
+
+[numthreads(64, 1, 1)]
+void ApplyDelta(uint3 id : SV_DispatchThreadID)
+{
+    uint idx = id.x;
+    if (idx >= _VertexCount)
+    {
+        return;
+    }
+
+    uint wIdx = _VertToWeld[idx];
+    float4 d = _WeldDeltaIn[wIdx];
+    if (dot(d.xyz, d.xyz) < 1e-12)
+    {
+        return;
+    }
+
+    float3 bufDelta = mul((float3x3)_FromCharSpace, d.xyz);
+    uint byteOffset = idx * _VertexStride;
+    float3 pos = asfloat(_VertexBuffer.Load3(byteOffset));
+    _VertexBuffer.Store3(byteOffset, asuint(pos + bufDelta));
+}

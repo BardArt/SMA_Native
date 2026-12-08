@@ -208,7 +208,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 					maxDepenetrationVelocity = 0.1f;
 					maxVelocity = 0.1f;
 					solverIterations = 12;
-					solverVelocityIterations = 1;
+					solverVelocityIterations = 4;
 				}
 			}
 
@@ -274,7 +274,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 					maxDepenetrationVelocity = 0.3f;
 					maxVelocity = 0.1f;
 					solverIterations = 12;
-					solverVelocityIterations = 1;
+					solverVelocityIterations = 4;
 				}
 			}
 
@@ -345,7 +345,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 					maxDepenetrationVelocity = 0.3f;
 					maxVelocity = 0.1f;
 					solverIterations = 12;
-					solverVelocityIterations = 1;
+					solverVelocityIterations = 4;
 				}
 			}
 
