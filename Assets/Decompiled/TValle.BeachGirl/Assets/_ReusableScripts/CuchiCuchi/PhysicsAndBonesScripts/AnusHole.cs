@@ -5,7 +5,6 @@ using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets.TValle.BeachGirl;
 using Assets.TValle.BeachGirl.Sexual;
 using Assets._ReusableScripts.CuchiCuchi.Scriptables;
-using Assets._ReusableScripts.CuchiCuchi.SoftBody;
 using Assets._ReusableScripts.Globales;
 using UnityEngine;
 
@@ -296,7 +295,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts
 			componentNotNull.Init(targetToDef);
 			InitSuavidad();
 			IgnorarCollisionesConSigoMismo();
-			HolePBDController.TrySetupAnus(this);
 		}
 
 		protected sealed override bool CercaDeHardPointsExtra()

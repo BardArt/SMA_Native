@@ -1058,9 +1058,11 @@ namespace Assets._ReusableScripts.CuchiCuchi
 
 		private void UpdateCurrentDeep(Transform holeEntrada)
 		{
-			if (m_worldlargo == 0f)
+			if (!(m_worldlargo > 0f))
 			{
-				Debug.LogError("Pene largo es zero", this);
+				m_worldlargoInsideHole = 0f;
+				m_worldlargoInsideHoleMod = 0f;
+				return;
 			}
 			PenisPart penisPart = m_penisPartsInOrder[0];
 			float num = penisPart.worldDistanceParteTipToHole + penisPart.GetRealWorldPartLargo() * (2f / 3f);

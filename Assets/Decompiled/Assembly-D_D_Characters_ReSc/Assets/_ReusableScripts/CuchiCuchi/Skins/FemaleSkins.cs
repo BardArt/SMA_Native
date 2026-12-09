@@ -909,7 +909,11 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 				AddTo(partes.nalgaAperturas.r.boneTarget);
 				foreach (Collider skinsCollider in skinsColliders)
 				{
-					skinsCollider.contactOffset = configs.skinsContactOffset;
+					var bodyPart = skinsCollider.GetComponentInParent<BodyPartCollider>();
+					if (bodyPart == null || bodyPart.collidersSet == null || !bodyPart.collidersSet.Contains(skinsCollider))
+					{
+						skinsCollider.contactOffset = configs.skinsContactOffset;
+					}
 					skinsCollider.hasModifiableContacts = true;
 				}
 				foreach (HitSkinBasica hitSkin3 in hitSkins)

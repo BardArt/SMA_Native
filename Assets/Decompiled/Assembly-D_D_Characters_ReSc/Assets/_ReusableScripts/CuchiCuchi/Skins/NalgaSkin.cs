@@ -4,7 +4,6 @@ using Assets._ReusableScripts.Bones.V2;
 using Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Nalgas;
 using Assets._ReusableScripts.CuchiCuchi.Ropa;
 using Assets._ReusableScripts.CuchiCuchi.Scriptables;
-using Assets._ReusableScripts.CuchiCuchi.SoftBody;
 using Assets._ReusableScripts.Globales;
 using Assets._ReusableScripts.Globales.Updater;
 using Assets._ReusableScripts.PhysicsScripts;
@@ -30,10 +29,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		private ArmatureSkins m_ArmatureSkins;
 
 		private Side m_side;
-
-		private Transform m_softBodyAnchor;
-
-		private SoftBodyJiggleDriver m_softBodyDriver;
 
 		public ManualCollision manualCollision => m_collisionesManuales;
 
@@ -93,7 +88,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 			NalgasBonesMap nalgasBonesMap = Singleton<MapasDeHuesos>.instance.mapas.nalgasBonesMap;
 			Transform transform = base.owner.animator.transform.FindDeepChild(nalgasBonesMap.centerOfMass.Get_FullName(side2));
 			Transform physicsBone = base.owner.animator.transform.FindDeepChild(nalgasBonesMap.physicsTrack.Get_FullName(side2));
-			m_softBodyAnchor = physicsBone;
 			Transform scaler = base.owner.animator.transform.FindDeepChild(nalgasBonesMap.scaler.Get_FullName(side2));
 			Transform damper = base.owner.animator.transform.FindDeepChild(nalgasBonesMap.damperTrack.Get_FullName(side2));
 			m_TrasnFormFollower = transform.GetComponentNotNull<BoneFollower>();
@@ -140,18 +134,6 @@ namespace Assets._ReusableScripts.CuchiCuchi.Skins
 		private void M_NalgaJoint_stared(object obj)
 		{
 			StartMods();
-			TrySetupSoftBody();
-		}
-
-		private void TrySetupSoftBody()
-		{
-			if (!SoftBodyJiggleManager.ClaudeSoftBodyEnabled || m_softBodyDriver != null || m_softBodyAnchor == null || rigid == null)
-			{
-				return;
-			}
-			rigid.isKinematic = true;
-			rigid.useGravity = false;
-			m_softBodyDriver = SoftBodyJiggleManager.Register(rigid.transform, m_softBodyAnchor, SoftBodyJiggleManager.DefaultSmoothTime);
 		}
 
 		private void StartMods()

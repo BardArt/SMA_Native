@@ -64,7 +64,6 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 					}
 				}
 			}
-			ClaudeAmbientFleshBootstrap.RequestScan();
 		}
 
 		protected override void StartUnityEvent()
@@ -188,10 +187,6 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts
 			if (loadFromSelfCharacter && m_currentSelfCharSensores != null)
 			{
 				AddToVertexMotion(m_currentSelfCharSensores);
-			}
-			if (TryGetComponent<ClaudeAmbientFleshSensors>(out var component))
-			{
-				component.Reconcile();
 			}
 		}
 

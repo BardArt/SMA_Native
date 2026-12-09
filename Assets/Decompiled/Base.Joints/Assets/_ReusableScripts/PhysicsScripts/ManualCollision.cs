@@ -264,16 +264,6 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public Vector3 ultimaPuntoAplicada;
 
-		public float lastContactDepth => m_SmoothDepenetrationDistance;
-
-		public Vector3 lastContactDirection => m_SmoothDepenetrationDirections ?? Vector3.zero;
-
-		public float lastContactForceNewtons => (m_rigid != null) ? Mathf.Max(0f, m_rigid.mass * m_SmoothAcc) : 0f;
-
-		public Vector3 lastContactVelocityChange { get; private set; }
-
-		public Vector3 lastContactImpulse => (m_rigid != null) ? (lastContactVelocityChange * m_rigid.mass) : Vector3.zero;
-
 		private HashSet<ManualCollisionBody> bodiesRegistrados = new HashSet<ManualCollisionBody>();
 
 		[NonSerialized]
@@ -451,13 +441,11 @@ namespace Assets._ReusableScripts.PhysicsScripts
 
 		public void AfterCollisions()
 		{
-			lastContactVelocityChange = Vector3.zero;
 			if (m_rigid == null)
 			{
 				return;
 			}
-			int fixedFramesToCleanScaled = Mathf.Max(1, Mathf.RoundToInt((float)m_config.fixedFramesToClean * (0.008333334f / Mathf.Max(Time.fixedDeltaTime, 0.001f))));
-			if (cantidadDeDepenetracionesRegistradas == 0 && m_fixedFramesSinContanctos >= fixedFramesToCleanScaled && m_SmoothAcc == 0f && !m_SmoothDepenetrationDirections.HasValue && !m_SmoothUltimaPuntoAplicada.HasValue)
+			if (cantidadDeDepenetracionesRegistradas == 0 && m_fixedFramesSinContanctos >= m_config.fixedFramesToClean && m_SmoothAcc == 0f && !m_SmoothDepenetrationDirections.HasValue && !m_SmoothUltimaPuntoAplicada.HasValue)
 			{
 				return;
 			}
@@ -466,14 +454,14 @@ namespace Assets._ReusableScripts.PhysicsScripts
 				if (cantidadDeDepenetracionesRegistradas == 0)
 				{
 					_ = debugReport;
-					if (m_fixedFramesSinContanctos >= fixedFramesToCleanScaled)
+					if (m_fixedFramesSinContanctos >= m_config.fixedFramesToClean)
 					{
 						ultimaVelocidadAplicada = Vector3.zero;
 						ultimaPuntoAplicada = Vector3.zero;
 					}
 					else if (m_SmoothAcc > 0f && m_SmoothDepenetrationDirections.HasValue)
 					{
-						float x = Mathf.InverseLerp(fixedFramesToCleanScaled, 0f, m_fixedFramesSinContanctos);
+						float x = Mathf.InverseLerp(m_config.fixedFramesToClean, 0f, m_fixedFramesSinContanctos);
 						x = x.OutPow(2f);
 						if (m_config.applyAtPosition)
 						{
@@ -546,7 +534,6 @@ namespace Assets._ReusableScripts.PhysicsScripts
 						_ = debugDraw;
 						ultimaVelocidadAplicada = b * m_config.velocityMultiplicador / Time.fixedDeltaTime;
 						m_rigid.AddForce(ultimaVelocidadAplicada, ForceMode.VelocityChange);
-						lastContactVelocityChange = ultimaVelocidadAplicada;
 					}
 				}
 				else
@@ -581,7 +568,7 @@ namespace Assets._ReusableScripts.PhysicsScripts
 			finally
 			{
 				_ = debugReport;
-				if (cantidadDeDepenetracionesRegistradas == 0 && m_fixedFramesSinContanctos >= fixedFramesToCleanScaled)
+				if (cantidadDeDepenetracionesRegistradas == 0 && m_fixedFramesSinContanctos >= m_config.fixedFramesToClean)
 				{
 					m_SmoothAcc = 0f;
 					m_SmoothDepenetrationDistance = 0f;

@@ -181,6 +181,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Characters.Controllador
 				m_Finger.penisLinearChain.rootPunto.jointRigidbody.useGravity = false;
 				m_Finger.penisLinearChain.RestoreBasePositionRotation();
 				m_Finger.penisLinearChain.FixPointsEnOrdenAsc();
+				m_Finger.FlagUpdateSizesData();
 			}
 		}
 

@@ -225,21 +225,6 @@ namespace Assets.TValle.BeachGirl.Runtime.Males
 		{
 			usarScaleMod = false;
 			followScale = true;
-			switch (index)
-			{
-			case 0:
-				poitionOffset += new Vector3(0f, 0.002f, 0f);
-				rotationOffset *= Quaternion.Euler(new Vector3(0f, 0f, -10f));
-				break;
-			case 1:
-				poitionOffset += new Vector3(0f, -0.001f, 0f);
-				rotationOffset *= Quaternion.Euler(new Vector3(0f, 0f, 5f));
-				break;
-			default:
-				throw new ArgumentOutOfRangeException(index.ToString());
-			case -1:
-				break;
-			}
 		}
 	}
 }

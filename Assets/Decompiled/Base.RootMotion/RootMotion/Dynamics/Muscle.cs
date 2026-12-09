@@ -213,6 +213,8 @@ namespace RootMotion.Dynamics
 
 		private Transform connectedBodyTransform;
 
+		private Rigidbody ConnectedAnchorBody;
+
 		private float ConnectedAnchorScaleInverse = 1f;
 
 		private ConfigurableJointMotion angularXMotionDefault;
@@ -602,24 +604,35 @@ namespace RootMotion.Dynamics
 
 		internal void CaptureConnectedAnchorScale(bool Force)
 		{
-			if (connectedBodyTransform == null ||
-				(!Force && joint.gameObject.activeInHierarchy && connectedBodyTransform.gameObject.activeInHierarchy))
+			Rigidbody connectedBody = joint.connectedBody;
+			if (connectedBody == null)
+			{
+				ConnectedAnchorBody = null;
+				return;
+			}
+			if (!Force && connectedBody == ConnectedAnchorBody && joint.gameObject.activeInHierarchy && connectedBody.gameObject.activeInHierarchy)
 			{
 				return;
 			}
-			float scale = connectedBodyTransform.lossyScale.x;
+			float scale = connectedBody.transform.lossyScale.x;
 			ConnectedAnchorScaleInverse = scale != 0f ? 1f / scale : 1f;
+			ConnectedAnchorBody = connectedBody;
 		}
 
 		public void UpdateAnchor(bool supportTranslationAnimation)
 		{
-			if (!(joint.connectedBody == null) && !(connectedBodyTarget == null) && (!directTargetParent || supportTranslationAnimation))
+			Rigidbody connectedBody = joint.connectedBody;
+			if (connectedBody != ConnectedAnchorBody)
+			{
+				CaptureConnectedAnchorScale(true);
+			}
+			if (connectedBody != null && connectedBodyTarget != null && (!directTargetParent || supportTranslationAnimation))
 			{
 				if (props.mapPosition)
 				{
 					target.localPosition = targetLocalPosition;
 				}
-				// Unity 6.6 retains the connected body's scale from joint creation.
+				// Unity retains the connected body's scale until the joint is rebound or recreated.
 				Vector3 anchorOffset = InverseTransformPointUnscaled(connectedBodyTarget.position, connectedBodyTarget.rotation * toParentSpace, target.position);
 				joint.connectedAnchor = anchorOffset * ConnectedAnchorScaleInverse;
 			}

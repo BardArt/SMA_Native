@@ -125,10 +125,6 @@ namespace Kalagaan
 
 		public static bool ClaudeFastShaderPack = true;
 
-		private static readonly List<VertExmotionBase> s_claudeAll = new List<VertExmotionBase>();
-
-		public event Action<GraphicsBuffer, int> ClaudeAfterVertexDeform;
-
 		[HideInInspector]
 		public string className = "VertExmotion";
 
@@ -276,8 +272,6 @@ namespace Kalagaan
 
 		private bool m_nonSkinnedHadSensors;
 
-		private Color[] m_claudePaintOverride;
-
 		private int m_claudeLastPackedCount;
 
 		[HideInInspector]
@@ -329,54 +323,8 @@ namespace Kalagaan
 			}
 		}
 
-		public static void ClaudeLive(List<VertExmotionBase> into)
-		{
-			if (into == null)
-			{
-				return;
-			}
-			into.Clear();
-			for (int num = s_claudeAll.Count - 1; num >= 0; num--)
-			{
-				VertExmotionBase vertExmotionBase = s_claudeAll[num];
-				if (vertExmotionBase == null)
-				{
-					s_claudeAll.RemoveAt(num);
-				}
-				else if (vertExmotionBase.gameObject.activeInHierarchy)
-				{
-					into.Add(vertExmotionBase);
-				}
-			}
-			into.Sort((VertExmotionBase a, VertExmotionBase b) => a.GetEntityId().CompareTo(b.GetEntityId()));
-		}
-
-		public void ClaudeMeshChanged()
-		{
-			ReleaseBuffer(ref m_vertexBuff);
-			ReleaseBuffer(ref m_normalBuff);
-			ReleaseBuffer(ref m_tangentBuff);
-			ReleaseBuffer(ref m_colorBuff);
-			ReleaseBuffer(ref m_gb);
-			m_claudePaintOverride = null;
-			m_GBInitialized = false;
-		}
-
-		public void ClaudeSetPaintOverride(Color[] paint)
-		{
-			m_claudePaintOverride = paint;
-			if (m_colorBuff != null && paint != null && paint.Length == m_colorBuff.count)
-			{
-				m_colorBuff.SetData(paint);
-			}
-		}
-
 		private void Awake()
 		{
-			if (!s_claudeAll.Contains(this))
-			{
-				s_claudeAll.Add(this);
-			}
 			m_smr = GetComponent<SkinnedMeshRenderer>();
 			m_mf = GetComponent<MeshFilter>();
 			InitShaderParam();
@@ -1136,7 +1084,6 @@ namespace Kalagaan
 
 		private void OnDestroy()
 		{
-			s_claudeAll.Remove(this);
 			DisableMotion();
 			if (m_mesh != null)
 			{
@@ -1329,7 +1276,7 @@ namespace Kalagaan
 			m_normalBuff.SetData(meshRef.normals);
 			Vector4[] tangents = meshRef.tangents;
 			m_tangentBuff.SetData((tangents != null && tangents.Length == vertexCount) ? tangents : new Vector4[vertexCount]);
-			Color[] colors = ((m_claudePaintOverride != null && m_claudePaintOverride.Length == vertexCount) ? m_claudePaintOverride : meshRef.colors);
+			Color[] colors = meshRef.colors;
 			m_colorBuff.SetData((colors != null && colors.Length == vertexCount) ? colors : new Color[vertexCount]);
 			m_GBKernel.SetBuffer("_vertexBuf", m_vertexBuff);
 			m_GBKernel.SetBuffer("_normalBuf", m_normalBuff);
@@ -1352,7 +1299,7 @@ namespace Kalagaan
 			{
 				return;
 			}
-			if (ClaudeFastVertExmotion && m_VertExmotionSensors.Count == 0 && this.ClaudeAfterVertexDeform == null && (m_smr != null || !m_nonSkinnedHadSensors))
+			if (ClaudeFastVertExmotion && m_VertExmotionSensors.Count == 0 && (m_smr != null || !m_nonSkinnedHadSensors))
 			{
 				return;
 			}
@@ -1394,7 +1341,6 @@ namespace Kalagaan
 						m_csGB.SetMatrix("_WorldToObject", m_smr.rootBone.worldToLocalMatrix);
 					}
 					m_GBKernel.Dispatch(nbVertex);
-					this.ClaudeAfterVertexDeform?.Invoke(m_gb, nbVertex);
 				}
 				finally
 				{
