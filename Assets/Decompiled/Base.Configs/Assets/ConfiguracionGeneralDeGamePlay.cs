@@ -39,6 +39,8 @@ namespace Assets
 
 			public bool useLegacyGoTo;
 
+			public bool ShowFpsCounter;
+
 			public static UserData @default => new UserData
 			{
 				semenDurationMod = 1f,

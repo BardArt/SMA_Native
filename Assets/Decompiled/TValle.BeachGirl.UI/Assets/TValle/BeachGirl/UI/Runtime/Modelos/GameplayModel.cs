@@ -13,6 +13,10 @@ namespace Assets.TValle.BeachGirl.UI.Runtime.Modelos
 	[UnTittle]
 	public class GameplayModel : ConfiguracionDeUsuarioModelo, ISeccionesDeConfiguracionModel
 	{
+		[Label("FPS Counter", "US")]
+		[Toggle]
+		public bool ShowFpsCounter;
+
 		[LabelLocalizado("Hide all pubic hair", "US")]
 		[Toggle]
 		public bool hidePubics;
@@ -91,6 +95,7 @@ namespace Assets.TValle.BeachGirl.UI.Runtime.Modelos
 		public static void SendToConfig(GameplayModel configModel)
 		{
 			ConfiguracionGeneralDeGamePlay instance = Singleton<ConfiguracionGeneralDeGamePlay>.instance;
+			instance.current.ShowFpsCounter = configModel.ShowFpsCounter;
 			instance.current.semenDurationMod = configModel.semenDurationMod;
 			instance.current.hairHueConstraint = HueConstraintModel.Parce(configModel.hairHueConstraint);
 			instance.current.eyebrowHueConstraint = HueConstraintModel.Parce(configModel.eyebrowHueConstraint);
@@ -112,6 +117,7 @@ namespace Assets.TValle.BeachGirl.UI.Runtime.Modelos
 		{
 			return new GameplayModel
 			{
+				ShowFpsCounter = data.ShowFpsCounter,
 				semenDurationMod = data.semenDurationMod,
 				hairHueConstraint = HueConstraintModel.Parce(data.hairHueConstraint),
 				eyebrowHueConstraint = HueConstraintModel.Parce(data.eyebrowHueConstraint),
