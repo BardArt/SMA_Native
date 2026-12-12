@@ -6,7 +6,6 @@ using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using Assets._ReusableScripts.Scenes;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
-using UnityEngine.Rendering;
 using UnityEngine.ResourceManagement.AsyncOperations;
 using UnityEngine.ResourceManagement.ResourceLocations;
 using UnityEngine.ResourceManagement.ResourceProviders;
@@ -165,9 +164,9 @@ namespace Assets.TValle.Pro.Entrevista.Runtime.Actividades
 			yield return null;
 			yield return null;
 			Scene activeScene = m_lightingAndGeometricsScene.isLoaded ? m_lightingAndGeometricsScene : m_mainScene;
-			if (SceneManager.GetActiveScene() == activeScene || SceneManager.SetActiveScene(activeScene))
+			if (SceneManager.GetActiveScene() != activeScene)
 			{
-				ProbeReferenceVolume.instance.SetActiveScene(activeScene);
+				SceneManager.SetActiveScene(activeScene);
 			}
 			yield return null;
 		}

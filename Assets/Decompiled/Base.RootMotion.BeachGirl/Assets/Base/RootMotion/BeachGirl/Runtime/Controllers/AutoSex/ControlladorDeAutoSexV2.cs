@@ -674,8 +674,7 @@ namespace Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.AutoSex
 				ActualizarSobrePasoDePlano(ref m_planoSobrePasado, pene, m_CurrentRangos.maxPeneProfundidad, hole, dataUpdate.debugDrawMaxMinProfundidades);
 				if (m_planoSobrePasado && esPrimerUpdate)
 				{
-					Debug.LogError("No se puede hacer auto sex a un pene cuyo plano ha sido sobrepasado al inicio", dataUpdate);
-					return false;
+					m_EstadoDeMovimiento = EstadoDeMovimiento.saliendo;
 				}
 				CalcularRangoProfundiad(ref m_minProfundidad, ref m_maxProfundidad, m_CurrentRangos, worldScaleReal, m_currentWeight);
 				m_currentPenetrationWeigth = CalcularCurrentPenetractionWeigth(ref m_currentProfundidad, isPenetrated, pene, m_minProfundidad, m_maxProfundidad);
@@ -774,6 +773,10 @@ namespace Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.AutoSex
 
 			protected override bool OnTerminando(ControlladorDeAutoSexV2 dataUpdate, bool primerUpdate, Orden ordenEsperandoDetencion)
 			{
+				if (base.firstUpdate)
+				{
+					return true;
+				}
 				m_terminando = true;
 				m_collisionandoContraHipsOrHands = false;
 				float value;
@@ -807,6 +810,10 @@ namespace Assets.Base.RootMotion.BeachGirl.Runtime.Controllers.AutoSex
 
 			protected override void OnTerminada(ControlladorDeAutoSexV2 dataUpdate, bool abruptamente)
 			{
+				if (base.firstUpdate)
+				{
+					return;
+				}
 				muscleCollisionEventos.collisionStayBase -= MuscleCollisionEventos_collisionStayBase;
 				dataUpdate.onAllIKsUpdated -= DataUpdate_onAllIKsUpdated;
 				m_demandaDeOxigeno?.TryRemoverDeOwner();

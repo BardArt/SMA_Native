@@ -55,6 +55,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 
 		private float m_LocalOriginalDirBodyToJointMag;
 
+		private Vector3 LocalSurfaceNormal;
+
 		public new GlobalUpdater.UpdateType updateEvent2
 		{
 			get
@@ -92,6 +94,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 			m_LocalOriginalDirBodyToJoint = m_LocaljointOriginalPos - m_LocalotherBodyOriginalPos;
 			m_LocalOriginalDirBodyToJointMag = m_LocalOriginalDirBodyToJoint.magnitude;
 			m_LocalOriginalDirBodyToJoint = m_LocalOriginalDirBodyToJoint.normalized;
+			LocalSurfaceNormal = Vector3.Cross(vagLabiaPointConfiguracion.vagRootLocalRight, vagLabiaPointConfiguracion.vagRootLocalForward).normalized;
 			FixLimit();
 			m_LocalMaxPosition = CalculeLocalMaxPosition();
 			m_JointDistancesAdmin.maxLocalLimit = maxLocalLimit;
@@ -170,7 +173,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 			}
 			Vector3 zero = Vector3.zero;
 			Vector3 point = (zero = root.InverseTransformPoint(m_joint.transform.position));
-			Vector3 point2 = root.InverseTransformPoint(base.otherBody.transform.position);
+			Vector3 point2 = root.InverseTransformPoint(otherBody.transform.position);
 			Vector3 linePoint = m_LocaljointOriginalPos + m_LocalOriginalDirBodyToJoint * 100f;
 			point = Math3d.ProjectPointOnLineSegment(m_LocalotherBodyOriginalPos, linePoint, point);
 			point2 = Math3d.ProjectPointOnLineSegment(m_LocalotherBodyOriginalPos, linePoint, point2);
@@ -198,6 +201,34 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 			if (MaxDistanciaSuperada(point, m_LocaljointOriginalPos))
 			{
 				m_joint.transform.position = root.TransformPoint(m_LocalMaxPosition);
+			}
+		}
+
+		internal void LimitSurfaceDepth(Transform Root)
+		{
+			var body = otherBody;
+			if (body.isKinematic)
+			{
+				return;
+			}
+
+			var bodyTransform = body.transform;
+			var localPosition = Root.InverseTransformPoint(bodyTransform.position);
+			float depth = Vector3.Dot(localPosition - m_LocalotherBodyOriginalPos, LocalSurfaceNormal);
+			float correction = Mathf.Clamp(depth, -colliderConfig.initialRadius * 0.5f, m_LocalOriginalDirBodyToJointMag) - depth;
+			if (Mathf.Abs(correction) <= 1E-05f)
+			{
+				return;
+			}
+
+			var position = Root.TransformPoint(localPosition + LocalSurfaceNormal * correction);
+			body.position = position;
+			bodyTransform.position = position;
+			var worldNormal = Root.TransformDirection(LocalSurfaceNormal);
+			float normalSpeed = Vector3.Dot(body.linearVelocity, worldNormal);
+			if (normalSpeed * correction < 0f)
+			{
+				body.linearVelocity -= worldNormal * normalSpeed;
 			}
 		}
 

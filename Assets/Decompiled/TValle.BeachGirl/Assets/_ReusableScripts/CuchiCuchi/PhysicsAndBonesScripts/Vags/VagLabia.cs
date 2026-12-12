@@ -67,6 +67,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 
 		public override int updateEvent1Index => 0;
 
+		public override GlobalUpdater.UpdateType? updateEvent3 => GlobalUpdater.UpdateType.beforePhyscisConstraints;
+
 		public override GlobalUpdater.UpdateType? updateEvent6 => GlobalUpdater.UpdateType.beforeFixedUpdates3;
 
 		public VagLabiaSide r => m_VagLabiaSideR;
@@ -134,6 +136,18 @@ namespace Assets._ReusableScripts.CuchiCuchi.PhysicsAndBonesScripts.Vags
 			float maxAnchuraLimpiaLocal = GetMaxAnchuraLimpiaLocal();
 			float penetrationAnchuraW = ((!m_VagHole.isPenetrated) ? 0f : Mathf.InverseLerp(0.001f, 0.006f, maxAnchuraLimpiaLocal));
 			backPoint.vagLabiaPointColliders.UpdateCollider(penetrationAnchuraW, smooth: true);
+		}
+
+		public override void OnUpdateEvent3()
+		{
+			var root = transform;
+			var left = m_VagLabiaSideL.puntos;
+			var right = m_VagLabiaSideR.puntos;
+			for (int i = 0; i < left.Count; i++)
+			{
+				left[i].LimitSurfaceDepth(root);
+				right[i].LimitSurfaceDepth(root);
+			}
 		}
 
 		public float GetMaxAnchuraLimpiaLocal()

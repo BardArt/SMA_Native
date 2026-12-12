@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.SceneManagement;
 
 namespace Assets
 {
@@ -283,7 +284,7 @@ namespace Assets
 
 		void IConfiguracionDeUsuario.OnSetted()
 		{
-			QualitySettings.vSyncCount = m_userData.vSyncCount;
+			ApplyQuality();
 			this.onSettedByUser?.Invoke(this);
 		}
 
@@ -315,6 +316,7 @@ namespace Assets
 				UseDiskData = true;
 				m_userData = FromDisk(out m_existeiaSave);
 			}
+			ApplyQuality();
 			if ((bool)GraphicsSettings.currentRenderPipeline)
 			{
 				if (GraphicsSettings.currentRenderPipeline.GetType().ToString().Contains("HighDefinition"))
@@ -333,8 +335,20 @@ namespace Assets
 			m_renderingThreadingMode = SystemInfo.renderingThreadingMode;
 			m_graphicsMultiThreaded = SystemInfo.graphicsMultiThreaded;
 			Application.targetFrameRate = -1;
+		}
+
+		private void ApplyQuality()
+		{
+			m_userData.Quality = m_userData.Quality is Quality.High or Quality.High_Legacy ? Quality.High : Quality.Low;
+			int level = (int)m_userData.Quality;
+			if (m_LastQuality != m_userData.Quality || QualitySettings.GetQualityLevel() != level)
+			{
+				QualitySettings.SetQualityLevel(level, applyExpensiveChanges: true);
+				m_LastQuality = m_userData.Quality;
+			}
+			m_userData.RessScale = Mathf.Clamp(m_userData.RessScale, 25, 100);
 			QualitySettings.maxQueuedFrames = m_devData.maxQueuedFrames;
-			QualitySettings.vSyncCount = m_userData.vSyncCount;
+			QualitySettings.vSyncCount = Mathf.Clamp(m_userData.vSyncCount, 0, 3);
 		}
 
 		public void SaveToDisk()
@@ -348,6 +362,34 @@ namespace Assets
 		private void Start()
 		{
 			DynamicResolutionHandler.SetDynamicResScaler(PerformDynamicRes, DynamicResScalePolicyType.ReturnsPercentage);
+			SceneManager.activeSceneChanged += OnActiveSceneChanged;
+			RenderPipelineManager.activeRenderPipelineCreated += ApplySceneLighting;
+			ApplySceneLighting();
+		}
+
+		protected override void OnDestroyed(bool WasInitiated)
+		{
+			SceneManager.activeSceneChanged -= OnActiveSceneChanged;
+			RenderPipelineManager.activeRenderPipelineCreated -= ApplySceneLighting;
+			base.OnDestroyed(WasInitiated);
+		}
+
+		private void OnActiveSceneChanged(Scene PreviousScene, Scene NextScene)
+		{
+			ApplySceneLighting();
+		}
+
+		private void ApplySceneLighting()
+		{
+			var scene = SceneManager.GetActiveScene();
+			foreach (var data in FindObjectsByType<ProbeVolumePerSceneData>())
+			{
+				if (data.isActiveAndEnabled && data.gameObject.scene == scene && data.bakingSet != null)
+				{
+					ProbeReferenceVolume.instance.SetActiveBakingSet(data.bakingSet);
+					return;
+				}
+			}
 		}
 
 		private float PerformDynamicRes()
@@ -359,11 +401,7 @@ namespace Assets
 		{
 			if (m_userData.Quality != m_LastQuality)
 			{
-				m_LastQuality = m_userData.Quality;
-				if (QualitySettings.GetQualityLevel() != (int)m_userData.Quality)
-				{
-					QualitySettings.SetQualityLevel((int)m_userData.Quality, applyExpensiveChanges: true);
-				}
+				ApplyQuality();
 			}
 			if (!Application.isEditor)
 			{

@@ -58,7 +58,9 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 		[SerializeField]
 		private float m_smoothPower = 105f;
 
-		private Vector3 m_lastFirstPersonViewPoint;
+		private Vector3 LastLocalViewPoint;
+
+		private bool HasLocalViewPoint;
 
 		private CameraController m_CameraController;
 
@@ -148,6 +150,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 			Character current = MainChar.current;
 			if (current == null)
 			{
+				UpdateAnchor();
 				return;
 			}
 			Transform transform = anchorMode switch
@@ -160,7 +163,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 			{
 				m_CameraController.Anchor = transform;
 			}
-			if (m_mainController != null && m_flagUpdateAnchorOffset)
+			UpdateAnchor();
+			if (transform != null && m_mainController != null && m_flagUpdateAnchorOffset)
 			{
 				float magnitude = m_mainController.State.Velocity.magnitude;
 				float middle;
@@ -178,9 +182,11 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 				float t = MathfExtension.InverseLerpConMedio(0f, smoothConfig.walkingSpeed * current.escala, smoothConfig.runningSpeed * current.escala, magnitude);
 				t = MathfExtension.LerpConMedio(smoothConfig.smoothAtStanding, middle, smoothConfig.smoothAtRunningSpeed, t);
 				m_smoothWeight = Mathf.MoveTowards(maxDelta: ((!(t >= m_smoothWeight)) ? smoothConfig.disminuyendoVelocityChange : smoothConfig.incrementandoVelocityChange) * Time.deltaTime, current: m_smoothWeight, target: t);
-				float t2 = m_smoothPower * m_smoothWeight * Time.deltaTime;
-				Vector3 a = transform.InverseTransformPoint(m_lastFirstPersonViewPoint = Vector3.Lerp(m_lastFirstPersonViewPoint, current.worldFirstPersonViewPoint, t2));
-				m_CameraController.AnchorOffset = Vector3.Scale(a, transform.lossyScale);
+				var localViewPoint = transform.InverseTransformPoint(current.worldFirstPersonViewPoint);
+				float blend = 1f - Mathf.Exp(-m_smoothPower * m_smoothWeight * Time.deltaTime);
+				LastLocalViewPoint = HasLocalViewPoint ? Vector3.Lerp(LastLocalViewPoint, localViewPoint, blend) : localViewPoint;
+				HasLocalViewPoint = true;
+				m_CameraController.AnchorOffset = Vector3.Scale(LastLocalViewPoint, transform.lossyScale);
 			}
 		}
 
@@ -208,6 +214,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 				return;
 			}
 			forceReUpdateAnchor = false;
+			HasLocalViewPoint = false;
+			m_UpdateData.Clear();
 			UnSubscribe();
 			m_mainController = null;
 			if (m_CameraController.Anchor != null)
@@ -310,11 +318,11 @@ namespace Assets._ReusableScripts.CuchiCuchi.Dependentes.Ootii.Camaras
 
 		public void UpdateCamera()
 		{
-			UpdateAnchor();
 			SetCameraOffset();
 			if (m_mainController != null)
 			{
-				m_CameraController.ManualUpdate(m_mainController, m_UpdateData.rDeltaTime, m_UpdateData.rUpdateIndex);
+				float deltaTime = m_UpdateData.rDeltaTime > 0f ? m_UpdateData.rDeltaTime : Time.deltaTime;
+				m_CameraController.ManualUpdate(m_mainController, deltaTime, m_UpdateData.rUpdateIndex);
 			}
 		}
 	}

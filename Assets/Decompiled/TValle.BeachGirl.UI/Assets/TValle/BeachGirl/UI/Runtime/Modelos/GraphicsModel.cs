@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using System.Linq;
 using Assets.Base.Plugins.Runtime.UI;
 using Assets.SingletonesAndSystemasGlobales.AbstractLayer.Globales;
@@ -125,6 +124,8 @@ namespace Assets.TValle.BeachGirl.UI.Runtime.Modelos
 		[ModeloExtraData(para = "resolucion")]
 		protected Resolution[] resoluciones { get; set; }
 
+		private Resolution[] DisplayResolutions;
+
 		public static void SendToConfig(GraphicsModel configModel)
 		{
 			FullScreenMode fullScreenMode = configModel.fullScreenTypo switch
@@ -218,51 +219,46 @@ namespace Assets.TValle.BeachGirl.UI.Runtime.Modelos
 		[MemberValueChangedListener(member = "frecuencia")]
 		protected void OnFrecuenciaChanged(IUIElementoConValor elemento)
 		{
-			IUIElementoConValor iUIElementoConValor = (IUIElementoConValor)base.panel.elementoPorModelo["resolucion"];
-			object valor = iUIElementoConValor.GetValor();
-			double currentFrequencia = Convert.ToDouble(elemento.GetValor());
-			ReloadResolutions(currentFrequencia);
+			IUIElementoConValor resolutionElement = (IUIElementoConValor)base.panel.elementoPorModelo["resolucion"];
+			Resolution preferred = resolutionElement.GetValor() is Resolution current ? current : resolucion;
+			ReloadResolutions(Convert.ToDouble(elemento.GetValor()));
 			(elemento as IUIElementoConInvertLinkedElements)?.RefreshInvertLinked();
-			if (valor != null)
-			{
-				Resolution resolution = (Resolution)valor;
-				resolution.refreshRateRatio = frecuenciaRatios.FirstOrDefault((RefreshRate r) => r.value == currentFrequencia);
-				iUIElementoConValor.SetValor(resolution, silenced: true);
-			}
+			resolutionElement.SetValor(GetClosestResolution(preferred), silenced: true);
 		}
 
 		protected override void Bindig()
 		{
 			base.Bindig();
-			Resolution[] resolutions = Screen.resolutions;
-			IEnumerable<RefreshRate> enumerable = (from v in resolutions.Select((Resolution res) => res.refreshRateRatio).Distinct()
-				orderby v.value descending
-				select v).Reverse();
-			if (!enumerable.Any((RefreshRate f) => f.value == frecuencia))
+			DisplayResolutions = Screen.resolutions.Where(res => res.refreshRateRatio.denominator != 0u).ToArray();
+			if (DisplayResolutions.Length == 0)
 			{
-				RefreshRate refreshRateRatio = enumerable.FirstOrDefault();
-				resolucion.refreshRateRatio = refreshRateRatio;
-				frecuencia = resolucion.refreshRateRatio.value;
-			}
-			if (Application.isEditor)
-			{
-				enumerable = enumerable.Concat(new RefreshRate[1]
+				Resolution current = Screen.currentResolution;
+				current.width = current.width > 0 ? current.width : Screen.width;
+				current.height = current.height > 0 ? current.height : Screen.height;
+				if (current.refreshRateRatio.denominator == 0u)
 				{
-					new RefreshRate
-					{
-						denominator = 1u,
-						numerator = 1u
-					}
-				}).Distinct();
+					current.refreshRateRatio = new RefreshRate { denominator = 1u };
+				}
+				DisplayResolutions = new[] { current };
 			}
-			frecuencias = enumerable.Select((RefreshRate r) => r.value).ToArray();
-			frecuenciaRatios = enumerable.ToArray();
-			ReloadResolutions(resolutions, frecuencia);
+			frecuenciaRatios = DisplayResolutions.Select(res => res.refreshRateRatio).Distinct().OrderBy(rate => rate.value).ToArray();
+			frecuencias = frecuenciaRatios.Select(rate => rate.value).Distinct().ToArray();
+			if (!frecuencias.Contains(frecuencia))
+			{
+				frecuencia = frecuencias.OrderBy(rate => Math.Abs(rate - frecuencia)).First();
+			}
+			ReloadResolutions(frecuencia);
+			resolucion = GetClosestResolution(resolucion);
+		}
+
+		private Resolution GetClosestResolution(Resolution Preferred)
+		{
+			return resoluciones.OrderBy(res => Math.Abs((long)res.width - Preferred.width) + Math.Abs((long)res.height - Preferred.height)).First();
 		}
 
 		public void ReloadResolutions(double freq)
 		{
-			ReloadResolutions(Screen.resolutions, freq);
+			ReloadResolutions(DisplayResolutions ?? Screen.resolutions, freq);
 		}
 
 		public void ReloadResolutions(Resolution[] resolutions, RefreshRate freq)

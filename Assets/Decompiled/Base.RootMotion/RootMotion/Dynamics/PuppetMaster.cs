@@ -174,6 +174,18 @@ namespace RootMotion.Dynamics
 
 		private bool fixedFrame;
 
+		private int LastPhysicsMappingFrame = -2;
+
+		private double LastPhysicsMappingTime;
+
+		private int PhysicsPoseCount;
+
+		private double LastPhysicsPoseTime;
+
+		private double PreviousPhysicsPoseTime;
+
+		private double OlderPhysicsPoseTime;
+
 		private int lastSolverIterationCount;
 
 		private bool isLegacy;
@@ -773,7 +785,8 @@ namespace RootMotion.Dynamics
 			}
 			SwitchStates();
 			SwitchModes();
-			switch (updateMode)
+			var currentUpdateMode = updateMode;
+			switch (currentUpdateMode)
 			{
 			case UpdateMode.FixedUpdate:
 				if (!fixedFrame && !interpolated)
@@ -798,6 +811,7 @@ namespace RootMotion.Dynamics
 				}
 				break;
 			}
+			bool hadPhysicsUpdate = fixedFrame;
 			fixedFrame = false;
 			if (!isFrozen)
 			{
@@ -807,9 +821,15 @@ namespace RootMotion.Dynamics
 				{
 					if (isActive)
 					{
+						float poseBlend = -1f;
+						bool useOlderPair = false;
+						if (!interpolated && currentUpdateMode == UpdateMode.Normal && Physics.simulationMode == SimulationMode.Script && Time.deltaTime > 0f)
+						{
+							poseBlend = GetPhysicsPoseBlend(hadPhysicsUpdate, out useOlderPair);
+						}
 						for (int i = 0; i < muscles.Length; i++)
 						{
-							muscles[i].Map(num);
+							muscles[i].Map(num, poseBlend, useOlderPair);
 						}
 					}
 				}
@@ -837,6 +857,34 @@ namespace RootMotion.Dynamics
 			{
 				OnFreezeFlag();
 			}
+		}
+
+		private float GetPhysicsPoseBlend(bool HadPhysicsUpdate, out bool UseOlderPair)
+		{
+			int frame = Time.frameCount;
+			double now = Time.timeAsDouble;
+			bool resetHistory = LastPhysicsMappingFrame != frame - 1;
+			if (HadPhysicsUpdate || resetHistory)
+			{
+				// The previous frame ran manual physics after evaluating this puppet.
+				OlderPhysicsPoseTime = PreviousPhysicsPoseTime;
+				PreviousPhysicsPoseTime = LastPhysicsPoseTime;
+				LastPhysicsPoseTime = resetHistory ? now : LastPhysicsMappingTime;
+				PhysicsPoseCount = resetHistory ? 1 : Mathf.Min(PhysicsPoseCount + 1, 3);
+				for (int i = 0; i < muscles.Length; i++)
+				{
+					muscles[i].CapturePhysicsPose(resetHistory);
+				}
+			}
+			LastPhysicsMappingFrame = frame;
+			LastPhysicsMappingTime = now;
+
+			float fixedStep = Time.fixedDeltaTime;
+			double presentationTime = now - (fixedStep + Mathf.Min(Time.smoothDeltaTime, fixedStep));
+			UseOlderPair = PhysicsPoseCount >= 3 && presentationTime < PreviousPhysicsPoseTime;
+			double older = UseOlderPair ? OlderPhysicsPoseTime : PreviousPhysicsPoseTime;
+			double newer = UseOlderPair ? PreviousPhysicsPoseTime : LastPhysicsPoseTime;
+			return PhysicsPoseCount >= 2 && newer > older ? Mathf.Clamp01((float)((presentationTime - older) / (newer - older))) : -1f;
 		}
 
 		private void MoveToTarget()

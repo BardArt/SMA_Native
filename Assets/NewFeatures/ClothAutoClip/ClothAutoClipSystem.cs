@@ -230,8 +230,6 @@ namespace Assets.NewFeatures.ClothAutoClip
                 m_hooked = false;
             }
 
-            // Stay at the END of beginCameraRendering so every VertExmotionUpdater
-            // restores smr.rootBone BEFORE ClothAutoClip reads/writes GPU vertex buffers.
             RenderPipelineManager.beginCameraRendering += OnBeginCameraRendering;
             m_hooked = true;
         }

@@ -9,6 +9,7 @@ using Assets.TValle.Adresables.Runtime.Globales;
 using Assets._ReusableScripts.CuchiCuchi.Skins;
 using Assets._ReusableScripts.UI.Modales.Globales;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.Rendering.HighDefinition;
 
 namespace Assets._ReusableScripts.CuchiCuchi.Ropa
@@ -608,6 +609,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Ropa
 
 		public static void SetTessellationCongig(MapaDeRopa.RopaData dataRopa, PiezaDeRopaBase pieza)
 		{
+			var materials = pieza.skinnedMeshRenderer.sharedMaterials;
+			BindClothingShaders(materials, pieza.owner);
 			if (!dataRopa.skinConfig.usarTessellation)
 			{
 				return;
@@ -615,8 +618,7 @@ namespace Assets._ReusableScripts.CuchiCuchi.Ropa
 			MaterialFieldsDeTessellationIDs materialFieldsDeTessellationIDs = new MaterialFieldsDeTessellationIDs();
 			materialFieldsDeTessellationIDs.Load(Singleton<MaterialesFieldsNombres>.instance.Obtener()?.tessellation);
 			ConfiguracionGeneralDeGraficos.TesselationConfig skinsTesselationConfig = Singleton<ConfiguracionGeneralDeGraficos>.instance.graficas.skinsTesselationConfig;
-			Material[] sharedMaterials = pieza.skinnedMeshRenderer.sharedMaterials;
-			foreach (Material mat in sharedMaterials)
+			foreach (Material mat in materials)
 			{
 				if (Singleton<ConfiguracionGeneralDeGraficos>.instance.graficas.usarTesselation)
 				{
@@ -625,6 +627,50 @@ namespace Assets._ReusableScripts.CuchiCuchi.Ropa
 				else
 				{
 					TessellationDeMaterial.TurnOff(mat, materialFieldsDeTessellationIDs);
+				}
+			}
+		}
+
+		private static void BindClothingShaders(Material[] Materials, ArmatureSkins Owner)
+		{
+			var lit = (GraphicsSettings.currentRenderPipeline as HDRenderPipelineAsset)?.defaultShader;
+			if (lit == null)
+			{
+				return;
+			}
+
+			const string tessellationName = "HDRP/LitTessellation";
+			Shader tessellation = null;
+			foreach (var material in Materials)
+			{
+				var shader = material != null ? material.shader : null;
+				if (shader == null || shader == lit)
+				{
+					continue;
+				}
+
+				if (shader.name == tessellationName && tessellation == null)
+				{
+					var body = Owner?.mainSkin?.skinnedMeshRenderer;
+					if (body != null)
+					{
+						foreach (var bodyMaterial in body.sharedMaterials)
+						{
+							if (bodyMaterial != null && bodyMaterial.shader != null && bodyMaterial.shader.name == tessellationName)
+							{
+								tessellation = bodyMaterial.shader;
+								break;
+							}
+						}
+					}
+					tessellation ??= lit;
+				}
+
+				var replacement = shader.name == lit.name ? lit : shader.name == tessellationName ? tessellation : null;
+				if (replacement != null && replacement != shader)
+				{
+					material.shader = replacement;
+					HDMaterial.ValidateMaterial(material);
 				}
 			}
 		}
@@ -1034,8 +1080,8 @@ namespace Assets._ReusableScripts.CuchiCuchi.Ropa
 				{
 					value.AddRange(matAdded);
 				}
-				SetTessellationCongig(data, nuevaPieza);
 			}
+			SetTessellationCongig(data, nuevaPieza);
 			try
 			{
 				customScripts.ForEach(delegate(ICustomClothingItemScript cS)

@@ -241,6 +241,14 @@ namespace RootMotion.Dynamics
 
 		private Quaternion m_localRotationBeforeMap;
 
+		private int PhysicsPoseCount;
+
+		private Pose LastPhysicsPose;
+
+		private Pose PreviousPhysicsPose;
+
+		private Pose OlderPhysicsPose;
+
 		public GroupCompleto grupo;
 
 		public MuscleSide side;
@@ -346,6 +354,7 @@ namespace RootMotion.Dynamics
 
 		public void Initiate(Muscle[] colleagues)
 		{
+			PhysicsPoseCount = 0;
 			initiated = false;
 			if (!IsValid(log: true))
 			{
@@ -557,6 +566,7 @@ namespace RootMotion.Dynamics
 
 		public void Reset()
 		{
+			PhysicsPoseCount = 0;
 			if (initiated && !(joint == null))
 			{
 				if (joint.connectedBody == null)
@@ -574,6 +584,7 @@ namespace RootMotion.Dynamics
 
 		public void MoveToTarget()
 		{
+			PhysicsPoseCount = 0;
 			if (initiated)
 			{
 				transform.position = target.position;
@@ -651,44 +662,54 @@ namespace RootMotion.Dynamics
 			}
 		}
 
-		private void _Map(float mappingWeightMaster)
+		internal void CapturePhysicsPose(bool ResetHistory)
 		{
-			float num = props.mappingWeight * mappingWeightMaster * state.mappingWeightMlp;
-			if (num <= 0f)
+			PhysicsPoseCount = ResetHistory ? 1 : Mathf.Min(PhysicsPoseCount + 1, 3);
+			OlderPhysicsPose = PreviousPhysicsPose;
+			PreviousPhysicsPose = LastPhysicsPose;
+			transform.GetPositionAndRotation(out var position, out var rotation);
+			if (connectedBodyTransform != null)
+			{
+				position = connectedBodyTransform.InverseTransformPoint(position);
+			}
+			LastPhysicsPose = new Pose(position, rotation);
+		}
+
+		private void _Map(float MappingWeightMaster, float PoseBlend, bool UseOlderPair)
+		{
+			float weight = props.mappingWeight * MappingWeightMaster * state.mappingWeightMlp;
+			if (weight <= 0f)
 			{
 				return;
 			}
-			Vector3 position = transform.position;
-			Quaternion rotation = transform.rotation;
-			if (num >= 1f)
+			bool mapConnectedPosition = props.mapPosition && connectedBodyTransform != null;
+			Vector3 position;
+			Quaternion rotation;
+			if (PoseBlend >= 0f && PhysicsPoseCount >= (UseOlderPair ? 3 : 2))
 			{
-				target.rotation = rotation * targetRotationRelative;
-				if (props.mapPosition)
+				Pose older = UseOlderPair ? OlderPhysicsPose : PreviousPhysicsPose;
+				Pose newer = UseOlderPair ? PreviousPhysicsPose : LastPhysicsPose;
+				position = Vector3.LerpUnclamped(older.position, newer.position, PoseBlend);
+				rotation = Quaternion.SlerpUnclamped(older.rotation, newer.rotation, PoseBlend);
+			}
+			else
+			{
+				transform.GetPositionAndRotation(out position, out rotation);
+				if (mapConnectedPosition)
 				{
-					if (connectedBodyTransform != null)
-					{
-						Vector3 position2 = connectedBodyTransform.InverseTransformPoint(position);
-						target.position = connectedBodyTarget.TransformPoint(position2);
-					}
-					else
-					{
-						target.position = position;
-					}
+					position = connectedBodyTransform.InverseTransformPoint(position);
 				}
-				return;
 			}
-			target.rotation = Quaternion.Lerp(target.rotation, rotation * targetRotationRelative, num);
+
+			var mappedRotation = rotation * targetRotationRelative;
+			target.rotation = weight >= 1f ? mappedRotation : Quaternion.Lerp(target.rotation, mappedRotation, weight);
 			if (props.mapPosition)
 			{
-				if (connectedBodyTransform != null)
+				if (mapConnectedPosition)
 				{
-					Vector3 position3 = connectedBodyTransform.InverseTransformPoint(position);
-					target.position = Vector3.Lerp(target.position, connectedBodyTarget.TransformPoint(position3), num);
+					position = connectedBodyTarget.TransformPoint(position);
 				}
-				else
-				{
-					target.position = Vector3.Lerp(target.position, position, num);
-				}
+				target.position = weight >= 1f ? position : Vector3.Lerp(target.position, position, weight);
 			}
 		}
 
@@ -796,9 +817,14 @@ namespace RootMotion.Dynamics
 
 		public void Map(float mappingWeightMaster)
 		{
+			Map(mappingWeightMaster, -1f, false);
+		}
+
+		internal void Map(float MappingWeightMaster, float PoseBlend, bool UseOlderPair)
+		{
 			m_connectedBodyBeforeMapRotation = connectedBodyTargetTValle.rotation;
 			m_localRotationBeforeMap = Quaternion.Inverse(m_connectedBodyBeforeMapRotation) * target.rotation;
-			_Map(mappingWeightMaster);
+			_Map(MappingWeightMaster, PoseBlend, UseOlderPair);
 		}
 
 		public void IgnoreCollisions(Collider other, bool ignore)

@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
 using System.Reflection;
@@ -7,7 +6,6 @@ using Assets._ReusableScripts;
 using Assets._ReusableScripts.Globales.Updater;
 using Kalagaan;
 using UnityEngine;
-using UnityEngine.Rendering;
 
 namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts.Updaters
 {
@@ -15,12 +13,6 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts.Updaters
 	public class VertExmotionUpdater : AplicableBehaviour
 	{
 		private VertExmotionBase m_VertExmotion;
-
-		private SkinnedMeshRenderer m_skinned;
-
-		private Transform m_dummy;
-
-		private Transform m_rootBone;
 
 		private Action m_OnBecameVisibleDelegate;
 
@@ -32,10 +24,6 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts.Updaters
 		{
 			base.AwakeUnityEvent();
 			m_VertExmotion = GetComponent<VertExmotionBase>();
-			m_skinned = GetComponent<SkinnedMeshRenderer>();
-			m_dummy = base.transform.CreateChild("DummyRootBone");
-			RenderPipelineManager.beginCameraRendering += RenderPipelineManager_beginCameraRendering;
-			RenderPipelineManager.beginContextRendering += RenderPipelineManager_beginContextRendering;
 			MethodInfo methodInfo = typeof(VertExmotionBase).GetMember("OnBecameVisible", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.FlattenHierarchy).FirstOrDefault((MemberInfo m) => m is MethodInfo) as MethodInfo;
 			try
 			{
@@ -45,32 +33,6 @@ namespace Assets.TValle.BeachGirl.VertExmotions.Runtime.Scripts.Updaters
 			{
 				UnityEngine.Debug.LogException(new NotSupportedException(ex.Message, ex));
 				m_OnBecameVisibleDelegate = null;
-			}
-		}
-
-		protected override void OnDestroyUnityEvent(bool quitting)
-		{
-			base.OnDestroyUnityEvent(quitting);
-			RenderPipelineManager.beginCameraRendering -= RenderPipelineManager_beginCameraRendering;
-			RenderPipelineManager.beginContextRendering -= RenderPipelineManager_beginContextRendering;
-		}
-
-		private void RenderPipelineManager_beginContextRendering(ScriptableRenderContext arg1, List<Camera> arg2)
-		{
-			if (Application.isPlaying)
-			{
-				m_rootBone = m_skinned.rootBone;
-				m_dummy.SetPositionAndRotation(m_rootBone.position, m_rootBone.rotation);
-				m_dummy.localScale = Vector3.one;
-				m_skinned.rootBone = m_dummy;
-			}
-		}
-
-		private void RenderPipelineManager_beginCameraRendering(ScriptableRenderContext arg1, Camera arg2)
-		{
-			if (Application.isPlaying)
-			{
-				m_skinned.rootBone = m_rootBone;
 			}
 		}
 
