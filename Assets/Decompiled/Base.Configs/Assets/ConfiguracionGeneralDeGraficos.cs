@@ -84,6 +84,16 @@ namespace Assets
 				height = Resoulucion.y,
 				refreshRate = Resoulucion.z
 			};
+
+			internal void NormalizePresets()
+			{
+				const int legacyHighQuality = 3;
+				Quality = Quality == Quality.High || (int)Quality == legacyHighQuality ? Quality.High : Quality.Low;
+				if ((uint)HairQuality > (uint)HairQuality.VeryHigh)
+				{
+					HairQuality = HairQuality.Low;
+				}
+			}
 		}
 
 		public enum HairQuality
@@ -96,10 +106,8 @@ namespace Assets
 
 		public enum Quality
 		{
-			Low,
-			High,
-			Low_Legacy,
-			High_Legacy
+			Low = 0,
+			High = 1
 		}
 
 		[Serializable]
@@ -301,7 +309,9 @@ namespace Assets
 
 		private UserData FromDisk(out bool existeiaSave)
 		{
-			return ArchivosEnDisco.GetOrSaveJsonZipped(m_userData, GameFolders.Tipo.config, "Graphics", ".sav", out existeiaSave);
+			var data = ArchivosEnDisco.GetOrSaveJsonZipped(m_userData, GameFolders.Tipo.config, "Graphics", ".sav", out existeiaSave);
+			data.NormalizePresets();
+			return data;
 		}
 
 		protected override void InitData(bool esEditorTime)
@@ -339,7 +349,7 @@ namespace Assets
 
 		private void ApplyQuality()
 		{
-			m_userData.Quality = m_userData.Quality is Quality.High or Quality.High_Legacy ? Quality.High : Quality.Low;
+			m_userData.NormalizePresets();
 			int level = (int)m_userData.Quality;
 			if (m_LastQuality != m_userData.Quality || QualitySettings.GetQualityLevel() != level)
 			{
